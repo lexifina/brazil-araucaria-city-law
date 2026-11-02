@@ -1,0 +1,238 @@
+{
+ "country": {
+  "code": "BR-PR-ARAUCARIA",
+  "name": "Araucária",
+  "slug": "brazil-araucaria-city",
+  "lang": "pt",
+  "tz": "America/Sao_Paulo",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Araucária (SAPL)",
+   "email": "sapl@araucaria.pr.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Araucária, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.araucaria.pr.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Araucária, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-02",
+   "licence": "Texts: Câmara Municipal de Araucária, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.araucaria.pr.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "3 acts in this part."
+  }
+ ],
+ "laws": {
+  "lei-2026-04754": {
+   "label": "Lei nº 4.754, de 23 de junho de 2026",
+   "title": "Modifica a Lei Municipal nº 1.752, de 10 de agosto de 2007, que declara Feria do Municipal o dia 30 de outubro, Dia da Padroeira da Cidade, Nossa Senhora dos Remédios, conforme especifica",
+   "kind": "law",
+   "enacted": "2026-06-23",
+   "published": "2026-07-01",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/2237",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-04742": {
+   "label": "Lei nº 4.742, de 9 de junho de 2026",
+   "title": "Institui o Programa \"De Volta ao Ninho\", destinado a garantir transporte seguro e humanizado a mães e recém-nascidos no Município de Araucária, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-06-09",
+   "published": "2026-06-15",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/2224",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-04740": {
+   "label": "Lei nº 4.740, de 2 de junho de 2026",
+   "title": "\"Institui, no âmbito da cidade de Araucária, o Ônibus reservado para mulheres usuárias do transporte coletivo.\"",
+   "kind": "law",
+   "enacted": "2026-06-02",
+   "published": "2026-06-10",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/2221",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2026-04754",
+   "short": "Lei 4754/2026",
+   "title": "Lei nº 4.754, de 23 de junho de 2026",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/2237",
+   "first_law": "lei-2026-04754",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-07-01",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2026/2237/lei_4.754-2026.pdf",
+     "sha256": "d980b937bce0594fb7c0d97d79c2fe44904a103e81a73514d4b8c9024807f6de",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 4.754, DE 23 DE JUNHO DE 2026 Modifica a Lei Municipal nº 1.752, de 10 de agosto de 2007, que declara Feriado Municipal o dia 30 de outubro, Dia da Padroeira da Cidade, Nossa Senhora dos Remédios, conforme especifica.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou e eu, Presidente, promulgo a seguinte Lei, em conformidade com o artigo 29, inciso IV, da Lei Orgânica do Município de Araucária.\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Altera-se o parágrafo único do art. 1º da Lei Municipal nº 1.752, de 10 de agosto de 2007, que passará a vigorar com a seguinte redação:\n\"Parágrafo único. As festividades comemorativas alusivas à data ficarão sob a coordenação de Comissão Especial, a ser regulamentada pelo Poder Executivo Municipal, composta por representantes das paróquias, das comunidades religiosas do Município e do Poder Público, cabendo a este colegiado organizar, acompanhar e promover as celebrações dia 30 de outubro, sendo que as despesas decorrentes da execução desta Lei correrão por conta das dotações orçamentárias próprias, suplementadas se necessário.\" (NR)\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Araucária, de 23 de junho de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.754, de 23 de junho de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-04742",
+   "short": "Lei 4742/2026",
+   "title": "Lei nº 4.742, de 9 de junho de 2026",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/2224",
+   "first_law": "lei-2026-04742",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-06-15",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2026/2224/lei_4.742-2026.pdf",
+     "sha256": "a88d2f80801de052011fa3a039cc618b55b53d810395d603eae12aaac0fc5b0a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 4.742, DE 9 DE JUNHO DE 2026 Institui o Programa \"De Volta ao Ninho\", destinado a garantir transporte seguro e humanizado a mães e recém-nascidos no Município de Araucária, e dá outras providências.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou e eu, Presidente, promulgo a seguinte Lei, em conformidade com o artigo 29, inciso IV, da Lei Orgânica do Município de Araucária.\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído, no âmbito do Município de Araucária, o Programa \"De Volta ao Ninho\", com a finalidade de assegurar transporte seguro, digno e humanizado às puérperas e aos recém-nascidos, do local de parto até suas residências ou outra unidade indicada pela rede municipal de saúde.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º São objetivos do Programa:\nI - garantir a integridade física e emocional da mãe e do recém-nascido no deslocamento após a alta hospitalar;\nII - reduzir riscos à saúde no período neonatal e puerperal;\nIII - promover o cuidado humanizado no pós-parto;\nIV - atender prioritariamente famílias em situação de vulnerabilidade social;\nV - fortalecer as políticas públicas de atenção materno-infantil no Município.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Poderão ser beneficiárias do Programa:\nI - mães residentes no Município de Araucária;\nII - usuárias do Sistema Único de Saúde - SUS;\nIII - mães em situação de vulnerabilidade social, conforme critérios definidos pelo Poder Executivo.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O transporte previsto nesta Lei poderá ser realizado por meio de:\nI - veículos próprios do Município, devidamente adaptados;\nII - convênios ou parcerias com entidades públicas ou privadas;\nIII - contratação de serviços especializados, respeitada a legislação vigente.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Os veículos utilizados no Programa deverão atender, no mínimo:\nI - condições adequadas de higiene, conforto e acessibilidade;\nII - equipamentos de segurança apropriados para recém-nascidos;\nIII - identificação visual do Programa \"De Volta ao Ninho\".\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º As despesas decorrentes da execução desta Lei correrão por conta de dotações orçamentárias próprias, suplementadas se necessário.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º O Poder Executivo regulamentará esta Lei no que couber.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Araucária, de 9 de junho de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.742, de 9 de junho de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-04740",
+   "short": "Lei 4740/2026",
+   "title": "Lei nº 4.740, de 2 de junho de 2026",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/2221",
+   "first_law": "lei-2026-04740",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-06-10",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2026/2221/lei_4.740-2026.pdf",
+     "sha256": "978152e456c1c57f4586e0409dd56b1cf0e9741ce49eaf26cfd3e8c9347ebb95",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 4.740, DE 2 DE JUNHO DE 2026 Institui, no âmbito da cidade de Araucária, o ônibus reservado para mulheres usuárias do transporte coletivo.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou e eu, Presidente, promulgo a seguinte Lei, em conformidade com o artigo 29, inciso IV, da Lei Orgânica do Município de Araucária.\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído no âmbito da cidade de Araucária, o ônibus reservado para mulheres usuárias do transporte coletivo, destinado exclusivamente ao uso pelo público feminino.\nParágrafo único. As mulheres usuárias do transporte coletivo de Araucária podem optar pelos ônibus coletivos mistos.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º As empresas concessionárias de transporte coletivo em Araucária ficam obrigadas a destinar 20% (vinte por cento) de sua frota de ônibus, podendo este número ser alterado para mais conforme a demanda, exclusivamente para mulheres usuárias do transporte coletivo nos horários de pico matutino e vespertino.\n§ 1º Para efeito da presente Lei, entende-se como horário de pico matutino o intervalo entre as 06h00min e 09h00min e vespertino entre as 17h00min e 20h00min.\n§ 2º Fica estabelecido que o percentual previsto neste artigo deve ser observado nas linhas principais como ônibus convencional de linha, podendo ser estendida para toda e qualquer outra linha que seja necessário.\n§ 3º Excetuam sábados, domingos e feriados do previsto no caput do presente artigo.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Para o cumprimento do disposto no art. 2º da presente Lei, não será necessária a implantação de novos ônibus, adequando-se o percentual de 20% (vinte por cento) dos ônibus exclusivos dentro do número de ônibus já existentes na frota.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º As mulheres que estiverem acompanhadas de filhos com até 12 anos de idade incompletos poderão com eles ingressar no ônibus reservado executando todo percurso.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Os ônibus destinados exclusivamente às mulheres serão identificados preferencialmente pela cor rosa, podendo ser até mesmo de outra cor, desde que se diferencie dos já existentes.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Fica a cargo da gerenciadora e/ou Secretaria de Transporte a fiscalização do número de ônibus reservado nos horários previstos no art. 2º desta Lei, cabendo a ela aplicar possíveis sanções em caso de descumprimento.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Fica a cargo do Município, através de sua política de segurança (Guarda Municipal), aplicar os mecanismos existentes de segurança pública, no caso de descumprimento desta Lei, garantindo total integridade física das usuárias do transporte exclusivo para mulheres.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º O descumprimento desta Lei sujeita as empresas permissionárias às seguintes penalidades:\nI - advertência escrita na primeira notificação, com prazo de 30 (trinta) dias para a apresentação de defesa por parte da empresa infratora;\nII - multa de R$ 3.000,00 (três mil reais), por situação de reincidência, após decorrido o prazo previsto no inciso anterior ou indeferido o respectivo recurso.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Araucária, de 2 de junho de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.740, de 2 de junho de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}

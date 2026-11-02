@@ -1,0 +1,648 @@
+{
+ "country": {
+  "code": "BR-PR-ARAUCARIA",
+  "name": "Araucária",
+  "slug": "brazil-araucaria-city",
+  "lang": "pt",
+  "tz": "America/Sao_Paulo",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Araucária (SAPL)",
+   "email": "sapl@araucaria.pr.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Araucária, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.araucaria.pr.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Araucária, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-02",
+   "licence": "Texts: Câmara Municipal de Araucária, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.araucaria.pr.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "8 acts in this part."
+  }
+ ],
+ "laws": {
+  "lei-2025-04638": {
+   "label": "Lei nº 4.638, de 30 de setembro de 2025",
+   "title": "Dispõe sobre a criação Do \"Programa de Conscientização, Prevenção e Orientação sobre a Artrite Reumatoide\" no âmbito do Município de Araucária.",
+   "kind": "law",
+   "enacted": "2025-09-30",
+   "published": "2025-10-07",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/2108",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-04625": {
+   "label": "Lei nº 4.625, de 16 de setembro de 2025",
+   "title": "Dispõe sobre medidas compensatórias para a preservação e recuperação de espécies ameaçadas de extinção no Município de Araucária e dá outras providências.",
+   "kind": "law",
+   "enacted": "2025-09-16",
+   "published": "2025-09-24",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/2093",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-04623": {
+   "label": "Lei nº 4.623, de 16 de setembro de 2025",
+   "title": "Institui o Programa Habitar Melhor no Município de Araucária e dá outras providências.",
+   "kind": "law",
+   "enacted": "2025-09-16",
+   "published": "2025-09-24",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/2091",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-04608": {
+   "label": "Lei nº 4.608, de 20 de agosto de 2025",
+   "title": "Dispõe sobre a implantação do Programa \"Floresta de Bolso\" no Município de Araucária e da outras providências.",
+   "kind": "law",
+   "enacted": "2025-08-20",
+   "published": "2025-09-16",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/2095",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-04607": {
+   "label": "Lei nº 4.607, de 13 de agosto de 2025",
+   "title": "Institui o Programa Rota do Conhecimento, que dispõe sobre a criação de espaços para compartilhamento de livros, em terminais e demais espaços públicos, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2025-08-13",
+   "published": "2025-09-05",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/2078",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-04606": {
+   "label": "Lei nº 4.606, de 13 de agosto de 2025",
+   "title": "Dispõe sobre a obrigatoriedade de equipe médica em eventos realizados no município de Araucária, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2025-08-13",
+   "published": "2025-09-05",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/2077",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-04605": {
+   "label": "Lei nº 4.605, de 13 de agosto de 2025",
+   "title": "Institui sobre o programa \"Adote uma Praça\" no Município de Araucária.",
+   "kind": "law",
+   "enacted": "2025-08-13",
+   "published": "2025-09-05",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/2076",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-04603": {
+   "label": "Lei nº 4.603, de 5 de agosto de 2025",
+   "title": "Dispõe sobre a criação de espaços públicos de estacionamento, repouso e descanso para motoboys e ciclistas que realizam entregas por aplicativo no Município de Araucária, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2025-08-05",
+   "published": "2025-08-15",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/2070",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2025-04638",
+   "short": "Lei 4638/2025",
+   "title": "Lei nº 4.638, de 30 de setembro de 2025",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/2108",
+   "first_law": "lei-2025-04638",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-10-07",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2025/2108/lei_4.638-2025.pdf",
+     "sha256": "1df3bab659734df730d00ddbf25548135f2d745f04955644bb89d21e55fe940c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 4.638, DE 30 DE SETEMBRO DE 2025 Dispõe sobre a criação do \"Programa de Conscientização, Prevenção e Orientação sobre a Artrite Reumatoide\" no âmbito do Município de Araucária.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou e eu, Presidente, promulgo a seguinte Lei, em conformidade com o artigo 29, inciso IV, da Lei Orgânica do Município de Araucária.\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído o \"Programa de Conscientização, Prevenção e Orientação sobre a Artrite Reumatoide\" no Município de Araucária, a ser realizado anualmente na última semana do mês de setembro.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Constituem ações do Programa:\nI - sensibilizar a população sobre os impactos da artrite reumatoide na qualidade de vida dos indivíduos;\nII - promover a prevenção da artrite reumatoide por meio da divulgação de informações sobre os fatores de risco, sintomas e medidas preventivas;\nIII - orientar pacientes diagnosticados com artrite reumatoide sobre tratamentos disponíveis, cuidados médicos e suporte emocional.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Durante a realização do Programa de Conscientização, serão realizadas as seguintes atividades: distribuição de materiais informativos, consultas médicas e triagem gratuita, orientação psicológica e palestras educativas.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Compete à Secretaria Municipal de Saúde coordenar a organização e execução deste Programa, em parceria com instituições de saúde, organizações não governamentais e outros órgãos pertinentes.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º A divulgação do \"Programa de Conscientização, Prevenção e Orientação sobre a Artrite Reumatoide\" será realizada por meio de ampla divulgação nos canais de comunicação da Prefeitura, bem como por parcerias com instituições locais, escola e empresas.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º O Poder Executivo regulamentará, no que couber, a presente Lei, objetivando sua melhor aplicação.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Araucária, 30 de setembro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.638, de 30 de setembro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-04625",
+   "short": "Lei 4625/2025",
+   "title": "Lei nº 4.625, de 16 de setembro de 2025",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/2093",
+   "first_law": "lei-2025-04625",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-09-24",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2025/2093/lei_4.625-2025.pdf",
+     "sha256": "4404893cf81283b54779a01390855a1fc6e24028e5a039d7f0b7e0c9dccb0ec5",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 4.625, DE 16 DE SETEMBRO DE 2025 Dispõe sobre medidas compensatórias para a preservação e recuperação de espécies ameaçadas de extinção no Município de Araucária, e dá outras providências.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou e eu, Presidente, promulgo a seguinte Lei, em conformidade com o Art. 29, inciso IV e ao Art. 45, §3º da Lei Orgânica do Município de Araucária.\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Esta Lei estabelece medidas compensatórias obrigatórias para projetos e empreendimentos que possam causar impacto ambiental, visando à preservação e à recuperação de espécies ameaçadas de extinção no território do Município de Araucária.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Para os fins desta Lei, consideram-se:\nI - medidas compensatórias: ações obrigatórias a serem adotadas por empreendedores para mitigar impactos ambientais de atividades potencialmente degradadoras;\nII - espécies ameaçadas: aquelas classificadas em risco de extinção pelos órgãos ambientais competentes em nível Municipal, Estadual e Federal;\nIII - plano de ação: documento técnico que estabelece medidas concretas para a preservação e recuperação de espécies ameaçadas afetadas pela atividade do empreendimento.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Empreendimentos com potencial impacto ambiental deverão apresentar, como condição para obtenção da licença ambiental, um Plano de Ação contendo:\nI - diagnóstico ambiental detalhado da área de intervenção;\nII - lista das espécies ameaçadas presentes na área;\nIII - ações de mitigação dos impactos ambientais identificados;\nIV - medidas compensatórias, incluindo, quando aplicável, a criação ou manutenção de unidades de conservação e programas de reintrodução de espécies.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º As medidas compensatórias poderão incluir, dentre outras:\nI - recuperação e restauração de habitats degradados;\nII - reintrodução e monitoramento de populações de espécies ameaçadas;\nIII - apoio a projetos de pesquisa científica e conservação ambiental;\nIV - promoção de campanhas educativas sobre a importância da biodiversidade;\nV - estabelecimento de corredores ecológicos para garantir a conectividade entre fragmentos florestais e fortalecer os ecossistemas locais.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º O Município, por meio dos órgãos ambientais competentes, será responsável por fiscalizar a elaboração e execução das medidas compensatórias, aplicando sanções administrativas e legais em caso de descumprimento.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º As despesas decorrentes do cumprimento desta Lei correrão à conta dos empreendedores responsáveis pelos empreendimentos, sem qualquer ônus ao erário municipal.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Araucária, 16 de setembro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.625, de 16 de setembro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-04623",
+   "short": "Lei 4623/2025",
+   "title": "Lei nº 4.623, de 16 de setembro de 2025",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/2091",
+   "first_law": "lei-2025-04623",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-09-24",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2025/2091/lei_4.623-2025.pdf",
+     "sha256": "c8738321e78c6fac1d55f46f4ef31fcf684efc72d874fd6c8c9d8c2f0e9a523c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 4.623, DE 16 DE SETEMBRO DE 2025 Institui o \"Programa Habitar Melhor\" no Município de Araucária, e dá outras providências.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou e eu, Presidente, promulgo a seguinte Lei, em conformidade com o Art. 29, inciso IV e ao Art. 45, §3º da Lei Orgânica do Município de Araucária.\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído o \"Programa Habitar Melhor\", cujo objetivo principal é proporcionar melhores condições de moradia à população de baixa renda do Município de Araucária, atendendo famílias em situação de vulnerabilidade e risco social.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º São objetivos específicos do \"Programa Habitar Melhor\":\nI - promover acesso à moradia digna à população de baixa renda;\nII - integrar as famílias ao processo de melhoria habitacional de sua residência, incentivando o planejamento do local;\nIII - trabalhar o fortalecimento dos vínculos familiares, através de orientação e apoio sociofamiliar, para que essa mudança de ambiente se torne também significativamente positiva no convívio familiar;\nIV - otimizar e qualificar o uso e o aproveitamento racional do espaço edificado e de seu entorno, bem como dos recursos humanos, técnicos e econômicos empregados no projeto e na construção da habitação;\nV - formalizar o processo de edificação, reforma ou ampliação e regularização da habitação junto ao Poder Público Municipal e a outros órgãos públicos;\nVI - evitar a ocupação de áreas de risco e de interesse ambiental;\nVII - propiciar e qualificar a ocupação do sítio urbano em consonância com a legislação urbanística e ambiental.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O \"Programa Habitar Melhor\" destina-se especialmente a famílias com impossibilidade de arcar por conta própria com as condições dignas de moradia, cuja ocorrência provoca riscos e fragiliza a proteção familiar de crianças, idosos, pessoas com deficiência, doentes crônicos e outras pessoas que se encontram em situação de vulnerabilidade, os quais são prioridades em caso de calamidade pública e situação de emergência.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Fica autorizado o Poder Executivo Municipal a promover assistência técnica pública e gratuita para elaboração do projeto e para a construção, reforma, ampliação regularização fundiária de habitação de interesse social e melhorias nas residências de famílias cadastradas no \"Programa Habitar Melhor\", localizadas na área urbana e rural do Município de Araucária.\n§ 1° O direito à assistência técnica prevista no caput deste artigo abrange todos os trabalhos de projeto, acompanhamento e execução de obras e serviços a cargo dos profissionais das áreas de Arquitetura, Urbanismo e Engenharia necessários para a edificação, reforma, ampliação ou regularização fundiária da habitação.\n§ 2° Entende-se por pequenas reformas as ampliações e melhorias, reparos de coberturas, paredes, aberturas, pisos, instalações elétricas, hidrossanitárias, revestimentos e demais elementos que compõem a construção.\n§ 3° As pequenas reformas, ampliações ou melhorias serão promovidas por meio do fornecimento de materiais de construção e/ou mediante a contratação de mão de obra terceirizada, e/ou concessão de assistência técnica de profissional de Arquitetura ou Engenharia, quando se fizer necessário, incentivando sempre que possível a contrapartida da família beneficiada.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5°",
+       "kind": "article",
+       "text": "Art. 5° A consecução dos objetivos desta Lei poderá se dar mediante a oferta dos serviços pelo Município, custeados por recursos da União, na forma da Lei Federal nº 11.888, de 24 de dezembro de 2008, que assegura às famílias de baixa renda assistência técnica pública e gratuita para o projeto e a construção de habitação de interesse social.\n§ 1º A assistência técnica pode ser oferecida diretamente às famílias ou a cooperativas, associações de moradores ou outros grupos organizados que as representem.\n§ 2º Os critérios para a seleção dos beneficiários da assistência técnica deverão ser fixados pelo órgão municipal responsável pelas linhas de ação na área habitacional.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Para ter direito ao benefício, o beneficiário deverá:\nI - ser proprietário; ou possuir concessão/autorização de uso de imóvel público ou privado; ou possuir posse do imóvel alvo da reforma, ampliação ou melhoria, excetuando-se imóveis locados;\nII - residir na residência-alvo, ou necessitar da reforma para que possa residir;\nIII - possuir imóvel com necessidade de ampliação e/ou situação de precariedade e/ou de risco para habitação.\nParágrafo único. Nos casos de o beneficiário possuir somente a posse do imóvel, será necessário relatório social, comprovando ao menos um ano de moradia na residência-alvo.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º As famílias eleitas, nos termos desta Lei, que forem beneficiadas pelo fornecimento do material de construção, excepcionalmente, quando comprovadamente não possuírem condições de arcar com as despesas de execução, poderão ser beneficiadas também com a mão de obra terceirizada e/ou assistência técnica.\nParágrafo único. As famílias beneficiadas pela presente Lei serão isentas das taxas de licença para execução de obras ou serviços de Engenharia previstas na Lei Complementar nº 27, de 20 de abril de 2022, na Lei Complementar nº 1, de 29 de dezembro de 1997, na Tabela IX da Lei Complementar nº 2, de 26 de dezembro de 2017, na Lei Complementar nº 12, de 28 de setembro de 2017, e na Lei Complementar nº 26, de 7 de dezembro de 2020.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º Ficam isentos da incidência do Imposto Sobre Serviços de Qualquer Natureza - ISSQN os fornecedores de materiais de construção, fornecedores dos serviços de Engenharia e Arquitetura e de mão de obra que envolvam o \"Programa Habitar Melhor\".\n§ 1º Os fornecedores de serviços, produtos e materiais terão direito à certificação a ser fornecida pelo Poder Público com o título \"Programa Habitar Melhor: Eu Participo\".\n§ 2º Ficam os Poderes Executivo e Legislativo Municipal autorizados a dar publicidade às certificações por meio do Diário Oficial do Município, como contrapartida aos parceiros do presente Programa.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º O \"Programa Habitar Melhor\" destina-se a atender famílias residentes no Município, que satisfaçam às seguintes condições, no momento da inscrição:\nI - possuir renda familiar de até três salários mínimos mensais;\nII - comprovar residência há pelo menos um ano no Município de Araucária;\nIII - estar cadastrado no Cadastro Único para programas sociais do Município, validado e atualizado, podendo haver exceções embasadas no parecer técnico do profissional do Serviço Social;\nIV - ter, na data da inscrição, idade igual ou superior a 18 anos;\nV - não possuir outro imóvel.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10. Preenchidos os requisitos estabelecidos nos arts. 5º e 7º e havendo o número de famílias inscritas que ultrapasse a dotação orçamentária anual, dar-se-á prioridade aos seguintes perfis familiares, respectivamente:\nI - residências que se encontrarem em estado de maior precariedade, expondo os seus moradores a risco iminente ou a condições insalubres, devidamente comprovadas por laudo de profissional habilitado;\nII - famílias com Pessoas com Deficiência - PCDs, necessidades especiais ou pessoas com incapacidade laborativa comprovadas por laudo médico do SUS;\nIII - idosos a partir de sessenta anos de idade, conforme estabelecido no Estatuto do Idoso;\nIV - famílias com crianças até doze anos incompletos, conforme estabelecido no Estatuto da Criança e do Adolescente - ECA.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11. As melhorias terão o valor estabelecido, conforme solicitação do beneficiário, disponibilidade orçamentária e estudo da demanda a ser atendida.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12. O pagamento dos benefícios desta Lei será realizado diretamente ao prestador do serviço e/ou fornecedor do material.\n"
+      },
+      "art-0013": {
+       "label": "Art. 13",
+       "kind": "article",
+       "text": "Art. 13. Será excluído automaticamente do Programa o requerente que prestar declaração falsa ou usar de qualquer meio ilícito para obtenção de vantagens, ou descumprir qualquer das exigências desta Lei.\n"
+      },
+      "art-0014": {
+       "label": "Art. 14",
+       "kind": "article",
+       "text": "Art. 14. Os donatários que fizerem mau uso ou aplicação de materiais doados fora das determinações da Lei estarão sujeitos às seguintes penalidades, sem prejuízo das sanções penais cabíveis:\nI - exclusão definitiva do programa habitacional regulado na presente Lei;\nII - devolução dos matérias ou, em casos da impossibilidade do recolhimento do material doado, o requerente deverá ressarcir o valor referente ao material corrigido monetariamente pelo Índice Nacional de Preços ao Consumidor Amplo - IPCA, divulgado pelo Instituto Brasileiro de Geografia e Estatística - IBGE.\n"
+      },
+      "art-0015": {
+       "label": "Art. 15",
+       "kind": "article",
+       "text": "Art. 15. Não poderá ser concedido o auxílio que trata a Lei para beneficiários que tenham sido contemplados nos últimos vinte e quatro meses, a não ser em casos de emergência e eventos climáticos ou de extrema necessidade, acompanhado de Parecer Técnico Social, Engenharia ou Defesa Civil.\n"
+      },
+      "art-0016": {
+       "label": "Art. 16",
+       "kind": "article",
+       "text": "Art. 16. Ao requerente do Programa é vedado:\nI - utilizar os materiais de construção para outros fins que não seja na aplicação aos quais se destinam;\nII - vender, trocar ou ceder a terceiros, a qualquer título, os materiais adquiridos e doados com recursos do Programa;\nIII - utilizar os materiais doados através do Programa em imóveis de natureza comercial.\n"
+      },
+      "art-0017": {
+       "label": "Art. 17",
+       "kind": "article",
+       "text": "Art. 17.\nSerão realizadas visitas domiciliares para avaliação socioeconômica por profissionais designados, a fim de identificar a emergência e necessidade de realização das obras, reformas e ampliações, através da elaboração de laudos ou pareceres sociais que retratem a atual realidade dos candidatos inscritos.\n"
+      },
+      "art-0018": {
+       "label": "Art. 18",
+       "kind": "article",
+       "text": "Art. 18. As despesas decorrentes da presente Lei correrão por conta da seguinte dotação orçamentária própria.\n"
+      },
+      "art-0019": {
+       "label": "Art. 19",
+       "kind": "article",
+       "text": "Art. 19. Fica o Poder Executivo autorizado a proceder à suplementação orçamentária necessária para as necessidades de execução deste Programa.\n"
+      },
+      "art-0020": {
+       "label": "Art. 20",
+       "kind": "article",
+       "text": "Art. 20. O Poder Executivo fica autorizado a celebrar convênios e parcerias com instituições públicas e privadas para atender às finalidades desta Lei.\n"
+      },
+      "art-0021": {
+       "label": "Art. 21",
+       "kind": "article",
+       "text": "Art. 21. O Poder Executivo poderá regulamentar a presente Lei no que couber, mediante edição de Decreto Municipal.\n"
+      },
+      "art-0022": {
+       "label": "Art. 22",
+       "kind": "article",
+       "text": "Art. 22. Esta Lei entrará em vigor na data de sua publicação.\nCâmara Municipal de Araucária, 16 de setembro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.623, de 16 de setembro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-04608",
+   "short": "Lei 4608/2025",
+   "title": "Lei nº 4.608, de 20 de agosto de 2025",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/2095",
+   "first_law": "lei-2025-04608",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-09-16",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2025/2095/lei_4.608-2025.pdf",
+     "sha256": "2d97f90726aee9702058e679da9960fb9888094ab68aee24eaa4c2e760bc0b89",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 4.608, DE 20 DE AGOSTO DE 2025 Dispõe sobre a implantação do Programa \"Floresta de Bolso\" no Município de Araucária, e dá outras providências.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou e eu, Presidente, promulgo a seguinte Lei, em conformidade com o artigo 29, inciso IV, da Lei Orgânica do Município de Araucária.\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído o Programa \"Floresta de Bolso\" no Município de Araucária, com o objetivo de promover a recuperação ambiental, a arborização urbana e a conscientização ecológica por meio do plantio de espécies nativas da Mata Atlântica e de outros biomas locais em pequenos espaços urbanos.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O programa será desenvolvido em áreas públicas subutilizadas, como praças, terrenos baldios, margens de rios e áreas degradadas, priorizando locais com potencial de recuperação ambiental e relevância para a qualidade de vida da população.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º São objetivos do Programa \"Floresta de Bolso\":\nI - ampliar a cobertura vegetal e a biodiversidade do Município;\nII - reduzir a poluição atmosférica e melhorar a qualidade do ar;\nIII - contribuir para a redução da temperatura urbana e a regulação climática local;\nIV - proteger nascentes, cursos d'água e áreas de preservação permanente;\nV - incentivar a educação ambiental e a participação comunitária na preservação do meio ambiente;\nVI - criar espaços verdes acessíveis à população, promovendo bem-estar e lazer;\nVII - fomentar a utilização de técnicas de reflorestamento rápido e eficiente, garantindo a adaptação das espécies ao meio urbano.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O Programa será desenvolvido por meio de parcerias entre o Poder Público, instituições de ensino, organizações não governamentais, empresas privadas e a comunidade local, podendo contar com incentivos fiscais e apoio técnico para a implementação e manutenção das áreas reflorestadas.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Caberá ao Poder Executivo Municipal regulamentar esta Lei, definindo critérios para a escolha das áreas, as espécies a serem plantadas, os métodos de manutenção e os incentivos para participação da iniciativa privada e da sociedade civil.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º As despesas decorrentes da execução desta Lei correrão por conta das dotações orçamentárias próprias, suplementadas se necessário.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7°",
+       "kind": "article",
+       "text": "Art. 7° Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Araucária, 20 de agosto de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.608, de 20 de agosto de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-04607",
+   "short": "Lei 4607/2025",
+   "title": "Lei nº 4.607, de 13 de agosto de 2025",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/2078",
+   "first_law": "lei-2025-04607",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-09-05",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2025/2078/lei_4.607-2025.pdf",
+     "sha256": "ca25e4518525a6983a7a1c3f3a58c8169835c6b741291d11686097817ccf984e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 4.607, DE 13 DE AGOSTO DE 2025 Institui o \"Programa Rota do Conhecimento\", que dispõe sobre a criação de espaços para compartilhamento de livros em terminais e demais espaços públicos, e dá outras providências.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou e eu, Presidente, promulgo a seguinte Lei, em conformidade com o artigo 29, inciso IV, da Lei Orgânica do Município de Araucária.\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído o \"Programa Rota do Conhecimento\", voltado à criação de espaços físicos a fim de oportunizar a troca de livros, de forma voluntária e gratuita, nos terminais de ônibus no Município de Araucária, para fomentar e incentivar a leitura no Município de Araucária.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O \"Programa Rota do Conhecimento\" possui os seguintes objetivos:\nI - promoção da leitura: incentivar as pessoas a ler mais e a se envolverem com a literatura;\nII - comunidade: fomentar um senso de comunidade entre os participantes, criando um espaço onde as pessoas possam se encontrar, interagir e compartilhar interesses literários;\nIII - sustentabilidade: promover a reutilização e a reciclagem de livros, contribuindo para a redução do desperdício e do impacto ambiental;\nIV - diversidade literária: encorajar a diversidade na leitura, fornecendo acesso a uma variedade de gêneros, autores e culturas;\nV - engajamento da comunidade: envolver os membros da comunidade na organização e no funcionamento do projeto, criando um senso de propriedade e responsabilidade.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Fica o Poder Executivo autorizado a criar espaços dedicados ao compartilhamento gratuito de livros, nos terminais de ônibus e demais espaços públicos do Município.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Fica autorizada a disponibilização de livros e obras literárias da Biblioteca Pública Municipal, por meio de avaliação da disponibilidade pela Administração do Órgão.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º O Poder Executivo poderá implantar diretrizes do \"Programa Rota do Conhecimento\", incluindo prazos e normas para o compartilhamento de livros, além de definir o design visual dos equipamentos utilizados.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º O Poder Executivo poderá regulamentar a presente Lei por meio de Decreto.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7°",
+       "kind": "article",
+       "text": "Art. 7° Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Araucária, 13 de agosto de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.607, de 13 de agosto de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-04606",
+   "short": "Lei 4606/2025",
+   "title": "Lei nº 4.606, de 13 de agosto de 2025",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/2077",
+   "first_law": "lei-2025-04606",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-09-05",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2025/2077/lei_4.606-2025.pdf",
+     "sha256": "bf1e0fe1d4a57733374e3a7f6bcba45ff9ec66f6a35ea860b07ee66cf324d96b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 4.606, DE 13 DE AGOSTO DE 2025 Dispõe sobre a obrigatoriedade de equipe médica em eventos realizados no Município de Araucária, e dá outras providências.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou e eu, Presidente, promulgo a seguinte Lei, em conformidade com o artigo 29, inciso IV, da Lei Orgânica do Município de Araucária.\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Esta Lei estabelece a obrigatoriedade da presença de equipe médica em eventos realizados no Município de Araucária, visando garantir a segurança e a saúde dos participantes.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Para os efeitos desta Lei, considera-se evento qualquer atividade pública ou privada que reúna um número significativo de pessoas, incluindo shows, festivais, competições esportivas, feiras e congressos, conforme regulamento próprio e normas específicas.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A equipe médica deverá ser composta, no mínimo, por um médico e um enfermeiro ou socorrista, devendo estar disponível durante toda a duração do evento.\n§ 1º A equipe médica deverá ser devidamente registrada e habilitada, conforme as normas do Conselho Regional de Medicina e do Conselho Regional de Enfermagem.\n§ 2º A equipe médica deverá ter acesso a equipamentos de primeiros socorros e medicamentos básicos, conforme as diretrizes estabelecidas pela Portaria nº 1.139, de 10 de junho de 2013, do Ministério da Saúde.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º A responsabilidade pela contratação da equipe médica será do organizador do evento, que deverá apresentar à Prefeitura Municipal, com antecedência mínima de quinze dias, a comprovação da presença da equipe médica.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º O não cumprimento das disposições desta Lei sujeitará o organizador do evento às seguintes penalidades:\nI - advertência;\nII - multa;\nIII - interdição do evento, em caso de reincidência.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º O Poder Executivo regulamentará a presente Lei no prazo de sessenta dias, contados da data de sua publicação.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7°",
+       "kind": "article",
+       "text": "Art. 7° Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Araucária, 13 de agosto de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.606, de 13 de agosto de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-04605",
+   "short": "Lei 4605/2025",
+   "title": "Lei nº 4.605, de 13 de agosto de 2025",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/2076",
+   "first_law": "lei-2025-04605",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-09-05",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2025/2076/lei_4.605-2025.pdf",
+     "sha256": "cb7e214f6459471ac4776c2ed39135376959209e13189915b0494d37500395e4",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 4.605, DE 13 DE AGOSTO DE 2025 Institui o Programa \"Adote uma Praça\" no Município de Araucária.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou e eu, Presidente, promulgo a seguinte Lei, em conformidade com o artigo 29, inciso IV, da Lei Orgânica do Município de Araucária.\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído, no Município de Araucária, o Programa \"Adote uma Praça\", que tem por objetivo promover parcerias entre o Poder Público e a iniciativa privada para urbanização, manutenção e conservação de logradouros públicos do Município.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A adesão por parte dos interessados será espontânea, e estes se comprometerão a observar as condições ajustadas em termo de cooperação a ser firmado com a Prefeitura.\n§ 1º O logradouro poderá ser adotado por empresas privadas, instituições ou entidades não governamentais, que cuidarão de sua manutenção, podendo proceder a reforma e melhorias para benefício dos seus frequentadores.\n§ 2º As empresas privadas cooperantes poderão divulgar, com fins promocionais e publicitários, as ações praticadas em benefício do logradouro adotado em seus próprios meios de comunicação, conforme critérios a serem estabelecidos pelo órgão público competente.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º As benfeitorias realizadas pelos participantes, em qualquer tempo, sejam elas quais forem, não serão indenizadas pelo Município e passarão a integrar, desde logo, o Patrimônio Público Municipal.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O Poder Executivo Municipal estabelecerá critérios para a realização de parceria, estipulando requisitos, direitos, obrigações, limites e vantagens na adoção de logradouro público.\n§ 1º A concessão terá a validade de doze meses, podendo ser prorrogada mediante autorização da Secretaria competente.\n§ 2º Será cancelado o termo com a concessionária caso a empresa não cumpra com as condições do termo de cooperação firmado.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º As entidades que adotarem os logradouros poderão neles expor publicidade, por meio de equipamentos previamente autorizados pela Secretaria competente, sendo vedadas as propagandas de:\nI - cunho político;\nII - fumos e seus derivados;\nIII - jogos de azar;\nIV - armas, munições e explosivos;\nV - bebidas alcoólicas;\nVI - produtos cujos componentes possam causar dependência física ou psíquica;\nVII - fogos de artifício;\nVIII - revistas e publicações contendo materiais impróprios ou inadequados para crianças e adolescentes;\nVIIII - cunho religioso.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Cada logradouro será adotado somente por uma entidade.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7°",
+       "kind": "article",
+       "text": "Art. 7° Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Araucária, 13 de agosto de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.605, de 13 de agosto de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-04603",
+   "short": "Lei 4603/2025",
+   "title": "Lei nº 4.603, de 5 de agosto de 2025",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/2070",
+   "first_law": "lei-2025-04603",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-08-15",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2025/2070/lei_4.603-2025.pdf",
+     "sha256": "803a8ba6277bf13e24824aed344904695ff74f154d643130965ee1444868ee86",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 4.603, DE 5 DE AGOSTO DE 2025 Dispõe sobre a criação de espaços públicos de estacionamento, repouso e descanso para motoboys e ciclistas que realizam entregas por aplicativo no Município de Araucária, e dá outras providências.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou e eu, Presidente, promulgo a seguinte Lei, em conformidade com o artigo 29, inciso IV, da Lei Orgânica do Município de Araucária.\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º A Prefeitura de Araucária se dispõe em seu âmbito legal a criar espaços públicos adequados para o estacionamento, repouso e descanso de motoboys e ciclistas que realizam entregas por aplicativo.\n§ 1º Os espaços destinados aos profissionais previstos nesta Lei deverão conter condições mínimas, tais como placa ou totem de identificação do ponto, com iluminação, cobertura, tomadas e assentos.\n§ 2º Os pontos de estacionamento serão fixados pela Prefeitura, tendo em vista o interesse público, dando preferência aos corredores gastronômicos em nossa cidade.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica vedada a utilização de calçadas como estacionamento de motos e bicicletas.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Araucária, 5 de agosto de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.603, de 5 de agosto de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "folder": "brazil-araucaria-city-law",
+ "host": "sapl.araucaria.pr.leg.br",
+ "city": "Araucária",
+ "uf": "PR",
+ "code": "BR-PR-ARAUCARIA",
+ "slug": "brazil-araucaria-city",
+ "tz": "America/Sao_Paulo",
+ "email_domain": "araucaria.pr.leg.br",
+ "laws": true,
+ "no_ta": "TA views: 1 texts, first view from 1990-04-01, record date 1990-04-04"
+}

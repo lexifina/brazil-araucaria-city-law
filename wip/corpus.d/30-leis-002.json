@@ -1,0 +1,510 @@
+{
+ "country": {
+  "code": "BR-PR-ARAUCARIA",
+  "name": "Araucária",
+  "slug": "brazil-araucaria-city",
+  "lang": "pt",
+  "tz": "America/Sao_Paulo",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Araucária (SAPL)",
+   "email": "sapl@araucaria.pr.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Araucária, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.araucaria.pr.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Araucária, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-02",
+   "licence": "Texts: Câmara Municipal de Araucária, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.araucaria.pr.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "6 acts in this part."
+  }
+ ],
+ "laws": {
+  "lei-2026-04730": {
+   "label": "Lei nº 4.730, de 20 de maio de 2026",
+   "title": "Institui o Projeto \"Prevenir Araucária\", que estabelece ações educativas, palestras, atividades de conscientização e programas de prevenção ao uso de drogas, com participação de profissionais parceiros e o testemunho de ex-dependentes químicos habilitados, no âmbito do Município de Araucária.",
+   "kind": "law",
+   "enacted": "2026-05-20",
+   "published": "2026-05-22",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/2211",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-04709": {
+   "label": "Lei nº 4.709, de 18 de março de 2026",
+   "title": "Institui o âmbito do Município de Araucária o Programa Municipal de Identificação e Segurança Escolar.",
+   "kind": "law",
+   "enacted": "2026-03-18",
+   "published": "2026-03-23",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/2184",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-04702": {
+   "label": "Lei nº 4.702, de 10 de março de 2026",
+   "title": "Fica instituída, no Município de Araucária, a política de oferta, implantação e distribuição gratuita do chi p contraceptivo subdérmico, observados os critérios de prioridade estabelecidos nesta Lei",
+   "kind": "law",
+   "enacted": "2026-03-10",
+   "published": "2026-03-16",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/2181",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-04697": {
+   "label": "Lei nº 4.697, de 10 de fevereiro de 2026",
+   "title": "Fica instituída a \"Cartilha Azul\", com informativos para todos os pais e responsáveis de alunos com Transtorno do Espectro Autista - TEA, devidamente nascidos em Araucária",
+   "kind": "law",
+   "enacted": "2026-02-10",
+   "published": "2026-02-18",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/2169",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-04696": {
+   "label": "Lei nº 4.696, de 5 de fevereiro de 2026",
+   "title": "Cria o programa de incentivo à prática de ginástica rítmica no município de Araucária e inclui a referida modalidade esportiva nos jogos escolares municipais - JEM",
+   "kind": "law",
+   "enacted": "2026-02-05",
+   "published": "2026-02-13",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/2170",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-04695": {
+   "label": "Lei nº 4.695, de 5 de fevereiro de 2026",
+   "title": "Proíbe a prática de maus-tratos contra animais estabelecendo sanções e penalidades administrativas no âmbito do Município de Araucária e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-02-05",
+   "published": "2026-02-13",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/2171",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2026-04730",
+   "short": "Lei 4730/2026",
+   "title": "Lei nº 4.730, de 20 de maio de 2026",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/2211",
+   "first_law": "lei-2026-04730",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-05-22",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2026/2211/lei_4.730-2026.pdf",
+     "sha256": "8f71210187f1a57e651351ce3e453d738e638bb59f7611da02c7c408f338206a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 4.730, DE 20 DE MAIO DE 2026 Institui o Projeto \"Prevenir Araucária\", que estabelece ações educativas, palestras, atividades de conscientização e programas de prevenção ao uso de drogas, com participação de profissionais parceiros e o testemunho de ex-dependentes químicos habilitados, no âmbito do Município de Araucária.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou e eu, Presidente, promulgo a seguinte Lei, em conformidade com o artigo 29, inciso IV, da Lei Orgânica do Município de Araucária.\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "## CAPÍTULO I DISPOSIÇÕES GERAIS\nArt. 1º Fica instituído, no Município de Araucária, o Projeto \"Prevenir Araucária\", programa de prevenção ao uso de drogas baseado em ações educativas, palestras orientativas e de conscientização com participação de profissionais parceiros, especializados e ex-dependentes químicos habilitados.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Projeto tem como objetivo central conscientizar crianças, adolescentes, jovens e famílias sobre os riscos, danos e consequências do uso de substâncias psicoativas, observando as seguintes diretrizes:\nI - promoção de palestras educativas em escolas e espaços comunitários;\nII - valorização de relatos reais de ex-dependentes químicos habilitados, com foco em prevenção e superação;\nIII - estímulo ao diálogo entre estudantes, professores, famílias, profissionais de segurança e saúde;\nIV - fortalecimento de fatores de proteção social, emocional e comunitária;\nV - participação ativa de profissionais parceiros, especializados como agente educador, preventivo e orientador.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º As ações do Projeto serão desenvolvidas preferencialmente:\nI - em instituições públicas e privadas de ensino;\nII - em equipamentos públicos municipais;\nIII - em espaços comunitários, sociais e de convivência;\nIV - em eventos, campanhas e atividades preventivas promovidas pelo Município.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "## CAPÍTULO II DA ESTRUTURA E EXECUÇÃO DO PROJETO\nArt. 4º A coordenação geral do Projeto caberá à Secretaria Municipal Competente responsável por:\nI - planejar e supervisionar todas as atividades;\nII - elaborar conteúdos, materiais educativos e roteiros das palestras;\nIII - selecionar, treinar e habilitar profissionais parceiros;\nIV - articular parcerias com instituições públicas e privadas;\nV - acompanhar, apresentar e estabelecer critérios de participação de ex-dependentes químicos;\nVI - conduzir atividades de orientação e prevenção;\nV - apoiar eventos, atividades extracurriculares e campanhas de prevenção.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "## CAPÍTULO III DA PARTICIPAÇÃO DE EX-DEPENDENTES QUÍMICOS\nArt. 5º A participação de ex-dependentes químicos ocorrerá mediante habilitação prévia, desde que atendidos critérios estabelecidos pela Secretaria Municipal Competente, incluindo:\nI - estabilidade comprovada no processo de recuperação;\nII - acompanhamento profissional, comunitário ou institucional;\nIII - avaliação de aptidão para participação pedagógica;\nIV - alinhamento ético e técnico ao conteúdo do Projeto.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º O testemunho dos ex-dependentes deverá ter caráter exclusivamente:\nI - educativo;\nII - preventivo;\nIII - formativo;\nIV - de conscientização e orientação.\n§ 1º Fica vedada qualquer exploração sensacionalista ou exposição inadequada da história pessoal do participante.\n§ 2º As atividades com testemunhos ocorrerão sempre com acompanhamento de profissionais parceiros responsável ou equipe técnica designada.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "## CAPÍTULO IV DOS PROFISSIONAIS PARCEIROS PALESTRANTES\nArt. 7º A atuação como palestrante no Projeto dependerá de habilitação específica, compreendendo:\nI - inscrição voluntária;\nII - avaliação técnica e comportamental.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º Constituem requisitos mínimos para habilitação:\nI - bom comportamento funcional;\nII - inexistência de processo administrativo ou judicial em curso;\nIII - não ser fumante;\nIV - disponibilidade para dedicar-se ao Projeto conforme cronograma estabelecido.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º O profissional parceiro habilitado poderá ser descredenciado quando:\nI - descumprir normas do Projeto;\nII - adotar conduta incompatível com a função;\nIII - utilizar-se do Projeto para obtenção de vantagens pessoais;\nIV - apresentar comportamento inadequado ou prejudicial à imagem institucional.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "## CAPÍTULO V DA ATUAÇÃO NAS ESCOLAS\nArt. 10. A execução do Projeto nas escolas ocorrerá mediante assinatura de protocolo de intenções entre a instituição e a Secretaria Municipal Competente.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11. As palestras serão organizadas em cronograma anual e deverão:\nI - ter duração entre 45 e 60 minutos;\nII - ocorrer com a presença de profissional da educação;\nIII - incluir metodologias participativas e dialogadas;\nIV - contemplar, sempre que possível, testemunhos de ex-dependentes habilitados.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "## CAPÍTULO VI DISPOSIÇÕES FINAIS\nArt. 12. Os cursos de formação dos profissionais parceiros passarão a incluir conteúdos relacionados à prevenção ao uso de drogas e temas correlatos.\n"
+      },
+      "art-0013": {
+       "label": "Art. 13",
+       "kind": "article",
+       "text": "Art. 13. Os casos omissos serão resolvidos pela Secretaria Municipal competente.\n"
+      },
+      "art-0014": {
+       "label": "Art. 14",
+       "kind": "article",
+       "text": "Art. 14. Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Araucária, de 20 de maio de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.730, de 20 de maio de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-04709",
+   "short": "Lei 4709/2026",
+   "title": "Lei nº 4.709, de 18 de março de 2026",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/2184",
+   "first_law": "lei-2026-04709",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-03-23",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2026/2184/lei_4.709-2026.pdf",
+     "sha256": "031ecce4f7030d216b686f38c57d42c4ee9d8ba514ef3063783a44ec08439d14",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 4.709, DE 18 DE MARÇO DE 2026 Institui o âmbito do Município de Araucária o Programa Municipal de Identificação e Segurança Escolar.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou e eu, Presidente, promulgo a seguinte Lei, em conformidade com o artigo 29, inciso IV, da Lei Orgânica do Município de Araucária.\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído o Programa Municipal de Identificação e Segurança Escolar, visando garantir maior controle e segurança no momento da entrada e saída das crianças nas unidades de ensino de rede municipal e fortalecendo os mecanismos de proteção às crianças no ambiente escolar e durante o transporte escolar autorizado.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O programa consiste na emissão de instrumentos de identificação, podendo ser na forma de:\nI - carteirinha ou crachá de identificação para o(a) aluno(a);\nII - carteirinha ou crachá de identificação para até dois familiares ou responsáveis legais previamente autorizados;\nIII - pulseira plástica de uso temporário e reutilizável, a ser utilizada em situações especiais, como passeios, eventos escolares ou atividades externas.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A Administração Municipal adotará as providências necessárias para a adequação da nova denominação em todas as placas, documentos oficiais e registros públicos.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º A retirada da criança na escola ou a entrega à van escolar somente poderá ser realizada por pessoa previamente cadastrada e identificada com o documento oficial fornecido pela instituição de ensino.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º As empresas e prestadores de serviço de transporte escolar credenciados junto ao Município deverão estar devidamente identificadas com crachás no momento do embarque e desembarque dos alunos.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º O Poder Executivo regulamentará a presente Lei, definindo prazos, formatos e responsabilidades das Secretarias envolvidas.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Araucária, 18 de março de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.709, de 18 de março de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-04702",
+   "short": "Lei 4702/2026",
+   "title": "Lei nº 4.702, de 10 de março de 2026",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/2181",
+   "first_law": "lei-2026-04702",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-03-16",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2026/2181/lei_4.702-2026.pdf",
+     "sha256": "29f403bac23f9ca2b3daca3b2b10313a75196be3af51cd2807bf5fd30b168899",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 4.702, DE 10 DE MARÇO DE 2026 Fica instituída, no Município de Araucária, a política de oferta, implantação e distribuição gratuita do chip contraceptivo subdérmico, observados os critérios de prioridade estabelecidos nesta Lei.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou e eu, Presidente, promulgo a seguinte Lei, em conformidade com o artigo 29, inciso IV, da Lei Orgânica do Município de Araucária.\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituída, no Município de Araucária, a política de oferta, implantação e distribuição gratuita do chip contraceptivo subdérmico, observados os critérios de prioridade estabelecidos nesta Lei.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A distribuição do método contraceptivo obedecerá às seguintes ordens de prioridade:\nI - Prioridade I - grupos em situação de vulnerabilidade social e/ou risco reprodutivo aumentado:\na) adolescentes do sexo feminino, cadastrados no Centro de Referência de Assistência Social - CRAS ou no Centro de Referência Especializado de Assistência Social - CREAS;\nb) adolescentes com histórico de gestação anterior, dentro da mesma faixa etária e regularmente cadastrados no CRAS ou CREAS;\nc) mulheres usuárias de álcool e/ou drogas, em acompanhamento nos Centros de Atenção Psicossocial - CAPS, e cadastradas no CRAS ou CREAS.\nd) mulheres multíparas, com três ou mais partos prévios;\ne) puérperas de alto risco, incluindo aquelas com comorbidades clínicas relevantes;\nf) mulheres em idade fértil em situação de rua;\ng) mulheres soropositivas para HIV;\nh) mulheres diagnosticadas com doenças raras e/ou ocultas, mediante apresentação de laudo médico atualizado;\ni) mulheres com distúrbios mentais graves ou comorbidades psiquiátricas, como deficiência intelectual severa, esquizofrenia, entre outros, em acompanhamento regular na rede de saúde mental;\nj) mulheres com Síndrome de Down;\nk) profissionais do sexo, com registro formal em prontuário e realização regular de exames para detecção de infecções Sexualmente Transmissíveis (ISTs), como HIV, hepatites virais e sífilis.\nII - Prioridade II - ineficácia ou não adaptação a métodos contraceptivos anteriores:\na) mulheres que não se adaptaram ou apresentaram contraindicação aos métodos contraceptivos disponíveis na rede pública de saúde, como Dispositivo Intrauterino - DIU de cobre, anticoncepcionais orais ou injetáveis, desde que devidamente registrado em prontuário médico com a documentação das tentativas e respectivas datas.\nIII - Prioridade III - critérios socioeconômicos e reprodutivos:\na) mulheres sem filhos;\nb) mulheres com renda familiar mensal de até três salários mínimos.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei poderá ser regulamentada por Decreto pelo Poder Executivo.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Araucária, 10 de março de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.702, de 10 de março de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-04697",
+   "short": "Lei 4697/2026",
+   "title": "Lei nº 4.697, de 10 de fevereiro de 2026",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/2169",
+   "first_law": "lei-2026-04697",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-02-18",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2026/2169/lei_4.697-2026.pdf",
+     "sha256": "5094f6d4f3aa21200fdf542e83d32e180ecfe5cdd2ca71c58744eb2a74507070",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 4.697, DE 10 DE FEVEREIRO DE 2026 Fica instituída a \"Cartilha Azul\", com informativos para todos os pais e responsáveis de alunos com Transtorno do Espectro Autista - TEA devidamente nascidos em Araucária.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou e eu, Presidente, promulgo a seguinte Lei, em conformidade com o artigo 29, inciso IV, da Lei Orgânica do Município de Araucária.\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituída, no âmbito do Município de Araucária, a \"Cartilha Azul\", com informativos destinados a todos os pais e responsáveis de alunos com Transtorno do Espectro Autista - TEA devidamente nascidos no Município, com o objetivo de promover a informação, a inclusão e a conscientização sobre os direitos garantidos às pessoas com TEA.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A \"Cartilha Azul\" deverá abordar, de forma clara e acessível, os principais direitos das pessoas com TEA, utilizando exemplos, ilustrações e linguagem simplificada, facilitando a compreensão do público-alvo.\n§ 1º O conteúdo da cartilha incluirá, no mínimo, informações sobre:\nI - atendimento prioritário;\nII - vagas de estacionamento reservadas;\nIII - fornecimento gratuito de medicação necessária;\nIV - transporte coletivo gratuito;\nV - benefícios e serviços públicos disponíveis no âmbito municipal, estadual e federal.\n§ 2º Poderão ser incluídas outras informações de relevância social, educacional e jurídica relacionadas à inclusão e aos direitos da pessoa com TEA.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A \"Cartilha Azul\" será disponibilizada gratuitamente em formato impresso e digital, podendo ser distribuída em unidades de ensino, postos de saúde, centros de referência de assistência social e demais equipamentos públicos municipais.\nParágrafo único. O conteúdo digital poderá ser disponibilizado em meio eletrônico, por aplicativos de mensagens ou endereço eletrônico oficial do Município.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º A produção, a atualização e a distribuição da \"Cartilha Azul\" poderão ser realizadas diretamente pelo Poder Executivo Municipal ou por meio de parcerias e convênios com entidades públicas e privadas, sem ônus adicional ao erário.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º O Poder Executivo poderá designar as Secretarias Municipais competentes para colaborar, no âmbito de suas atribuições, na implementação e divulgação da \"Cartilha Azul\".\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Araucária, 10 de fevereiro de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.697, de 10 de fevereiro de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-04696",
+   "short": "Lei 4696/2026",
+   "title": "Lei nº 4.696, de 5 de fevereiro de 2026",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/2170",
+   "first_law": "lei-2026-04696",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-02-13",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2026/2170/lei_4.696-2026.pdf",
+     "sha256": "f8bd8ca3fb42fa561cb8aada14ee5b6b08547723334d5c09aadd0eabd071beb2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 4.696, DE 5 DE FEVEREIRO DE 2026 Cria o programa de incentivo à prática de ginástica rítmica no Município de Araucária e inclui a referida modalidade esportiva nos Jogos Escolares Municipais - JEM.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou e eu, Presidente, promulgo a seguinte Lei, em conformidade com o artigo 29, inciso IV, da Lei Orgânica do Município de Araucária.\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído o Programa de Incentivo à Prática de Ginástica Rítmica, com a finalidade de promover e estimular a prática desta modalidade esportiva em todas as faixas etárias, contribuindo, assim, para o desenvolvimento físico, cognitivo e social dos praticantes.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Programa de Incentivo à Prática de Ginástica Rítmica compreenderá as seguintes diretrizes e ações:\nI - concessão de bolsas e benefícios a atletas de destaque, visando fomentar o alto rendimento e a participação em competições municipais, estaduais, nacionais e internacionais;\nII - implementação de projetos sociais, em parceria com entidades sem fins lucrativos, voltados para a promoção da modalidade em comunidades de baixa renda;\nIII - oferta de cursos de formação e capacitação para profissionais da área, como treinadores, juízes e professores, a fim de elevar o padrão técnico e a qualidade do ensino;\nIV - incentivo à criação de espaços públicos e privados adequados para a prática da modalidade, com a disponibilização de equipamentos e infraestrutura necessários;\nV - realização de eventos, campeonatos e competições, incentivando a participação de atletas e disseminando a prática da modalidade;\nVI - apoio financeiro a projetos sociais, associações e entidades dedicadas à formação de atletas e ao desenvolvimento da modalidade.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Fica autorizado o Poder Executivo a celebrar convênios com entidades públicas e privadas, federações e instituições de ensino.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Fica incluída a modalidade esportiva de Ginástica Rítmica no rol das competições oficiais dos Jogos Estudantis Municipais - JEM, a partir do ano de 2026.\nParágrafo único. O Poder Executivo, através da Secretaria competente, fica responsável por regulamentar a organização das competições de Ginástica Rítmica nos Jogos Estudantis Municipais, observando as normas técnicas estabelecidas pelas federações e confederações da modalidade.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º A inclusão da Ginástica Rítmica nos Jogos Estudantis Municipais - JEM tem por objetivos e finalidades:\nI - ampliar a diversidade de modalidades esportivas no evento;\nII - estimular a participação de estudantes na prática da Ginástica Rítmica;\nIII - proporcionar igualdade de oportunidades entre os atletas das diferentes modalidades esportivas;\nIV - incentivar o desenvolvimento da Ginástica Rítmica no âmbito escolar municipal.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º O Poder Executivo regulamentará a presente Lei em todos os aspectos necessários à sua plena eficácia e execução.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Araucária, 5 de fevereiro de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.696, de 5 de fevereiro de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-04695",
+   "short": "Lei 4695/2026",
+   "title": "Lei nº 4.695, de 5 de fevereiro de 2026",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/2171",
+   "first_law": "lei-2026-04695",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-02-13",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2026/2171/lei_4.695-2026.pdf",
+     "sha256": "e1e3e95c39b067f6aed961932c68093791346a344ca5d456a52847303f51777d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 4.695, DE 5 DE FEVEREIRO DE 2026 Proíbe a prática de maus-tratos contra animais, estabelecendo sanções e penalidades administrativas no âmbito do Município de Araucária, e dá outras providências.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou e eu, Presidente, promulgo a seguinte Lei, em conformidade com o artigo 29, inciso IV, da Lei Orgânica do Município de Araucária.\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica proibida, no Município de Araucária, a prática de maus-tratos contra animais, inclusive, o uso de violência física e psicológica no adestramento de animais domésticos.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Para os efeitos desta Lei, entende-se por maus-tratos contra animais toda e qualquer ação decorrente de imprudência, imperícia ou ato voluntário e intencional, que atente contra sua saúde e necessidades naturais, físicas e mentais, conforme estabelecido nos incisos a seguir:\nI - mantê-los sem abrigo ou em lugares em condições inadequadas ao seu porte e espécie ou que lhes ocasionem desconforto físico ou mental;\nII - privá-los de necessidades básicas, tais como alimento adequado à espécie e água;\nIII - lesar ou agredir os animais (por espancamento, lapidação, por instrumentos cortantes, contundentes, por substâncias químicas, escaldantes, tóxicas, por fogo ou outros), sujeitando-os a qualquer experiência que infrinja a Lei Federal nº 11.794, de 8 de outubro de 2008, prática ou atividade capaz de causar-lhes sofrimento, dano físico ou mental ou morte;\nIV - abandoná-los, em quaisquer circunstâncias;\nV - castigá-los, de forma física ou mentalmente, ainda que para aprendizagem ou adestramento;\nVI - criá-los, mantê-los ou expô-los em recintos desprovidos de limpeza e desinfecção;\nVII - outras práticas que possam ser consideradas e constatadas como maus-tratos pela autoridade ambiental, sanitária, policial, judicial ou outra qualquer com esta competência.\nParágrafo único. Será considerado como uso de violência física ou psicológica a prática de qualquer ato que caracterize maus-tratos, entendendo-se como maus-tratos as condutas definidas nos termos da Resolução nº 1.236, de 26 de outubro de 2018, expedida pelo Conselho Federal de Medicina Veterinária.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Toda ação ou omissão que viole as regras jurídicas desta Lei é considerada infração administrativa ambiental e será punida com as sanções aqui previstas, sem prejuízo de outras sanções civis ou penais previstas em legislação.\n§ 1º As infrações administrativas serão punidas com as seguintes sanções:\nI - advertência por escrito;\nII - multa simples;\nIII - multa diária.\n§ 2º A advertência por escrito será aplicada pela inobservância das disposições da legislação em vigor, sem prejuízo das demais sanções previstas neste artigo.\n§ 3º A multa simples será aplicada sempre que o agente infrator, por negligência ou dolo:\nI - advertido por irregularidade que tenha sido praticada, deixar de saná-la, no prazo estabelecido pela Secretaria Municipal do Meio Ambiente - SMMA;\nII - opuser embaraço aos agentes de fiscalização ambiental;\nIII - deixar de cumprir a legislação ambiental ou determinação expressa da Secretaria Municipal do Meio Ambiente - SMMA.\n§ 4º A multa diária poderá e será aplicada quando o cometimento da infração se estender ao longo do tempo, até a sua efetiva cessação ou a celebração de termo de compromisso de ajustamento da conduta do infrator para reparação do dano ocasionado.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º A pena de multa estabelecida será arbitrada pelo agente fiscalizador com base nos critérios definidos nesta Lei, no valor mínimo de R$ 200,00 (duzentos reais) e valor máximo de R$ 200.000,00 (duzentos mil reais).\nParágrafo único. A pena de multa seguirá a seguinte gradação:\nI - infração leve: de R$ 200,00 (duzentos reais) a R$ 2.000,00 (dois mil reais);\nII - infração grave: de R$ 2.000,01 (dois mil reais e um centavo) a R$ 20.00,00 (vinte mil reais);\nIII - infração gravíssima: de R$ 20.000,01 (vinte mil reais e um centavo) a R$ 200.000,00 (duzentos mil reais).\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Para arbitrar o valor da multa, o agente fiscalizador deverá observar:\nI - a gravidade dos fatos, tendo em vista os motivos da infração e suas consequências para a saúde pública e para a proteção animal;\nII - os antecedentes do agente infrator, quanto ao cumprimento da legislação específica vigente;\nIII - a capacidade econômica do agente infrator.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Constitui reincidência a prática de nova infração cometida pelo mesmo agente infrator dentro do período de três anos subsequentes, classificada como:\nI - específica: cometimento de infração da mesma natureza; e\nII - genérica: o cometimento de infração ambiental de natureza diversa.\n§ 1º No caso de reincidência específica, a multa a ser imposta pela prática da nova infração deverá ter seu valor aumentado ao triplo e no caso de reincidência genérica a multa a ser imposta pela prática da nova infração poderá ter seu valor aumentado ao dobro.\n§ 2º Verificado maus-tratos no exercício de atividade profissional, estará sujeito o infrator, sem prejuízo das demais sanções de natureza civil, penal ou administrativa que estejam previstas na legislação municipal, estadual e federal, as seguintes sanções:\nI - ao adestrador, perda do registro profissional e proibição de atuar com o adestramento de animais;\nII - à pessoa jurídica, cassação da inscrição municipal da empresa e do alvará de funcionamento.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Fica a cargo da Secretaria Municipal do Meio Ambiente a fiscalização dos atos decorrentes da aplicação desta Lei.\n§ 1º As ações de fiscalização a cargo da Secretaria Municipal de Meio Ambiente poderão ser executadas em conjunto com as Secretarias Municipais de Defesa Social, e demais órgãos e entidades públicas.\n§ 2º A reparação do dano causado de que trata este artigo será feita mediante a apresentação e aprovação pela Secretaria Municipal do Meio Ambiente - SMMA.\n§ 3º Cumpridas integralmente as obrigações assumidas pelo agente infrator, o valor da multa será reduzido em até 80% (oitenta por cento) do valor atualizado monetariamente.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º Os valores arrecadados com o pagamento das multas serão recolhidos para o Fundo Municipal do Meio Ambiente - FMMA para aplicação em programas, projetos e ações ambientais voltados à defesa e proteção aos animais.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º O não pagamento da multa dentro dos prazos fixados implicará na inscrição do débito em dívida ativa e demais cominações contidas na legislação tributária municipal.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10. Na constatação de maus-tratos:\nI - os animais serão microchipados e cadastrados no Sistema de Identificação Animal, no ato da fiscalização ou após sua melhora física ou mental;\nII - os custos inerentes à aplicação do microchip serão atribuídos ao infrator; assim como a assistência veterinária caso constatada.\n§ 1º Ao infrator, caberá a guarda do(s) animal(is).\n§ 2º Em caso da constatação da falta de condição mínima para a manutenção do(s) animal(is) sob a guarda do infrator, fato constatado no ato da fiscalização pela autoridade competente, fica autorizado o Município a remoção do(s) mesmo(s), se necessário com o auxílio de força policial. Caberá ao Município promover a recuperação do(s) animal(is) (quando pertinente) em local específico, bem como destiná-lo(s) para a adoção, devidamente identificado(s).\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11. As denúncias deverão ser encaminhadas à Secretaria Municipal de Meio Ambiente, cabendo a ela a apuração, avaliação da conduta praticada, a tipificação, bem como a estipulação da multa conforme a gravidade elencada.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12. Os recursos provenientes da arrecadação das multas serão destinados ao Fundo Municipal do Meio Ambiente - FMMA, gerenciado pela Secretaria Municipal do Meio Ambiente, devendo ser aplicados exclusivamente em ações, programas e projetos voltados à proteção, bem-estar e saúde animal.\n"
+      },
+      "art-0013": {
+       "label": "Art. 13",
+       "kind": "article",
+       "text": "Art. 13. As despesas decorrentes da execução desta Lei correrão por conta das dotações orçamentárias próprias, suplementadas se necessário.\n"
+      },
+      "art-0014": {
+       "label": "Art. 14",
+       "kind": "article",
+       "text": "Art. 14. O Poder Executivo expedirá os regulamentos necessários para a fiel execução desta Lei.\n"
+      },
+      "art-0015": {
+       "label": "Art. 15",
+       "kind": "article",
+       "text": "Art. 15. Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Araucária, 5 de fevereiro de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.695, de 5 de fevereiro de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}
