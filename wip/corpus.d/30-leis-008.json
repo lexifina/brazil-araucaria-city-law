@@ -1,0 +1,2247 @@
+{
+ "country": {
+  "code": "BR-PR-ARAUCARIA",
+  "name": "Araucária",
+  "slug": "brazil-araucaria-city",
+  "lang": "pt",
+  "tz": "America/Sao_Paulo",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Araucária (SAPL)",
+   "email": "sapl@araucaria.pr.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Araucária, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.araucaria.pr.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Araucária, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-05",
+   "licence": "Texts: Câmara Municipal de Araucária, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.araucaria.pr.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "39 acts in this part."
+  }
+ ],
+ "laws": {
+  "lei-2024-04443": {
+   "label": "Lei nº 4.443, de 19 de junho de 2024",
+   "title": "Institui no Município de Araucária o Agente Jovem Ambiental e dá outras providências.",
+   "kind": "law",
+   "enacted": "2024-06-19",
+   "published": "2024-06-21",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1894",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-04442": {
+   "label": "Lei nº 4.442, de 19 de junho de 2024",
+   "title": "Institui a campanha educativa \"multa moral\" no município de Araucária.",
+   "kind": "law",
+   "enacted": "2024-06-19",
+   "published": "2024-08-29",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1929",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-04441": {
+   "label": "Lei nº 4.441, de 19 de junho de 2024",
+   "title": "Institui a Semana de Conscientização sobre a Síndrome do Pânico.",
+   "kind": "law",
+   "enacted": "2024-06-19",
+   "published": "2024-06-21",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1893",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-04439": {
+   "label": "Lei nº 4.439, de 17 de junho de 2024",
+   "title": "Institui no Município de Araucária o Dia Municipal do Condutor de Ambulância.",
+   "kind": "law",
+   "enacted": "2024-06-17",
+   "published": "2024-06-18",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1891",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-04438": {
+   "label": "Lei nº 4.438, de 13 de junho de 2024",
+   "title": "Dispõe sobre a Criação da Patrulha Rota do Pedal no Município de Araucária- PR.",
+   "kind": "law",
+   "enacted": "2024-06-13",
+   "published": "2024-06-17",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1889",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-04437": {
+   "label": "Lei nº 4.437, de 11 de junho de 2024",
+   "title": "Determina a instalação de faixa elevada para travessia de pedestres em frente às UBS do município e dá outras providências.",
+   "kind": "law",
+   "enacted": "2024-06-11",
+   "published": "2024-06-13",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1890",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-04436": {
+   "label": "Lei nº 4.436, de 5 de junho de 2024",
+   "title": "Autoriza o Poder Executivo Municipal a conceder reposicao salarial de 3,23% (três virgula vinte e trés por cento) aos servidores do Poder Executivo, da Administracao direta e indireta, e do Poder Legislativo, conforme especifica.",
+   "kind": "law",
+   "enacted": "2024-06-05",
+   "published": "2024-06-07",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1888",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-04434": {
+   "label": "Lei nº 4.434, de 4 de junho de 2024",
+   "title": "Dispõe sobre a criação do Programa Municipal de Práticas Interativas e Complementares em Saúde (PMPICS) no âmbito do Município de Araucária-PR, atendendo aos termos da Política Nacional e Estadual de Práticas Integrativas e complementares.",
+   "kind": "law",
+   "enacted": "2024-06-04",
+   "published": "2024-06-06",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1886",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-04433": {
+   "label": "Lei nº 4.433, de 4 de junho de 2024",
+   "title": "Institui no Calendário Oficial de Eventos do Município de Araucária, o \"Dia Municipal do Fisioterapeuta e Terapeuta Ocupacional\".",
+   "kind": "law",
+   "enacted": "2024-06-04",
+   "published": "2024-06-06",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1885",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-04432": {
+   "label": "Lei nº 4.432, de 3 de junho de 2024",
+   "title": "\"Instituí o Projeto Eleitor do Futuro nas escolas Municipais de Araucária e dá outras providências\".",
+   "kind": "law",
+   "enacted": "2024-06-03",
+   "published": "2024-06-04",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1882",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-04431": {
+   "label": "Lei nº 4.431, de 3 de junho de 2024",
+   "title": "Institui o Dia do Cuidador de Idosos no Calendário Oficial do Município de Araucária e dá outras providências.",
+   "kind": "law",
+   "enacted": "2024-06-03",
+   "published": "2024-06-04",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1884",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-04430": {
+   "label": "Lei nº 4.430, de 3 de junho de 2024",
+   "title": "INSTITUI O DIA DO TRABALHADOR DA SEGURANÇA PRIVADA E DO VIGILANTE NO MUNICÍPIO DE ARAUCÁRIA E RECONHECE A ATIVIDADE COMO DE RELEVANTE IMPORTÂNCIA PARA O DESENVOLVIMENTO DO MUNICÍPIO.",
+   "kind": "law",
+   "enacted": "2024-06-03",
+   "published": "2024-06-04",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1883",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-04429": {
+   "label": "Lei nº 4.429, de 28 de maio de 2024",
+   "title": "Estabelece a Política Municipal de Proteção dos Direitos da Pessoa com Síndrome de Down (T21), no Município de Araucária.",
+   "kind": "law",
+   "enacted": "2024-05-28",
+   "published": "2024-06-03",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1881",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-04428": {
+   "label": "Lei nº 4.428, de 28 de maio de 2024",
+   "title": "Dispõe sobre a afixação de placa informativa de perturbação do sossego",
+   "kind": "law",
+   "enacted": "2024-05-28",
+   "published": "2024-05-29",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1880",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-04427": {
+   "label": "Lei nº 4.427, de 24 de maio de 2024",
+   "title": "Dispõe sobre a criação ''Dia da Superação'' no Município de Araucária e dá outras providências.",
+   "kind": "law",
+   "enacted": "2024-05-24",
+   "published": "2024-05-29",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1879",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-04426": {
+   "label": "Lei nº 4.426, de 20 de maio de 2024",
+   "title": "Autoriza o Poder Executivo a abrir crédito adicional especial no orçamento do MunicIpio, com base em anulacão parcial de dotacão orcamentária, no valor de R$ 250.000,00 (duzentos e cinquenta mil reais), na forrna em que especifica abaixo.",
+   "kind": "law",
+   "enacted": "2024-05-20",
+   "published": "2024-05-22",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1878",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-04425": {
+   "label": "Lei nº 4.425, de 20 de maio de 2024",
+   "title": "Autoriza o Poder Executivo a abrir crédito adicional especial no orçamento do Município, com base em anulação parcial de dotação orçamentária, no valor de R$ 101.500,00 (cento e um mil e quinhentos reais), na forma em que especifica abaixo.",
+   "kind": "law",
+   "enacted": "2024-05-20",
+   "published": "2024-05-22",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1877",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-04421": {
+   "label": "Lei nº 4.421, de 13 de maio de 2024",
+   "title": "Institui no Município de Araucária o Dia Municipal do Pedestre.",
+   "kind": "law",
+   "enacted": "2024-05-13",
+   "published": "2024-05-16",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1875",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-04420": {
+   "label": "Lei nº 4.420, de 10 de maio de 2024",
+   "title": "Institui no Calendário Oficial do Município a Semana de Combate ao Etarismo e dá outras providências.",
+   "kind": "law",
+   "enacted": "2024-05-10",
+   "published": "2024-05-14",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1874",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-04419": {
+   "label": "Lei nº 4.419, de 10 de maio de 2024",
+   "title": "Dispõe acerca da divulgação nas guias individuais emitidas pelo município no carnê do imposto predial e territorial urbano - IPTU, informações sobre denuncia de violência domestica e familiar contra mulheres, crianças e adolescentes, idosos e pessoas com deficiência.",
+   "kind": "law",
+   "enacted": "2024-05-10",
+   "published": "2024-05-14",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1873",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-04418": {
+   "label": "Lei nº 4.418, de 10 de maio de 2024",
+   "title": "Altera a redação da ementa e acresce dispositivos a Lei n° 3.368, de 05 de outubro de 2018.",
+   "kind": "law",
+   "enacted": "2024-05-10",
+   "published": "2024-05-13",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1872",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-04417": {
+   "label": "Lei nº 4.417, de 8 de maio de 2024",
+   "title": "INSTITUI NO MUNICÍPIO DE ARAUCÁRIA A CAMPANHA \"JULHO VERDE\", PARA ORIENTAÇÃO E CONSCIENTIZAÇÃO ACERCA DA PREVENÇÃO DO CÂNCER DE CABEÇA E PESCOÇO E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2024-05-08",
+   "published": "2024-05-17",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1876",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-04416": {
+   "label": "Lei nº 4.416, de 6 de maio de 2024",
+   "title": "Dispõe sobre a publicidade de informações relacionadas às emendas parlamentares, que destinam recursos ao Município de Araucária.",
+   "kind": "law",
+   "enacted": "2024-05-06",
+   "published": "2024-05-08",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1871",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-04411": {
+   "label": "Lei nº 4.411, de 6 de maio de 2024",
+   "title": "\"INSTITUI E INCLUI NO CALENDÁRIO OFICIAL DE EVENTOS DO MUNICÍPIO DE ARAUCÁRIA O MÊS DE CONSCIENTIZAÇÃO E ORIENTAÇÃO SOBRE A SÍNDROME DE RETT.\"",
+   "kind": "law",
+   "enacted": "2024-05-06",
+   "published": "2024-05-09",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1867",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-04409": {
+   "label": "Lei nº 4.409, de 29 de abril de 2024",
+   "title": "Institui a \"Semana do Geek \" (Cosplay) no Calendário Oficial do Município de Araucária a ser celebrada anualmente na terceira semana do mês de novembro, e estabelece diretrizes para a promoção da cultura geek e do cosplay no município.",
+   "kind": "law",
+   "enacted": "2024-04-29",
+   "published": "2024-05-07",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1865",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-04408": {
+   "label": "Lei nº 4.408, de 29 de abril de 2024",
+   "title": "Denomina de Rua Vicente Deda, logradouro público do Município, conforme especifica.",
+   "kind": "law",
+   "enacted": "2024-04-29",
+   "published": "2024-05-07",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1864",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-04406": {
+   "label": "Lei nº 4.406, de 19 de abril de 2024",
+   "title": "Dispõe sobre a proibição da fabricação, distribuição, venda e/ou utilização de coleiras de choque e coleiras ultrassônicas em animais no Município de Araucária.",
+   "kind": "law",
+   "enacted": "2024-04-19",
+   "published": "2024-04-24",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1862",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-04404": {
+   "label": "Lei nº 4.404, de 19 de abril de 2024",
+   "title": "Dispõe sobre a criação do Programa Adote um Ponto de Ônibus no Município de Araucária.",
+   "kind": "law",
+   "enacted": "2024-04-19",
+   "published": "2024-08-29",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1927",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-04403": {
+   "label": "Lei nº 4.403, de 19 de abril de 2024",
+   "title": "Cria o programa \"POLINIZA ARAUCÁRIA\" no município de Araucária e das outras providências.",
+   "kind": "law",
+   "enacted": "2024-04-19",
+   "published": "2024-04-24",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1861",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-04402": {
+   "label": "Lei nº 4.402, de 19 de abril de 2024",
+   "title": "Dispõe sobre a instituição do Selo \"Empresa Amiga dos Autistas\" e dá outras providências",
+   "kind": "law",
+   "enacted": "2024-04-19",
+   "published": "2024-04-24",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1860",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-04401": {
+   "label": "Lei nº 4.401, de 18 de abril de 2024",
+   "title": "Denomina de RUBENS CANDIDO DA SILVA, logradouro público do Município, conforme especifica.",
+   "kind": "law",
+   "enacted": "2024-04-18",
+   "published": "2024-04-24",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1859",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-04400": {
+   "label": "Lei nº 4.400, de 17 de abril de 2024",
+   "title": "Transfere imóveis matrícula n° 44.600, matrícula n° 44.601 e matrícula n° 44.602 para a Companhia Municipal de Habitação de Araucária por doação, conforme especifica.",
+   "kind": "law",
+   "enacted": "2024-04-17",
+   "published": "2024-04-22",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1857",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-04399": {
+   "label": "Lei nº 4.399, de 17 de abril de 2024",
+   "title": "Autoriza o Poder Executivo a abrir crédito adicional especial no orcamento do Municipio, corn base ern anulacao parcial de dotação orçamentária, no valor de R$ 1.500.000,00 (urn milhão, quinhentos mu reais), na forma em que especifica abaixo.",
+   "kind": "law",
+   "enacted": "2024-04-17",
+   "published": "2024-04-19",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1858",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-04398": {
+   "label": "Lei nº 4.398, de 15 de abril de 2024",
+   "title": "Institui o programa de prevenção e combate às enchentes, por meio de programa no âmbito do Município de Araucária e dá outras providências.",
+   "kind": "law",
+   "enacted": "2024-04-15",
+   "published": "2024-04-18",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1855",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-04397": {
+   "label": "Lei nº 4.397, de 15 de abril de 2024",
+   "title": "Autoriza o Poder Executivo a promover o projeto \"Oficina de Profissões\" em todas as redes públicas de ensino do Município de Araucária.",
+   "kind": "law",
+   "enacted": "2024-04-15",
+   "published": "2024-04-18",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1854",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-04396": {
+   "label": "Lei nº 4.396, de 15 de abril de 2024",
+   "title": "Denomina de SUZANA CRISTINA KAIBER DA ROCHA, logradouro público do Município, conforme especifica.",
+   "kind": "law",
+   "enacted": "2024-04-15",
+   "published": "2024-04-18",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1853",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-04395": {
+   "label": "Lei nº 4.395, de 5 de abril de 2024",
+   "title": "Institui o Conselho Municipal do Trabalho e Emprego de Araucária - COMTEA e o respectivo Fundo Municipal do Trabalho de Araucária - FMTA. e dá outras providências.",
+   "kind": "law",
+   "enacted": "2024-04-05",
+   "published": "2024-04-08",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1851",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-04394": {
+   "label": "Lei nº 4.394, de 3 de abril de 2024",
+   "title": "Institui, no calendário do Município de Araucária, o \"Dia da Educação Infantil\" a ser celebrado no dia 25 de agosto.",
+   "kind": "law",
+   "enacted": "2024-04-03",
+   "published": "2024-04-04",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1850",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-04393": {
+   "label": "Lei nº 4.393, de 3 de abril de 2024",
+   "title": "Denomina de SEBASTIÃO FELISBINO DE SOUZA, logradouro público do Município, conforme especifica.",
+   "kind": "law",
+   "enacted": "2024-04-03",
+   "published": "2024-04-04",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1849",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2024-04443",
+   "short": "Lei 4443/2024",
+   "title": "Lei nº 4.443, de 19 de junho de 2024",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1894",
+   "first_law": "lei-2024-04443",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-06-21",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2024/1894/4.443-2024.pdf",
+     "sha256": "d02d3b4c260a18bdb41542934cfbc68dd9f02549178fd7a32ee52ad6d41ece73",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.443 DE 19 DE JUNHO DE 2024.\nInstitui no Município de Araucária o Agente Jovem Ambiental e dá outras providências.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído no Município de Araucária o Agente Jovem Ambiental, com o objetivo de promover a inclusão social e fomentar a consciência ambiental da juventude Araucariense, a partir da participação em projetos socioambientais, desenvolvimento de habilidades voltadas à preservação do meio ambiente, estímulo à educação ambiental e geração de oportunidade e melhoria da qualidade de vida.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Constituem objetivos desta Lei:\nI - promover a educação ambiental para jovens com cursos específicos e estimular o tema nas escolas através de palestras;\nII - fomentar políticas de desenvolvimento sustentável e demais ações relacionadas à educação ambiental, bem como contribuir para a inclusão social e ambiental de jovens;\nIII - buscar a conscientização da população acerca da sustentabilidade e estimular a participação dos jovens em suas comunidades;\nIV - qualificar social e profissionalmente jovens por meio de ações socioambientais.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O Agente Jovem Ambiental atuará na promoção da educação ambiental, buscando, em especial:\nI - mobilizar as populações e ajudar na organização e promoção de eventos educativos voltados à comunidade;\nII - ajudar na recuperação de áreas degradadas, auxiliando a gestão pública nas ações de manejo das áreas verdes protegidas e buscando recuperar a vegetação ou acelerar seu crescimento para o restabelecimento de suas condições naturais;\nIII - apoiar a gestão ambiental no desenvolvimento de ações voltadas à proteção do meio ambiente e na defesa de espaços especialmente protegidos;\nLei nº 4.443/2024 - pág. 2/2\nIV - contribuir na execução de projetos de educação ambiental, com vistas a ampliar a consciência ambiental das comunidades, a exemplo da coleta seletiva, arborização, campanha contra o abandono de animais, integração entre áreas de ocupação irregular e Áreas de Preservação Permanente ( APPs) e defesa de recursos hídricos;\nV - colaborar para a conservação da biodiversidade, mediante a execução de ações que promovam, respeitem e valorizem os recursos naturais e ecossistemas, bem como com a realização de atividades de reflorestamento, de proteção de espécies da fauna e da flora e de manejo sustentável nos espaços naturais;\nVI - contribuir com projetos de desenvolvimento de hortas comunitárias urbanas e zonas verdes comunitárias, buscando a integração entre a segurança alimentar da população, a autonomia das comunidades locais e a gestão dos recursos naturais e ambientais.\nParágrafo único. As ações realizadas pelos Agentes Jovens Ambientais deverão ser comprovadas e mensuradas mediante indicadores objetivos que considerem a participação como ouvinte em palestras ou cursos especializados, a participação como ministrante de palestras ou cursos específicos, atividades de plantio de árvores, atividades de reutilização ou reciclagem de resíduos sólidos, entre outras modalidades previstas em regulamento específico.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Para a execução e o aprimoramento das ações pertinentes ao Agente Jovem Ambiental, o Chefe do Poder Executivo Municipal fica autorizado a celebrar termos de parceria com universidades públicas ou privadas, instituições de ensino, entidades sem fins lucrativos e empresas privadas.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º As despesas decorrentes da execução desta Lei correrão à conta das dotações orçamentárias próprias..\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 19 de junho de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.443, de 19 de junho de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-04442",
+   "short": "Lei 4442/2024",
+   "title": "Lei nº 4.442, de 19 de junho de 2024",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1929",
+   "first_law": "lei-2024-04442",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-08-29",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2024/1929/lei_no_4.442_de_19_de_junho_de_2024.pdf",
+     "sha256": "6bdff96a676da7c1308f7a81b68984aa4b299910aef1a27e314fb83695e15bce",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 4.442, DE 19 DE JUNHO DE 2024 Institui a campanha educativa \"multa moral\" no município de Araucária e dá outras providências.\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituída, no Município de Araucária, a campanha educativa \"Multa Moral\", com o objetivo de conscientizar a população sobre o respeito às vagas reservadas para idosos ou pessoas com deficiência em estacionamentos públicos e privados, nos termos legais.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A campanha educativa \"Multa Moral\" desenvolver-se-á mediante:\nI - Distribuição de folhetos informando:\na) o direito de idosos e pessoas com deficiência às vagas que lhes são reservadas;\nb) a necessidade de se exibir, no painel do veículo, credencial para utilizar as vagas reservadas, bem como onde e como obtê-la; e\nc) as sanções previstas na legislação pela utilização indevida de vaga reservada para idosos ou pessoas com deficiência.\nII - Aplicação de multa moral, em caso de utilização indevida de vaga reservada para idosos ou pessoas com deficiência, deve ser colocada sobre o para-brisa dianteiro ou traseiro do veículo ou entregue diretamente ao infrator.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A distribuição dos folhetos e a aplicação de multa moral referidos nos incisos do art. 2º desta Lei poderão ser realizados por qualquer cidadão, em locais como os que seguem:\nI - áreas de estacionamentos públicos ou privados;\nII - estabelecimentos industriais, comerciais ou de serviços;\nIII - eventos públicos;\nIV - estabelecimentos escolares públicos ou privados; e\nV - igrejas.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Araucária, 19 de junho de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.442, de 19 de junho de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-04441",
+   "short": "Lei 4441/2024",
+   "title": "Lei nº 4.441, de 19 de junho de 2024",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1893",
+   "first_law": "lei-2024-04441",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-06-21",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2024/1893/4.441-2024.pdf",
+     "sha256": "06a4956acec9a066655d2a8350a47a6c5a1963bb91523a8a733a3e9293fc68df",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.441 DE 19 DE JUNHO DE 2024.\nInstitui a Semana de Conscientização sobre a Síndrome do Pânico.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° Fica instituída e incluída no Calendário Oficial de Araucária, a Semana Municipal de Conscientização sobre a Síndrome do Pânico.\nParágrafo Único. A semana de conscientização sobre a síndrome do Pânico ocorrerá anualmente na terceira semana do mês de junho.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Na Semana municipal de Conscientização sobre a Síndrome do Pânico, poderão ser promovidas palestras, seminários, entre outros eventos congêneres, com o intuito de informar a sociedade a respeito desta doença.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 19 de junho de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.441, de 19 de junho de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-04439",
+   "short": "Lei 4439/2024",
+   "title": "Lei nº 4.439, de 17 de junho de 2024",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1891",
+   "first_law": "lei-2024-04439",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-06-18",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2024/1891/4.439-2024.pdf",
+     "sha256": "7df199bea52c6e61c14ed045c91cc57c007aa58fd07e3f6f01a441fd6a84a056",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.439, DE 17 DE JUNHO DE 2024.\nInstitui no Município de Araucária o Dia Municipal do Condutor de Ambulância A CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art.1 °",
+       "kind": "article",
+       "text": "Art.1 ° Fica Instituído no Município de Araucária, Estado do Paraná, o Dia do Condutor de Ambulância, a ser celebrado anualmente no dia 10 de outubro.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 17 de junho de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.439, de 17 de junho de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-04438",
+   "short": "Lei 4438/2024",
+   "title": "Lei nº 4.438, de 13 de junho de 2024",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1889",
+   "first_law": "lei-2024-04438",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-06-17",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2024/1889/4.438-2024_-_materia_publicada_no_dia_17_06_2024._edicao_1589_2024.pdf",
+     "sha256": "60dc15a491e8802ce136d377587d47ec7d3691bfdc4edac547dc81dda64711d7",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.438, DE 13 DE JUNHO DE 2024.\nDispõe sobre a Criação da Patrulha Rota do Pedal no Município de Araucária- PR.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído a Patrulha Rota do Pedal no Município de Araucária - PR.\nParágrafo único. A Patrulha Rota do Pedal será composta por Guardas Municipais.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2°",
+       "kind": "article",
+       "text": "Art. 2° Terá como finalidade o patrulhamento nas rotas utilizadas pelas equipes de ciclismo na modalidade passeio em todos os níveis e na modalidade treinos.\n§ 1º Será realizado o patrulhamento para as equipes que realizam os passeios com frequência e organizada.\n§ 2º A patrulha Rota do pedal fará o patrulhamento nas vias principais da região rural da nossa Cidade.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° A definição das rotas e horários será de responsabilidades das equipes organizadoras dos passeios.\nParágrafo único. Será aderido os patrulhamentos nos passeios semanais ou mensais que seja agendado pelo menos 24horas de antecedência com o envio de ofício contendo a rota, números de participantes e horários.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4°",
+       "kind": "article",
+       "text": "Art. 4° A segurança dos ciclistas, os itens de segurança serão de responsabilidade dos participantes do pedal.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5°",
+       "kind": "article",
+       "text": "Art. 5° O patrulhamento se dará da forma e estratégia definida pela Guarda Municipal.\nLei nº 4.438/2024 - pág. 2/2\nI - O tempo de rota patrulhada será definido conforme dados fornecido pela equipe organizadora.\nII - O patrulhamento da Rota do pedal poderá ser realizado pela viatura da região.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6°",
+       "kind": "article",
+       "text": "Art. 6° Esta lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 13 de junho de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.438, de 13 de junho de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-04437",
+   "short": "Lei 4437/2024",
+   "title": "Lei nº 4.437, de 11 de junho de 2024",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1890",
+   "first_law": "lei-2024-04437",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-06-13",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2024/1890/4.437-2024.pdf",
+     "sha256": "7002a12061ca845d973157a96dbae7167e1fda178ccc5aa08ee65e11822f2885",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.437, DE 11 DE JUNHO DE 2024.\nDetermina a instalação de faixa elevada para travessia de pedestres em frente às UBS do município e dá outras providências.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Determina a instalação de faixas elevadas em frente às Unidades Básicas de Saúde em Araucária.\nParágrafo único. Refere-se como faixa elevada, a faixa de pedestres instalada em via pública no mesmo nível da calçada adjacente em material próprio para o trafego de veículos, com revestimento diferenciado e cores contrastantes para melhor visualização do motorista.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A sinalização deverá ser feita nos termos da Resolução do Conselho Nacional de Trânsito - CONTRAN nº 738 de 06 de setembro de 2018.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O Poder Executivo regulamentará o disposto nesta Lei, no que couber.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 11 de junho de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.437, de 11 de junho de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-04436",
+   "short": "Lei 4436/2024",
+   "title": "Lei nº 4.436, de 5 de junho de 2024",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1888",
+   "first_law": "lei-2024-04436",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-06-07",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2024/1888/4.436-2024_-_materia_publicada_no_dia_07_06_2024._edicao_1583_2024.pdf",
+     "sha256": "4da98eddfeb53f842b06aef7a6243b40fe53bc853c9f3a840f69aef2317803d8",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.436, DE 05 DE JUNHO DE 2024.\nAutoriza o Poder Executivo Municipal a conceder reposição salarial de 3,23% (três virgula vinte e três por cento) aos servidores do Poder Executivo, da Administração direta e indireta, e do Poder Legislativo, conforme especifica.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° Fica autorizada a concessão de reposição salarial de 3,23% (três vírgula vinte e três por cento) nos vencimentos, salários, proventos de aposentadoria e pensões aos servidores do Poder Executivo, da Administração direta e indireta, e do Poder Legislativo, a partir de 01 de junho de 2024.\n§ 1º O previsto no caput deste artigo não se aplica aos subsídios pagos ao Prefeito, Vice-Prefeito e Secretários Municipais do Município de Araucária.\n§ 2º O previsto no caput deste artigo não se aplica aos salários dos cargos públicos de Agente Comunitário de Saúde e Agente de Combate a Endemias, conforme previsto no art. 2º-A da Lei Municipal nº 1659 de 03 de julho de 2006.\n§ 3º O previsto no caput deste artigo não se aplica aos proventos de aposentadoria e pensões dos servidores que não possuem direito a paridade.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º As despesas decorrentes da presente Lei correrão por conta da dotação própria do orçamento do Município.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° Esta Lei entra em vigor na data da sua publicação, ressalvada sua eficácia na forma disposta no art. 1º.\nPrefeitura do Município de Araucária, 05 de junho de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.436, de 5 de junho de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-04434",
+   "short": "Lei 4434/2024",
+   "title": "Lei nº 4.434, de 4 de junho de 2024",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1886",
+   "first_law": "lei-2024-04434",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-06-06",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2024/1886/4.434-2024_-_materia_publicada_no_dia_06_06_2024._edicao_1582_2024.pdf",
+     "sha256": "4905e6ae3cb22df6f87724cb311b722916f84ce3a2a0818e12293810efcca4d6",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.434, DE 04 DE JUNHO DE 2024.\nDispõe sobre a criação do Programa Municipal de Práticas Interativas e Complementares em Saúde (PMPICS) no âmbito do Município de Araucária-PR, atendendo aos termos da Política Nacional e Estadual de Práticas Integrativas e complementares.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica criado o Programa Municipal de Práticas Integrativas e Complementares em Saúde (PMPICS) no âmbito do Município de Araucária-PR, atendendo aos termos da Política Nacional e Estadual de Práticas Integrativas e Complementares.\nParágrafo único. A implantação de que trata o caput deste artigo será feita gradativamente, de acordo com as necessidades e possibilidades do Município, observadas as formalidades intrínsecas.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Programa Municipal de Práticas Integrativas e Complementares em Saúde (PMPICS) do Município de Araucária tem como objetivo promover a implantação de políticas de saúde e as suas diretrizes para as áreas de:\nI - Acupuntura;\nII - Homeopatia;\nIII - Medicina Antroposófica;\nIV - Termalismo Social/Crenoterapia;\nV - Plantas Medicinais e Fitoterapia;\nVI - Arteterapia;\nVII - Ayurveda;\nVIII - Biodança;\nIX - Dança Circular;\nX - Meditação;\nXI - Musicoterapia;\nXII - Naturopatia;\nXIII - Osteopatia;\nXIV - Quiropraxia;\nXV - Reflexoterapia;\nXVI - Reiki;\nXVII - Shantala;\nXVIII - Terapia Comunitária Integrativa;\nXIX - Yoga;\nXX - Apiterapia;\nXXI - Aromaterapia;\nXXII - Bioenergética;\nXXIII - Constelação Familiar;\nXXIV - Cromoterapia;\nXXV - Geoterapia;\nXXVI - Hipnoterapia;\nXXVII - Imposição de Mãos;\nXXVIII - Ozonioterapia;\nXXIX - Terapia de Florais.\nParágrafo único. Para efeitos dessa Lei, considerar áreas afins, além das constantes nos incisos do caput do art. 2º, incluindo as práticas que possam vir a ser incorporadas pela Política Estadual de Práticas Integrativas e Complementares da Secretaria de Saúde do Estado do Paraná e pela Política Nacional de Práticas Integrativas e Complementares do Ministério da Saúde.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Para a consecução dos objetivos propostos, a regulamentação da Política Municipal de Praticas Integrativas e Complementares em Saúde (PMPICS), deverá contemplar estratégia de gestão que assegure a participação intersetorial dos órgãos oficiais, bem como representação de organizações sociais, e entidades associativas e científicas afins.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º A execução do Programa Municipal de Práticas Integrativas e Complementares em Saúde (PMPICS) deverá ser descentralizada, respeitando a vocação municipal e a estruturação da rede de competências da cadeia produtiva, programando e executando, de forma integrada, as questões, educacionais, avaliativas, diagnósticas, ambientais e científico-tecnológicas, dentro de uma ampla estratégia de desenvolvimento municipal.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Caberá ao Programa Municipal de Práticas Integrativas e Complementares em Saúde (PMPICS) do Município de Araucária - PR promover, incentivar e prestar assessoria técnica para implantação e desenvolvimento de programas congêneres no âmbito do município.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Caberá ao Programa Municipal de Práticas Integrativas e Complementares em Saúde (PMPICS) promover ações, nas instituições que mantém interface com as atividades propostas, nas áreas de saúde, agronomia, meio ambiente, ensino, pesquisa, e outras possíveis áreas de interface, visando dar suporte à plena expansão das atividades do referido Programa Municipal de Práticas Integrativas e Complementares em Saúde (PMPICS).\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º O Poder Executivo poderá regulamentar a presente Lei naquilo que for necessário.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 04 de junho de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.434, de 4 de junho de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-04433",
+   "short": "Lei 4433/2024",
+   "title": "Lei nº 4.433, de 4 de junho de 2024",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1885",
+   "first_law": "lei-2024-04433",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-06-06",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2024/1885/4.433-2024_-_materia_publicada_no_dia_06_06_2024._edicao_1582_2024.pdf",
+     "sha256": "b8c22d3d8b8d25f503807f8055e78b978b63af0d46cd3b12ac0cdc8af028a7f2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.433, DE 04 DE JUNHO DE 2024.\nInstitui no Calendário Oficial de Eventos do Município de Araucária, o \"Dia Municipal do Fisioterapeuta e Terapeuta Ocupacional\".\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Institui no Calendário Oficial de Eventos do Município de Araucária, o \"Dia Municipal do Fisioterapeuta e Terapeuta Ocupacional\", a ser celebrado anualmente no dia 13 de outubro.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Na data, o poder público e as entidades representativas da categoria profissional poderão promover eventos que permitam a divulgação dos direitos dos Fisioterapeutas e Terapeutas Ocupacionais.\nParágrafo único. Esta Lei tem por objetivo principal conscientizar os moradores da cidade, sobre a importância da escolha destes profissionais.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 04 de junho de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.433, de 4 de junho de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-04432",
+   "short": "Lei 4432/2024",
+   "title": "Lei nº 4.432, de 3 de junho de 2024",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1882",
+   "first_law": "lei-2024-04432",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-06-04",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2024/1882/4.432-2024_-_materia_publicada_no_dia_04_06_2024._edicao_1580_2024.pdf",
+     "sha256": "968430d7573404cc8acd7b6040f1088d825d3dcaf818bfacdfcb4d7912d6213d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.432, DE 03 DE JUNHO DE 2024.\nInstituí o projeto Eleitor do Futuro nas escolas Municipais de Araucária e dá outras providências.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° Fica instituído o Projeto Eleitor do Futuro nas escolas municipais no âmbito do município de Araucária, com o objetivo de promover a conscientização cívica, política e a participação ativa dos estudantes das escolas municipais nas atividades eleitorais.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2°",
+       "kind": "article",
+       "text": "Art. 2° O Projeto Eleitor do Futuro tem por finalidade:\nI - Estimular o interesse dos estudantes do ensino fundamental I pelo processo democrático e pelo exercício da cidadania;\nII - Promover a educação política, informando aos jovens sobre o funcionamento das instituições democráticas, os direitos e deveres dos cidadãos, e a importância do voto;\nIII - Proporcionar aos estudantes a oportunidade de vivenciar, de forma prática, o processo eleitoral, por meio de simulações de eleições;\nIV - Fomentar a discussão de temas relevantes para o município e para o país entre os estudantes, incentivando a formação de opiniões embasadas;\nV - Desenvolver o senso crítico, a responsabilidade e o comprometimento cívico dos jovens eleitores.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° O Projeto Eleitor do Futuro será coordenado pela Secretaria Municipal de Educação, em parceria com o Tribunal Regional Eleitoral do Paraná e escolas públicas municipais de Araucária Lei nº 4.432/2024 - pág. 2/2\n"
+      },
+      "art-0004": {
+       "label": "Art. 4°",
+       "kind": "article",
+       "text": "Art. 4° As atividades do Projeto Eleitor do Futuro incluirão:\nI - Palestras e oficinas sobre cidadania, democracia, sistema eleitoral, partidos políticos e temas de relevância pública;\nII - Simulações de eleições para cargos municipais e estaduais, com a criação de candidaturas fictícias por parte dos estudantes:\nIII - Debates entre os estudantes sobre questões políticas e sociais;\nIV - Visitas às instituições governamentais e participação em sessões de órgãos legislativos, quando possível;\nV - Produção de materiais educativos sobre cidadania e política para serem compartilhados com a comunidade.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5°",
+       "kind": "article",
+       "text": "Art. 5° Fica autorizada a destinação de recursos orçamentários específicos para a implementação e manutenção do Projeto Eleitor do Futuro, mediante dotações próprias do município de Araucária.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6°",
+       "kind": "article",
+       "text": "Art. 6° O Poder Executivo regulamentará a presente lei, estabelecendo prazos, critérios e procedimentos para a sua execução.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7°",
+       "kind": "article",
+       "text": "Art. 7° Esta lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 03 de junho de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.432, de 3 de junho de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-04431",
+   "short": "Lei 4431/2024",
+   "title": "Lei nº 4.431, de 3 de junho de 2024",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1884",
+   "first_law": "lei-2024-04431",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-06-04",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2024/1884/4.431-2024_-_materia_publicada_no_dia_04_06_2024._edicao_1580_2024.pdf",
+     "sha256": "40df514320179e61ce25256ae40a13db91d3390cbc423f7ad4e3996a65385573",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.431, DE 03 DE JUNHO DE 2024.\nInstitui o Dia do Cuidador de Idosos no Calendário Oficial do Município de Araucária e dá outras providências.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Institui o Dia do Cuidador de Idosos no Calendário Oficial do Município de Araucária, a ser comemorado no dia 20 de março.\nParágrafo único. Esta Lei tem por objetivo contribuir com a valorização da profissão de Cuidador de Idosos, bem como divulgar o seu importante papel dentro da sociedade.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º No dia da comemoração o município poderá promover:\nI - palestras de conhecimentos a respeito dos cuidados com idosos,\nII - campanhas educativas;\nIII - cursos;\nIV - seminários.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 03 de junho de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.431, de 3 de junho de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-04430",
+   "short": "Lei 4430/2024",
+   "title": "Lei nº 4.430, de 3 de junho de 2024",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1883",
+   "first_law": "lei-2024-04430",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-06-04",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2024/1883/4.430-2024_-_materia_publicada_no_dia_04_06_2024._edicao_1580_2024.pdf",
+     "sha256": "330a3fdb67b56d76b7dda92ad7105636c4a524723211ff1cebfe06a99f9ff8a6",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.430, DE 03 DE JUNHO DE 2024.\nInstitui o dia do trabalhador da segurança privada e do vigilante no município de araucária e reconhece a atividade como de relevante para o desenvolvimento do município.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Institui o Dia do Trabalhador da Segurança Privada e do Vigilante no Município de Araucária a ser celebrado anualmente no dia 20 de junho.\nParágrafo único. A data escolhida é uma referência à Lei Federal nº 7.102, de 20 de junho de 1983, que regulamenta regras sobre as empresas de vigilâncias.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Reconhece as atividades de Trabalhador da Segurança Privada e Vigilante como relevantes para o desenvolvimento do município, considerando que o exercício dessas atividades perigosas garantem a segurança das empresas e consumidores, vitais para o desenvolvimento e geração de emprego e renda no município.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O Dia do Trabalhador da Segurança Privada e do Vigilante tem por objetivo valorizar e reverenciar os profissionais que exercem atividade, cargo, emprego e/ou função na segurança privada, vigilante público/privado e suas subcategorias no município de Araucária.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 03 de junho de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.430, de 3 de junho de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-04429",
+   "short": "Lei 4429/2024",
+   "title": "Lei nº 4.429, de 28 de maio de 2024",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1881",
+   "first_law": "lei-2024-04429",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-06-03",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2024/1881/4.429-2024_-_materia_publicada_no_dia_03-06-2024._edicao_1579-2024.pdf",
+     "sha256": "a4ab71aaf2aea7379199d6673991fdaf1e6e7b4f2846eb6ef5603cd66ed24d73",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.429, DE 28 DE MAIO DE 2024.\nEstabelece a Política Municipal de Proteção dos Direitos da Pessoa com Síndrome de Down (T21), no Município de Araucária.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° Esta Lei institui a Política Municipal de Proteção dos Direitos da Pessoa com Síndrome de Down (T21) no âmbito do Município de Araucária, em consonância com a Lei Estadual 20.599/2021.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Para fins de aplicação desta Lei, considera-se pessoa com Síndrome de Down aquela que apresenta uma condição genética caracterizada pela trissomia do cromossomo 21.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º São diretrizes da Política Municipal de Proteção dos Direitos da Pessoa com síndrome de Down:\nI - A intersetorialidade no desenvolvimento das ações e das políticas e no atendimento à pessoa com síndrome de Down;\nII - A atenção integral às necessidades de saúde da pessoa com síndrome de Down, objetivando o diagnóstico precoce, o atendimento multiprofissional e o acesso a medicamentos e nutrientes;\nIII - Inserção da pessoa com síndrome de Down, nos primeiros anos de vida, na educação infantil, para o melhor desenvolvimento de suas capacidades precocemente;\nIV - Estímulo à inserção da pessoa com síndrome de Down no mercado de trabalho, garantindo o apoio necessário para sua adaptação;\nV - A responsabilidade do Poder Público quanto à informação pública relativa a síndrome de Down e suas implicações;\nVI - O incentivo à formação e capacitação de profissionais especializados nas áreas da saúde e educação, para o atendimento à pessoa com síndrome de Down, bem como aos seus pais e responsáveis;\nVII - Promover:\na) A orientação profissional aos funcionários e colaboradores das áreas da saúde e educação;\nb) A orientação à rede de atendimento hospitalar sobre a condição da criança com síndrome de Down (T21) e suas especificidades;\nc) A orientação aos profissionais da rede hospitalar sobre a garantia da permanência da mãe perto da criança com síndrome de Down (T21) em Unidades de Tratamento Intensivo (UTIs) por um maior período e horários diferenciados.\nVIII - O incentivo ao fornecimento de informações à comunidade sobre inclusão, direitos sociais e trato com as pessoas com síndrome de Down (T21), inclusive esclarecendo e coibindo preconceitos;\nIX - O estímulo à pesquisa científica e à capacitação, firmando convênios com o objetivo de priorizar o atendimento das crianças com o diagnóstico de síndrome de Down (T21);\nX - Estimular todos os setores da sociedade a realizarem atividades de proteção e apoio às pessoas com síndrome de Down (T21) e a seus familiares, bem como de sua divulgação;\nXI - Informar a sociedade sobre as principais questões relativas à convivência e ao trato com pessoas com síndrome de Down (T21);\nXII - Instituir, em parceria com a sociedade, ações voltadas para a compreensão, o apoio, a educação, a saúde, a qualidade de vida, o trabalho e a coibição ao preconceito em relação às pessoas com síndrome de Down (T21);\nXIII - Implantar atividades de comunicação com os diversos setores do Poder Público e com organizações da sociedade, para a prestação de informações ao público a respeito da síndrome de Down (T21), tendo em vista a educação, a saúde, o trabalho e as práticas de modalidades esportivas e artísticas para essas pessoas;\nXIV - Realizar ações de esclarecimentos e palestras, em estabelecimentos da rede municipal de ensino, para a conscientização sobre a síndrome de Down (T21) e combate ao preconceito;\nXV - Desenvolver:\na) Ações para conhecimento e cumprimento das Diretrizes de Atenção à Saúde da Pessoa com síndrome de Down (T21) do Ministério da Saúde;\nb) Ações articuladas com a política de educação permanente em saúde nos estabelecimentos de saúde, com o objetivo de qualificar o atendimento e o cumprimento dos direitos descritos na Lei Brasileira de Inclusão - Lei Federal nº 13.146, de 6 de julho de 2015.\nXVI - Disseminar informações sobre a importância da vacinação em todas as faixas etárias para as pessoas com síndrome de Down (T21), conforme os calendários da Sociedade Brasileira de Imunização;\nXVII - Divulgar, nos estabelecimentos de atendimento à saúde, informações sobre as especificidades no atendimento em odontologia para síndrome de Down (T21);\nXVIII - Tratar da importância do atendimento contínuo e permanente nas áreas de fonoaudiologia, psicopedagogia, terapia ocupacional e fisioterapia para os educandos na inclusão escolar;\nXIX - Estimular a inclusão escolar no ensino regular público e particular.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4°",
+       "kind": "article",
+       "text": "Art. 4° São direitos da pessoa com síndrome de Down:\nI - A vida digna, a integridade física e moral, o livre desenvolvimento da personalidade, a segurança e o lazer, sendo neste último, assegurado o direito de frequentar os espaços reservados para pessoas com deficiência e mobilidade reduzida, em teatros, cinemas, auditórios, estádios, ginásios de esporte, locais de espetáculos e de conferências e similares.\nII- A proteção contra qualquer forma de abuso e exploração.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5°",
+       "kind": "article",
+       "text": "Art. 5° A pessoa com síndrome de Down (T21) não será submetida a tratamento desumano ou degradante, não será privada de sua liberdade ou do convívio familiar e não sofrerá discriminação por motivo da deficiência.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º As despesas decorrentes da execução desta Lei correrão por conta de dotações orçamentárias próprias, se necessário.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º O Poder Executivo regulamentará, no que couber, a presente lei, objetivando sua melhor aplicação.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8°",
+       "kind": "article",
+       "text": "Art. 8° Esta lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 28 de maio de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.429, de 28 de maio de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-04428",
+   "short": "Lei 4428/2024",
+   "title": "Lei nº 4.428, de 28 de maio de 2024",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1880",
+   "first_law": "lei-2024-04428",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-05-29",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2024/1880/4.428-2024_-_materia_publicada_no_dia_29-05-2024._edicao_1578-2024.pdf",
+     "sha256": "46ec21d3c8406e217c887b44135095c6d6f702d83a12be84470b18530208ccd7",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.428, DE 28 DE MAIO DE 2024.\nDispõe sobre a afixação de placa informativa de perturbação do sossego.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Ficam as casas noturnas, boates, pubs e estabelecimentos congêneres instalados no Município de Araucária, obrigados a fixação de placa na(s) saída(s) do recinto advertindo quanto à perturbação do sossego alheio.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A placa terá no mínimo a dimensão de 70 cm por 50 cm e conterá o seguinte texto: \"PERTURBAR SOSSEGO ALHEIO É CONTRAVENÇÃO PENAL, PASSÍVEL DE ATÉ 3 MESES DE PRISÃO OU MULTA\".\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 28 de maio de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.428, de 28 de maio de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-04427",
+   "short": "Lei 4427/2024",
+   "title": "Lei nº 4.427, de 24 de maio de 2024",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1879",
+   "first_law": "lei-2024-04427",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-05-29",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2024/1879/4.427-2024_-_materia_publicada_no_dia_29-05-2024._edicao_1578-2024.pdf",
+     "sha256": "07b1d905911a13b7d3ee03fa9b715523f7376612cd8c690d171820f1a039a104",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.427, DE 24 DE MAIO DE 2024.\nDispõe sobre a criação ''Dia da Superação'' no Município de Araucária e dá outras providências.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° Fica instituído o dia 18 de fevereiro como o Dia Municipal da Superação.\nParágrafo único. Esta data tem por finalidade, valorizar as pessoas que venceram o vício das drogas e do alcoolismo e mostrar a sociedade, e em especial àqueles que ainda estão no vício, que é possível vencer as drogas e o alcoolismo.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2°",
+       "kind": "article",
+       "text": "Art. 2° O Dia da superação deverá priorizar as atividades com programações, como palestras, projetos sociais, campanhas, entre outros eventos que tenham o enfoque na prevenção e recuperação sobre o vício das drogas e do alcoolismo.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° A data instituída pela presente lei constará no Calendário Oficial do Município de Araucária.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 24 de maio de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.427, de 24 de maio de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-04426",
+   "short": "Lei 4426/2024",
+   "title": "Lei nº 4.426, de 20 de maio de 2024",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1878",
+   "first_law": "lei-2024-04426",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-05-22",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2024/1878/4.426-2024_-_materia_publicada_no_dia_22-05-2024._edicao_1573-2024.pdf",
+     "sha256": "aec9bdfc0b5b2a0832fd9f9ea3427794101d8bbb5ffa82bf2e19136c76eab92f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.426, DE 20 DE MAIO DE 2024.\nAutoriza o Poder Executivo a abrir crédito adicional especial no orçamento do Município, com base em anulação parcial de dotação orçamentária, no valor de R$ 250.000,00 (duzentos e cinquenta mil reais), na forma em que especifica abaixo.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O Poder Executivo Municipal fica autorizado a abrir crédito adicional especial, com base em anulação parcial, no valor de R$ 250.000,00 (duzentos e cinquenta mil reais), para criação no exercício financeiro de 2024 da(s) seguinte(s) dotação(ões) orçamentária(s):\nCRÉDITO ADICIONAL ESPECIAL Secretaria Municipal de Meio Ambiente Unidade Orçamentária:\n15.001 Gabinete do Secretário - SMMA Funcional Programática:\n15.001.0018.0541.0009.2164 Atividade:Manter e ampliar a estrutura física, operacional e administrativa da SMMA.\nElemento de Despesa Fonte de Recurso Valor 3390930000 - Indenizações e restituições 01504 - Outros Royalties e Compensa-ções Financeiras e Patrimoniais Não Pre-videnciárias R$ 240.000,00 Secretaria Municipal de Meio Ambiente Unidade Orçamentária:\n15.001 Gabinete do Secretário - SMMA Funcional Programática:\n15.001.0018.0541.0009.2164 Atividade:Manter e ampliar a estrutura física, operacional e administrativa da SMMA.\nElemento de Despesa Fonte de Recurso Valor 3390470000 - Obrigações tri-butárias e contributivas 01504 - Outros Royalties e Compensa-ções Financeiras e Patrimoniais Não Pre-videnciárias R$ 10.000,00 VALOR TOTAL DA SUPLEMENTAÇÃO: R$ 250.000,00 Lei nº 4.426/2024 - pág. 2/2\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Para dar cobertura ao(s) crédito(s) indicado(s) no artigo anterior será(ão) anulada(s) parcialmente a(s) seguinte(s) dotação(ões) especificada(s):\nANULAÇÃO DE DOTAÇÃO Secretaria Municipal de Meio Ambiente Unidade Orçamentária:\n15.001 Gabinete do Secretário - SMMA Funcional Programática:\n15.001.0018.0541.0009.2164 Atividade:Manter e ampliar a estrutura física, operacional e administrativa da SMMA.\nElemento de Despesa Fonte de Recurso Valor 3390930000 - Material de consumo 01504 - Outros Royalties e Compensa-ções Financeiras e Patrimoniais Não Pre-videnciárias R$ 250.000,00 VALOR TOTAL DA ANULAÇÃO: R$ 250.000,00\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O crédito adicional especial, a ser aberto na conformidade desta lei, terá vigência até 31 de Dezembro de 2024.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 20 de maio de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.426, de 20 de maio de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-04425",
+   "short": "Lei 4425/2024",
+   "title": "Lei nº 4.425, de 20 de maio de 2024",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1877",
+   "first_law": "lei-2024-04425",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-05-22",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2024/1877/4.425-2024_-_materia_publicada_no_dia_22-05-2024._edicao_1573-2024.pdf",
+     "sha256": "d1e59ce6837a02467ce5d1062c363e264a75539a18b914b3193195f15c7dbfde",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.425, DE 20 DE MAIO DE 2024.\nAutoriza o Poder Executivo a abrir crédito adicional especial no orçamento do Município, com base em anulação parcial de dotação orçamentária, no valor de R$ 101.500,00 (cento e um mil e quinhentos reais), na forma em que especifica abaixo.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O Poder Executivo Municipal fica autorizado a abrir crédito adicional especial, com base em anulação parcial, no valor de R$ 101.500,00 (cento e um mil e quinhentos reais), para criação no exercício financeiro de 2024 da(s) seguinte(s) dotação(ões) orçamentária(s):\nCRÉDITO ADICIONAL ESPECIAL Secretaria Municipal de Trabalho e Emprego Unidade Orçamentária: 23.001 Gabinete do Secretário - SMTE Funcional Programática:\n23.001.0011.0122.0015.2210 Atividade:Manter a sede da secretaria, manter, reativar e criar novos postos avançados e itinerantes de atendimento, manter o Cenep, as incubadoras de cooperativas e associações.\nElemento de Despesa Fonte de Recurso Valor 3390330000 - Passagens e despesas com locomoção 01504 - Outros Royalties e Compensações Fi-nanceiras e Patrimoniais Não Previdenciárias R$ 5.000,00 Secretaria Municipal de Trabalho e Emprego Unidade Orçamentária: 23.001 Gabinete do Secretário - SMTE Funcional Programática:\n23.001.0011.0122.0015.2210 Atividade:Manter a sede da secretaria, manter, reativar e criar novos postos avançados e itinerantes de atendimento, manter o Cenep, as incubadoras de cooperativas e associações.\nElemento de Despesa Fonte de Recurso Valor 3390390000 - Outros serviços de terceiros - pessoa jurídica 01504 - Outros Royalties e Compensações Fi-nanceiras e Patrimoniais Não Previdenciárias R$ 50.000,00 Secretaria Municipal de Trabalho e Emprego Unidade Orçamentária: 23.001 Gabinete do Secretário - SMTE Funcional Programática:\n23.001.0011.0122.0015.2210 Atividade:Manter a sede da secretaria, manter, reativar e criar novos postos avançados e itinerantes de atendimento, manter o Cenep, as incubadoras de cooperativas e associações.\nElemento de Despesa Fonte de Recurso Valor 3390360000 - Outros serviços de terceiros - pessoa física 01504 - Outros Royalties e Compensações Fi-nanceiras e Patrimoniais Não Previdenciárias R$ 1.500,00 Secretaria Municipal de Trabalho e Emprego Unidade Orçamentária: 23.001 Gabinete do Secretário - SMTE Lei nº 4.425/2024 - pág. 2/2 Funcional Programática:\n23.001.0011.0122.0015.2210 Atividade:Manter a sede da secretaria, manter, reativar e criar novos postos avançados e itinerantes de atendimento, manter o Cenep, as incubadoras de cooperativas e associações.\nElemento de Despesa Fonte de Recurso Valor 3390300000 - Material de consumo 01504 - Outros Royalties e Compensações Fi-nanceiras e Patrimoniais Não Previdenciárias R$ 45.000,00 VALOR TOTAL DA SUPLEMENTAÇÃO: R$ 101.500,00\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Para dar cobertura ao(s) crédito(s) indicado(s) no artigo anterior será(ão) anulada(s) parcialmente a(s) seguinte(s) dotação(ões) especificada(s):\nANULAÇÃO DE DOTAÇÃO Secretaria Municipal de Finanças Unidade Orçamentária: 09.001 Gabinete do Secretário - SMFI Funcional Programática:\n09.001.0004.0123.0002.2270 Atividade: Executar obras de melhoramento e/ou ampliação de edificações Elemento de Despesa Fonte de Recurso Valor 3390300000 - Material de con-sumo 01504 - Outros Royalties e Compensações Fi-nanceiras e Patrimoniais Não Previdenciárias R$ 101.500,00 VALOR TOTAL DA ANULAÇÃO: R$ 101.500,00\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O crédito adicional especial, a ser aberto na conformidade desta lei, terá vigência até 31 de Dezembro de 2024.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 20 de maio de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.425, de 20 de maio de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-04421",
+   "short": "Lei 4421/2024",
+   "title": "Lei nº 4.421, de 13 de maio de 2024",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1875",
+   "first_law": "lei-2024-04421",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-05-16",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2024/1875/4.421-2024_-_materia_publicada_no_dia_16_05_2024._edicao_1569_2024.pdf",
+     "sha256": "1ed675cd135446995ea945ec9a91ddc17580fa76af2336c98ab53c760cb6707d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.421, DE 13 DE MAIO DE 2024.\nInstitui no município de Araucária o Dia Municipal do Pedestre.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Institui no Município de Araucária o dia do Pedestre, que será comemorado anualmente no dia 08 de agosto.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A data tem o intuito de promover a conscientização, principalmente acerca da atenção que os motoristas, motociclistas e ciclistas devem ter com os pedestres no compartilhamento do espaço nas ruas.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º No Dia do Pedestre poderão ser realizados debates, palestras, atividades alusivas à temática, com o objetivo de comemorar a respectiva data e, tendo como finalidade última, criar uma cultura de respeito ao pedestre no trânsito.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 13 de maio de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.421, de 13 de maio de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-04420",
+   "short": "Lei 4420/2024",
+   "title": "Lei nº 4.420, de 10 de maio de 2024",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1874",
+   "first_law": "lei-2024-04420",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-05-14",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2024/1874/4.420-2024_-_materia_publicada_no_dia_14-05-2024._edicao_1567-2024.pdf",
+     "sha256": "f46e8276dd0817a1bb2e3fd45c7af3f041b962f9fb2d8e308f028ccc351f901d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.420, DE 10 DE MAIO DE 2024.\nInstitui no Calendário Oficial do município a Semana de Combate ao Etarismo e dá outras providências..\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Institui no Calendário Oficial de Eventos do Município de Araucária, a Semana Municipal de Combate ao Etarismo, a ser realizada anualmente, no mês de outubro.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Caberá ao Poder Executivo regulamentar esta lei, divulgando a mesma através dos meios de comunicação disponíveis, podendo ainda:\nI - Ajudar a combater o preconceito etário;\nII - Promover a inclusão social;\nIII - Auxiliar na valorização da pessoa idosa;\nIV - Incentivar a população acerca dos respeitos mútuos;\nV - Promover palestras, cursos e informações acerca da Dignidade Humana, Igualdade, Inclusão e Diversidade que estejam ligados ao tema desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei tem por objetivo principal conscientizar e combater o Etarismo.\nParágrafo único. Entende-se por Etarismo, toda e qualquer forma de discriminação baseada na idade.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 10 de maio de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.420, de 10 de maio de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-04419",
+   "short": "Lei 4419/2024",
+   "title": "Lei nº 4.419, de 10 de maio de 2024",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1873",
+   "first_law": "lei-2024-04419",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-05-14",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2024/1873/4.419-2024_-_materia_publicada_no_dia_14-05-2024._edicao_1567-2024.pdf",
+     "sha256": "b665ed8711c72db2188def882a8ce231de0753e7bff3dcf73d906edd3df3b878",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.419, DE 10 DE MAIO DE 2024.\nDispõe acerca da divulgação nas guias individuais emitidas pelo município no carnê do imposto predial e territorial urbano - IPTU, informações sobre denúncia de violência doméstica e familiar contra mulheres, crianças e adolescentes, idosos e pessoas com deficiência A CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Esta lei assegura a divulgação nas guias individuais e no carnê do IPTU, de informações sobre denúncia de violência doméstica e familiar contra mulheres, crianças e adolescentes, idosos e pessoas com deficiência.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Para fins desta lei entende-se por informações e divulgação dos canais de atendimentos da patrulha Maria da Penha, da Guarda Municipal ligue 153 - central de atendimento a mulher - ligue 180, e o disque direitos humanos - disque 100.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° As despesas decorrentes da execução desta lei correrão por conta das dotações orçamentarias próprias, suplementadas, se necessário.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4°",
+       "kind": "article",
+       "text": "Art. 4° O poder executivo, através de Decreto Municipal regulamentará no que couber, a presente lei.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5°",
+       "kind": "article",
+       "text": "Art. 5° Esta lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 10 de maio de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.419, de 10 de maio de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-04418",
+   "short": "Lei 4418/2024",
+   "title": "Lei nº 4.418, de 10 de maio de 2024",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1872",
+   "first_law": "lei-2024-04418",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-05-13",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2024/1872/4.418-2024_-_materia_publicada_no_dia_13-05-2024._edicao_1566-2024.pdf",
+     "sha256": "3b77df4d73516d4573137b4bafef4386488b583bda2cf3a893b33c8a22ee37cb",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.418, DE 10 DE MAIO DE 2024.\nAltera a redação da ementa e acresce dispositivos à Lei nº 3.368, de 05 de outubro de 2018, conforme especifica.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° Fica alterada a ementa da Lei nº 3.368, de 05 de outubro de 2018, que passa a vigorar com a seguinte redação:\n\"Dispõe sobre o Programa Municipal de Habitação de Interesse Social - PMHIS, cria o Fundo Municipal de Habitação de Interesse Social - FMHIS, institui o Conselho Gestor do FMHIS, altera dispositivo da Lei Municipal nº 2.485/2012 e dá outras providências\".\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O artigo 1º, da Lei nº 3.368, de 05 de outubro de 2018, passa a vigorar com a seguinte redação:\n\"Esta Lei dispõe sobre o Programa Municipal de Habitação de Interesse Social - PMHIS, cria o Fundo Municipal de Habitação de Interesse Social - FMHIS, institui o Conselho Gestor do FMHIS, altera dispositivo da Lei Municipal nº 2.485/2012 e dá outras providências\".\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O caput do artigo 2º, da Lei nº 3.368, de 05 de outubro de 2018, passa a vigorar com a seguinte redação:\n\"O Programa Municipal de Habitação de Interesse Social - PMHIS, a ser executado em consonância com a Política Municipal de Habitação de Interesse Social estabelecida no art. 86 da Lei Complementar nº 19, de 26 de dezembro de 2019, com a Lei Municipal nº 1.559, de 19 de abril de 2005, com a Lei Federal nº 11.124, de 16 de junho de 2005, com o Decreto Federal nº 5.796, de 06 de junho de 2006, e com o Plano Local de Habitação de Interesse Social - PLHIS, tem como objetivos\":\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O artigo 24, da Lei nº 3.368, de 05 de outubro de 2018, passa a vigorar com a seguinte redação:\n\"Fica a Companhia Municipal de Habitação de Araucária - COHAB Araucária autorizada a aproveitar, no todo ou em parte, projetos habitacionais elaborados pelo município, que já tenham sido executados ou não, podendo inclusive utilizar como base para novos projetos habitacionais de interesse social, desde Lei nº 4.418/2024 - pág. 2/2 que vinculados ao objetivo do Programa Municipal de Habitação de Interesse Social - PMHIS\".\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º A Lei nº 3.368, de 05 de outubro de 2018, e alterações, passa a vigorar acrescida do artigo 25, com a seguinte redação:\n\"Art. 25. Fica autorizada a utilização de parâmetros especiais de uso e ocupação do solo nos projetos de habitação de interesse social, executados tanto pela Administração Direta, quanto pela Administração Indireta, desde que façam parte do Programa Municipal de Habitação de Interesse Social - PMHIS.\nParágrafo único. Os parâmetros dos quais trata o caput deverão ser definidos pelo órgão gestor de planejamento e aprovados por Decreto\".\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º A Lei nº 3.368, de 05 de outubro de 2018, e alterações, passa a vigorar acrescida do artigo 26, com a seguinte redação:\n\"Art. 26. Fica o órgão gestor municipal de planejamento autorizado a prestar apoio técnico ao órgão executor do PMHIS, relativamente aos projetos vinculados ao Programa\".\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º A Lei nº 3.368, de 05 de outubro de 2018, e alterações, passa a vigorar acrescida do artigo 27, com a seguinte redação:\n\"Art. 27. Esta Lei entrará em vigor na data de sua publicação\".\n"
+      },
+      "art-0008": {
+       "label": "Art. 8°",
+       "kind": "article",
+       "text": "Art. 8° Esta Lei entrará em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 10 de maio de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.418, de 10 de maio de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-04417",
+   "short": "Lei 4417/2024",
+   "title": "Lei nº 4.417, de 8 de maio de 2024",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1876",
+   "first_law": "lei-2024-04417",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-05-17",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2024/1876/4.417-2024_-_materia_publicada_no_dia_17_05_2024._edicao_1570_2024.pdf",
+     "sha256": "70881260f2fa7822e7c1c9fbcbe0b41ae166dbd4490d51446a8999361556227d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.417, DE 08 DE MAIO DE 2024.\nInstitui no município de Araucária a campanha \"julho verde\", para orientação e conscientização acerca da prevenção do câncer de cabeça e pescoço e dá outras providências A CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído no Município de Araucária a campanha \"julho verde\" para orientação e conscientização acerca da prevenção do câncer de cabeça e pescoço.\nParágrafo único. O Programa \"Julho Verde\" fica incluído no Calendário Oficial de Eventos do Município de Araucária.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2°",
+       "kind": "article",
+       "text": "Art. 2° Anualmente, no mês de julho, o Poder Público Municipal, em cooperação com a iniciativa privada e outros setores da sociedade civil organizada, poderá desenvolver, dentre outras, as seguintes atividades:\nI - estimular a adesão de toda a sociedade no compromisso de discussão a respeito do combate ao câncer de cabeça e pescoço;\nII - iluminação de prédios públicos com luzes de cor verde;\nIII - promoção de palestras, eventos e atividades educativas que visem à disseminação de informações sobre danos, formas de prevenção, fatores de risco, causas de desenvolvimento e outras informações relevantes relacionadas a câncer que afete as regiões corporais da cabeça e do pescoço, bem como, o seu combate; e,\nIV - veiculação de campanhas de mídia.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º As despesas necessárias à execução desta Lei correrão dentro das dotações orçamentárias vigentes.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 08 de maio de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.417, de 8 de maio de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-04416",
+   "short": "Lei 4416/2024",
+   "title": "Lei nº 4.416, de 6 de maio de 2024",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1871",
+   "first_law": "lei-2024-04416",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-05-08",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2024/1871/4.416-2024_-_materia_publicada_no_dia_08-05-2024._edicao_1563-2024.pdf",
+     "sha256": "d7d1dcd63d957f6acec8c70e0c5cf632a6142d057c809a5bec577d9b37f1e0fe",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.416, DE 06 DE MAIO DE 2024.\nDispõe sobre a publicidade de informações relacionadas às emendas parlamentares, que destinam recursos ao Município de Araucária.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° O Poder Executivo fica obrigado a disponibilizar semestralmente, no site oficial da Prefeitura de Araucária, informações relacionadas às emendas parlamentares que destinam recursos ao Município.\nParágrafo único. Sobre cada emenda parlamentar deve ser informado, no mínimo o(a):\nI - autor;\nII - valor;\nIII - data do recebimento do recurso;\nIV - destinação dos recursos.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Poder Executivo regulamentará, no que couber, a presente lei, objetivando sua melhor aplicação.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 06 de maio de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.416, de 6 de maio de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-04411",
+   "short": "Lei 4411/2024",
+   "title": "Lei nº 4.411, de 6 de maio de 2024",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1867",
+   "first_law": "lei-2024-04411",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-05-09",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2024/1867/4411-2024_-_materia_publicada_no_dia_09-05-2024._edicao_1564-2024.pdf",
+     "sha256": "e02c4dfb36e2526993171f6b8a1508e2af65971231f9ee098f653974fc7c194e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.411, DE 06 DE MAIO DE 2024.\nInstitui e inclui no calendário oficial de eventos do município de Araucária o mês de conscientização e orientação sobre a síndrome de rett.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído e incluído no Calendário Oficial de Eventos do Município de Araucária o mês de conscientização e orientação sobre a Síndrome de Rett, a ser celebrado, anualmente, no mês de outubro.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O objetivo desta Lei é a Conscientização e Orientação sobre a Síndrome de Rett, que compreenderá, entre outras, as seguintes ações:\nI - estimular o interesse da sociedade nas campanhas de divulgação sobre a Síndrome de Rett;\nII - disseminar informações sobre a doença e seus sintomas;\nIII - orientar os pais ou responsáveis legais para buscarem o tratamento médico adequado para portadores da doença;\nIV - divulgação e esclarecimento dos profissionais de saúde, com ênfase nos pediatras, quanto às características da enfermidade, seu quadro sintomático, diagnóstico diferencial e os cuidados gerais requeridos pelas portadoras.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O Poder Público poderá desenvolver políticas públicas e ações voltadas para ampliar as condições e melhorar o atendimento na rede pública.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º A presente Lei será regulamentada pelo Poder Executivo, no que couber.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º As despesas com a execução desta Lei correrão por conta de dotações orçamentárias próprias.\nLei nº 4.411/2024 - pág. 2/2\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Esta Lei entrará em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 06 de maio de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.411, de 6 de maio de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-04409",
+   "short": "Lei 4409/2024",
+   "title": "Lei nº 4.409, de 29 de abril de 2024",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1865",
+   "first_law": "lei-2024-04409",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-05-07",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2024/1865/4.409-2024_-_materia_publicada_no_dia_07-05-2024._edicao_1562-2024.pdf",
+     "sha256": "bf743e79d32813da87a8eb62e7d98b586556b700a6532820ee70b22c25cf62ba",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.409, DE 29 DE ABRIL DE 2024.\nInstitui a \"Semana do Geek\" (Cosplay) no Calendário Oficial do Município de Araucária a ser celebrada anualmente na terceira semana do mês de novembro, e estabelece diretrizes para a promoção da cultura geek e do cosplay no município.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituída a \"Semana do Geek\" (Cosplay) no município de Araucária, a ser celebrada anualmente na terceira semana do mês de novembro, em homenagem ao Dia do Orgulho Geek.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A \"Semana do Geek (Cosplay)\" tem por finalidade reconhecer e promover a cultura geek e a prática do cosplay, incentivando a expressão artística, criatividade e ações sociais entre jovens e entusiastas dessa cultura. O termo geek é usado desde os anos 90 para se referir aos fãs de tecnologia.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 29 de abril de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.409, de 29 de abril de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-04408",
+   "short": "Lei 4408/2024",
+   "title": "Lei nº 4.408, de 29 de abril de 2024",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1864",
+   "first_law": "lei-2024-04408",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-05-07",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2024/1864/4.408-2024_-_materia_publicada_no_dia_07-05-2024._edicao_1562-2024.pdf",
+     "sha256": "3154701f85aba8fd3f69f4d5525d124e28622d4d35d7518539b2558177061daf",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.408, DE 29 DE ABRIL DE 2024.\nDenomina de Rua Vicente Deda, logradouro público do Município, conforme especifica.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Denomina de Rua Vicente Deda, logradouro público localizado do Município de Araucária ainda não nominado.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2°",
+       "kind": "article",
+       "text": "Art. 2° Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 29 de abril de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.408, de 29 de abril de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-04406",
+   "short": "Lei 4406/2024",
+   "title": "Lei nº 4.406, de 19 de abril de 2024",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1862",
+   "first_law": "lei-2024-04406",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-04-24",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2024/1862/4.406-2024_-_materia_publicada_no_dia_24_04_2024._edicao_1554_2024.pdf",
+     "sha256": "96de056e5c102d219e351046b2c97de0ae8b82bbb34f76e24638e68a95ff5b25",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.406, DE 19 DE ABRIL DE 2024.\nDispõe sobre a proibição da fabricação, distribuição, venda e/ou utilização de coleiras de choque e coleiras ultrassônicas em animais no Município de Araucária.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° Fica proibida no Município de Araucária a fabricação, distribuição, venda e/ou utilização de coleiras de choque e coleiras ultrassônicas em animais.\n§ 1º Para os efeitos desta Lei, considera-se coleira de choque ou coleira de eletricidade elétrica estática ou coleira eletrônica aquelas utilizadas em animais e que emitem descarga elétrica e coleira ultrassônica, aquela usada em animais e que emite som de alta frequência incômodo ao animal.\n§ 2º Indivíduos que utilizarem outros aparelhos que não são coleiras, cujo fim empregado é este: condicionar o comportamento animal utilizando choques elétricos, queimaduras, sons incômodos, ou outras formas de agressão, também serão categorizados no caput do art. 1º desta Lei.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O descumprimento do disposto nesta Lei por parte dos estabelecimentos comerciais, donos, tutores e adestradores acarretará as seguintes penalidades:\nI - Apreensão do(s) produto(s);\nII - Serão aplicadas as sanções penais e administrativas derivadas de condutas e atividades lesivas ao meio ambiente, conforme Lei nº 9.605, de 12 de fevereiro de 1998.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 19 de abril de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.406, de 19 de abril de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-04404",
+   "short": "Lei 4404/2024",
+   "title": "Lei nº 4.404, de 19 de abril de 2024",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1927",
+   "first_law": "lei-2024-04404",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-08-29",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2024/1927/lei_no_4.404_de_19_de_abril_de_2024.pdf",
+     "sha256": "4a10c579df197aa93be36ee019037129a6f98a3c01c27b4c0ed70d33f10fb4c3",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 4.404, DE 19 DE ABRIL DE 2024 Dispõe sobre a criação do Programa Adote um Ponto de Ônibus no município de Araucária e dá outras providências.\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído o Programa \"Adote um Ponto de Ônibus\", que tem como objetivo receber a colaboração, diretamente, de pessoas físicas ou jurídicas de direito público ou privado, para implantar, melhorar, conservar e manter abrigos nos pontos de ônibus do município de Araucária, para proteger os usuários contra as intempéries.\nParágrafo único. Entende-se como abrigos as instalações de estrutura metálica, com bancos e cobertura nos padrões a serem estabelecidos pela secretaria competente, seguindo as normas de acessibilidade.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A adesão por parte dos interessados será espontânea, e os mesmos se comprometerão a observar as condições ajustadas em termo de cooperação a ser firmado com a Prefeitura.\nParágrafo único. A prioridade nos termos firmados serão de empresas localizadas no município de Araucária, não sendo proibida a participação de empresas de outras localidades.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A partir da concessão, a responsabilidade do ponto de ônibus passa a ser exclusivamente do concessionário, cabendo ao mesmo, melhorias e conservação dos abrigos descrito no termo de cooperação.\nParágrafo único. Será cancelado o termo, caso a empresa não cumpra com as condições do termo de cooperação firmado.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º A concessão terá a validade de 12 (doze) meses, podendo ser prorrogada mediante autorização da Secretaria competente.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º As entidades que adotarem os pontos de ônibus poderão neles expor publicidade, por meio de equipamentos previamente autorizados pela Secretaria competente, sendo vedadas as propagandas de:\nI - cunho político;\nII - fumos e seus derivados;\nIII - jogos de azar;\nIV - armas, munições e explosivos;\nV - bebidas alcoólicas;\nVI - produtos cujos componentes possam causar dependência física ou psíquica\nVII - fogos de artifício;\nVIII - revistas e publicações contendo materiais impróprios ou inadequados para crianças e adolescentes.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Cada ponto de parada de ônibus poderá ser adotado por mais de uma entidade, não sendo de mesma atividade.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Poderão ser celebradas parcerias com outros órgãos e entidades, públicas ou privadas, para os fins do Programa.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º Caberá à Secretaria Municipal de Urbanismo a regulamentação e a gestão deste Programa.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º Esta Lei entrará em vigor a partir da data de sua publicação.\nCâmara Municipal de Araucária, 19 de abril de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.404, de 19 de abril de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-04403",
+   "short": "Lei 4403/2024",
+   "title": "Lei nº 4.403, de 19 de abril de 2024",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1861",
+   "first_law": "lei-2024-04403",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-04-24",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2024/1861/4.403-2024_-_materia_publicada_no_dia_24_04_2024._edicao_1554_2024.pdf",
+     "sha256": "a72c984ddcecc73ebcc5827e824f1ff80e88979ca66a58d1fc530eaa938fe6fb",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.403, DE 19 DE ABRIL DE 2024.\nCria o programa \"Poliniza Araucária\" no município de Araucária e dá outras providências.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica autorizado o poder executivo a criar o programa \"Poliniza Araucária\" cuja finalidade é instalar colmeias de abelhas nativas sem ferrão nos parques do município.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º São objetivos do programa:\nI - Instalar colmeias de abelhas sem ferrão nos principais parques da cidade de araucária;\nII - Fomentar a criação de abelhas nativas sem ferrão, visando na manutenção da cultura de criação destes insetos;\nIII - Promover a educação ambiental;\nIV - Proteger e incentivar o cultivo de abelhas sem ferrão.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º As despesas decorrentes da aplicação da presente Lei, correrão por dotação orçamentaria própria, suplementadas se necessário.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O Poder Executivo regulamentará por Decreto Municipal, no que couber, a presente Lei.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 19 de abril de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.403, de 19 de abril de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-04402",
+   "short": "Lei 4402/2024",
+   "title": "Lei nº 4.402, de 19 de abril de 2024",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1860",
+   "first_law": "lei-2024-04402",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-04-24",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2024/1860/4.402-2024_-_materia_publicada_no_dia_24_04_2024._edicao_1554_2024.pdf",
+     "sha256": "43306af02836507a82f227f0d27e0e9db0a887fdf717ea457b3044a9f69e9a0e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.402, DE 19 DE ABRIL DE 2024.\nDispõe sobre a instituição no âmbito do Município de Araucária o Selo \"Empresa Amiga dos Autistas\" e dá outras providências.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído, no âmbito do Município de Araucária, o Selo \"Empresa Amiga dos Autistas\", destinado às empresas que adotem política interna de inserção no mercado de trabalho de pessoas com Transtorno do Espectro Autistas.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Para aplicação desta Lei, entende-se como pessoa com Transtorno do Espectro Autista (TEA) definido no art. 1º, §1º, incisos l e ll, da Lei Federal nº 12.764/2012 de dezembro de 2012, que Institui a Política Nacional de Proteção dos Direitos da Pessoa com Transtorno do Espectro Autista.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Serão consideradas iniciativas empresariais favoráveis à inclusão das pessoas com Autismo a reserva de postos de trabalho específicos, a capacitação para o exercício de funções e a promoção ou patrocínio de eventos culturais dirigidos a esse segmento, entre outras.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º São objetivos desta Lei:\nI - Enaltecer e homenagear os estabelecimentos empresariais que promovam destacadamente a inserção no seu quadro de empregados pessoas com Transtorno do Espectro Autista (TEA);\nII - Difundir a importância da adaptação nas empresas para a inserção dos autistas no quadro de funcionários\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º As empresas detentoras do Selo Empresa Amiga dos autistas, poderão utilizá-lo nos rótulos e/ou embalagens de seus produtos, na divulgação de serviços e/ou da sua marca, bem como em suas peças publicitárias, como um diferencial para imagem da sua empresa.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Esta Lei entra em vigor na data da sua publicação.\nPrefeitura do Município de Araucária, 19 de abril de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.402, de 19 de abril de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-04401",
+   "short": "Lei 4401/2024",
+   "title": "Lei nº 4.401, de 18 de abril de 2024",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1859",
+   "first_law": "lei-2024-04401",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-04-24",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2024/1859/4.401-2024_-_materia_publicada_no_dia_24_04_2024._edicao_1554_2024.pdf",
+     "sha256": "cf379da217352a22af29cda67bb20665fbe8ad09f7cdbbc862138f554f2231d9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.401, DE 18 DE ABRIL DE 2024.\nDenomina de Rubens Candido Da Silva, logradouro público do Município, conforme especifica.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Denomina de Rubens Candido Da Silva logradouro público do Município de Araucária.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 18 de abril de 2024\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.401, de 18 de abril de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-04400",
+   "short": "Lei 4400/2024",
+   "title": "Lei nº 4.400, de 17 de abril de 2024",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1857",
+   "first_law": "lei-2024-04400",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-04-22",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2024/1857/4.400-2024_-_materia_publicada_no_dia_22_04_2024._edicao_1552_2024.pdf",
+     "sha256": "d94f588f012613ae440b188813c2379bf169ec58592576ea1aa716916ffe0f2c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.400, DE 17 DE ABRIL DE 2024.\nTransfere imóveis para a Companhia Municipal de Habitação de Araucária por doação, conforme especifica.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica o Poder Executivo autorizado a transferir, por doação, com a finali-dade de integrar recursos para a Companhia Municipal de Habitação de Araucária, criada pela Lei Municipal n° 1.559 de 19 de abril de 2005, alterada pelas Leis Municipais n°s 1.575 de 04 de julho de 2005, 1.640 de 18 de maio de 2006 e 2.008 de 03 de julho de 2009, os lotes de terrenos urbanos, pertencentes ao patrimônio do Município de Araucária, que abaixo se especifica:\nI - lote de terreno urbano, de forma triangular, sob denominação \"23A\", com a área de 185,63 m2 (cento e oitenta e cinco metros e sessenta e três decímetros quadrados), da Planta JARDIM BELA VISTA, sito no bairro IGUAÇU, desta Cidade, sem benfeitorias, confrontando-se: pela frente em 25,33 metros para a Rua Londrina; pelo lado direito em 15,74 metros com o Lote \"23B\"; e pelos fundos em 27,03 metros com propriedade de Alberto Soczek, conforme matrícula n° 44.600 do Cartório de Registro de Imóveis de Araucária.\nII - lote de terreno urbano, de forma irregular, sob denominação \"23B\", com a área de 182,35 m2 (cento e oitenta e dois metros e trinta e cinco decímetros quadrados), da Planta JARDIM BELA VISTA, sito no bairro IGUAÇU, desta Cidade, sem benfeitorias, confrontando-se: pela frente em 13,69 metros para a Rua Londrina; pelo lado direito em 10,43 metros com a Rua Xingu; pelo lado esquerdo em 15,74 metros com o Lote \"23A\"; e, finalmente pelos fundos em linhas quebradas de 5,51 metros, 2,50 metros, 4,70 metros e 7,24 metros, totalizando 19,95 metros com o Lote \"23C\" e 5,80 metros com propriedade de Alberto Soczek, conforme matrícula n° 44.601 do Cartório de Registro de Imóveis de Araucária.\nIII - lote de terreno urbano, de forma irregular, sob denominação \"23C\", com a área de 126,60 m2 (cento e vinte e seis metros e sessenta decímetros quadrados), da Planta JARDIM BELA VISTA, sito no bairro IGUAÇU, desta Cidade, sem benfeitorias, confrontando-se:\npela frente em 14,92 metros para a Rua Xingu; pelo lado direito em 13,70 metros com propriedade de Alberto Soczek; pelo lado esquerdo em linhas quebradas de 5,51 metros, 2,50 metros e 4,70 metros, totalizando 12,71 metros com o Lote \"23B\"; e, finalmente pelos fundos em 7,24 metros com o Lote \"23B\", conforme matrícula n° 44.602 do Cartório de Registro de Imóveis de Araucária.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Chefe do Poder Executivo fica autorizado a desafetar os lotes de terrenos urbanos transferidos, na eventualidade de estarem sujeitos a destinação específica.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Os imóveis aludidos nesta Lei serão utilizados pela Companhia Municipal de Habitação de Araucária para os fins previstos na Lei nº 1.559 de 19 de abril de Lei nº 4.400/2024 - pág. 2/2 2005, alterada pelas Leis nºs 1.575 de 04 de julho de 2005, 1.640 de 18 de maio de 2006 e 2.008 de 03 de julho de 2009.\nParágrafo único. Os lotes reverterão automaticamente ao domínio do Município se, a qualquer tempo, for modificada sua destinação.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 17 de abril de 2024\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.400, de 17 de abril de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-04399",
+   "short": "Lei 4399/2024",
+   "title": "Lei nº 4.399, de 17 de abril de 2024",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1858",
+   "first_law": "lei-2024-04399",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-04-19",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2024/1858/4.399-2024_-_materia_publicada_no_dia_19_04_2024._edicao_1551_2024.pdf",
+     "sha256": "8195e5b791fd00e5bf174eb5d24434f8b09abc5b8f1c6fe9c13ca3b1b3c30712",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.399, DE 17 DE ABRIL DE 2024.\nAutoriza o Poder Executivo a abrir crédito adicional especial no orçamento do Município, com base em anulação parcial de dotação orçamentária, no valor de R$ 1.500.000,00 (um milhão, quinhentos mil reais), na forma em que especifica abaixo.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O Poder Executivo Municipal fica autorizado a abrir crédito adicio-nal especial, com base em anulação parcial, no valor de R$ 1.500.000,00 (um milhão, quinhentos mil reais), para criação no exercício financeiro de 2024 da(s) seguinte(s) do-tação(ões) orçamentária(s):\nCRÉDITO ADICIONAL ESPECIAL Secretaria Municipal de Saúde Unidade Orçamentária: 120.001 Fundo Municipal de Saúde - SMSA Funcional Programática:\n12.001.0010.0302.0005.2118 Atividade: Manter e fortalecer as acoes de saúde na atenção secundária e terciária Elemento de Despesa Fonte de Recurso Valor 3390340000 - Outras despesas de pessoal decorrentes de contratos de terceirização 01494 - Bloco de Custeio das Ações e Serviços Públicos de Saúde R$ 1.500.000,00 VALOR TOTAL DA SUPLEMENTAÇÃO: R$ 1.500.000,00\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Para dar cobertura ao(s) crédito(s) indicado(s) no artigo anterior será(ão) anulada(s) parcialmente a(s) seguinte(s) dotação(ões) especificada(s):\nANULAÇÃO DE DOTAÇÃO Secretaria Municipal de Saúde Unidade Orçamentária: 12.001 Fundo Municipal de Saúde - SMSA Funcional Programática:\n12.001.0010.0302.0005.2118 Atividade: Manter e fortalecer as acoes de saúde na atenção secundária e terciária Elemento de Despesa Fonte de Recurso Valor 3390390000 - Outros serviços de terceiros - pessoa jurídica 01494 - Bloco de Custeio das Ações e Serviços Públicos de Saúde R$ 1.500.000,00 VALOR TOTAL DA ANULAÇÃO: R$ 1.500.000,00 Lei nº 4.399/2024 - pág. 2/2\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O crédito adicional especial, a ser aberto na conformidade desta lei, terá vigência até 31 de Dezembro de 2024.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 17 de abril de 2024\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.399, de 17 de abril de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-04398",
+   "short": "Lei 4398/2024",
+   "title": "Lei nº 4.398, de 15 de abril de 2024",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1855",
+   "first_law": "lei-2024-04398",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-04-18",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2024/1855/4.398-2024_-_materia_publicada_no_dia_18_04_2024._edicao_1550_2024.pdf",
+     "sha256": "6b16716c82672a748ae1f62599be193fbf2a5acbe0d4e0934818816045e2c5b7",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.398 DE 15 DE ABRIL DE 2024.\nInstitui o programa de prevenção e combate às enchentes, por meio de programa no âmbito do Município de Araucária e dá outras providências.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica autorizado o Poder Executivo Municipal do município de Araucária, a instituir o Programa de prevenção e combate às enchentes, por meio de programa no âmbito do Município.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Programa é destinado à concessão de informação à população sobre a prevenção de enchentes, divulgação de alerta de chuvas e probabilidade de enchentes à popu-lação, comércios e órgãos oficiais do Município, veiculadas informações na mídia e redes soci-ais, sobre alertas de chuva em determinada região, bem como sobre a probabilidade de enchen-tes, locais e bairros que possam ser atingidos.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Realização de vistoria de rios, nascentes, lagos, lagoas e córregos, a fim de evitar assoreamentos.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º A Defesa Civil, responsável pelo monitoramento das enchentes, poderá informar as subprefeituras e órgãos oficiais locais, tais como escolas, hospitais e outros, sobre alertas de chuvas e de enchentes para cada região da cidade de Araucária.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5°",
+       "kind": "article",
+       "text": "Art. 5° Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 15 de abril de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.398, de 15 de abril de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-04397",
+   "short": "Lei 4397/2024",
+   "title": "Lei nº 4.397, de 15 de abril de 2024",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1854",
+   "first_law": "lei-2024-04397",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-04-18",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2024/1854/4.397-2024_-_materia_publicada_no_dia_18_04_2024._edicao_1550_2024.pdf",
+     "sha256": "69448dc979641e230498cd42bd7580b280b779643e550416309ae326b3a3b277",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.397 DE 15 DE ABRIL DE 2024.\nAutoriza o Poder Executivo a promover o projeto \"Oficina de Profissões\" em todas as redes públicas de ensino do Município de Araucária.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° Autoriza o Poder Executivo a promover o projeto \"Oficina de Profissões\" em todas as redes públicas de ensino do Município de Araucária.\nParágrafo único. O projeto \"Oficina de Profissões\" tem por objetivo preparar os alunos adolescentes para a escolha de profissões existentes no mercado de trabalho.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2°",
+       "kind": "article",
+       "text": "Art. 2° Fica a Secretaria de Educação autorizada a adicionar o Projeto \"Oficina de Profissões\" no cronograma de atividades extracurriculares das escolas da rede pública Muni-cipal, preferencialmente, no último ano do Ensino Fundamental.\nParágrafo único. São objetivos do Projeto \"Oficina de Profissões\":\nI - Apresentar aos estudantes as diferentes possibilidades profissionais existen-tes no mercado de trabalho e as principais oportunidades atualmente ofertadas;\nII - Motivar nos discentes a vontade de descobrir o que mais desperta o seu in-teresse no universo profissional;\nIII - Desenvolver exercícios pedagógicos que promovam a interação entre os alunos, inclusive o debate sobre o perfil de cada um;\nIV - Apresentar e debater as opções de cursos técnicos e de curso de nível su-perior, a fim de preparar os estudantes para fazer a escolha mais adequada;\nV - Abordar o funcionamento dos estágios, programas de trainee, dentre outras frentes de acesso ao mercado de trabalho.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 15 de abril de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.397, de 15 de abril de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-04396",
+   "short": "Lei 4396/2024",
+   "title": "Lei nº 4.396, de 15 de abril de 2024",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1853",
+   "first_law": "lei-2024-04396",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-04-18",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2024/1853/4.396-2024_-_materia_publicada_no_dia_18_04_2024._edicao_1550_2024.pdf",
+     "sha256": "7b3c7c77f1424bc8d2dee2cf15aa9305776898cf2c0c655e0770babb6772caa6",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.396 DE 15 DE ABRIL DE 2024.\nDenomina de Suzana Cristina Kaiber Da Rocha, logradouro público do Município, conforme especifica.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Denomina de Suzana Cristina Kaiber Da Rocha, logradouro público do Município de Araucária.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 15 de abril de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.396, de 15 de abril de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-04395",
+   "short": "Lei 4395/2024",
+   "title": "Lei nº 4.395, de 5 de abril de 2024",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1851",
+   "first_law": "lei-2024-04395",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-04-08",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2024/1851/4.395-2024_-_materia_publicada_no_dia_08_04_2024._edicao_1542_2024.pdf",
+     "sha256": "23e054404dc705ba58bd903492b69a86b37a026bf4b9db72ef6e3836b621b881",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.395 DE 05 DE ABRIL DE 2024.\nInstitui o Conselho Municipal do Trabalho e Emprego de Araucária - COMTEA e o respectivo Fundo Municipal do Trabalho de Araucária - FMTA, e dá outras providências.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "## CAPÍTULO I DO CONSELHO MUNICIPAL DO TRABALHO E EMPREGO- COMTEA\nArt. 1º Fica instituído, no âmbito do Município de Araucária, o Conselho Munici-pal do Trabalho e Emprego de Araucária - COMTEA, órgão colegiado de caráter permanente, deliberativo e fiscalizador, com a finalidade de estabelecer, acompanhar e avaliar a Política Mu-nicipal do Trabalho e Emprego, propondo as medidas necessárias para o desenvolvimento e gestão do sistema público de emprego.\nParágrafo único. O Conselho Municipal será vinculado a Secretaria Municipal de Trabalho e Emprego - SMTE, ao órgão responsável pela execução da Política do Trabalho e Emprego do Município.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Ao Conselho Municipal do Trabalho e Emprego de Araucária - COMTEA compete:\nI - aprovar o seu Regimento Interno e submeter à homologação do Conselho Estadual do Trabalho;\nII - acompanhar, fiscalizar e aprovar o relatório de gestão do SINE, observando as diretrizes e normas emanadas pelo CODEFAT- Conselho Deliberativo do Fundo de Amparo do Trabalhador e pelo órgão federal responsável pela Política do Trabalho e Emprego;\nIII - deliberar acerca da Política Municipal do Trabalho e Emprego, em conso-nância à Política Estadual e Nacional;\nIV - apreciar e aprovar o Plano de Ações e Serviços, a ser encaminhado pela Secretaria Municipal de Trabalho e Emprego - SMTE;\nV - acompanhar, controlar e fiscalizar a execução da Política Municipal do Tra-balho e Emprego, conforme normas e regulamentos vigentes;\nVI - apreciar e aprovar o relatório de gestão anual e a prestação de contas anu-al do órgão responsável pela execução da Política Municipal do Trabalho e Emprego;\nVII - apreciar e aprovar relatório de gestão anual que comprove a execução das ações relativas à utilização dos recursos do Fundo Municipal do Trabalho de Araucária - FMTA;\nVIII - analisar as tendências do sistema produtivo no âmbito do município e seus reflexos na criação de postos de trabalho;\nIX - participar da elaboração das políticas públicas de fomento e geração de oportunidades de emprego para o jovem no município, de acordo com os critérios definidos pelo CODEFAT- Conselho Deliberativo do Fundo de Amparo do Trabalhador demais instâncias de formulação de políticas de trabalho e, especialmente, de primeiro emprego, objetivando a execu-ção das ações integradas de alocação de mão de obra, qualificação profissional, reciclagem de informações sobre o mercado de trabalho e programas de apoio à geração de emprego;\nX - propor medidas alternativas econômicas e sociais, geradoras de oportunida-des de trabalho e renda, que minimizem os efeitos negativos dos ciclos econômicos e do desem-prego estrutural sobre o mercado de trabalho;\nXI - articular com instituições e organizações públicas ou privadas, envolvidas com programas de geração de empregos e renda para o jovem, visando à integração das ações;\nXII - manter parcerias com entidades de formação profissional, escolas públicas e privadas, universidades, entidades representativas de empregados e empregadores e organi-zações não governamentais, com vistas ao desenvolvimento de ações de qualificação profissio-nal e assistência técnica;\nXIII - promover e incentivar a modernização das relações trabalhistas para a ju-ventude, inclusive nas questões de segurança e saúde no trabalho;\nXIV - promover a articulação do sistema público de geração de primeiro empre-go com as demais ações de políticas públicas para juventude nos âmbitos municipal, estadual e federal;\nXV - sugerir medidas que anulem ou reduzam os efeitos negativos sobre o mer-cado de trabalho, decorrentes das políticas públicas e das inovações tecnológicas;\nXVI - acompanhar as ações voltadas para a qualificação de mão de obra e para o aperfeiçoamento profissional, bem como a proposição de subsídios à formulação da política de formação profissional;\nXVII - acompanhar e deliberar sobre a aplicação dos recursos financeiros desti-nados aos programas de emprego e relações de trabalho, no município, em especial os oriundos do Fundo a Fundo, além de receber e analisar relatórios que poderão ser desenvolvidos com os projetos por ele financiados;\nXVIII - analisar e emitir parecer sobre o enquadramento de projetos de geração de emprego e renda, qualificação profissional e outros, nas diretrizes e prioridades do município, bem como o estabelecimento de diretivas já em concomitância com àquelas assentadas pelo Conselho Estadual do Trabalho e Emprego;\nXIX - realizar a promoção e o intercâmbio de informações com outros conse-lhos municipais, objetivando a integração e a obtenção de dados orientadores para as suas ações;\nXX - atuar como apoiador dos órgãos estadual e federal, responsáveis pela Po-lítica do Trabalho, Emprego e Renda, visando ao cumprimento do Decreto Federal nº 5.598/2005 e suas alterações que regulamentam a contratação de aprendizes, e, ainda, propor alternativas jurídicas e sociais para garantir os preceitos da legislação trabalhista no que tange às condições de saúde e segurança e exploração do trabalho infantil;\nXXI - propor intervenções que auxiliem a inclusão das pessoas com deficiência no mercado de trabalho, objetivando a viabilização e cumprimento dos dispositivos legais;\nXXII - subsidiar, quando solicitado, as deliberações do Conselho Estadual do Trabalho e Emprego - CETER.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O Conselho Municipal do Trabalho e Emprego de Araucária - COMTEA é um órgão colegiado de caráter permanente e deliberativo, alicerçado de forma tripartite e pari-tária.\n§ 1º O Conselho Municipal do Trabalho e Emprego de Araucária - COMTEA se-rá composto de no mínimo 9 (nove) e, no máximo 18 (dezoito) membros titulares, em igual nú-mero de representantes dos trabalhadores, dos empregadores e do executivo municipal.\n§ 2º Para cada membro titular haverá um membro suplente pertencente ao mesmo órgão/entidade.\n§ 3º Caberá ao Executivo Municipal indicar os seus respectivos representantes.\n§ 4º Os representantes, titulares e suplentes, dos trabalhadores e dos empre-gadores serão indicados pelas respectivas organizações.\n§ 5º Os membros titulares e suplentes, indicados formalmente pelas entidades representativas e pelo município, serão nomeados pelo Prefeito Municipal, para um período de quatro anos, permitida a recondução.\n§ 6º A função de membro do COMTEA não será remunerada, sendo considera-do relevante serviço prestado ao município.\n§ 7º A Presidência e a Vice-Presidência do Conselho serão exercidas em siste-ma de rodízio, entre as bancadas do executivo, dos trabalhadores e dos empregadores, tendo o mandato a duração de 24 (vinte e quatro) meses, sendo vedada a recondução para período con-secutivo.\n§ 8º No caso de vacância da Presidência, caberá ao Colegiado eleger um novo Presidente para completar o mandato do antecessor, dentre os membros da mesma bancada, garantindo o sistema de rodízio, ficando assegurada a continuidade da atuação do Vice-Presi-dente até o final de seu mandato.\n§ 9º O Secretário-Executivo do Conselho e seu substituto serão designados para a respectiva função, dentre servidores da Secretaria Municipal do Trabalho e Emprego de Araucária - SMTE, cujo ato deverá ser publicado na imprensa oficial local.\n§ 10. A Secretaria Municipal do Trabalho e Emprego - SMTE prestará todo o apoio técnico e administrativo, bem como o local e a infraestrutura necessários ao pleno funcio-namento do Conselho.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º A organização e o funcionamento do COMTEA serão disciplinados em Regimento Interno, a ser aprovado por maioria absoluta de seus membros efetivos, no prazo máximo de noventa dias, a contar da data de sua instalação.\nParágrafo único. Poderá ser prevista no Regimento Interno a criação de grupos temáticos pelo tempo que o exigirem as necessidades administrativas, programáticas, entre ou-tras.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "## CAPÍTULO II DO FUNDO MUNICIPAL DO TRABALHO DE ARAUCÁRIA\n## Seção I\nArt. 5º Fica instituído o Fundo Municipal do Trabalho de Araucária - FMTA, vin-culado a Secretaria Municipal de Trabalho e Emprego - SMTE, instrumento de natureza contábil, com a finalidade de destinar recursos para a gestão da respectiva política, em consonância ao Sistema Nacional de Emprego - SINE, nos termos das legislações vigentes.\nParágrafo único. O FMTA será orientado, controlado e fiscalizado pelo Conse-lho Municipal do Trabalho e Emprego - COMTEA.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "## Seção II Dos Recursos do FMTA\nArt. 6º Constituem recursos do FMTA:\nI - dotação específica consignada anualmente no orçamento municipal;\nII - os recursos provenientes do Fundo de Amparo ao Trabalhador - FAT, con-forme o art. 11 da Lei Federal nº 13.667, de 2018;\nIII - os créditos suplementares, especiais e extraordinários que lhe forem desti-nados;\nIV - os saldos de aplicações financeiras dos recursos alocados no Fundo;\nV - o superávit financeiro apurado ao final de cada exercício;\nVI - recursos oriundos de convênios firmados com órgãos e entidades de direito público e privado, nacionais ou estrangeiras;\nVII - doações, auxílios e contribuições que lhe venham a ser destinados;\nVIII - outros recursos que lhe forem destinados.\nParágrafo único. Os recursos financeiros destinados ao FMTA serão deposita-dos, obrigatoriamente, em conta especial de titularidade do Fundo, mantida em estabelecimento bancário oficial, e movimentada pela Secretaria Municipal do Trabalho e Emprego - SMTE.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "## Seção III Da Aplicação dos Recursos do FMTA\nArt. 7º Os recursos do FMTA serão aplicados em:\nI - despesas com a organização, implementação, manutenção, modernização e gestão da rede de atendimento do SINE no Município de Araucária;\nII - fomento ao trabalho, emprego e renda, tais como:\na) instruir o trabalhador à percepção de seguro-desemprego;\nb) conectar agentes produtivos para o melhor aproveitamento da mão de obra;\nc) cadastrar os trabalhadores desempregados em sistema informatizado aces-sível ao conjunto das unidades do SINE;\nd) promover à certificação profissional, por meio de parcerias com instituições públicas e/ou privadas;\ne) promover a orientação e a qualificação profissional;\nf) prestar assistência a trabalhadores resgatados de situação análoga a de es-cravo;\ng) fomentar o empreendedorismo, geração de trabalho, emprego e renda, o as-sessoramento técnico ao trabalho autônomo, autogestionário ou associado;\nh) outras ações a serem estabelecidas no Plano Municipal de Ações e Servi-ços;\nIII - promoção de alternativas econômicas e sociais, oportunizando empreende-dorismo, o crédito para a geração de trabalho, emprego e renda, e o microcrédito produtivo ori-entado;\nIV - assessoramento técnico ao trabalho autônomo, autogestionário ou associa-tivo;\nV - programas e projetos específicos na área do trabalho, por entidades conve-niadas, públicas ou privadas, previamente aprovados pelo COMTEA;\nVI - despesas com o funcionamento do COMTEA, exceto as de pessoal;\nVII - despesas com o deslocamento, hospedagem e alimentação dos Conse-lheiros para o exercício de suas funções, assim como para as comissões de trabalho e conferên-cias;\nVIII - aquisição de material permanente e de consumo e de outros insumos e serviços necessários ao desenvolvimento dos programas e projetos;\nIX - reforma, ampliação, aquisição ou locação de imóveis para prestação de serviços de atendimento ao trabalhador;\nX - desenvolvimento e aperfeiçoamento dos instrumentos de gestão, planeja-mento, administração e controle das ações e serviços no âmbito da Política Municipal do Traba-lho, Emprego e Renda.\nParágrafo único. É vedada a utilização dos recursos do FMTA para pagamento de pessoal e gratificações de qualquer natureza a servidor público.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "## Seção IV Da Administração do FMTA\nArt. 8º O FMTA será administrado pela Secretaria Municipal do Trabalho e Em-prego - SMTE, cabendo ao seu Secretário as seguintes competências:\nI - exercer a função de ordenador de despesa;\nII - praticar todos os atos administrativos necessários à execução dos recursos do Fundo, relacionados com os sistemas de planejamento, financeiro ou administração geral;\nIII - autorizar a instauração e homologação de licitação, dispensa, ou demais procedimentos correlatos, nos termos da legislação aplicável à matéria;\nIV - assinar contratos, convênios e outros instrumentos congêneres de natureza jurídica;\nV - autorizar a emissão de notas de empenho, cheques e ordens de pagamen-to;\nVI - encaminhar ao COMTEA relatório de execução das atividades, semestral-mente;\nVII - submeter à apreciação e aprovação do COMTEA, o relatório de gestão anual e a prestação de contas anual;\nVIII - encaminhar a prestação de contas anual do FMTA aos órgãos competen-tes, nos prazos e na forma da legislação pertinente;\nIX - exercer outras atividades relacionadas à administração do FMTA.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "## CAPÍTULO III DAS DISPOSIÇÕES TRANSITÓRIAS\nArt. 9º Fica garantido até o seu término, o mandato dos membros do Conselho Municipal, instituído pelo Decreto, sendo que os membros do Poder Executivo podem ser substi-tuídos por indicação do Prefeito.\nParágrafo único. Após o término do mandato dos membros referidos no caput, deverão ser observados e cumpridos os dispositivos constantes nesta Lei.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "## CAPÍTULO IV DAS DISPOSIÇÕES FINAIS\nArt. 10. Cabe ao Conselho Municipal do Trabalho e Emprego - COMTEA, no cumprimento de suas atribuições, aprovar o plano de aplicação e realizar trimestralmente, o acompanhamento físico-financeiro do Fundo Municipal do Trabalho de Araucária - FMTA, refe-rente aos recursos financeiros disponibilizados para operacionalização da Política Municipal de Trabalho, Emprego e Renda e aprovar a aplicação dos seus recursos.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11. O Poder Executivo Municipal regulamentará esta Lei no prazo de até noventa dias a contar de sua publicação.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12. Esta Lei entra em vigor na data de sua publicação, revogando o Decre-to nº 12057/1995.\nPrefeitura do Município de Araucária, 05 de abril de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.395, de 5 de abril de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-04394",
+   "short": "Lei 4394/2024",
+   "title": "Lei nº 4.394, de 3 de abril de 2024",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1850",
+   "first_law": "lei-2024-04394",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-04-04",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2024/1850/4.394-2024_-_materia_publicada_no_dia_04_04_2024._edicao_1540_2024.pdf",
+     "sha256": "b1272c3b25bc0b4e84192192c840d8bc623810d748ab530b5bbcdeb3c58c4b08",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.394 DE 03 DE ABRIL DE 2024.\nInstitui, no calendário do Município de Araucária, o \"Dia da Educação Infantil\" a ser celebrado no dia 25 de agosto.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído, no calendário do Município de Araucária, o \"Dia Municipal da Educação Infantil\", a ser celebrado no dia 25 de agosto.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Durante o \"Dia da Educação Infantil\", serão desenvolvidas atividades como palestras, debates, seminários, dentre outros eventos, visando, prioritariamente, promover a capacitação dos profissionais que atuam na Educação Infantil.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O \"Dia da Educação Infantil\", será realizado anualmente e passa a inte-grar o calendário oficial de datas e eventos do Município de Araucária, poderão participar das ati-vidades as instituições públicas, privadas e as entidades representativas que atuam na valoriza-ção da Educação Infantil.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 03 de abril de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.394, de 3 de abril de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-04393",
+   "short": "Lei 4393/2024",
+   "title": "Lei nº 4.393, de 3 de abril de 2024",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1849",
+   "first_law": "lei-2024-04393",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-04-04",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2024/1849/4.393-2024_-_materia_publicada_no_dia_04_04_2024._edicao_1540_2024.pdf",
+     "sha256": "b13cc1f12a8ba781279cacae50da05aca2d4ee16eda0245dcbf9d2f76177bc06",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.393 DE 03 DE ABRIL DE 2024.\nDenomina de Sebastião Felisbino de Souza, logradouro público do Município, conforme especifica.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Denomina de Sebastião Felisbino de Souza, logradouro público do Muni-cípio de Araucária.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 03 de abril de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.393, de 3 de abril de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}

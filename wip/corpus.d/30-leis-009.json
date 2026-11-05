@@ -1,0 +1,2614 @@
+{
+ "country": {
+  "code": "BR-PR-ARAUCARIA",
+  "name": "Araucária",
+  "slug": "brazil-araucaria-city",
+  "lang": "pt",
+  "tz": "America/Sao_Paulo",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Araucária (SAPL)",
+   "email": "sapl@araucaria.pr.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Araucária, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.araucaria.pr.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Araucária, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-05",
+   "licence": "Texts: Câmara Municipal de Araucária, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.araucaria.pr.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "42 acts in this part."
+  }
+ ],
+ "laws": {
+  "lei-2024-04392": {
+   "label": "Lei nº 4.392, de 3 de abril de 2024",
+   "title": "Institui a \"Semana Municipal dos Pioneiros\" no município de Araucária, e da outras providências",
+   "kind": "law",
+   "enacted": "2024-04-03",
+   "published": "2024-04-04",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1848",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-04391": {
+   "label": "Lei nº 4.391, de 2 de abril de 2024",
+   "title": "Concede o título de Cidadão Benemérito do Município de Araucária a Senhora Engeberta Gawlak Furman, conforme especifica.",
+   "kind": "law",
+   "enacted": "2024-04-02",
+   "published": "2024-04-03",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1847",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-04390": {
+   "label": "Lei nº 4.390, de 27 de março de 2024",
+   "title": "Autoriza o Poder Executivo a contratar operação de crédito com a Caixa Econômica Federal, com a garantia da União.",
+   "kind": "law",
+   "enacted": "2024-03-27",
+   "published": "2024-03-27",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1846",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-04389": {
+   "label": "Lei nº 4.389, de 26 de março de 2024",
+   "title": "Denomina de TADEU WZOREK, logradouro público do município, conforme especifica.",
+   "kind": "law",
+   "enacted": "2024-03-26",
+   "published": "2024-03-28",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1845",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-04388": {
+   "label": "Lei nº 4.388, de 26 de março de 2024",
+   "title": "Institui no Município de Araucária a valorização e atenção aos profissionais de limpeza pública urbana e coleta de lixo e dá outras providências.",
+   "kind": "law",
+   "enacted": "2024-03-26",
+   "published": "2024-03-28",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1844",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-04387": {
+   "label": "Lei nº 4.387, de 26 de março de 2024",
+   "title": "Dispõe sobre a utilização de material publicitário nos veículos de transporte escolar do Município de Araucária com intuito de combater o bullying infantil e a pedofilia.",
+   "kind": "law",
+   "enacted": "2024-03-26",
+   "published": "2024-03-28",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1843",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2024-00033": {
+   "label": "Lei Complementar nº 33, de 22 de março de 2024",
+   "title": "Altera os artigos 34, 35 e 36 da Lei Complementar n° 01, de 29 de dezembro de 1997 (Código Tributário Municipal), conforme especifica.",
+   "kind": "law",
+   "enacted": "2024-03-22",
+   "published": "2024-03-27",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1924",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-04386": {
+   "label": "Lei nº 4.386, de 21 de março de 2024",
+   "title": "Autoriza o Poder Executivo a abrir crédito adicional especial no orçamento do Município, com base em anulação parcial de dotação orcamentária, no valor de R$ 45.600,00 (quarenta e cinco mil e seiscentos reais), na forma em que especifica abaixo.",
+   "kind": "law",
+   "enacted": "2024-03-21",
+   "published": "2024-03-25",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1842",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-04385": {
+   "label": "Lei nº 4.385, de 21 de março de 2024",
+   "title": "Transfere imóveis, matriculas n° 2.445, n° 33.199, n° 33.200 e n° 33.201, por doação, de propriedade do Município de Araucária para a Companhia Municipal de Habitação de Araucária - COHAB - Araucária, conforme especifica.",
+   "kind": "law",
+   "enacted": "2024-03-21",
+   "published": "2024-03-25",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1841",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-04384": {
+   "label": "Lei nº 4.384, de 21 de março de 2024",
+   "title": "Autoriza o Poder Executivo a abrir crédito adicional especial no orçamento do Município, com base em anulação parcial de dotação orçamentária, no valor de R$ 54.100,00 (cinquenta e quatro mil e cem reais), na forma em que especifica abaixo.",
+   "kind": "law",
+   "enacted": "2024-03-21",
+   "published": "2024-03-25",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1840",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-04382": {
+   "label": "Lei nº 4.382, de 19 de março de 2024",
+   "title": "Denomina de HELENA WAL, logradouro público do município, conforme especifica.",
+   "kind": "law",
+   "enacted": "2024-03-19",
+   "published": "2024-03-21",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1838",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-04381": {
+   "label": "Lei nº 4.381, de 18 de março de 2024",
+   "title": "Transfere imóveis, conforme matriculas n° 14.650 e matricula n° 48.250 para a Companhia Municipal de Habitação de Araucária por doação, conforme especifica.",
+   "kind": "law",
+   "enacted": "2024-03-18",
+   "published": "2024-03-20",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1837",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-04380": {
+   "label": "Lei nº 4.380, de 18 de março de 2024",
+   "title": "Autoriza o Poder Executivo a abrir crédito adicional especial no orçamento do Município, com base em anulação parcial de dotação orçamentaria, no valor de R$ 22.852,48 (vinte e dois mil, oitocentos e cinquenta e dois reais e quarenta e oito centavos), na forma em que especifica abaixo.",
+   "kind": "law",
+   "enacted": "2024-03-18",
+   "published": "2024-03-19",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1836",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-04379": {
+   "label": "Lei nº 4.379, de 15 de março de 2024",
+   "title": "\"Autoriza o Poder Executivo a instituir o Projeto Ronda Municipal Preventiva e Fiscalizadora na área rural\".",
+   "kind": "law",
+   "enacted": "2024-03-15",
+   "published": "2024-03-20",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1856",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-04377": {
+   "label": "Lei nº 4.377, de 15 de março de 2024",
+   "title": "Declara de Utilidade Pública a Associação de Moradores Favorita, conforme especifica.",
+   "kind": "law",
+   "enacted": "2024-03-15",
+   "published": "2024-03-20",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1852",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-04376": {
+   "label": "Lei nº 4.376, de 15 de março de 2024",
+   "title": "Denomina de JOSÉ FERREIRA DE OLIVEIRA, logradouro público do Município, conforme especifica.",
+   "kind": "law",
+   "enacted": "2024-03-15",
+   "published": "2024-03-20",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1834",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-04375": {
+   "label": "Lei nº 4.375, de 15 de março de 2024",
+   "title": "Dispõe sobre a criação do aplicativo \"CHAMA O SAMU\" para assegurar o atendimento médico de urgência a pessoas com deficiência auditiva e com incapacidade de fala ao Serviço de Atendimento Móvel de Urgência (SAMU).",
+   "kind": "law",
+   "enacted": "2024-03-15",
+   "published": "2024-03-20",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1833",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-04374": {
+   "label": "Lei nº 4.374, de 13 de março de 2024",
+   "title": "Altera e revoga dispositivos da Lei nº 2.983, de 01 de junho de 2016.",
+   "kind": "law",
+   "enacted": "2024-03-13",
+   "published": "2024-03-15",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1832",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-04373": {
+   "label": "Lei nº 4.373, de 13 de março de 2024",
+   "title": "Altera dispositivos da Lei nº 3.184, de 26 de outubro de 2017.",
+   "kind": "law",
+   "enacted": "2024-03-13",
+   "published": "2024-03-15",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1831",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-04372": {
+   "label": "Lei nº 4.372, de 6 de março de 2024",
+   "title": "Dispõe sobre a qualificação de pessoas jurídicas de direito privado, sem fins lucrativos, como Organizações Sociais, revoga a Lei nº 1.856, de 28 de março de 2008 e dá outras providências.",
+   "kind": "law",
+   "enacted": "2024-03-06",
+   "published": "2024-03-11",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1830",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-04371": {
+   "label": "Lei nº 4.371, de 6 de março de 2024",
+   "title": "Altera a redaçäo da Lei n° 4.320, de 20 de dezembro de 2023, que institui o Conselho Municipal de Proteçao Animal e o respectivo Fundo Municipal de Bem-estar e Proteçao Animal de Araucária - FMPA",
+   "kind": "law",
+   "enacted": "2024-03-06",
+   "published": "2024-03-11",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1829",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-04368": {
+   "label": "Lei nº 4.368, de 29 de fevereiro de 2024",
+   "title": "Autoriza o Poder Executivo a abrir crédito adicional especial no orçamento do Município, com base em anulação parcial de dotação orçamentaria, no valor de R$ 50.000,00 (cinquenta mil reais), na forma em que especifica abaixo",
+   "kind": "law",
+   "enacted": "2024-02-29",
+   "published": "2024-03-04",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1826",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-04366": {
+   "label": "Lei nº 4.366, de 27 de fevereiro de 2024",
+   "title": "Transfere imóvel, matricula n° 18.902, para a Companhia Municipal de Habitação de Araucária par doação, conforme especifica.",
+   "kind": "law",
+   "enacted": "2024-02-27",
+   "published": "2024-02-29",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1822",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-04365": {
+   "label": "Lei nº 4.365, de 23 de fevereiro de 2024",
+   "title": "Transfere imóveis para a Companhia Municipal de Habitação de Araucária por doação, conforme especifica.",
+   "kind": "law",
+   "enacted": "2024-02-23",
+   "published": "2024-02-28",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1821",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-04364": {
+   "label": "Lei nº 4.364, de 23 de fevereiro de 2024",
+   "title": "Transfere imóvel para a Companhia Municipal de Habitação de Araucária par doação, conforme especifica.",
+   "kind": "law",
+   "enacted": "2024-02-23",
+   "published": "2024-02-27",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1819",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-04363": {
+   "label": "Lei nº 4.363, de 23 de fevereiro de 2024",
+   "title": "Transfere imóvel para a Companhia Municipal de Habitação de Araucária por doação, conforme especifica.",
+   "kind": "law",
+   "enacted": "2024-02-23",
+   "published": "2024-02-28",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1820",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-04362": {
+   "label": "Lei nº 4.362, de 19 de fevereiro de 2024",
+   "title": "Institui o Programa \"Adote a Saúde\" no âmbito do município de Araucária e dá outras providências.",
+   "kind": "law",
+   "enacted": "2024-02-19",
+   "published": "2024-02-21",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1818",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-04360": {
+   "label": "Lei nº 4.360, de 15 de janeiro de 2024",
+   "title": "Autoriza o Executivo Municipal a Criar as Políticas Municipais de Saúde digital no âmbito do Sistema Único de Saúde (SUS) de Araucária.",
+   "kind": "law",
+   "enacted": "2024-01-15",
+   "published": "2024-01-17",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1810",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-04359": {
+   "label": "Lei nº 4.359, de 9 de janeiro de 2024",
+   "title": "Denomina de ALFREDO GOMES DE OLIVEIRA, logradouro público do Município, conforme especifica.",
+   "kind": "law",
+   "enacted": "2024-01-09",
+   "published": "2024-01-11",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1809",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-04357": {
+   "label": "Lei nº 4.357, de 9 de janeiro de 2024",
+   "title": "Fica instituído o Dia Municipal do Marceneiro e dá outras providências.",
+   "kind": "law",
+   "enacted": "2024-01-09",
+   "published": "2024-01-11",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1807",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-04356": {
+   "label": "Lei nº 4.356, de 9 de janeiro de 2024",
+   "title": "\"Institui a Semana Escolar de Prevenção e Combate à Violência contra Mulher nas Escolas da Rede Municipal de Ensino do Município de Araucária\".",
+   "kind": "law",
+   "enacted": "2024-01-09",
+   "published": "2024-01-11",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1806",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-04355": {
+   "label": "Lei nº 4.355, de 8 de janeiro de 2024",
+   "title": "OBRIGA AS FARMÁCIAS INSTALADAS NO MUNICÍPIO DE ARAUCÁRIA-PR A DISPONIBILIZAREM RECIPIENTES PARA RECOLHIMENTO DE MEDICAMENTOS VENCIDOS, DANDO-LHES O DEVIDO ENCAMINHAMENTO, NOS TERMOS DA RESOLUÇÃO 306 DA ANVISA.",
+   "kind": "law",
+   "enacted": "2024-01-08",
+   "published": "2024-01-10",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1805",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-04354": {
+   "label": "Lei nº 4.354, de 4 de janeiro de 2024",
+   "title": "Autoriza o Poder Executivo Municipal a realizar convênios com Universidades públicas e particulares, visando a concessão de estágios voluntários para os alunos matriculados em todos os cursos das referidas instituições de ensino.",
+   "kind": "law",
+   "enacted": "2024-01-04",
+   "published": "2024-01-10",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1804",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-04353": {
+   "label": "Lei nº 4.353, de 4 de janeiro de 2024",
+   "title": "Denomina de PAULO CEZAR BARBOSA LEMES, logradouro público do Município, conforme especifica.",
+   "kind": "law",
+   "enacted": "2024-01-04",
+   "published": "2024-01-08",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1802",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-04351": {
+   "label": "Lei nº 4.351, de 4 de janeiro de 2024",
+   "title": "Declara de Utilidade Pública a Associação de Pais, Professores e Funcionários (APPF) do Centro Municipal de Educação Infantil CMEI JIHAD HISSAM DEHAINI, conforme especifica",
+   "kind": "law",
+   "enacted": "2024-01-04",
+   "published": "2024-01-08",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1823",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-04350": {
+   "label": "Lei nº 4.350, de 4 de janeiro de 2024",
+   "title": "Dispõe sobre a obrigatoriedade de instalação de painéis eletrônicos (Painel Eletrônico da Transparência) no Pronto Atendimento Infantil (PAI) e Hospital Municipal de Araucária (HMA) no Município de Araucária.",
+   "kind": "law",
+   "enacted": "2024-01-04",
+   "published": "2024-01-08",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1800",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-04349": {
+   "label": "Lei nº 4.349, de 4 de janeiro de 2024",
+   "title": "Institui a Campanha de Conscientização e Importância da Votação para os Conselheiros Tutelares e dá outras providências.",
+   "kind": "law",
+   "enacted": "2024-01-04",
+   "published": "2024-01-08",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1799",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-04337": {
+   "label": "Lei nº 4.337, de 4 de janeiro de 2024",
+   "title": "Institui no Calendário Oficial do Município de Araucária o Dia Municipal da Caminhada e da Conscientização da Prática desse Esporte, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2024-01-04",
+   "published": "2024-01-04",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1787",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-04348": {
+   "label": "Lei nº 4.348, de 3 de janeiro de 2024",
+   "title": "Declara de Utilidade Pública a Associação de Pais, Professores e Funcionários (APPF) do Centro Municipal de Educação Infantil CMEI TEREZA DIAS DE ANDRADE conforme especifica",
+   "kind": "law",
+   "enacted": "2024-01-03",
+   "published": "2024-01-05",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1798",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-04347": {
+   "label": "Lei nº 4.347, de 3 de janeiro de 2024",
+   "title": "Declara de Utilidade Pública a Associação de Pais, Professores e Funcionários (APPF) do Centro Municipal de Educação Infantil CMEI TEREZA DE BENGUELA conforme especifica.",
+   "kind": "law",
+   "enacted": "2024-01-03",
+   "published": "2024-01-05",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1797",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-04346": {
+   "label": "Lei nº 4.346, de 3 de janeiro de 2024",
+   "title": "Declara de Utilidade Pública a Associação de Pais, Professores e Funcionários (APPF) do Centro Municipal de Educação Infantil CMEI PROFESSORA VERÔNICA PANEK HASS, conforme especifica",
+   "kind": "law",
+   "enacted": "2024-01-03",
+   "published": "2024-01-05",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1796",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-04345": {
+   "label": "Lei nº 4.345, de 3 de janeiro de 2024",
+   "title": "Declara de Utilidade Pública a Associação de Pais, Professores e Funcionários (APPF) do Centro Municipal de Educação Infantil CMEI BERNARDO MULLER BERNECK conforme especifica",
+   "kind": "law",
+   "enacted": "2024-01-03",
+   "published": "2024-01-05",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1795",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2024-04392",
+   "short": "Lei 4392/2024",
+   "title": "Lei nº 4.392, de 3 de abril de 2024",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1848",
+   "first_law": "lei-2024-04392",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-04-04",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2024/1848/4.392-2024_-_materia_publicada_no_dia_04_04_2024._edicao_1540_2024.pdf",
+     "sha256": "04aa41e720ad0ed262e9d693bb60cb061fe3d95dd5dc0fb164856697b527f7fa",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.392 DE 03 DE ABRIL DE 2024.\nInstitui a \"Semana Municipal dos Pioneiros\" no município de Araucária, e dá outras providências.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituída, a \"Semana Municipal dos Pioneiros\", a ser comemorada anualmente, na semana do dia 11 de fevereiro, data do aniversário da cidade de Araucária.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O poder Executivo Municipal adotara as providências necessárias para a inclusão da \"Semana Municipal dos Pioneiros\" no calendário oficial de eventos do município de Araucária.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º As comemorações alusivas a \"semana Municipal dos Pioneiros\" tem como objetivo:\nI - Homenagear e prestigiar os Pioneiros do Município de Araucária, destacan-do sua importância na criação e no desenvolvimento da cidade, como um todo;\nII - Promover ciclos de debates com os pioneiros, durante as comemorações do aniversário da cidade;\nIII - Realização de outras ações alusivas ao tema.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4°",
+       "kind": "article",
+       "text": "Art. 4° As despesas decorrentes da execução desta Lei correrão por conta das dotações orçamentarias próprias, suplementadas, se necessário.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5°",
+       "kind": "article",
+       "text": "Art. 5° O Poder Executivo, através de Decreto Municipal regulamentará no que couber, a presente Lei.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Esta lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 03 de abril de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.392, de 3 de abril de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-04391",
+   "short": "Lei 4391/2024",
+   "title": "Lei nº 4.391, de 2 de abril de 2024",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1847",
+   "first_law": "lei-2024-04391",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-04-03",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2024/1847/4.391-2024_-_materia_publicada_no_dia_03_04_2024._edicao_1539_2024.pdf",
+     "sha256": "220d67ec1cab9cdb4b745ae6ab72cb7df6b02bbb417cfc7b07f5767035f17880",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.391 DE 02 DE ABRIL DE 2024.\nConcede o título de Cidadão Benemérito do Município de Araucária à Senhora Engeberta Gawlak Furman, conforme especifica.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° Fica concedido o título de Cidadão Benemérito do Município de Araucá-ria à Senhora Engeberta Gawlak Furman, em reconhecimento pelos relevantes serviços presta-dos à comunidade araucariense.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O título ora outorgado será entregue em Sessão Solene desta Casa de Leis em data especialmente designada para tal pela Mesa Diretora da Câmara Municipal de Araucária.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 02 de abril de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.391, de 2 de abril de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-04390",
+   "short": "Lei 4390/2024",
+   "title": "Lei nº 4.390, de 27 de março de 2024",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1846",
+   "first_law": "lei-2024-04390",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-03-27",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2024/1846/4.390-2024_-_materia_publicada_no_dia_27_03_2024._edicao_1535_2024.pdf",
+     "sha256": "ad8ba1cc315c649a6feb05e7e7a4c4e42b4c5991697a520601aa61be01295d83",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.390 DE 27 DE MARÇO DE 2024.\nAutoriza o Poder Executivo a contratar operação de crédito com a Caixa Econômica Federal, com a garantia da União e dá outras providências.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° Fica o Poder Executivo autorizado a contratar operação de crédito junto à Caixa Econômica Federal, com a garantia da União, até o valor de R$ 100.000.000,00 (cem milhões de reais) no âmbito do PROGRAMA FINISA - Financiamento à Infraestrutura e ao Sane-amento, destinados à Infraestrutura Urbana - Construção/Ampliação/Reforma de Escolas, Centro Municipal de Educação Infantil (CMEI), Unidades Básicas de Saúde (UBS), Unidade de Pronto Atendimento (UPA), observada a legislação vigente, em especial as disposições da Lei Comple-mentar nº 101, de 04 de maio de 2000.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica o Poder Executivo autorizado a vincular, como contragarantia à ga-rantia da União, à operação de crédito de que trata esta lei, em caráter irrevogável e irretratável, a modo \"pro solvendo\", as receitas a que se referem os arts. 158 e 159, inciso I, alíneas \"b\", \"d\", \"e\" e \"f\", complementadas pelas receitas tributárias estabelecidas no art. 156, nos termos do § 4º do art. 167, todos da Constituição Federal, bem como outras garantias admitidas em direito.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Os recursos provenientes da operação de crédito a que se refere esta Lei deverão ser consignados como receita no Orçamento ou em créditos adicionais, nos termos do inc. II, § 1º, art. 32, da Lei Complementar nº 101/2000.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Os orçamentos ou os créditos adicionais deverão consignar as dotações necessárias às amortizações e aos pagamentos dos encargos anuais, relativos aos contratos de financiamento a que se refere o artigo primeiro.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Fica o Chefe do Poder Executivo autorizado a abrir créditos adicionais destinados a fazer face aos pagamentos de obrigações decorrentes da operação de crédito ora autorizada.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 27 de março de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.390, de 27 de março de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-04389",
+   "short": "Lei 4389/2024",
+   "title": "Lei nº 4.389, de 26 de março de 2024",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1845",
+   "first_law": "lei-2024-04389",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-03-28",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2024/1845/4.389-2024_-_materia_publicada_no_dia_28_03_2024._edicao_1536_2024.pdf",
+     "sha256": "d2868cad20e47ae58cc16c46d004eb6eda6acebc7f2e15b6f168d61331665bf1",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.389 DE 26 DE MARÇO DE 2024.\nDenomina de Tadeu Wzorek, logradouro público do município, conforme especifica.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Denomina de Tadeu Wzorek, logradouro público do Município de Araucária.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 26 de março de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.389, de 26 de março de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-04388",
+   "short": "Lei 4388/2024",
+   "title": "Lei nº 4.388, de 26 de março de 2024",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1844",
+   "first_law": "lei-2024-04388",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-03-28",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2024/1844/4.388-2024_-_materia_publicada_no_dia_28_03_2024._edicao_1536_2024.pdf",
+     "sha256": "e59670a9738e8374da823c63aad6d421abe35a1d8c9aea9d4c5cca0b14c49970",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.388 DE 26 DE MARÇO DE 2024.\nInstitui no Município de Araucária a valorização e atenção aos profissionais de limpeza pública urbana e coleta de lixo e dá outras providências.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído no Município de Araucária a valorização e atenção aos profissionais que se empenham na limpeza urbana e coleta de lixo do Município, tendo por objetivo promover a integração destes servidores com atividades esportivas, culturais e artísticas, bem como acompanhamento e atenção à saúde e bem-estar.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Para execução desta Lei, o Poder Executivo Municipal poderá re-alizar as seguintes atividades:\nI - Realização de orientações, treinamentos e/ou palestras, dentre os es-paços das secretarias e/ou fundações, sobre as atividades, a valorização e a importância dos profissionais de limpeza urbana e coleta de lixo;\nII - Distribuição de panfletos e folhetos, em pontos distintos da cidade, acerca da necessidade do recolhimento adequado de lixo e da coleta seletiva, bem como a importância de não jogar lixos nas vias públicas;\nIII - Circulação de informativos sobre o devido descarte de instrumentos como lâminas, navalhas, vidros, facas, dentre outros capazes de lesar os profissionais de limpeza no ato da coleta;\nIV - Dia de lazer com atividades de cunho esportivo e cultural, visando a valorização e homenagem a estes profissionais;\nV - Oferta de serviços de atenção e saúde, promovendo acompanha-mento com psicólogo e/ou outras especialidades, e serviços de atendimento na área de saúde.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O Poder Executivo Municipal poderá firmar parcerias com a inicia-tiva pública ou privada e entidades, para a realização das ações e atividades.\nLei nº 4.388/2024 - pág. 2/2\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º As despesas decorrentes da execução desta Lei correrão por conta das dotações orçamentárias próprias, suplementadas, se necessário.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entra em vigor na data de sua publicação..\nPrefeitura do Município de Araucária, 26 de março de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.388, de 26 de março de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-04387",
+   "short": "Lei 4387/2024",
+   "title": "Lei nº 4.387, de 26 de março de 2024",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1843",
+   "first_law": "lei-2024-04387",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-03-28",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2024/1843/4.387-2024_-_materia_publicada_no_dia_28_03_2024._edicao_1536_2024.pdf",
+     "sha256": "882cd73954670897a6857057986a40f1f7767567558d0dce65c7d24dbeb7824e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.387 DE 26 DE MARÇO DE 2024.\nDispõe sobre a utilização de material publicitário nos veículos de transporte escolar do Município de Araucária com intuito de combater o bullying infantil e a pedofilia.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituída, em caráter permanente, a campanha de combate ao bullying infantil e a pedofilia nos veículos utilizados no transporte escolar no âmbito do Município de Araucária.\nParágrafo único. A campanha prevista no caput deste artigo visa conscientizar os estudantes e profissionais envolvidos nesse transporte, bem como a sociedade em geral.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O material gráfico utilizado na parte externa e interna dos veículos não poderá comprometer a segurança do trânsito, devendo respeitar o Código de Trânsito Brasileiro e as legislações municipais relacionadas ao tema.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 26 de março de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.387, de 26 de março de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2024-00033",
+   "short": "LC 33/2024",
+   "title": "Lei Complementar nº 33, de 22 de março de 2024",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1924",
+   "first_law": "lc-2024-00033",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-03-27",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2024/1924/lei_complementar_33-2024.pdf",
+     "sha256": "3ef3d6c878047ab10dfb66d6214babc294990a32b25e658be041d0e5457e71e3",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 33, DE 22 DE MARÇO DE 2024.\nAltera os artigos 34, 35 e 36 da Lei Complementar n° 01, de 29 de dezembro de 1997 (Código Tributário Municipal), conforme especifica.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Altera o art. 34 da Lei Complementar 01, de 29 de dezembro de 1997, que passa a vigorar com a seguinte redação:\n\"Art. 34 A alíquota do imposto para os imóveis edificados será de 0,15% (zero vírgula quinze por cento).\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2°",
+       "kind": "article",
+       "text": "Art. 2° Revoga o art. 35 da Lei Complementar 01, de 29 de dezembro de 1997.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° Altera o art. 36 da Lei Complementar 01, de 29 de dezembro de 1997, que passa a vigorar com a seguinte redação:\n\"Art. 36 A alíquota para imóveis não edificados será de 0,5% (zero vírgula cinco por cento).\"\n"
+      },
+      "art-0004": {
+       "label": "Art. 4°",
+       "kind": "article",
+       "text": "Art. 4° Esta Lei Complementar entrará em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 22 de março de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei Complementar nº 33, de 22 de março de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-04386",
+   "short": "Lei 4386/2024",
+   "title": "Lei nº 4.386, de 21 de março de 2024",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1842",
+   "first_law": "lei-2024-04386",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-03-25",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2024/1842/4.386-2024_-_materia_publicada_no_dia_25_03_2024._edicao_1533_2024.pdf",
+     "sha256": "2ea896f8d1fb80626000cc10b3f8439d2d37207374933fd7360c5aabb29367a9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.386 DE 21 DE MARÇO DE 2024.\nAutoriza o Poder Executivo a abrir crédito adicional especial no orçamento do Município, com base em anulação parcial de dotação orçamentária, no valor de R$ 45.600,00 (quarenta e cinco mil e seiscentos reais), na forma em que especifica abaixo.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O Poder Executivo Municipal fica autorizado a abrir crédito adicional es-pecial, com base em anulação parcial, no valor de R$ 45.600,00 (quarenta e cinco mil e seiscen-tos reais), para criação no exercício financeiro de 2024 da(s) seguinte(s) dotação(ões) orçamen-tária(s):\nCRÉDITO ADICIONAL ESPECIAL Secretaria Municipal de Trabalho e Emprego Unidade Orçamentária: 23.001 Gabinete do Secretário - SMTE Funcional Programática:\n23.001.0011.0122.0015.2210 Atividade:Manter a sede da secretaria, manter, reativar e criar novos postos avançados e itinerantes de atendimento, man-ter o Cenep, as incubadoras de cooperativas e associações.\nElemento de Despesa Fonte de Recurso Valor 3390400000 - Serviços de tecnolo-gia da informação e comunicação - pessoa jurídica 01000 - Recursos Ordinários (Livres)- Exer-cício Corrente R$ 45.600,00 VALOR TOTAL DA SUPLEMENTAÇÃO: R$ 45.600,00\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Para dar cobertura ao(s) crédito(s) indicado(s) no artigo anterior será(ão) anulada(s) parcialmente a(s) seguinte(s) dotação(ões) especificada(s):\nANULAÇÃO DE DOTAÇÃO Secretaria Municipal de Trabalho e Emprego Unidade Orçamentária: 23.001 Gabinete do Secretário - SMTE Funcional Programática:\n23.001.0011.0122.0015.2207 Atividade: Implementar Programas através de convênios vi-sando a qualificação profissional, geração de renda, inter-mediação de mão de obra, empreendedorismo, relações empresariais entre outros com contrapartida do município.\nElemento de Despesa Fonte de Recurso Valor 3390390000 - Outros serviços de terceiros - pessoa jurídica 01000 - Recursos Ordinários (Livres)- Exer-cício Corrente R$ 45.600,00 VALOR TOTAL DA ANULAÇÃO: R$ 45.600,00 Lei nº 4.386/2024 - pág. 2/2\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O crédito adicional especial, a ser aberto na conformidade desta lei, terá vigência até 31 de Dezembro de 2024.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 21 de março de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.386, de 21 de março de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-04385",
+   "short": "Lei 4385/2024",
+   "title": "Lei nº 4.385, de 21 de março de 2024",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1841",
+   "first_law": "lei-2024-04385",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-03-25",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2024/1841/4.385-2024_-_materia_publicada_no_dia_25_03_2024._edicao_1533_2024.pdf",
+     "sha256": "472b68a1a1fe1e54e70b98e005b9445c160e5906c1cd9a7def729ab500583640",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.385 DE 21 DE MARÇO DE 2024.\nTransfere imóveis, por doação, de propriedade do Município de Araucária para a Companhia Municipal de Habitação de Araucária - COHAB - Araucária, conforme especifica.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica o Executivo Municipal autorizado a transferir, por doação, para fins de integrar recursos para a Companhia Municipal de Habitação de Araucária - COHAB - Araucária, criada pela Lei nº 1.559, de 19 de abril de 2005, alterada pelas Leis Municipais n°s 1.575, de 04 de julho de 2005, 1.640, de 18 de maio de 2006 e 2.008, de 10 de julho de 2009, os lotes de terreno urbano de patrimônio do Município, abaixo espe-cificados:\nI - O lote de terreno urbano, sob 6 (seis) da Quadra I, da Planta JARDIM MENINO DEUS, com a área de 420,00 m² (quatrocentos e vinte metros quadrados), con-frontando-se: pela frente, em 14,00 m, com a rua 5; pelo direito, em 30 m, com o lote 5;\naos fundos, em 14,00 m com o lote 7; e, pelo lado esquerdo, em 30,00 m, com proprie-dades de Vicente Butkoski, conforme matrícula nº 2.445 do Cartório de Registro de Imó-veis da Comarca de Araucária.\nII - O lote de terreno urbano, sob denominação \"16-a\" da quadra \"G\" da planta JARDIM ALEGRE, Bairro FAZENDA VELHA, deste Município com a área de 420,00 m² (quatrocentos e vinte metros quadrados) sem benfeitorias, confrontando-se:\npela frente em 10,00 metros com a rua artur kikote; pelo lado direito em 42,00 metros com o lote \"16-b\"; pelo lado esquerdo em 42,00 metros com o lote 08 da quadra \"g\" do loteamento jardim alegre e pelos fundos em 10,00 metros com o lote 11 da quadra \"g\" do Loteamento Jardim Alegre, conforme matrícula nº 33.199 do Cartório de Registro de Imóveis da Comarca de Araucária.\nIII - O lote de terreno urbano, sob denominação \"16-B\" da Quadra \"G\" da Planta JARDIM ALEGRE, Bairro Fazenda Velha, deste Município com a área de 420,00 m² (quatrocentos e vinte metros quadrados) sem benfeitorias, confrontando-se: pela frente em 10,00 metros com a Rua Artur Kikote; pelo lado direito em 42,00 metros com o lote \"16-C\"; pelo lado esquerdo em 42,00 metros com o lote \"16-A\"; pelos fundos em 10,00 metros com os lotes 11 e 12 da quadra \"G\" do Loteamento Jardim Alegre, confor-me matrícula nº 33.200 do Cartório de Registro de Imóveis da Comarca de Araucária.\nLei nº 4.385/2024 - pág. 2/2\nIV - O lote de terreno urbano, sob denominação \"16-C\" da Quadra \"G\" da Planta JARDIM ALEGRE, Bairro Fazenda Velha, deste Município com a área de 1.195,73 m² (hum mil, cento e noventa e cinco metros e setenta e três decímetros qua-drados) destinado à Preservação de Fundo de Vale, sem benfeitorias, confrontando-se:\npela frente em 16,00 metros com a Rua Artur Kikote; pelo lado direito em 46,51 metros com área de preservação de fundo de vale; pelo lado esquerdo em 42,00 metros com o lote \"16-B\" e pelos fundos em 36,00 metros com os lotes 12, 13, 14 e 15 da quadra \"G\" do Loteamento Jardim Alegre, conforme matrícula nº 33.201 do Cartório de Registro de Imóveis da Comarca de Araucária.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2°",
+       "kind": "article",
+       "text": "Art. 2° O Chefe do Poder Executivo fica autorizado a desafetar os lotes de terrenos urbanos transferidos, na eventualidade de estarem sujeitos à destinação es-pecífica.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° Os imóveis aludidos nesta Lei serão utilizados pela Companhia Municipal de Habitação Araucária para os fins previstos na Lei n° 1.559, de 19 de abril de 2005 e alterações.\nParágrafo único. Os lotes doados reverterão automaticamente ao domí-nio do Município se, a qualquer tempo, for modificada a sua destinação.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4°",
+       "kind": "article",
+       "text": "Art. 4° Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 21 de março de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.385, de 21 de março de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-04384",
+   "short": "Lei 4384/2024",
+   "title": "Lei nº 4.384, de 21 de março de 2024",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1840",
+   "first_law": "lei-2024-04384",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-03-25",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2024/1840/4.384-2024_-_materia_publicada_no_dia_25_03_2024._edicao_1533_2024.pdf",
+     "sha256": "a85aab7973c3459406b71e1b202bee05665882ed07a87545d8921a751928c50a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.384 DE 21 DE MARÇO DE 2024.\nAutoriza o Poder Executivo a abrir crédito adicional especial no orçamento do Município, com base em anulação parcial de dotação orçamentária, no valor de R$ 54.100,00 (cinquenta e quatro mil e cem reais), na forma em que especifica abaixo.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O Poder Executivo Municipal fica autorizado a abrir crédito adicio-nal especial, com base em anulação parcial, no valor de R$ 54.100,00 (cinquenta e qua-tro mil e cem reais), para criação no exercício financeiro de 2024 da(s) seguinte(s) dota-ção(ões) orçamentária(s):\nCRÉDITO ADICIONAL ESPECIAL Secretaria Municipal de Saúde Unidade Orçamentária: 12.001 Fundo Municipal de Saúde - SMSA Funcional Programática:\n12.001.0010.0301.0005.2105 Atividade:Manter e fortalecer as ações de saúde na atenção primária a saúde Elemento de Despesa Fonte de Recurso Valor 3390480000 - Outros auxílios fi-nanceiros a pessoas físicas 01494 - Bloco de Custeio das Ações e Serviços Públicos de Saúde R$ 54.100,00 VALOR TOTAL DA SUPLEMENTAÇÃO: R$ 54.100,00\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Para dar cobertura ao(s) crédito(s) indicado(s) no artigo anterior será(ão) anulada(s) parcialmente a(s) seguinte(s) dotação(ões) especificada(s):\nANULAÇÃO DE DOTAÇÃO Secretaria Municipal de Saúde Unidade Orçamentária: 12.001 Fundo Municipal de Saúde - SMSA Funcional Programática:\n12.001.0010.0301.0005.2105 Atividade: Manter e fortalecer as ações de saúde na aten-ção primária a saúde Elemento de Despesa Fonte de Recurso Valor 3390460000 - Auxílio-alimen-tação 01494 - Bloco de Custeio das Ações e Serviços Públicos de Saúde R$ 54.100,00 VALOR TOTAL DA ANULAÇÃO: R$ 54.100,00 Lei nº 4.384/2024 - pág. 2/2\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° O crédito adicional especial, a ser aberto na conformidade desta lei, terá vigência até 31 de dezembro de 2024.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4°",
+       "kind": "article",
+       "text": "Art. 4° Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 21 de março de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.384, de 21 de março de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-04382",
+   "short": "Lei 4382/2024",
+   "title": "Lei nº 4.382, de 19 de março de 2024",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1838",
+   "first_law": "lei-2024-04382",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-03-21",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2024/1838/4.382-2024_-_materia_publicada_no_dia_21_03_2024._edicao_1531_2024.pdf",
+     "sha256": "11d22e733e0c9876a74faa3d138f9923676a495c94ee5232eea1c395f2fbc2df",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.382 DE 19 DE MARÇO DE 2024.\nDenomina de Helena Wal, logradouro público do município, conforme especifica.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Denomina de Helena Wal, logradouro público do município de araucária.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 19 de março de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.382, de 19 de março de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-04381",
+   "short": "Lei 4381/2024",
+   "title": "Lei nº 4.381, de 18 de março de 2024",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1837",
+   "first_law": "lei-2024-04381",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-03-20",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2024/1837/4.381-2024_-_materia_publicada_no_dia_20_03_2024._edicao_1530_2024.pdf",
+     "sha256": "247890df8dd2eb503ba89592a6811c6bf439be1ee8acaad1578918289d943f70",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.381 DE 18 DE MARÇO DE 2024.\nTransfere imóveis para a Companhia Municipal de Habitação de Araucária por doação, conforme especifica.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica o Poder Executivo autorizado a transferir, por doação, com a finalidade de integrar recursos para a Companhia Municipal de Habitação de Araucária, criada pela Lei Municipal n° 1.559 de 19 de abril de 2005, alterada pelas Leis Municipais n°s 1.575 de 04 de julho de 2005, 1.640 de 18 de maio de 2006 e 2.008 de 03 de julho de 2009, os lotes de terrenos urbanos, pertencentes ao patrimônio do Município de Arau-cária, que abaixo se especifica:\nI - Área de terreno urbano com 1.686,00 m2 (hum mil, seiscentos e oi-tenta e seis metros quadrados), destinada a PRESERVAÇÃO DE FUNDO DE VALE, deste Município, da Planta JARDIM ITAIPU II, confrontando-se: por um lado em 20,61 metros com a Rua Pinus Elliotti, 71,00 metros e 5,00 metros com a Quadra \"F\", de pro-priedade do Município de Araucária; 23,35 metros com a Rua Tarumã; por outro lado em 15,50 metros com a área não edificável II; por outro lado confronta-se em linha sinuosa com um córrego e um lago e finalmente por outro lado em 12,50 metros com a área não edificável I, conforme matrícula n° 14.650 do Cartório de Registro de Imóveis de Araucá-ria.\nII - O lote de terreno urbano, sob denominação \"1B\", da quadra F da Planta JARDIM ITAIPU II, sito no Bairro CAPELA VELHA, Araucária-PR, com a área de 2.600,00 m2 (dois mil e seiscentos metros quadrados) de Área de Preservação de Fun-do de Vale, confrontando-se: pela frente em 66,00 metros para a Rua Tarumã; pelo lado direito em 60,21 metros com o Lote \"1A\"; pelo lado esquerdo em linhas quebradas de 5,00 metros e 71,00 metros com a Área de Preservação de Fundo de Vale, de proprieda-de do Município de Araucária; e, finalmente pelos fundos em 17,00 metros com a Rua Pinnus Elliotti, conforme matrícula n° 48.250 do Cartório do Registro de Imóveis de Arau-cária.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Chefe do Poder Executivo fica autorizado a desafetar os lotes de terrenos urbanos transferidos, na eventualidade de estarem sujeitos a destinação es-pecífica.\nLei nº 4.381/2024 - pág. 2/2\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Os imóveis aludidos nesta Lei serão utilizados pela Companhia Municipal de Habitação de Araucária para os fins previstos na Lei nº 1.559 de 19 de abril de 2005, alterada pelas Leis nºs 1.575 de 04 de julho de 2005, 1.640 de 18 de maio de 2006 e 2.008 de 03 de julho de 2009.\nParágrafo único. Os lotes doados reverterão automaticamente ao domí-nio do Município se, a qualquer tempo, for modificada a sua destinação.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 18 de março de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.381, de 18 de março de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-04380",
+   "short": "Lei 4380/2024",
+   "title": "Lei nº 4.380, de 18 de março de 2024",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1836",
+   "first_law": "lei-2024-04380",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-03-19",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2024/1836/4.380-2024_-_materia_publicada_no_dia_19_03_2024._edicao_1529_2024.pdf",
+     "sha256": "88c56458bf2908fd995bc76ca8b7e3dc649cd10f7a156a2b2493b97fdd264839",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.380 DE 18 DE MARÇO DE 2024.\nAutoriza o Poder Executivo a abrir crédito adicional especial no orçamento do Município, com base em anulação parcial de dotação orçamentária, no valor de R$ 22.852,48 (vinte e dois mil, oitocentos e cinquenta e dois reais e quarenta e oito centavos), na forma em que especifica abaixo.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O Poder Executivo Municipal fica autorizado a abrir crédito adicional es-pecial, com base em anulação parcial, no valor de R$ 22.852,48 (vinte e dois mil, oitocentos e cinquenta e dois reais e quarenta e oito centavos), para criação no exercício financeiro de 2024 da(s) seguinte(s) dotação(ões) orçamentária(s):\nCRÉDITO ADICIONAL ESPECIAL Secretaria Municipal de Educação Unidade Orçamentária: 11.001 Administração Geral da Educação Funcional Programática:\n11.001.0012.0361.0003.2070 Atividade:Administrar, planejar e coordenar a educação mu-nicipal assegurando o pleno funcionamento das unidades do Ensino Fundamental.\nElemento de Despesa Fonte de Recurso Valor 3390320000 - Material, bem ou serviço para distribuição gratuita 01000 - Recursos Ordinários (Livres)- Exercício Corrente R$ 22.852,48 VALOR TOTAL DA SUPLEMENTAÇÃO: R$ 22.852,48\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Para dar cobertura ao(s) crédito(s) indicado(s) no artigo anterior será(ão) anulada(s) parcialmente a(s) seguinte(s) dotação(ões) especificada(s):\nANULAÇÃO DE DOTAÇÃO Secretaria Municipal de Educação Unidade Orçamentária: 11.001 Administração Geral da Educação Funcional Programática:\n11.001.0012.0361.0003.2070 Atividade: Administrar, planejar e coordenar a educação mu-nicipal assegurando o pleno funcionamento das unidades do Ensino Fundamental.\nElemento de Despesa Fonte de Recurso Valor 3390300000 - Material de consu-mo 01000 - Recursos Ordinários (Li-vres)- Exercício Corrente R$ 22.852,48 VALOR TOTAL DA ANULAÇÃO: R$ 22.852,48 Lei nº 4.380/2024 - pág. 2/2\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O crédito adicional especial, a ser aberto na conformidade desta lei, terá vigência até 31 de Dezembro de 2024.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 18 de março de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.380, de 18 de março de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-04379",
+   "short": "Lei 4379/2024",
+   "title": "Lei nº 4.379, de 15 de março de 2024",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1856",
+   "first_law": "lei-2024-04379",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-03-20",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2024/1856/4.379-2024_-_materia_publicada_no_dia_20_03_2024._edicao_1530_2024.pdf",
+     "sha256": "53963ea8c79d1136eace82c076c2b949e30d8dc08ab7971e842629c40184fce2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.379 DE 15 DE MARÇO DE 2024.\nAutoriza o Poder Executivo a instituir o Projeto Ronda Municipal Preventiva e Fiscalizadora na área rural.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica autorizado o Poder Executivo a instituir no Município de Araucária o Projeto Ronda Municipal Preventiva e Fiscalizatória que tem como objetivo principal a prevenção e fiscalização das práticas suspeitas na área rural do município.\nParágrafo Único. O projeto de que trata esta Lei poderá ser desenvolvido Se-cretaria Municipal de Segurança Pública (SMSP) por meio da guarda municipal do município de Araucária com o objetivo de fiscalizar as práticas suspeitas no interior, conforme as atribuições do cargo de Guarda Municipal.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica o Poder Executivo autorizado a celebrar convênios com Instituições Público-Privada para capacitação da Guarda Municipal para o desenvolvimento do referido proje-to.\nParágrafo único. Os proprietários das áreas dos locais patrulhados deverão ser informados quanto à existência da Ronda\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º As Policias Militar e Civil poderão viabilizar apoio técnico para otimizar as ações da Ronda, de acordo com sua disponibilidade.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4°",
+       "kind": "article",
+       "text": "Art. 4° Autoriza o Poder Executivo a afixar em local visível nos veículos utiliza-dos para realização das rondas, adesivo indicativo mencionando o nome \"Ronda Municipal Ru-ral\".\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º As despesas decorrentes da aplicação desta Lei ocorrerão por conta de dotações orçamentárias próprias.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 15 de março de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.379, de 15 de março de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-04377",
+   "short": "Lei 4377/2024",
+   "title": "Lei nº 4.377, de 15 de março de 2024",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1852",
+   "first_law": "lei-2024-04377",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-03-20",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2024/1852/4.377-2024_-_materia_publicada_no_dia_20_03_2024._edicao_1530_2024.pdf",
+     "sha256": "60548ffbeee5ae52126072669e4c3207494c6d0f849ce826e857cda8ecb8e343",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.377 DE 15 DE MARÇO DE 2024.\nDeclara de Utilidade Pública a Associação de Moradores Favorita, conforme especifica.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Declara de Utilidade Pública a Associação de Moradores Favorita, entidade sem fins lucrativos, inscrita no CNPJ 19.335.766/0001-55, com sede na Rua Al-fredo Rodrigues, nº133 no Bairro Capela Velha, Município de Araucária, Estado do Para-ná, devidamente registrada no dia 18 de julho de 2012.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A entidade a que se refere esta Lei, salvo motivo justo, a critério do Chefe do Poder Executivo, deverá apresentar em cada exercício ao Prefeito, relatório circunstanciado dos serviços prestados à coletividade araucariense, no ano precedente, no setor definido pelo seu Estatuto Social.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Cessarão os efeitos da declaração de Utilidade Pública se a enti-dade:\nI - deixar de apresentar o relatório dos serviços prestados à coletividade por mais de 12 (doze) meses;\nII - substituir os fins previstos nos seus estatutos sem prévio conheci-mento do Executivo Municipal, cuja alteração, todavia, não poderá modificar os objetivos do estatuto originário;\nIII - alterar sua denominação dentro de 1 (um) ano e, após ocorrido o prazo, se pretender fazê-lo, deverá providenciar a averbação junto ao Cartório compe-tente, bem como comunicar à Secretaria Municipal à qual deve prestação de contas;\nIV - passar a remunerar os membros de sua Diretoria pelo exercício es-pecífico de suas funções;\nV - distribuir lucros, vantagens ou bonificações a dirigentes, associados ou mantenedores, sob qualquer forma;\nVI - deixar de destinar a totalidade das rendas apuradas ao atendimento de finalidades previstas nos seus estatutos.\nLei nº 4.377/2024 - pág. 2/2\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entrará em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 15 de março de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.377, de 15 de março de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-04376",
+   "short": "Lei 4376/2024",
+   "title": "Lei nº 4.376, de 15 de março de 2024",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1834",
+   "first_law": "lei-2024-04376",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-03-20",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2024/1834/4.376-2024_-_materia_publicada_no_dia_20_03_2024._edicao_1530_2024.pdf",
+     "sha256": "eb1e0c83e48d25a08813a5c85b3ade2f9f080d17a56e99e217cc71bdfacba980",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.376 DE 15 DE MARÇO DE 2024.\nDenomina de José Ferreira de Oliveira, logradouro público do Município, conforme especifica.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Denomina de José Ferreira de Oliveira, logradouro público do Mu-nicípio de Araucária.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 15 de março de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.376, de 15 de março de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-04375",
+   "short": "Lei 4375/2024",
+   "title": "Lei nº 4.375, de 15 de março de 2024",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1833",
+   "first_law": "lei-2024-04375",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-03-20",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2024/1833/4.375-2024_-_materia_publicada_no_dia_20_03_2024._edicao_1530_2024.pdf",
+     "sha256": "4baf863e63fda84ce14c4709b211bbb2e876daa46c17750bc265fae28ec3dbd8",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.375 DE 15 DE MARÇO DE 2024.\nDispõe sobre a criação do aplicativo \"CHAMA O SAMU\" para assegurar o atendimento médico de urgência a pessoas com deficiência auditiva e com incapacidade de fala ao Serviço de Atendimento Móvel de Urgência (SAMU).\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° Fica autorizada a criação do aplicativo \"CHAMA O SAMU\", no âmbito do Município de Araucária, com a finalidade de garantir aos deficientes auditivos e/ou com impossi-bilidade de fala (Afonia) o acesso a esse canal de emergência.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Aplicativo CHAMA O SAMU permitirá que os deficientes auditivos e/ou com afonia entrem em contato diretamente com o SAMU utilizando unicamente ícones do aplica-tivo.\nParágrafo único. Acionado o CHAMA O SAMU, a equipe do SAMU receberá a identificação e localização exata do usuário, que será fornecida por meio de GPS.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O aplicativo poderá ser adquirido através de descarregamento eletrônico por qualquer pessoa, mas a solicitação de atendimento por esse meio somente será possível àquele que comprovar previamente a sua condição de deficiente.\n§ 1º O acesso ao aplicativo dar-se-á por meio de login e senha de usuário.\n§ 2º O usuário também poderá requerer atendimento para terceiros por meio desse canal de comunicação, o que deverá ser detalhado no momento da solicitação.\n§ 3º A solicitação enviada gerará uma ocorrência e, automaticamente, uma fi-cha de atendimento.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O Poder Executivo regulamentará, no que couber, a presente lei, objeti-vando sua melhor aplicação.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5 º",
+       "kind": "article",
+       "text": "Art. 5 º Esta lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 15 de março de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.375, de 15 de março de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-04374",
+   "short": "Lei 4374/2024",
+   "title": "Lei nº 4.374, de 13 de março de 2024",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1832",
+   "first_law": "lei-2024-04374",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-03-15",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2024/1832/4.374-2024_-_materia_publicada_no_dia_15_03_2024._edicao_1527_2024.pdf",
+     "sha256": "b724d7e1b876a9f8b58757d3e2728384bc7665cb75b66f5babe0718b7233dba9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.374 DE 13 DE MARÇO DE 2024.\nAltera e revoga dispositivos da Lei nº 2.983, de 01 de junho de 2016.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Altera o caput do art. 3° da Lei nº 2.983, de 01 de junho de 2016, que passa a vigorar com a seguinte redação:\n\"Art. 3° Fica criada na Câmara Municipal de Araucária a Função Gratificada de Coordenação.\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Altera o § 4° do art. 3° da Lei nº 2.983, de 01 de junho de 2016, que pas-sa a vigorar com a seguinte redação:\n\"§ 4º No ato da designação na Coordenação o servidor efetivo deverá assinar termo de responsabilidade que conterá suas atribuições.\"\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Altera o caput do art. 4° da Lei nº 2.983, de 01 de junho de 2016, que passa a vigorar com a seguinte redação:\n\"Art.4º Não será concedida Função Gratificada de Coordenação nos seguintes casos:\"\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Altera o § 2° do art. 5° da Lei nº 2.983, de 01 de junho de 2016, que pas-sa a vigorar com a seguinte redação:\n\"§ 2º A remuneração e a função gratificada dos servidores da Câmara Munici-pal será revisada na mesma data e nos mesmos índices aplicados aos servido-res do Poder Executivo Municipal.\"\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Altera o anexo VI da Lei nº 2.983, de 01 de junho de 2016, que passa a vigorar conforme Anexo Único desta Lei.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Revoga o § 2° e § 3° do art. 3° da Lei nº 2.983, de 01 de junho de 2016.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7°",
+       "kind": "article",
+       "text": "Art. 7° Esta Lei entra em vigor na data de sua publicação..\nPrefeitura do Município de Araucária, 13 de março de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.374, de 13 de março de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-04373",
+   "short": "Lei 4373/2024",
+   "title": "Lei nº 4.373, de 13 de março de 2024",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1831",
+   "first_law": "lei-2024-04373",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-03-15",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2024/1831/4.373-2024_-_materia_publicada_no_dia_15_03_2024._edicao_1527_2024.pdf",
+     "sha256": "02dd5b95188c6dc3275aca3f48dda06cf7552fed637958dddee549e72b73477b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.373 DE 13 DE MARÇO DE 2024.\nAltera dispositivos da Lei nº 3.184, de 26 de outubro de 2017.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Altera o anexo I da Lei nº 3.184, de 26 de outubro de 2017, que passa a vigorar conforme Anexo I desta Lei.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Altera o anexo II da Lei nº 3.184, de 26 de outubro de 2017, que passa a vigorar conforme Anexo II desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 13 de março de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.373, de 13 de março de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-04372",
+   "short": "Lei 4372/2024",
+   "title": "Lei nº 4.372, de 6 de março de 2024",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1830",
+   "first_law": "lei-2024-04372",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-03-11",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2024/1830/4.372-2024_-_materia_publicada_no_dia_11_03_2024._edicao_1523_2024.pdf",
+     "sha256": "c42392b94f61d40c3577e72230ebba3ca27a7f8e7eee2717c1e5b28df0f7eb7c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.372 DE 06 DE MARÇO DE 2024.\nDispõe sobre a qualificação de pessoas jurídicas de direito privado, sem fins lucrativos, como Organizações Sociais, revoga a Lei nº 1.856, de 28 de março de 2008 e dá outras providências.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "## CAPÍTULO I DAS DISPOSIÇÕES PRELIMINARES\nArt. 1º Fica o Poder Executivo autorizado a qualificar no âmbito do Município, pessoas jurídicas de direito privado, sem fins lucrativos, como organizações sociais, cujas ativi-dades sejam relacionadas com as de saúde atendidas aos requisitos previstos na Lei.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º As entidades privadas referidas no artigo anterior, para que se habilitem à qualificação como Organizações Sociais, deverão comprovar o registro de seu ato constitutivo dispondo sobre:\nI - natureza social de seus objetivos relativos à área da Saúde;\nII - finalidade não lucrativa, com a obrigatoriedade de investimento de seus ex-cedentes financeiros decorrentes do Contrato de Gestão que eventualmente vier a ser assinado com o Município de Araucária, no desenvolvimento das próprias atividades, dentro do próprio Município de Araucária;\nIII - composição e atribuições da Diretoria;\nIV - em caso de Associação Civil, a aceitação de novos associados, na forma do estatuto;\nV - proibição de distribuição de bens ou de parcela do patrimônio líquido em qualquer hipótese, inclusive em razão de desligamento, retirada ou falecimento de associado ou membro da entidade.\n§ 1º As entidades privadas, para celebrarem o Contrato de Gestão, deverão adotar, no prazo fixado por esta Lei, as seguintes iniciativas:\nI - criação, para atuação no âmbito do Município de Araucária, de um Conselho de Administração, assegurado àquele, composição e atribuição normativa e de controle básico, previsto nesta Lei;\nII - participação no órgão colegiado, de deliberação superior de que trata o inci-so I do caput deste artigo, de representantes da comunidade, profissionais de notória capacidade técnica e idoneidade moral, nos termos desta Lei;\nIII - obrigatoriedade de publicação anual, no Diário Oficial do Estado do Paraná, dos relatórios financeiros e do relatório de execução do Contrato de Gestão; Previsão, no caso de desqualificação, de reversão ao patrimônio do Município, dos bens, das ações, legados e in-vestimentos havidos em decorrência do eventual Contrato de Gestão que vier a ser assinado com o Município de Araucária, na proporção dos recursos e bens por este alocados.\n§ 2º A entidade, para sua qualificação, deverá receber a aprovação do Prefeito Municipal e da Secretaria Municipal da Saúde, quanto à conveniência e oportunidade de sua qualificação como Organização Social.\n§ 3º Somente serão qualificadas como Organização Social para fins de celebra-ção de contratos de gestão as entidades que, efetivamente, comprovarem a administração de serviços na área da Saúde, com vinculação ao SUS de no mínimo 04 (quatro) anos.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Caberá à Procuradoria Geral deste Município:\nI - emitir parecer quanto à qualificação da entidade privada como Organização Social, nos termos desta Lei, encaminhando-o ao Prefeito Municipal;\nII - aprovar, no âmbito da Administração Municipal, a redação final do Contrato de Gestão a ser firmado com cada Organização Social;\nIII - aprovar a desqualificação da Organização Social, observado o disposto nesta Lei e no respectivo Contrato de Gestão, garantindo o direito de ampla defesa à entidade.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º A qualificação da entidade como Organização Social de interesse públi-co será efetivada por Decreto do Prefeito Municipal.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "## CAPÍTULO II DA COMISSÃO FISCALIZADORA DO CONTRATO DE GESTÃO\nArt. 5º O Município nomeará, através de Decreto do Prefeito Municipal a Comis-são Fiscalizadora do Contrato de Gestão composto por:\nI - 02 (dois) servidores capacitados tecnicamente na área da saúde, represen-tantes da Secretaria Municipal de Saúde;\nII - 02 (dois) servidores capacitados tecnicamente, conforme necessidade, indi-cados pelo Prefeito Municipal;\nIII - 04 (quatro) pessoas indicadas pelo Conselho Municipal de Saúde, repre-sentantes dos usuários.\n§ 1º No caso em que o Contrato de Gestão for celebrado para gerenciamento do Hospital Municipal de Araucária (HMA), os servidores elencados no inciso II deste artigo de-verão ser capacitados tecnicamente nas áreas contábil e jurídica.\n§ 2º A Comissão Fiscalizadora elaborará seu regimento interno na primeira reu-nião do Contrato de Gestão e o encaminhará ao Secretário de Saúde para aprovação em até cinco dias. Após a aprovação, o regimento interno será instituído na Comissão.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º A Comissão Fiscalizadora será subordinada ao Secretário Municipal de Saúde e ao Prefeito e deverá:\nI - elaborar relatórios sobre as atividades da entidade no Município, com base nos relatórios gerenciais encaminhados pelo Conselho de Administração e relatórios de auditoria do Núcleo de Auditoria em Saúde (NAS);\nII - realizar fiscalizações locais e enviar relatório prévio ao Secretário, notifican-do também a Direção do HMA, sendo que o prazo de resposta da Direção do HMA será definido pela comissão de fiscalização;\nIII - reunir-se mensal e exclusivamente para a apreciação das contas da Orga-nização Social, em caso de não apresentação das contas o Secretário e o Prefeito deverão ser comunicados imediatamente;\nIV - notificar a Organização Social sobre as inconsistências na prestação de contas, que deverá esclarecê-las em até 10 (dez) dias;\nV - indicar a aprovação, a aprovação com ressalvas ou a reprovação, das con-tas, especificando quais itens ou metas foram descumpridos, bem como indicando a gravidade, valorizando e individualizando cada um, concluindo com o valor total a ser restituído ao erário, devendo encaminhar relatório conclusivo ao secretário de Saúde, sobre a prestação de contas.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Atribuições da Comissão Fiscalizadora:\nI - fiscalizar a execução das metas quali-quantitativas e das atividades físico-financeiras, bem como os objetivos do Contrato de Gestão;\nII - encaminhar ao Secretário Municipal e ao Prefeito os relatórios periódicos das fiscalizações realizadas e dos resultados obtidos nas ações;\nIII - avaliar o cumprimento das metas qualitativas e quantitativas, indicando, quando for o caso, a readequação das metas, bem como possíveis adequações de recursos fi-nanceiros a serem repassados;\nIV - supervisionar e propor medidas de satisfação ao cliente, após análise dos relatórios do serviço de Ouvidoria do Município;\nV - avaliar constantemente a capacidade instalada do serviço e a manutenção predial;\nVI - analisar e aprovar previamente os projetos de aquisição de materiais e equipamentos, assim como de contratação de serviços, que não estejam previstos no objeto do contrato ou que ultrapassem os valores estipulados nele;\nVII - outras atribuições que lhe forem concedidas pelo Secretário Municipal de Saúde ou pelo Prefeito Municipal;\nVIII - supervisionar o gerenciamento de risco realizado pela Organização Soci-al.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "## CAPÍTULO III DO CONSELHO DE ADMINISTRAÇÃO\nArt. 8º O Conselho de Administração, órgão formado exclusivamente para a execução de Contrato de Gestão no Município de Araucária, deve estar estruturado pela entida-de Organização Social, atendidos os requisitos da qualificação e os seguintes critérios básicos:\nI - ser composto por:\na) 11% de pessoas eleitas ou indicadas dentre os membros ou associados da Organização Social, de acordo com o estatuto social da entidade;\nb) 22% pessoas eleitas pelos demais integrantes do Conselho, dentre pessoas de notória capacidade profissional no objeto do contrato e de reconhecida idoneidade moral;\nc) 33,5% de pessoas indicadas pela Secretaria Municipal de Saúde de Araucá-ria;\nd) 33,5% de pessoas indicadas pelo Conselho Municipal de Saúde de Araucá-ria do segmento usuário.\nII - os membros eleitos ou indicados para compor o Conselho de Administração não poderão ser parentes consangüíneos ou afins até 3º grau do Prefeito, Vice-Prefeito e Secre-tários Municipais e Vereadores, e terão mandato de acordo com o tempo de vigência do contrato de gestão, respeitando o prazo de quitação de suas obrigações;\nIII - o dirigente máximo da entidade, ou membro por ele indicado para repre-sentá-lo, deve participar das reuniões do Conselho, sem direito a voto;\nIV - o Conselho deve reunir-se ordinariamente, no mínimo, mensalmente, e ex-traordinariamente, a qualquer tempo;\nV - os Conselheiros não receberão remuneração pelos serviços que, nesta con-dição, prestarem à Organização Social, ressalvada a ajuda de custo para curso e viagem da qual participarem, tendo a aprovação prévia da Comissão Fiscalizadora da Prefeitura de Araucária;\nVI - os Conselheiros eleitos ou indicados para integrar a Diretoria da entidade no Município, deverão ser destituídos da função no Conselho ao assumir correspondentes fun-ções executivas;\nVII - as reuniões ordinárias ou extraordinárias deverão ser documentadas em ata, a qual deverá ser assinada por todos os membros presentes ou por seus substitutos oficiais em no máximo 05 (cinco) dias úteis e, após, registrada em cartório;\nVIII - os Conselheiros previstos neste artigo serão eleitos ou indicados com os seus respectivos suplentes, para atenderem as atribuições da Organização Social reconhecida no Município de Araucária;\nIX - os Conselheiros deverão estar presentes em 70% (setenta por cento) das reuniões ordinárias e extraordinárias no ano corrente ou então, deverão estar substituídos oficial-mente.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º Para os fins de atendimento dos requisitos de qualificação, deve ser in-cluído entre as atribuições privativas do Conselho de Administração, dentre outras:\nI - aprovar a proposta de orçamento da entidade e o programa de investimento no Município de Araucária;\nII - designar e dispensar os membros da Diretoria;\nIII - fixar a remuneração e reajustes dos membros das Diretorias previstas no Contrato de Gestão, em valores compatíveis com os de mercado do Município de Araucária ou Região Metropolitana de Curitiba;\nIV - aprovar seu regimento interno, com atribuição para dispor sobre a estrutu-ra, o gerenciamento e os cargos da entidade no Município;\nV - encaminhar para avaliação e aprovação prévia da Comissão Fiscalizadora do Contrato de Gestão a proposta de regulamento próprio contendo o plano de cargos, salários e benefícios dos empregados da entidade, além dos procedimentos que deve adotar para a con-tratação de obras, serviços, compras e alienações, o qual deve tomar como premissa os princí-pios gerais do processo licitatório contidos na Lei Federal n° 14.133, de 01 de abril de 2021, vi-sando à seleção da proposta mais vantajosa através de, no mínimo, detalhada cotação de pre-ços e, posteriormente, submeter à aprovação do Conselho de Administração, devendo ocorrer por maioria de, no mínimo, 2/3 (dois terços) de seus conselheiros;\nVI - receber, analisar e encaminhar à Comissão Fiscalizadora do Contrato de Gestão os relatórios gerenciais e de atividades da entidade no Município elaborado pela sua Di-retoria;\nVII - supervisionar o cumprimento das diretrizes e metas definidas e aprovar os demonstrativos financeiros e contábeis e as contas anuais da entidade no Município, com o auxí-lio da Comissão de Fiscalização do Contrato de Gestão, o Núcleo de Auditoria em Saúde (NAS) e de auditoria externa, se for o caso.\nParágrafo único. A organização social fará publicar, no prazo máximo de ses-senta dias contados da assinatura do contrato de gestão, regulamento próprio contendo os pro-cedimentos que adotará para a contratação de obras e serviços, bem como para compras com emprego de recursos provenientes do Poder Público.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "## CAPÍTULO IV DO CONTRATO DE GESTÃO\nArt. 10. Para efeitos desta Lei, entende-se por Contrato de Gestão o instrumen-to firmado entre o Poder Público Municipal de Araucária e a entidade qualificada como Organiza-ção Social, com vistas à formação de uma co-gestão entre as partes para fomento e execução das atividades previstas no artigo 1º desta Lei.\n§ 1º A Organização Social, atuante na área de saúde, observará os princípios do Sistema Único de Saúde, expressos no artigo 198 da Constituição Federal e no artigo 7º da Lei nº 8080/1990.\n§ 2º As Organizações Sociais qualificadas no Município de Araucária, candida-tas para celebração de Contrato de Gestão, deverão participar de processo seletivo.\n§ 3º O edital de processo seletivo conterá todas as informações necessárias para elaboração das propostas técnicas e de preços, bem como a minuta do Contrato de Ges-tão.\n§ 4º O Poder Público dará publicidade:\nI - da decisão de firmar Contrato de Gestão, indicando as atividades que deve-rão ser executadas;\nII - das entidades que manifestarem interesse na celebração do Contrato de Gestão.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11. O Contrato de Gestão será elaborado pelo Município, discriminando as atribuições, responsabilidades e obrigações do Poder Público e da entidade contratada, seus sa-lários e remunerações.\n§ 1º A proposta de Contrato de Gestão deverá ser submetida ao Prefeito Muni-cipal e ao conhecimento do Conselho Municipal de Saúde.\n§ 2º Os termos do Contrato de Gestão celebrado serão publicados na íntegra no Diário Oficial do Estado do Paraná.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12. Na elaboração do Contrato de Gestão observar-se-ão os princípios da legalidade, impessoalidade, moralidade, publicidade, economicidade, eficiência, qualidade e, ain-da, os seguintes preceitos:\nI - especificação do plano de trabalho proposto para a Organização Social, esti-pulando os objetivos e metas a serem atingidos e respectivos prazos de execução, bem como previsão expressa dos critérios objetivos de avaliação de desempenho a serem utilizados, medi-ante indicadores da qualidade e produtividade;\nII - estipulação dos limites e critérios para a despesa com remuneração e van-tagens de qualquer natureza a serem percebidas pelos dirigentes e empregados das Organiza-ções Sociais, no exercício de suas funções.\n"
+      },
+      "art-0013": {
+       "label": "Art. 13",
+       "kind": "article",
+       "text": "Art. 13. A duração do objeto pactuado no Contrato de Gestão será de 01 (um) ano, obedecidas às normas legais pertinentes, findo o qual serão avaliados os resultados e o correto cumprimento de seus termos.\n§ 1º Havendo necessidade e demonstrado o interesse público na sua continui-dade, o Contrato de Gestão poderá ser objeto de prorrogação sucessiva por igual período por até 3 (três) vezes consecutivas, se ainda estiverem presentes às condições que ensejaram a ce-lebração do ajuste originário.\n§ 2º A Organização Social qualificada deverá manifestar o interesse em prorro-gar o presente Contrato de Gestão em até 120 (cento e vinte) dias antes do término da sua vi-gência.\n§ 3º O procedimento de Alteração Contratual para a Prorrogação de Contrato deverá ser iniciado com a antecedência mínima de 30 (trinta) dias em relação à finalização do Prazo de Execução.\n"
+      },
+      "art-0014": {
+       "label": "Art. 14",
+       "kind": "article",
+       "text": "Art. 14. É vedado ao Município celebrar Contratos de Gestão que tratem da gestão das unidades da Atenção Primária e Secundária e serviços de Vigilância à Saúde por ele mantida.\nParágrafo único. O disposto neste artigo não se aplica ao Pronto Atendimento Infantil (PAI).\n"
+      },
+      "art-0015": {
+       "label": "Art. 15",
+       "kind": "article",
+       "text": "## CAPÍTULO V DA EXECUÇÃO E FISCALIZAÇÃO DO CONTRATO DE GESTÃO\nArt. 15. A execução do Contrato de Gestão terá supervisão e controle interno do Conselho de Administração da Organização Social, e será fiscalizada pela Comissão Fiscali-zadora do contrato da Secretaria Municipal de Saúde de Araucária e pela Câmara Municipal de Araucária.\n§ 1º A Organização Social qualificada apresentará obrigatoriamente, ao término de cada exercício ou a qualquer momento, conforme recomende o interesse público, relatório pertinente à execução do Contrato de Gestão, contendo comparativo específico das metas pro-postas com os resultados alcançados, acompanhado da prestação de contas correspondente ao exercício financeiro.\n§ 2º Os resultados atingidos com a execução do Contrato de Gestão serão ana-lisados periodicamente pela Comissão Fiscalizadora do Contrato de Gestão do Município, com apoio do Núcleo de Auditoria em Saúde - NAS e Controladoria Geral do Município, e pela Câma-ra Municipal de Vereadores de Araucária.\n§ 3º A Comissão Fiscalizadora do contrato encaminhará ao Secretário Munici-pal de Saúde o relatório conclusivo sobre a avaliação realizada, que encaminhará o parecer final ao Prefeito Municipal.\n§ 4º A execução do Contrato de Gestão será auditada pelo Núcleo de Auditoria em Saúde (NAS), podendo ocorrer a qualquer momento, encaminhando os relatórios provenien-tes das auditorias realizadas à Comissão de Fiscalização, Secretário Municipal de Saúde, que encaminhará o parecer final ao Prefeito Municipal.\n"
+      },
+      "art-0016": {
+       "label": "Art. 16",
+       "kind": "article",
+       "text": "Art. 16. A Comissão Fiscalizadora do Contrato de Gestão, ao tomar conheci-mento de qualquer irregularidade ou ilegalidade na utilização de recursos ou bens de origem pú-blica pela Organização Social, dela dará ciência ao Secretário Municipal de Saúde, ao Prefeito Municipal, ao Tribunal de Contas do Estado do Paraná e ao Ministério Público, sob pena de res-ponsabilidade solidária.\n"
+      },
+      "art-0017": {
+       "label": "Art. 17",
+       "kind": "article",
+       "text": "Art. 17. Sem prejuízo da medida aludida no artigo anterior, quando assim o exi-gir a gravidade dos fatos ou o interesse público, havendo indícios fundados de malversação de bens de origem pública, deverá a Comissão Fiscalizadora do Contrato de Gestão emitir relatório ao Secretário de Saúde, que poderá representar à Procuradoria Geral do Município, ao Tribunal de Contas do Estado do Paraná e ao Ministério Público, para que requeira ao juízo competente a decretação da indisponibilidade dos bens da entidade e seqüestro dos bens dos dirigentes da Organização Social, bem como de agente público ou terceiro que possa ter enriquecido ilicita-mente ou causado dano ao patrimônio público.\n§ 1º O pedido de seqüestro de bens será processado de acordo com o disposto no art. 301 do Código de Processo Civil (Lei Federal nº 13.102, de 16 de março de 2015).\n§ 2º Quando for o caso, o pedido incluirá a investigação, o exame e o bloqueio de bens, contas bancárias e aplicações mantidas pelo demandado no país e no exterior, nos ter-mos da Lei e dos tratados internacionais.\n§ 3º Até o término da ação, o Poder Público permanecerá como depositário e gestor dos bens e valores sequestrados ou indisponibilizados e velará pela continuidade das ati-vidades sociais da entidade no âmbito do objeto constante do Contrato de Gestão.\n"
+      },
+      "art-0018": {
+       "label": "Art. 18",
+       "kind": "article",
+       "text": "Art. 18. Poderá, ainda, o Poder Executivo intervir na execução do Contrato de Gestão, na hipótese de comprovação de risco à regularidade dos serviços transferidos ou do fiel cumprimento das obrigações contratuais ali previstas, afastando a Organização Social e assu-mindo as atividades concernentes.\n§ 1º A intervenção far-se-á por Decreto do Prefeito Municipal, que conterá a de-signação do interventor, do prazo de intervenção, seu objeto e limite.\n§ 2º Decretada a intervenção o Poder Executivo instaurará procedimento admi-nistrativo no prazo de 30 (trinta) dias, contados da publicação do Decreto, para apurar as causas determinantes da medida e apurar responsabilidades, assegurando o direito de ampla defesa.\n§ 3º A intervenção terá duração máxima de 180 (cento e oitenta) dias, com a conclusão do procedimento administrativo.\n§ 4º Caso se comprove no processo administrativo a pertinência da interven-ção, esta conclusão justificará a desqualificação da entidade como Organização Social, prevista no art. 24 desta Lei, sem prejuízo das providências ou sanções previstas nos arts. 16 e 17 desta Lei.\n§ 5º Comprovando-se a inexistência de qualquer irregularidade na execução do Contrato de Gestão, a Organização Social retomará as atividades concernentes, com a revoga-ção do decreto de intervenção.\n"
+      },
+      "art-0019": {
+       "label": "Art. 19",
+       "kind": "article",
+       "text": "Art. 19. A intervenção prevista no art. 18 poderá ser efetivada independente-mente das outras medidas previstas nos arts. 16 e 17 desta Lei.\n"
+      },
+      "art-0020": {
+       "label": "Art. 20",
+       "kind": "article",
+       "text": "## CAPÍTULO VI DO FOMENTO ÀS ATIVIDADES SOCIAIS\nArt. 20. As entidades qualificadas dentro do Município de Araucária como Orga-nizações Sociais serão declaradas como entidades de interesse social e utilidade pública neste Município, para todos os efeitos legais.\n"
+      },
+      "art-0021": {
+       "label": "Art. 21",
+       "kind": "article",
+       "text": "Art. 21. Às Organizações Sociais que celebrarem Contrato de Gestão com o Poder Público Municipal poderão ser destinados recursos orçamentários e, eventualmente, bens públicos necessários ao cumprimento do ajuste.\n§ 1º Ficam assegurados às Organizações Sociais créditos previstos no orça-mento e as respectivas liberações financeiras, de acordo com o cronograma de desembolso pre-visto no Contrato de Gestão.\n§ 2º Poderá ser adicionada aos créditos orçamentários destinados ao custeio do Contrato de Gestão, parcela de recursos para compensar o desligamento de servidor cedido, desde que haja a justificativa expressa da necessidade pela Organização Social.\n§ 3º Os bens tratados por este artigo serão destinados às Organizações Soci-ais, consoante cláusula expressa no Contrato de Gestão, tudo com a observância dos preceitos contidos na Lei Orgânica do Município.\n"
+      },
+      "art-0022": {
+       "label": "Art. 22",
+       "kind": "article",
+       "text": "Art. 22. Os bens móveis públicos permitidos para o uso da Organização Social, poderão ser permutados por outros de igual ou maior valor, condicionado a que os novos bens integrem o patrimônio do Município.\nParágrafo único. A permuta de que trata o caput deste artigo dependerá de pré-via avaliação do bem pela Comissão Fiscalizadora e Secretário Municipal de Saúde e expressa autorização do Prefeito Municipal.\n"
+      },
+      "art-0023": {
+       "label": "Art. 23",
+       "kind": "article",
+       "text": "Art. 23. Fica facultado ao Poder Executivo a cessão, com ônus para a origem, de servidor à Organização Social, nas atividades por esta absorvida nos termos do Contrato de Gestão.\n§ 1º Aos servidores cedidos na forma deste artigo, ficam assegurados todos os direitos decorrentes do cargo em que estão providos no Poder Público Municipal.\n§ 2º O servidor cedido não poderá receber qualquer vantagem pecuniária pela Organização Social.\n"
+      },
+      "art-0024": {
+       "label": "Art. 24",
+       "kind": "article",
+       "text": "## CAPÍTULO VII DA DESQUALIFICAÇÃO\nArt. 24. O Poder Executivo poderá proceder à desqualificação da entidade como Organização Social, quando constatado o descumprimento das disposições contidas no Contrato de Gestão.\n§ 1º A desqualificação será precedida do processo administrativo, assegurado o direito de ampla defesa, respondendo os dirigentes da Organização Social, individual ou soli-dariamente, pelos danos ou prejuízos decorrentes de sua ação ou omissão.\n§ 2º A desqualificação importará na reversão dos bens permitidos e dos valores entregues à utilização da Organização Social, sem prejuízo de outras sanções cabíveis.\n"
+      },
+      "art-0025": {
+       "label": "Art. 25",
+       "kind": "article",
+       "text": "## CAPÍTULO VIII DAS DISPOSIÇÕES FINAIS E TRANSITÓRIAS\nArt. 25. A Organização Social, na execução do Contrato de Gestão previsto nesta Lei, poderá obter recursos financeiros provenientes de:\nI - dotações orçamentárias que o Poder Público Municipal destinar, na forma do respectivo Contrato de Gestão;\nII - subvenções sociais que lhes forem transferidas pelo Poder Público Munici-pal, nos termos do respectivo Contrato de Gestão;\nIII - receitas originárias do exercício de suas atividades, observados os limites previstos em legislação própria de cada atividade, assim como a observância do previsto no inci-so II do art. 2º desta Lei;\nIV - doações e contribuições de entidades nacionais e estrangeiras;\nV - rendimentos de aplicações do seu ativo financeiro e outros relacionados ao patrimônio sob sua administração;\nVI - outros recursos que lhes venham a ser destinados.\nParágrafo único. Todos os recursos e doações que decorrentes do Contrato de Gestão deverão ser aplicados dentro do Município de Araucária em benefício deste contrato.\n"
+      },
+      "art-0026": {
+       "label": "Art. 26",
+       "kind": "article",
+       "text": "Art. 26. A criação do Conselho de Administração a que se refere o art. 8º desta Lei, assim como, caso necessário, a adequação estatutária da entidade no Município, deverá es-tar consumado dentro do prazo de 30 (trinta) dias, contados do ato de sua qualificação.\n"
+      },
+      "art-0027": {
+       "label": "Art. 27",
+       "kind": "article",
+       "text": "Art. 27. Fica o Poder Público autorizado a desativar órgãos e unidades adminis-trativas e transferir a gestão de suas atividades à Organização Social qualificada nos termos desta Lei, mediante a celebração de Contrato de Gestão previsto no Capítulo IV, desta Lei, com a prévia anuência do Conselho Municipal de Saúde.\n"
+      },
+      "art-0028": {
+       "label": "Art. 28",
+       "kind": "article",
+       "text": "Art. 28. A desativação de órgãos e unidades administrativas da Prefeitura Muni-cipal e a absorção de suas atividades e serviços por Organização Social de que trata esta Lei observarão os seguintes preceitos:\nI - os servidores integrantes dos quadros permanentes dos órgãos e unidades administrativas desativados terão garantidos todos os direitos e vantagens decorrentes do res-pectivo cargo e integrarão quadro próprio do Município, facultada à Administração a cessão para Organização Social, com ônus para a origem, através de portaria específica publicada no Diário Oficial do Estado observados o § 2º do art. 23;\nII - a desativação de órgãos e unidades administrativas será precedida de in-ventário de seus bens imóveis e de seu acervo físico, documental e material, bem como, dos contratos, convênios, direitos e obrigações, com a adoção das providências dirigidas à manuten-ção e ao prosseguimento das atividades pela Organização Social;\nIII - no exercício financeiro em que houver a desativação de que trata este arti-go, os recursos financeiros e orçamentários consignados para o órgão ou unidade administrativa desativada serão reprogramados para elemento de despesa próprio do orçamento geral do Mu-nicípio, de modo a assegurar a sua transferência e liberação para a Organização Social que hou-ver absorvido as atividades e serviços, nos termos do Contrato de Gestão;\nIV - a Organização Social que tiver absorvido as atribuições e serviços do ór-gão e unidades administrativas transferidas, poderá adotar os símbolos designativos destes, se-guidos da identificação \"OS\".\n§ 1º O Poder Executivo promoverá a realocação dos servidores estáveis lota-dos no órgão ou unidade desativada, cumprida as opções e formalidades previstas no inciso I deste artigo.\n§ 2º A absorção pelas Organizações Sociais das atividades e serviços dos ór-gãos e unidades administrativas desativadas efetivar-se-á mediante a celebração do Contrato de Gestão, na forma prevista nos arts. 10, 11 e 12 desta Lei.\n"
+      },
+      "art-0029": {
+       "label": "Art. 29",
+       "kind": "article",
+       "text": "Art. 29. O Prefeito Municipal, através de Decreto específico, nomeará e regula-mentará a Comissão Municipal de Publicização, como órgão de decisão superior dos processos contidos nos arts. 1º e 2º desta Lei.\n"
+      },
+      "art-0030": {
+       "label": "Art. 30",
+       "kind": "article",
+       "text": "Art. 30. A presente Lei deverá ser regulamentada no prazo de 30 (trinta) dias, contados a partir da data de sua publicação.\n"
+      },
+      "art-0031": {
+       "label": "Art. 31",
+       "kind": "article",
+       "text": "Art. 31. Esta Lei entra em vigor na data de sua publicação, revogando a Lei nº 1.856, de 28 de março de 2008.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.372, de 6 de março de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-04371",
+   "short": "Lei 4371/2024",
+   "title": "Lei nº 4.371, de 6 de março de 2024",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1829",
+   "first_law": "lei-2024-04371",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-03-11",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2024/1829/4.371-2024_-_materia_publicada_no_dia_11_03_2024._edicao_1523_2024.pdf",
+     "sha256": "507c6c2363e280f00a81f56ac3732914300229d07eb5f58e35ea1107106f7e31",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.371 DE 06 DE MARÇO DE 2024.\nAltera a redação da Lei nº 4.320, de 20 de dezembro de 2023, que institui o Conselho Municipal de Proteção Animal e o respectivo Fundo Municipal de Bem-estar e Proteção Animal de Araucária - FMPA, conforme especifica.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° Altera a redação do art. 3º da Lei nº 4.320, de 20 de dezembro de 2023, que passa a vigorar com a seguinte redação:\n\"Art. 3º O Conselho Municipal de Proteção Animal - COMPAN será composto por 8 (oito) membros titulares, nomeados por Decreto, constituindo-se da se-guinte maneira:\nI - 04 (quatro) representantes do Poder Executivo, sendo:\na) 02 (dois) indicados pela Secretaria Municipal de Meio Ambiente;\nb) 01 (um) da Secretaria Municipal de Saúde; e\nc) 01 (um) da Secretaria Municipal de Educação;\nII - 04 (quatro) representantes da sociedade civil organizada em defesa do meio ambiente ou da causa animal, regularmente constituídas no município, constitu-indo-se da seguinte maneira:\na) 01 (um) representante de ONG ambiental, com sede em Araucária;\nb) 02 (dois) representantes de Conselhos ou Entidades de Classe Profissional dos temas vinculados a proteção animal; e\nc) 01 (um) representante da Sociedade Civil organizada (protetora cadastrada ou entidade comunitária) relacionada a proteção animal.\nParágrafo único. Para cada membro titular haverá um membro suplente perten-cente ao mesmo órgão/entidade.\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2°",
+       "kind": "article",
+       "text": "Art. 2° Esta Lei entrará em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 06 de março de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.371, de 6 de março de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-04368",
+   "short": "Lei 4368/2024",
+   "title": "Lei nº 4.368, de 29 de fevereiro de 2024",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1826",
+   "first_law": "lei-2024-04368",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-03-04",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2024/1826/4.368-2024_-_materia_publicada_no_dia_04_03_2024._edicao_1518_2024.pdf",
+     "sha256": "f5f1e463bdd2d643abc9904ff6e4729b2b5f64705b307c172ccba31458d7ab99",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.368 DE 29 DE FEVEREIRO DE 2024.\nAutoriza o Poder Executivo a abrir crédito adicional especial no orçamento do Município, com base em anulação parcial de dotação orçamentária, no valor de R$ 50.000,00 (cinquenta mil reais), na forma em que especifica abaixo A CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O Poder Executivo Municipal fica autorizado a abrir crédito adicio-nal especial, com base em anulação parcial, no valor de R$ 50.000,00 (cinquenta mil re-ais), para criação no exercício financeiro de 2024 da(s) seguinte(s) dotação(ões) orça-mentária(s):\nCRÉDITO ADICIONAL ESPECIAL Secretaria Municipal de Urbanismo Unidade Orçamentária: 25.001 Gabinete do Secretário - SMUR Funcional Programática:\n25.001.0015.0452.0006.2212 Atividade:Manter a estrutura operacional e administrativa da SMUR Elemento de Despesa Fonte de Recurso Valor 3390470000 - Obrigações tri-butárias e contributivas 01000 - Recursos Ordinários (Li-vres)- Exercício Corrente R$ 50.000,00 VALOR TOTAL DA SUPLEMENTAÇÃO: R$ 50.000,00\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Para dar cobertura ao(s) crédito(s) indicado(s) no artigo anterior será(ão) anulada(s) parcialmente a(s) seguinte(s) dotação(ões) especificada(s):\nANULAÇÃO DE DOTAÇÃO Secretaria Municipal de Urbanismo Unidade Orçamentária: 25.001 Gabinete do Secretário - SMUR Funcional Programática:\n25.001.0015.0452.0006.2222 Atividade: Manter, ampliar, eficientizar e modernizar o serviço de rede de iluminação pública Elemento de Despesa Fonte de Recurso Valor 3390390000 - Outros serviços de terceiros - pessoa jurídica 01000 - Recursos Ordinários (Li-vres)- Exercício Corrente R$ 50.000,00 VALOR TOTAL DA ANULAÇÃO: R$ 50.000,00 Lei nº 4.368/2024 - pág. 2/2\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O crédito adicional especial, a ser aberto na conformidade desta lei, terá vigência até 31 de Dezembro de 2024.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 29 de fevereiro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.368, de 29 de fevereiro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-04366",
+   "short": "Lei 4366/2024",
+   "title": "Lei nº 4.366, de 27 de fevereiro de 2024",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1822",
+   "first_law": "lei-2024-04366",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-02-29",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2024/1822/4.366-2024.pdf",
+     "sha256": "20ee6471a19522762125aba8fe397476afb2b39bbb0df8dbf1713b68c1374c26",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.366 DE 27 DE FEVEREIRO DE 2024.\nTransfere imóvel para a Companhia Municipal de Habitação de Araucária por doação, conforme especifica.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica o Poder Executivo autorizado a transferir, por doação, com a finalidade de integrar recursos para a Companhia Municipal de Habitação de Araucária, criada pela Lei Municipal n° 1.559 de 19 de abril de 2005, alterada pelas Leis Municipais n°s 1.575 de 04 de julho de 2005, 1.640 de 18 de maio de 2006 e 2.008 de 03 de julho de 2009, o lote de terreno urbano, pertencente ao patrimônio do Município de Araucária, que abaixo se especifica:\nI - O lote de tereno urbano sob n° 12 (doze) da quadra 21 (vinte e um) da Planta MORADIAS IPÊS, desta Cidade, com a área de 3.463,84 m2 (três mil, quatrocentos e sessenta e três metros e oitenta e quatro decímetros quadrados) de forma irregular, sem benfeitorias, confrontando-se: inicia no alinhamento da Rua 13 e segue por esse em linha reta numa distância de 17,96 metros, em curva de raio R=15,84 metros numa distância de 11,35 metros e novamente em linha reta numa distância de 22,41 metros; deflete a esquerda e segue em três segmentos retos de 58,19 metros, 24,00 metros e 39,25 metros confrontando primeiramente com propriedade de Celite Indústria e Comércio Ltda, e depois propriedade de Vicente Mazur; deflete novamente a esquerda e segue em linha reta numa distância de 36,79 metros confrontando com os lotes 01, 02, 03 e 04; deflete ainda a esquerda e segue em linha reta numa distância de 49,10 metros confrontando com os lotes 08, 09, 10 e 11; deflete agora a direita e segue em linha reta numa distância de 25,00 metros confrontando ainda com o lote 11 até encontrar o alinhamento da Rua 13 no ponto de início de nosso caminhamento, conforme matrícula n° 18.902 do Cartório de Registro de Imóveis de Araucária.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Chefe do Poder Executivo fica autorizado a desafetar o lote de terreno urbano transferido, na eventualidade de estar sujeito a destinação específica.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O imóvel aludido nesta Lei será utilizado pela Companhia Municipal de Habitação de Araucária para os fins previstos na Lei nº 1.559 de 19 de abril de 2005, alterada pelas Leis nºs 1.575 de 04 de julho de 2005, 1.640 de 18 de maio de 2006 e 2.008 de 03 de julho de 2009.\nLei nº 4.366/2024 - pág. 2/2\nParágrafo único. O lote doado reverterá automaticamente ao domínio do Município se, a qualquer tempo, for modificada sua destinação.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 27 de fevereiro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.366, de 27 de fevereiro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-04365",
+   "short": "Lei 4365/2024",
+   "title": "Lei nº 4.365, de 23 de fevereiro de 2024",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1821",
+   "first_law": "lei-2024-04365",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-02-28",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2024/1821/4.365-2024_-_materia_publicada_no_dia_28_02_2024._edicao_1515_2023.pdf",
+     "sha256": "b8308b47d67fa4edfa249fb57d6a098f3a5beb2b5b76716c78c5dbb6a2912022",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.365 DE 23 DE FEVEREIRO DE 2024.\nTransfere imóvel para a Companhia Municipal de Habitação de Araucária por doação, conforme especifica.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica o Poder Executivo autorizado a transferir, por doação, com a finalidade de integrar recursos para a Companhia Municipal de Habitação de Araucária, criada pela Lei Municipal n° 1.559 de 19 de abril de 2005, alterada pelas Leis Municipais n°s 1.575 de 04 de julho de 2005, 1.640 de 18 de maio de 2006 e 2.008 de 03 de julho de 2009, os lotes de terrenos urbanos, pertencentes ao patrimônio do Município de Araucária, que abaixo se especifica:\nI - lote de terreno urbano, de forma irregular, sob denominação \"X-1\", com a área de 789,04 m2 (setecentos e oitenta e nove metros e quatro decímetros quadrados), sito no bairro CAMPINA DA BARRA, desta Cidade, sem benfeitorias, confrontando-se: pela frente em 27,00 metros para a Rua dos Narcisos; pelo lado direito em 29,00 metros com a Rua Prímulas, pelo lado esquerdo em 29,00 metros com os lotes X-23 e X-20 e finalmente pelos fundos em 27,42 metros com o lote X-2, conforme matrícula n° 35.699 do Cartório de Registro de Imóveis de Araucária.\nII - lote de terreno urbano, sob denominação \"X-2\", com a área de 232,50 m2 Rua Prímulas, distante 29,00 metros da esquina da Rua dos Narcisos; pelo lado direito em 31,00 metros com o lote X-3, pelo lado esquerdo em 31,00 metros com os lotes X-1 e X-20 e finalmente pelos fundos me 7,50 metros com o lote X-19, conforme matrícula n° 35.700 do Cartório do Registro de Imóveis de Araucária.\nIII - lote de terreno urbano, sob denominação \"X-3\", com a área de 232,50 m2 Rua Prímulas, distante 36,50 metros da esquina com a Rua dos Narcisos; pelo lado direito em 31,00 metros com o lote X-4, pelo lado esquerdo em 31,00 metros com os lotes X-2 e finalmente pelos fundos em 7,50 metros com o lote X-18, conforme matrícula n° 35.701 do Cartório do Registro de Imóveis de Araucária.\nIV - lote de terreno urbano, sob denominação \"X-4\", com a área de 232,50 m2 Rua Prímulas, distante 44,00 metros da esquina com a Rua dos Narcisos; pelo lado direito em 31,00 metros com o lote X-5, pelo lado esquerdo em 31,00 metros com o lote X-3 e finalmente pelos fundos em 7,50 metros com o lote X-17, conforme matrícula n° 35.702 do Cartório de Registro de Imóveis de Araucária.\nV - lote de terreno urbano, sob denominação \"X-5\", com a área de 232,50 m2 Rua Prímulas, distante 51,50 metros da esquina com a Rua dos Narcisos; pelo lado direito em 31,00 metros com o lote X-6, pelo lado esquerdo em 31,00 metros com o lote X-4 e finalmente pelos fundos em 7,50 metros com o lote X-16, conforme matrícula n° 35.703 do Cartório do Registro de Imóveis de Araucária.\nVI - lote de terreno urbano, sob denominação \"X-6\", com a área de 232,50 m2 Rua Prímulas, distante 59,00 metros da esquina com a Rua dos Narcisos; pelo lado direito em 31,00 metros com o lote X-7, pelo lado esquerdo em 31,00 metros com o lote X-5 e finalmente pelos fundos em 7,50 metros com o lote X-15, conforme matrícula n° 35.704 do Cartório do Registro de Imóveis de Araucária.\nVII - lote de terreno urbano, de forma irregular, sob denominação \"X-11\", com a área de 227,13 m2 (duzentos e vinte e sete metros e treze decímetros quadrados), sito no bairro CAMPINA DA BARRA, desta Cidade, sem benfeitorias, confrontando-se: pela frente em 10,25 metros para a Rua dos Gerânios, distante 15,73 metros da esquina com a Rua Begônia; pelo lado direito em 25,00 metros com o lote X-12; pelo lado esquerdo em 25,11 metros com o lote 01 da quadra F do Jardim Tupy e finalmente pelos fundos em 7,92 metros com o lote X-10, conforme matrícula n° 35.709 do Cartório do Registro de Imóveis de Araucária.\nVIII - lote de terreno urbano, sob denominação \"X-12\", com a área de 250,00 m2 (duzentos e cinquenta metros quadrados), sendo 78,43 m2 de área de preservação de fundo de vale, sito no bairro CAMPINA DA BARRA, desta Cidade, sem benfeitorias, confrontando-se:\npela frente me 10,00 metros para a Rua dos Gerânios, distante 25,98 metros da esquina com a Rua Begônia; pelo lado direito em 25,00 metros com o lote X-10; pelo lado esquerdo em 25,00 metros com lote X-11 e finalmente pelos fundos em 10,00 metros com o lote X-10, conforme matrícula n° 35.710 do Cartório do Registro de Imóveis de Araucária.\nIX - lote de terreno urbano, sob denominação \"X-16\", com a área de 232,50 m2 Rua dos Gerânios, distante 51,50 metros da esquina com a Rua dos Narcisos; pelo lado direito em 31,00 metros com o lote X-17; pelo lado esquerdo em 31,00 metros com o lote X-15 e finalmente pelos fundos em 7,50 metros com o lote X-5, conforme matrícula n° 35.714 do Cartório de Registro de Imóveis de Araucária.\nX - lote de terreno urbano, sob denominação \"X-17\", com a área de 232,50 m2 Rua dos Gerânios, distante 44,00 metros da esquina coma Rua dos Narcisos; pelo lado direito em 31,00 metros com o lote X-18; pelo lado esquerdo em 31,00 metros com o lote X-16 e finalmente pelos fundos em 7,50 metros com o lote X-4, conforme matrícula n° 35.715 do Cartório de Registro de Imóveis de Araucária.\nXI - lote de terreno urbano, sob denominação \"X-18\", com a área de 232,50 m2 Rua dos Gerânios, distante 36,50 metros da esquina com a Rua dos Narcisos; pelo lado direito em 31,00 metros com o lote X-19; pelo lado esquerdo em 31,00 metros com o lote X-17 e finalmente pelos fundos em 7,50 metros com o lote X-3, conforme matrícula n° 35.716 do Cartório de Registro de Imóveis de Araucária.\nXII - lote de terreno urbano, sob denominação \"X-19\", com a área de 232,50 m2 (duzentos e trinta e dois metros e cinquenta decímetros quadrados), sito no bairro CAMPINA DA BARRA, desta Cidade, sem benfeitorias, confrontando-se: pela frente em 7,50 metros para a Rua dos Gerânios, distante 29,00 metros da esquina com a Rua dos Narcisos; pelo lado direito em 31,00 metros com o lote X-20; pelo lado esquerdo em 31,00 metros com o lote X-18 e finalmente pelos fundos em 7,50 metros com o lote X-2, conforme Matrícula n° 35.717 do Cartório de Registro de Imóveis de Araucária.\nXIII - lote de terreno urbano, de forma irregular, sob denominação \"X-20\", com a área de 311,63 m2 (trezentos e onze metros e sessenta e três decímetros quadrados), sito no bairro CAMPINA DA BARRA, desta Cidade, sem benfeitorias, confrontando-se: pela frente em 9,00 metros para a Rua dos Gerânios, distante 20,00 metros da esquina com a Rua dos Narcisos; pelo lado direito em 34,71 metros com os lotes X-21, X-22 e X-23; pelo lado esquerdo em 34,58 metros com os lotes X-19 e X-2 e finalmente pelos fundos em 9,00 metros com o lote\nX-1, conforme matrícula n° 35.718 do Cartório de Registro de Imóveis de Araucária.\nXIV - lote de terreno urbano, de forma irregular, sob denominação \"X-21\", com a área de 331,20 m2 (trezentos e trinta e um metros e vinte decímetros quadrados), sito no bairro CAMPINA DA BARRA, desta Cidade, sem benfeitorias, confrontando-se: pela frente em 16,50 metros para a Rua dos Narcisos, pelo lado direito em 20,00 metros com o lote X-22; pelo lado esquerdo em 20,00 metros com a Rua dos Gerânios e finalmente pelos fundos em 16,62 metros com o lote X-20, conforme matrícula n° 35.719 do Cartório de Registro de Imóveis de Araucária.\nXV - lote de terreno urbano, sob denominação \"X-22\", com a área de 170,00 m2 (cento e setenta metros quadrados), sito no bairro CAMPINA DA BARRA, desta Cidade, sem benfeitorias, confrontando-se: pela frente em 8,50 metros para a Rua dos Narcisos, distante 16,50 metros da esquina com a Rua dos Gerânios, pelo lado direito em 20,00 metros com o lote\nX-23; pelo lado esquerdo em 20,00 metros com o lote X-21 e finalmente pelos fundos em 8,50 metros com o lote X-20, conforme matrícula n° 35.720 do Cartório de Registro de Imóveis de Araucária.\nXVI - lote de terreno urbano, sob denominação \"X-23\", com a área de 195,90 m2 (cento e noventa e cinco metros e noventa decímetros quadrados) sito no bairro CAMPINA DA BARRA, desta Cidade, sem benfeitorias, confrontando-se: pela frente em 10,00 metros para a Rua dos Narcisos, distante 25,00 metros da esquina com a Rua dos Gerânios, pelo lado direito em 20,00 metros com o lote X-1; pelo lado esquerdo em 20,00 metros com o lote X-22 e finalmente pelos fundos em 9,59 metros com o lote X-20, conforme matrícula n° 35.721 do Cartório de Registro de Imóveis de Araucária.\nXVII - lote de terreno urbano, de forma irregular, sob denominação \"Y\", sito no bairro CAMPINA DA BARRA, desta Cidade, com a área de 5.452,67 m2 (cinco mil, quatrocentos e cinquenta e dois metros e sessenta e sete decímetros quadrados), sendo 3.883,87 m2 (três mil, oitocentos e oitenta e três metros e oitenta e sete decímetros), de área de Preservação de Fundo de Vale, sem benfeitorias, confrontando-se: pela frente em 82,02 metros para a Rua dos Gerânios, distante 35,98 metros da Rua Begônia; pelo lado direito em linhas quebradas de 31,00 metros com o lote X-16 e 31,00 metros com o lote X-6; pelo lado esquerdo em linhas quebradas de 25,00 metros com o lote X-12, 17,92 metros com os lotes X-11 e X-12 e 37,16 metros com os lotes 01 e 02 da quadra F do Jardim Tupy; e, finalmente pelos fundos em 89,00 metros com a Rua Prímulas, conforme matrícula n° 38.579 do Cartório de Registro de Imóveis de Araucária.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Chefe do Poder Executivo fica autorizado a desafetar os lotes de terrenos urbanos transferidos, na eventualidade de estar sujeito a destinação específica.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Os imóveis aludidos nesta Lei serão utilizados pela Companhia Municipal de Habitação de Araucária para os fins previstos na Lei nº 1.559 de 19 de abril de 2005, alterada pelas Leis nºs 1.575 de 04 de julho de 2005, 1.640 de 18 de maio de 2006 e 2.008 de 03 de julho de 2009.\nParágrafo único. Os lotes doados reverterão automaticamente ao domínio do Município se, a qualquer tempo, for modificada a sua destinação.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 23 de fevereiro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.365, de 23 de fevereiro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-04364",
+   "short": "Lei 4364/2024",
+   "title": "Lei nº 4.364, de 23 de fevereiro de 2024",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1819",
+   "first_law": "lei-2024-04364",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-02-27",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2024/1819/4.364-2024.pdf",
+     "sha256": "b5bfc52b134418d2699df5481b45722cd0c3dbd4f6f444c4b03891b45d9837d1",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.364 DE 23 DE FEVEREIRO DE 2024.\nTransfere imóvel para a Companhia Municipal de Habitação de Araucária por doação, conforme especifica A CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica o Poder Executivo autorizado a transferir, por doação, com a finalidade de integrar recursos para a Companhia Municipal de Habitação de Araucária, criada pela Lei Municipal n° 1.559 de 19 de abril de 2005, alterada pelas Leis Municipais n°s 1.575 de 04 de julho de 2005, 1.640 de 18 de maio de 2006 e 2.008 de 03 de julho de 2009, o lote de terreno urbano, pertencente ao patrimônio do Município de Araucária, que abaixo se especifica:\nI - O lote de terreno urbano sob n° 01 (um) da quadra 09 (nove) da Planta JARDIM OLÍMPICO, desta Cidade, com a área de 1.616,55 m2 (hum mil seiscentos e dezesseis metros e cinquenta e cinco decímetros quadrados) sem benfeitorias, confrontando-se: pela frente em 48,00 metros para a rua sem denominação, pelo lado esquerdo em 62,70 metros com a rua sem denominação, e finalmente pelos fundos em 65,50 metros com área com área pertencente a José Kulka de forma triangular, das quais 928,50, são área de Fundo de Vale, conforme matrícula n° 19.032 do Cartório de Registro de Imóveis de Araucária.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Chefe do Poder Executivo fica autorizado a desafetar o lote de terreno urbano transferido, na eventualidade de estar sujeito a destinação específica.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O imóvel aludido nesta Lei será utilizado pela Companhia Municipal de Habitação de Araucária para os fins previstos na Lei nº 1.559 de 19 de abril de 2005, alterada pelas Leis nºs 1.575 de 04 de julho de 2005, 1.640 de 18 de maio de 2006 e 2.008 de 03 de julho de 2009.\nParágrafo único. O lote doado reverterá automaticamente ao domínio do Município se, a qualquer tempo, for modificada a sua destinação.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 23 de fevereiro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.364, de 23 de fevereiro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-04363",
+   "short": "Lei 4363/2024",
+   "title": "Lei nº 4.363, de 23 de fevereiro de 2024",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1820",
+   "first_law": "lei-2024-04363",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-02-28",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2024/1820/4.363-2024.pdf",
+     "sha256": "5f253e023153bd8bf7493aad3a7192e028434c49af0e74f459e23772fc6fb9b0",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.363 DE 23 DE FEVEREIRO DE 2024.\nTransfere imóvel para a Companhia Municipal de Habitação de Araucária por doação, conforme especifica.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica o Poder Executivo autorizado a transferir, por doação, com a finalidade de integrar recursos para a Companhia Municipal de Habitação de Araucária, criada pela Lei Municipal n° 1.559 de 19 de abril de 2005, alterada pelas Leis Municipais n°s 1.575 de 04 de julho de 2005, 1.640 de 18 de maio de 2006 e 2.008 de 03 de julho de 2009, o lote de terreno urbano, pertencente ao patrimônio do Município de Araucária, que abaixo se especifica:\nI - o lote de terreno urbano sob n° 2 (dois), da Quadra \"D\", da Planta JARDIM SANTA HELENA, com a área de 390,00 m (trezentos e noventa metros quadrados), confrontando-se: pela frente, em 13,00 m com a Rua n° 4; pelo lado direito, em 30,00 metros, com o lote 1; aos fundos, em 13,00 metros, com o lote 9; e, finalmente, pelo lado esquerdo, em 30,00 metros, com o lote 3, da referida Planta, conforme matrícula n° 3373 do Cartório de Registro de Imóveis de Araucária.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Chefe do Poder Executivo fica autorizado a desafetar o lote de terreno urbano transferido, na eventualidade de estar sujeito a destinação específica.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O imóvel aludido nesta Lei será utilizado pela Companhia Municipal de Habitação de Araucária para os fins previstos na Lei nº 1.559 de 19 de abril de 2005, alterada pelas Leis nºs 1.575 de 04 de julho de 2005, 1.640 de 18 de maio de 2006 e 2.008 de 03 de julho de 2009.\nParágrafo único. O lote doado reverterá automaticamente ao domínio do Município se, a qualquer tempo, for modificada a sua destinação.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 23 de fevereiro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.363, de 23 de fevereiro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-04362",
+   "short": "Lei 4362/2024",
+   "title": "Lei nº 4.362, de 19 de fevereiro de 2024",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1818",
+   "first_law": "lei-2024-04362",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-02-21",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2024/1818/4.362-2024_-_materia_publicada_no_dia_21_02_2024._edicao_1510_2023.pdf",
+     "sha256": "f4bbc5061fab629f2002c914601e16db00609abe3d577584c48cf9cd7b2f7fff",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.362 DE 19 DE FEVEREIRO DE 2024.\nInstitui o Programa \"Adote a Saúde\" no âmbito do município de Araucária e dá outras providências.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Institui o programa \"Adote a Saúde\" no âmbito do município de Araucária, com o objetivo de incentivar pessoas físicas e jurídicas, bem como a sociedade civil organizada, a contribuírem para a conservação e a manutenção das Unidades básicas de saúde (UBSs) do município.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A adesão ao \"Adote a Saúde\" dar-se-á das seguintes formas:\nI - doação de equipamentos e materiais pertinentes, após análise da Secretaria Municipal da Saúde;\nII - realização de obras de reforma e ampliação das UBSs, de acordo com o projeto elaborado ou aprovado pelo Executivo municipal; ou\nIII - conservação e manutenção das UBSs adotada.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º (VETADO)\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º (VETADO)\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º É de exclusiva responsabilidade do adotante a execução de projetos com verba, pessoal e materiais próprios, bem como a conservação e a manutenção das unidades de saúde, obedecendo-se estritamente ao termo de cooperação celebrado.\nParágrafo único. O adotante deverá apresentar, a cada 120 (cento e vinte) dias, a prestação de contas sobre os investimentos realizados e as melhorias promovidas na UBS adotada.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º (VETADO)\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º A adoção das UBSs não dará qualquer direito de uso ao adotante, o qual não poderá, em qualquer hipótese, prejudicar ou interferir na competência do Executivo Municipal na gestão da saúde e dos próprios municipais.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º A adesão ao \"Adote a Saúde\" dar-se-á sem prejuízo de eventual realização de ações na UBS adotada, como obras, reparos ou melhorias, por iniciativa do Executivo municipal.\nLei nº 4.362/2024 - pág. 2/2\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 19 de fevereiro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.362, de 19 de fevereiro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-04360",
+   "short": "Lei 4360/2024",
+   "title": "Lei nº 4.360, de 15 de janeiro de 2024",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1810",
+   "first_law": "lei-2024-04360",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-01-17",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2024/1810/4.360-2024_-_materia_publicada_no_dia_17_01_2024._edicao_1487_2023.pdf",
+     "sha256": "e8cf026515a1aceb7a5cc0d05c5595503bba37e2edaebfa74159cdb55383c9d0",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.360 DE 15 DE JANEIRO DE 2024.\nAutoriza o Executivo Municipal a Criar as Políticas Municipais de Saúde digital no âmbito do Sistema Único de Saúde (SUS) de Araucária.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "## CAPÍTULO I DAS DISPOSIÇÕES INICIAIS\nArt. 1º Fica criada a Política Municipal de Saúde Digital no âmbito do Sistema Único de Saúde (SUS) de Araucária, nos termos da Lei nº 8.080, DE 19 de setembro de 1990, com a finalidade de expansão e melhoria da rede de serviços de saúde, consolidando as diretrizes e avanço da qualidade e disponibilidade dos serviços do SUS para a população.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A Politica Municipal de Saúde Digital será composta por dois eixos integrados:\nI - E-saúde;\nII - Telessaúde.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "## CAPÍTULO II DO E-SAÚDE\nArt. 3º O E-Saúde abrange o uso de tecnologias da informação e comunicação no setor da saúde dotando de recursos inovadores que permitam uma gestão mais eficiente, incluindo serviços de saúde, vigilância em saúde, educação em saúde, conhecimento e pesquisa em saúde.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Os dados digitais inseridos, transmitidos, armazenados e recuperados eletronicamente servirão para fins assistenciais, educacionais e administrativos, tanto localmente quanto remotamente.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "## CAPÍTULO III DA TELESSAÚDE\nArt. 5º Para fins desta Lei entende-se por Telessaúde todo atendimento virtual e a distância, em situações em que os profissionais da saúde ou pacientes não estejam no mesmo local, mediadas por Tecnologias Digitais, de Informação e de Comunicação (TDICs), com a transmissão segura de dados e informações de saúde, por meio de texto, som, imagens ou outras formas necessárias para a prevenção, diagnóstico, tratamento e recuperação, incluindo prescrição medicamentosa, encaminhamentos, emissão de atestados e relatórios, e acompanhamento de pacientes.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Os atos dos profissionais de saúde, quando praticados na modalidade Telessaúde, terão validade tal qual os atos presenciais.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "## SEÇÃO I DAS MODALIDADES DA TELESSAÚDE\nArt. 7º A telessaúde poderá ser exercida nas seguintes modalidades de teleatendimentos:\nI - Teleconsulta;\nII - Teleinterconsulta;\nIII - Telediagnóstico;\nIV - Telemonitoramento;\nV - Teletriagem;\nVI - Teleorientação;\nVII - Telematriciamento; e\nVIII - Telerregulação.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "## Subseção I Da Teleconsulta\nArt. 8º A Teleconsulta é o atendimento virtual não presencial entre o profissional de saúde e o paciente em diferentes espaços geográficos, mediada por TDICs.\n§ 1º O estabelecimento da relação entre o profissional de saúde e o paciente poderá ser realizado de modo virtual, em primeira consulta e acompanhamento posterior, se necessário, desde que atenda o disposto nesta Lei.\n§ 2º O profissional de saúde deverá informar ao paciente as características inerentes ao uso da Teleconsulta, podendo ser acompanhada de uso ou não de aparelhos para realização de exame físico, podendo o profissional solicitar consulta presencial, conforme critérios clínicos.\n§ 3º Nos atendimentos de doenças crônicas ou doenças que requeiram acompanhamento por longo tempo deverá ser realizado presencialmente, com a equipe de saúde responsável, em intervalos não superiores a 180 (cento e oitenta) dias.\n§ 4º A qualquer tempo durante a consulta será direito, tanto do paciente quanto do profissional de saúde, optar pela interrupção do atendimento a distância, assim como optar pela consulta presencial, com respeito ao Termo de Consentimento Livre e Esclarecido pré-estabelecido entre o profissional e o paciente.\nDa Teleinterconsulta\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º A Teleinterconsulta é uma interação realizada entre profissionais de saúde ou de especialidades ou formações diferentes, por recursos digitais síncronos ou assíncronos, com ou sem a presença do paciente, para auxílio diagnóstico ou terapêutico, clínico ou cirúrgico.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "## Subseção III Do Telediagnóstico\nArt. 10. O Telediagnóstico consiste na avaliação de exames médicos à distância, realizada com o apoio das TDICs, com a transmissão de dados para emissão de laudo ou parecer do profissional de saúde na área relacionada ao procedimento.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "## Subseção IV Telemonitoramento\nArt. 11. O Telemonitoramento é o ato realizado sob coordenação, indicação, orientação e supervisão por um profissional de saúde para monitoramento ou vigilância a distância de parâmetros de saúde e/ou doença, por meio de avaliação e/ou aquisição direta de imagens, sinais e dados de equipamentos ou de dispositivos agregados ou implantáveis nos pacientes, conforme protocolos clínicos.\n§1º O Telemonitoramento inclui a coleta de dados clínicos, sua transmissão, processamento e manejo, sem que o paciente precise se deslocar até uma unidade de saúde.\n§ 2º Todos os resultados do Telemonitoramento, incluindo resultado de exames, avaliação clínica e prescrição e profissionais envolvidos deverão ser adequadamente registrados no prontuário do paciente.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "## Subseção V Da Teletriagem\nArt. 12. A Teletriagem é o ato realizado pelo profissional de saúde, incluindo o acolhimento de demanda espontânea, com avaliação dos sintomas do paciente, a distância, por intermédio das TDICs, para definição e direcionamento do paciente ao tipo adequado de assistência necessária.\nParágrafo único. Na Teletriagem, o profissional de saúde deverá registrar e destacar ao paciente que se trata apenas de acolhimento/indicação de risco e/ou impressão diagnóstica e de gravidade, não se confundindo com consulta.\n"
+      },
+      "art-0013": {
+       "label": "Art. 13",
+       "kind": "article",
+       "text": "## Subseção VI Da Teleorientação\nArt. 13. A teleorientação compreende orientações não presenciais aos pacientes, familiares, responsáveis em cuidados em relação à saúde, adequação de conduta clínica terapêutica já estabelecida, orientações gerais em pré-exames ou pós-exames diagnósticos, pós-intervenções clínico-cirúrgicas.\n"
+      },
+      "art-0014": {
+       "label": "Art. 14",
+       "kind": "article",
+       "text": "## Subseção VII Do Telematriciamento\nArt. 14. O telematriciamento é uma ferramenta de educação continuada, por intermédio das TDICs, de troca entre profissionais e equipes de saúde com foco na discussão dos casos e desenvolvimento de novas habilidades pelos profissionais envolvidos, promovendo a assertividade e resolutividade na Rede de Atenção à Saúde.\n"
+      },
+      "art-0015": {
+       "label": "Art. 15",
+       "kind": "article",
+       "text": "## Subseção VIII Da Telerregulação\nArt. 15. A telerregulação é o conjunto de ações complementares em sistemas de regulação, através de recursos tecnológicos inovadores, com o intuito de equacionar respostas adequadas às demandas existentes, promovendo acesso e equidade aos serviços, possibilitando a assistência à saúde.\n"
+      },
+      "art-0016": {
+       "label": "Art. 16",
+       "kind": "article",
+       "text": "## SEÇÃO II DO ATENDIMENTO POR TELESSAÚDE\n## Subseção I Da Autonomia do Profissional e Consentimento do Paciente\nArt. 16. Ao profissional de saúde será assegurada a autonomia em decidir se os recursos da Telessaúde são suficientes para a assistência adequada do paciente agendado, indicando o atendimento presencial sempre que entender necessário.\n"
+      },
+      "art-0017": {
+       "label": "Art. 17",
+       "kind": "article",
+       "text": "Art. 17. O paciente terá o direito de recusa ao atendimento na modalidade Telessaúde, com garantia do atendimento presencial, conforme disponibilidade, sempre que solicitado.\n"
+      },
+      "art-0018": {
+       "label": "Art. 18",
+       "kind": "article",
+       "text": "Art. 18. O paciente, ou seu representante legal, deverá autorizar o atendimento por Telessaúde e a transmissão de suas imagens e dados por intermédio de termo de concordância e consentimento, livre e esclarecido, enviados por meios eletrônicos ou de gravação de leitura do texto com a concordância.\n§ 1º Em todo atendimento por Telessaúde deverá ser assegurado consentimento explícito, no qual o paciente ou seu representante legal deve estar consciente de que as informações do atendimento estarão registradas no Sistema de Informação de Saúde vigente, em consonância com a Lei Geral de Proteção de Dados Pessoais (LGPD) (Lei n° 13.709/2018).\n§ 2º O termo de concordância e consentimento, que faz referência ao caput, deverá constar no prontuário do paciente.\nDas Ações e Serviços do TELESSAÚDE\n"
+      },
+      "art-0019": {
+       "label": "Art. 19",
+       "kind": "article",
+       "text": "Art. 19. O profissional de saúde deverá proporcionar linhas de cuidado ao paciente, visando a sua segurança e a qualidade da assistência, indicando o atendimento presencial na evidência de riscos.\n"
+      },
+      "art-0020": {
+       "label": "Art. 20",
+       "kind": "article",
+       "text": "Art. 20. O atendimento entre o profissional de saúde e o paciente, em qualquer das modalidades de Telessaúde, deverá ser efetuado por intermédio de TDICs em plataformas digitais que garantam a integridade, privacidade, segurança e o sigilo das informações.\n"
+      },
+      "art-0021": {
+       "label": "Art. 21",
+       "kind": "article",
+       "text": "Art. 21. As ações e serviços do Telessaúde ficam condicionadas às atribuições legais dos profissionais de saúde previstas na legislação que disciplina o exercício das respectivas profissões.\n"
+      },
+      "art-0022": {
+       "label": "Art. 22",
+       "kind": "article",
+       "text": "Art. 22. As ações e serviços de Telessaúde deverão:\nI - ser praticados por profissionais de saúde devidamente inscritos e regulares nos respectivos conselhos de fiscalização de exercício profissional;\nII - atender aos preceitos éticos de beneficência, não-maleficência, sigilo das informações, autonomia e demais normas deontológicas vigentes;\nIII - observar a livre decisão e o consentimento informado do paciente;\nIV - observar as normas, protocolos e orientações da Secretaria Municipal de Saúde de Araucária, Legislação Municipal, Estadual, Federal e do Ministério da Saúde, incluindo a notificação compulsória de doenças e outros agravos à saúde;\nV - seguir os preceitos éticos de cada profissão no exercício das atividades de saúde intermediadas à distância;\nVI - observado o mesmo padrão de qualidade assistencial que o adotado para o atendimento presencial;\nVII - promover a universalização do acesso dos cidadãos às ações e aos serviços de saúde; e\nVIII - observar os princípios da dignidade e valorização do profissional de saúde.\n"
+      },
+      "art-0023": {
+       "label": "Art. 23",
+       "kind": "article",
+       "text": "## Subseção III Do Registro em Prontuário e Tratamento de Dados\nArt. 23. O atendimento por Telessaúde deverá ser registrado em prontuário eletrônico do paciente, utilizando o sistema de informação em saúde vigente, atendendo aos padrões de representação, terminologia e interoperabilidade.\n"
+      },
+      "art-0024": {
+       "label": "Art. 24",
+       "kind": "article",
+       "text": "Art. 24. Nos serviços prestados por Telessaúde, os dados e imagens dos pacientes, constantes no registro do prontuário, deverão ser preservados, obedecendo às normas legais, pertinentes à guarda, ao manuseio, à integridade, à veracidade, à confidencialidade, à privacidade, à irrefutabilidade e à garantia do sigilo profissional das informações.\nParágrafo único. Os dados de anamnese e propedêuticos, os resultados de exames complementares e a conduta profissional adotada, relacionada ao atendimento por TELESSAÚDE deverão ser preservados sob guarda do profissional responsável pelo atendimento, ou do diretor/responsável técnico, no caso de prestação de serviços por empresa e/ou instituição.\n"
+      },
+      "art-0025": {
+       "label": "Art. 25",
+       "kind": "article",
+       "text": "Art. 25. É direito do paciente, ou do seu representante legal, solicitar e receber cópia digital e/ou impressa dos dados de seu registro do atendimento realizado por Telessaúde.\n"
+      },
+      "art-0026": {
+       "label": "Art. 26",
+       "kind": "article",
+       "text": "Art. 26. O manejo de dados pessoais e clínicos relacionados ao atendimento pelas modalidades de Telessaúde deve prestar obediência aos ditames das Leis Federais nºs 12.965, de 23 de abril de 2014 (Marco Civil da Internet), 12.842, de 10 de julho de 2013 (Lei do Ato Médico), 13.709, de 14 de agosto de 2018 (Lei Geral de Proteção de Dados), 8.078, de 11 de setembro de 1990 (Código de Defesa do Consumidor) e, nas hipóteses cabíveis, aos ditames da Lei Federal nº 13.787, de 27 de dezembro de 2018 (Lei do Prontuário Eletrônico), demais legislações correlatas ou normas que venham a substituí-las.\n"
+      },
+      "art-0027": {
+       "label": "Art. 27",
+       "kind": "article",
+       "text": "## CAPÍTULO IV DAS DISPOSIÇÕES FINAIS\nArt. 27. O Município deverá promover campanhas informativas a fim de esclarecer a população sobre a Saúde Digital no Sistema Municipal de Saúde.\n"
+      },
+      "art-0028": {
+       "label": "Art. 28",
+       "kind": "article",
+       "text": "Art. 28. Fica autorizado o Poder Executivo Municipal a contratualizar instituições privadas com ou sem fins lucrativos para gerenciamento, operacionalização e execução das ações e serviços em Saúde Digital no âmbito do Sistema Único de Saúde (SUS) de Araucária, sendo formalizada mediante contrato ou convênio, celebrado entre o ente público e a instituição privada, observadas as normas de direito público e legislação vigente.\n"
+      },
+      "art-0029": {
+       "label": "Art. 29",
+       "kind": "article",
+       "text": "Art. 29. Será obrigatório o registro das empresas intermediadoras de serviços médicos, assim consideradas as pessoas jurídicas que contratam, de forma direta ou indireta, profissionais de saúde para o exercício da Telessaúde, bem como o registro de um diretor técnico dessas empresas, nos respectivos Conselhos Regionais.\n"
+      },
+      "art-0030": {
+       "label": "Art. 30",
+       "kind": "article",
+       "text": "Art. 30. É recomendado como boa prática a capacitação em Telessaúde para os profissionais envolvidos no processo.\n"
+      },
+      "art-0031": {
+       "label": "Art. 31",
+       "kind": "article",
+       "text": "Art. 31. As despesas com a execução desta Lei correrão por conta das dotações orçamentárias próprias, suplementadas se necessário.\n"
+      },
+      "art-0032": {
+       "label": "Art. 32",
+       "kind": "article",
+       "text": "Art. 32. Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 15 de janeiro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.360, de 15 de janeiro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-04359",
+   "short": "Lei 4359/2024",
+   "title": "Lei nº 4.359, de 9 de janeiro de 2024",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1809",
+   "first_law": "lei-2024-04359",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-01-11",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2024/1809/4.359-2024_-_materia_publicada_no_dia_11_01_2024._edicao_1483_2024.pdf",
+     "sha256": "594a880743ebd7a1de009b4804b28038f0c419af756fa0f3788b4db50f44d10d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.359, DE 09 DE JANEIRO DE 2024.\nDenomina de Alfredo Gomes De Oliveira, logradouro público do Município, conforme especifica.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Denomina de Alfredo Gomes De Oliveira, logradouro público do Município de Araucária.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 09 de janeiro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.359, de 9 de janeiro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-04357",
+   "short": "Lei 4357/2024",
+   "title": "Lei nº 4.357, de 9 de janeiro de 2024",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1807",
+   "first_law": "lei-2024-04357",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-01-11",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2024/1807/4.357-2024_-_materia_publicada_no_dia_11_01_2024._edicao_1483_2024.pdf",
+     "sha256": "487e6772955e916dda3dc54c6e1e210c9cfe0ba7abd2d5fe69528a5abc4ab42a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.357, DE 09 DE JANEIRO DE 2024.\nFica instituído o Dia Municipal do Marceneiro e dá outras providências.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° Fica instituído no Calendário Oficial do Município de Araucária, o \"Dia Municipal do Marceneiro\", a ser comemorado no dia 19 de março de cada ano.\nParágrafo único. Esta Lei tem por objetivo principal homenagear todos os marceneiros que moram em Araucária e/ou trabalham na cidade.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 09 de janeiro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.357, de 9 de janeiro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-04356",
+   "short": "Lei 4356/2024",
+   "title": "Lei nº 4.356, de 9 de janeiro de 2024",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1806",
+   "first_law": "lei-2024-04356",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-01-11",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2024/1806/4.356-2024_-_materia_publicada_no_dia_11_01_2024._edicao_1483_2024.pdf",
+     "sha256": "b2d9378d59e14ec5201f5fc18c1ea470809053810fccea9474fcfaf2abb87b9d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.356, DE 09 DE JANEIRO DE 2024.\nInstitui a Semana Escolar de Prevenção e Combate à Violência contra Mulher nas Escolas da Rede Municipal de Ensino do Município de Araucária.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituída a Semana Escolar de Prevenção e Combate à Violência contra a Mulher nas Escolas da Rede Municipal de Ensino do Município de Araucária, a ser realizada anualmente no mês de março.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A Semana Escolar de Prevenção e Combate à Violência contra a Mulher poderá ser incluída no calendário oficial do município.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º São objetivos da Semana Escolar de Prevenção e Combate à Violência contra Mulher:\nI - Contribuir para o conhecimento da comunidade escolar acerca da Lei Federal nº 11.340, de 7 de agosto de 2006, conhecida como Lei Maria da Penha;\nII - Impulsionar as reflexões entre estudantes, profissionais da educação e comunidade escolar sobre a prevenção e o combate à violência contra a mulher;\nIII - Conscientizar adolescentes, jovens, adultos, estudantes e professores que compõem a comunidade escolar, sobre a importância do respeito aos direitos humanos e sobre a Lei federal n.º 13.104 de 9 de março de 2015, Lei do Feminicídio, prevenindo e evitando as práticas de violência contra a mulher;\nIV - Integrar a comunidade escolar no desenvolvimento de estratégias para o enfrentamento das diversas formas de violência contra a mulher;\nV - Abordar os mecanismos de assistência à mulher em situação de violência, divulgando a rede de proteção integrada existente no município, esclarecendo sobre a importância das denúncias nos casos de violência contra a mulher aos órgãos competentes;\nVI - Promover a Igualdade entre homens e mulheres, de modo a prevenir e combater a violência.\nLei nº 4.356/2024 - pág. 2/2\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O Poder Executivo poderá regulamentar essa lei para sua fiel execução.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 09 de janeiro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.356, de 9 de janeiro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-04355",
+   "short": "Lei 4355/2024",
+   "title": "Lei nº 4.355, de 8 de janeiro de 2024",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1805",
+   "first_law": "lei-2024-04355",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-01-10",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2024/1805/4.355-2024_-_materia_publicada_no_dia_10_01_2024._edicao_1482_2023.pdf",
+     "sha256": "7f0d8cb84ba3e3cb69256aedf2ddf963d5b94ceda74cf15f9d34837494e182b6",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.355, DE 08 DE JANEIRO DE 2024.\nObriga as farmácias instaladas no município de Araucária a disponibilizarem recipientes para recolhimento de medicamentos vencidos, dando-lhes o devido encaminhamento, nos termos da resolução 306/2004 da Anvisa.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º As farmácias localizadas no Município de Araucária, ficam obrigadas a disponibilizarem em seus estabelecimentos recipientes para o recolhimento apropriado de medicamentos vencidos.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Os recipientes ficarão situados em local de fácil acesso e percepção, contendo indicação expressa do fim a que se destina.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º As farmácias, drogarias e estabelecimentos congêneres deverão divulgar, em suas dependências, o serviço gratuito de descarte de medicamentos vencidos.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Após o devido recolhimento, as farmácias darão o correto destino aos remédios/medicamentos vencidos, como determina a Resolução 306/2004 da Agência Nacional de Vigilância Sanitária - Anvisa.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º (VETADO)\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Ao seu exclusivo critério, poderá o Executivo realizar campanhas educativas de divulgação do serviço de descarte de medicamentos.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º O Executivo regulamentará esta Lei no prazo de 90 (noventa) dias, contados da data de sua publicação.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 08 de janeiro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.355, de 8 de janeiro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-04354",
+   "short": "Lei 4354/2024",
+   "title": "Lei nº 4.354, de 4 de janeiro de 2024",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1804",
+   "first_law": "lei-2024-04354",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-01-10",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2024/1804/4.354-2024_-_materia_publicada_no_dia_10_01_2024._edicao_1482_2023.pdf",
+     "sha256": "e204f7845787e2c409dd779e4c521411789a4f47bf81f7193f304a61db3ab0ec",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.354, DE 04 DE JANEIRO DE 2024.\nAutoriza o Poder Executivo Municipal a realizar convênios com Universidades públicas e particulares, visando a concessão de estágios voluntários para os alunos matriculados em todos os cursos das referidas instituições de ensino.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° Fica o Poder Executivo Municipal autorizado a celebrar convênios com Universidades públicas e particulares, visando a concessão de estágios voluntários para os alunos matriculados em todos os cursos das referidas instituições de ensino, desde que sejam domiciliados no âmbito territorial do município de Araucária, é imperativo que seja apresentada comprovação de endereço.\nParágrafo único. Os estagiários poderão atuar em todos os órgãos da prefeitura, de acordo com a área do respectivo curso matriculado.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O presente convênio não gerará despesas decorrentes de sua execução uma vez que a prefeitura apenas disponibilizará o local para o desenvolvimento das atividades de estágio.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Para a realização dos projetos, programas ou ações que visem a efetivar os objetivos dos referidos convênios de que trata esta Lei, o Município de Araucária promoverá a celebração de termos aditivos e outros instrumentos legais que se façam necessários.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data da sua publicação.\nPrefeitura do Município de Araucária, 04 de janeiro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.354, de 4 de janeiro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-04353",
+   "short": "Lei 4353/2024",
+   "title": "Lei nº 4.353, de 4 de janeiro de 2024",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1802",
+   "first_law": "lei-2024-04353",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-01-08",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2024/1802/4.353-2024_-_materia_publicada_no_dia_08_01_2024._edicao_1480_2023.pdf",
+     "sha256": "6b95b448a9d1633c0d74d06d43acb1224b6d7538b4830b5c51c4584aa2930c6f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.353, DE 04 DE JANEIRO DE 2024.\nDenomina de Paulo Cezar Barbosa Lemes, logradouro público do Município, conforme especifica.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Denomina de Paulo Cezar Barbosa Lemes, logradouro público do Município de Araucária.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 04 de janeiro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.353, de 4 de janeiro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-04351",
+   "short": "Lei 4351/2024",
+   "title": "Lei nº 4.351, de 4 de janeiro de 2024",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1823",
+   "first_law": "lei-2024-04351",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-01-08",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2024/1823/4.351-2024_-_materia_publicada_no_dia_08_01_2024._edicao_1480_2024.pdf",
+     "sha256": "2353ca43b7d033f6bedc504a9cd9495f740b2fcac601957d4c2e52cc4f0c781c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.351, DE 04 DE JANEIRO DE 2024.\nDeclara de Utilidade Pública a Associação de Pais, Professores e Funcionários (APPF) do Centro Municipal de Educação Infantil CMEI Jihad Hissam Dehaini, conforme especifica.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º É declarada de Utilidade Pública a Associação de Pais, Professores e Funcionários (APPF) Centro Municipal de Educação Infantil - CMEI Jihad Hissam Dehaini, com sede na Rua Presidente Costa e Silva, 638-858 - Costeira, Araucária, inscrita no Cadastro Nacional de Pessoas Jurídicas - CNPJ sob o nº.\n48.221.067/0001-82 no Município de Araucária, Estado do Paraná.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A entidade distinguida, salvo motivo justo, a critério do Chefe do Poder Executivo, deverá apresentar em cada exercício, ao Executivo Municipal, relatório circunstanciado dos serviços prestados à coletividade araucariense, no ano precedente, no setor definido pelo seu Estatuto Social.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Cessarão os efeitos da declaração de utilidade pública se a entidade:\na) deixar de apresentar o relatório dos serviços prestados à coletividade por mais de 2 (dois) anos consecutivos, sem motivo justificado;\nb) substituir os fins previstos nos seus estatutos sem prévio conhecimento do Executivo Municipal, cuja alteração, todavia, não poderá modificar os objetivos do estatuto originário;\nc) alterar sua denominação dentro de 1 (um) ano e, após ocorrido o prazo, se pretender fazê-lo, deverá providenciar a averbação junto ao Cartório competente, bem como comunicar à Secretaria Municipal à qual deve prestação de contas;\nd) passar a remunerar os membros de sua Diretoria pelo exercício específico de suas funções;\ne) distribuir lucros, vantagens ou bonificações a dirigentes, associados ou mantenedores, sob qualquer forma;\nLei nº 4.351/2024 - pág. 2/2\nf) deixar de destinar a totalidade das rendas apuradas ao atendimento de finalidades previstas nos seus estatutos.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor a partir da data de sua publicação.\nPrefeitura do Município de Araucária, 04 de janeiro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.351, de 4 de janeiro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-04350",
+   "short": "Lei 4350/2024",
+   "title": "Lei nº 4.350, de 4 de janeiro de 2024",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1800",
+   "first_law": "lei-2024-04350",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-01-08",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2024/1800/4.350-2024_-_materia_publicada_no_dia_08_01_2024._edicao_1480_2023.pdf",
+     "sha256": "09b8772c60e8872cfd3fc570f00f5eb7cb844029ede8e89d817823c6894d1898",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.350, DE 04 DE JANEIRO DE 2024.\nDispõe sobre a obrigatoriedade de instalação de painéis eletrônicos (Painel Eletrônico da Transparência) no Pronto Atendimento Infantil (PAI) e Hospital Municipal de Araucária (HMA) no Município de Araucária.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° Determina que a gestora do Pronto Atendimento Infantil (PAI) e do Hospital Municipal de Araucária (HMA) deve implantar painel eletrônico (Painel Eletrônico da Transparência) no Pronto Atendimento Infantil (PAI) e no Hospital Municipal de Araucária (HMA).\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O painel, que deve obrigatoriamente ser instalado no Pronto Atendimento Infantil (PAI) e Hospital Municipal de Araucária (HMA), em local visível ao público (preferencialmente no ambiente de recepção de pacientes e visitantes) deve conter as seguintes informações de maneira clara e organizada:\nI - Adulto e pediatria: abrangendo, também, a emergência; quantidade de leitos totais, quantidade de leitos ocupados, quantidade de pacientes internados e em observação, quantidade de pacientes aguardando atendimento, hora da última atualização dos dados do painel e lotação geral da Unidade;\nII - Tempo estimado para atendimento na Unidade em que estiver instalado;\nIII - Especialidades médicas disponíveis na Unidade e nomes dos médicos plantonistas;\nParágrafo único. As informações do painel devem ser atualizadas em tempo real;\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Fica a critério da gestora do Pronto Atendimento Infantil (PAI) e do Hospital Municipal de Araucária o acréscimo de informações adicionais aos painéis as previstas no artigo anterior.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º A aquisição dos painéis e todos os demais equipamentos necessários para implantação e instalação dos painéis, além da própria atualização em Lei nº 4.350/2024 - pág. 2/2 tempo real dos dados é de total responsabilidade da gestora do Pronto Atendimento Infantil (PAI) e do Hospital Municipal de Araucária (HMA).\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º A gestora do Pronto Atendimento Infantil (PAI) e do Hospital Municipal de Araucária tem o prazo de 90 (noventa) dias corridos, a partir da data em que a presente Lei entrar em vigor, para que os painéis, com os devidos sistemas e equipamentos entrem em funcionamento efetivo.\nParágrafo único. O prazo a que se refere o caput deste artigo pode ser renovado uma única vez, por igual período, por meio de requerimento formal dirigido por escrito à Secretaria Municipal de Saúde de Araucária, que deverá, então, atender à solicitação em resposta formal dirigida por escrito à direção da gestora das Unidades.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º O Poder Executivo regulamentará, no que couber, a presente lei, objetivando sua melhor aplicação.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Esta lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 04 de janeiro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.350, de 4 de janeiro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-04349",
+   "short": "Lei 4349/2024",
+   "title": "Lei nº 4.349, de 4 de janeiro de 2024",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1799",
+   "first_law": "lei-2024-04349",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-01-08",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2024/1799/4.349-2024_-_materia_publicada_no_dia_08_01_2024._edicao_1480_2023.pdf",
+     "sha256": "d50e9ed76b67a9139ed1e9508438daf5456057200870fe18b4eb05654acace51",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.349, DE 04 DE JANEIRO DE 2024.\nInstitui a Campanha de Conscientização e Importância da Votação para os Conselheiros Tutelares e dá outras providências.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° Fica autorizado no Município de Araucária Campanha de Conscientização e Importância da Votação para os Conselheiros Tutelares.\nParágrafo único. Esta Lei tem por objetivo principal conscientizar os moradores da cidade, sobre a importância da escolha destes profissionais.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Caberá ao Poder Executivo regulamentar esta Lei, divulgando a mesma através dos meios de comunicação no que couber.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 04 de janeiro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.349, de 4 de janeiro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-04337",
+   "short": "Lei 4337/2024",
+   "title": "Lei nº 4.337, de 4 de janeiro de 2024",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1787",
+   "first_law": "lei-2024-04337",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-01-04",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2023/1787/4.337-2023_-_materia_publicada_no_dia_04_01_2024._edicao_1478_2023.pdf",
+     "sha256": "184e05293826d6d57e11d13c4babe0e3ed0cf24a1d92e56810f77039c02c04ec",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.337, DE 22 DE DEZEMBRO DE 2023.\nInstitui no Calendário Oficial do Município de Araucária o Dia Municipal da Caminhada e da Conscientização da prática desse Esporte, e dá outras providências.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído no calendário oficial do município de Araucária o Dia Mu-nicipal da Caminhada e Conscientização do Esporte, a ser realizado no primeiro domingo do mês de outubro.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Os eventos promovidos serão desenvolvidos sob a inspiração do tema de interesse esportivo, ambiental, cultural ou turístico, a ser definido pelas organizações participantes, com antecedência mínima de 90 (noventa) dias da data do evento.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O evento central do Dia Municipal da Caminhada e Conscientização do Esporte, compreenderá na realização de caminhadas abertas à população, com percursos alternativos, com roteiros de extensão e características adequadas para acomodar as diferentes condições de capacidade física dos participantes, bem como, panfletos explicativos sobre a importância da caminhada.\nParágrafo único. Na definição dos roteiros deverão ser observados critérios que privilegiem:\nI - As limitações das pessoas portadoras de necessidades especiais, dos idosos e das crianças;\nII - A inexistência de obstáculos ou elementos que possam gerar risco de acidentes;\nIII - A segurança e o bem-estar dos participantes.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta lei entrará em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 22 de dezembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.337, de 4 de janeiro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-04348",
+   "short": "Lei 4348/2024",
+   "title": "Lei nº 4.348, de 3 de janeiro de 2024",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1798",
+   "first_law": "lei-2024-04348",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-01-05",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2024/1798/4.348-2024_-_materia_publicada_no_dia_05_01_2024._edicao_1479_2023.pdf",
+     "sha256": "ed7e7a54e1f44ab444ee95af86d02694e9a8a7330b19b41ba46ab1cece584ffc",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.348, DE 03 DE JANEIRO DE 2024.\nDeclara de Utilidade Pública a Associação de Pais, Professores e Funcionários (APPF) do Centro Municipal de Educação Infantil CMEI Tereza Dias de Andrade conforme especifica.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeita, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º É declarada de Utilidade Pública a Associação de Pais, Professores e Funcionários (APPF) Centro Municipal de Educação Infantil - CMEI Tereza Dias de Andrade com sede na Rua Pinus-Eliotti, Nº 413 - Capela Velha, Araucária, inscrita no Cadastro Nacional de Pessoas Jurídicas (CNPJ) sob o nº. 47.663.655/0001-03, no Município de Araucária, Estado do Paraná.\nParágrafo único. À entidade beneficiada ficam asseguradas as prerrogativas e vantagens da legislação vigente.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A entidade distinguida, salvo motivo justo, a critério do Chefe do Poder Executivo, deverá apresentar em cada exercício, ao Executivo Municipal, relatório circunstanciado dos serviços prestados à coletividade araucariense, no ano precedente, no setor definido pelo seu Estatuto Social.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Cessarão os efeitos da declaração de utilidade pública se a entidade:\na) deixar de apresentar o relatório dos serviços prestados à coletividade por mais de 2 (dois) anos consecutivos, sem motivo justificado;\nb) substituir os fins previstos nos seus estatutos sem prévio conhecimento do Executivo Municipal, cuja alteração, todavia, não poderá modificar os objetivos do estatuto originário;\nc) alterar sua denominação dentro de 1 (um) ano e, após ocorrido o prazo, se pretender fazê-lo, deverá providenciar a averbação junto ao Cartório competente, bem como comunicar à Secretaria Municipal à qual deve prestação de contas;\nd) passar a remunerar os membros de sua Diretoria pelo exercício específico de suas funções;\nLei nº 4.348/2024 - pág. 2/2\ne) distribuir lucros, vantagens ou bonificações a dirigentes, associados ou mantenedores, sob qualquer forma;\nf) deixar de destinar a totalidade das rendas apuradas ao atendimento de finalidades previstas nos seus estatutos.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor a partir da data de sua publicação.\nPrefeitura do Município de Araucária, 03 de janeiro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.348, de 3 de janeiro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-04347",
+   "short": "Lei 4347/2024",
+   "title": "Lei nº 4.347, de 3 de janeiro de 2024",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1797",
+   "first_law": "lei-2024-04347",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-01-05",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2024/1797/4.347-2024_-_materia_publicada_no_dia_05_01_2024._edicao_1479_2023.pdf",
+     "sha256": "2cc37b56966d4b3f0050dbefac0505b244d5f16151cec3a0348974bf4336cb3d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.347, DE 03 DE JANEIRO DE 2024.\nDeclara de Utilidade Pública a Associação de Pais, Professores e Funcionários (APPF) do Centro Municipal de Educação Infantil CMEI Tereza de Benguela conforme especifica.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeita, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º É declarada de Utilidade Pública a Associação De Pais, Professores E Funcionários - (APPF) Centro Municipal de Educação Infantil - CMEI Tereza de Benguela com sede na Rua: Faisão, nº 1350 - Capela Velha, inscrita no Cadastro Nacional de Pessoas Jurídicas (CNPJ) sob o nº. 47.638.081/0001-13 no Município de Araucária, Estado do Paraná.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A entidade distinguida, salvo motivo justo, a critério do Chefe do Poder Executivo, deverá apresentar em cada exercício, ao Executivo Municipal, relatório circunstanciado dos serviços prestados à coletividade araucariense, no ano precedente, no setor definido pelo seu Estatuto Social.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Cessarão os efeitos da declaração de utilidade pública se a entidade:\na) deixar de apresentar o relatório dos serviços prestados à coletividade por mais de 2 (dois) anos consecutivos, sem motivo justificado;\nb) substituir os fins previstos nos seus estatutos sem prévio conhecimento do Executivo Municipal, cuja alteração, todavia, não poderá modificar os objetivos do estatuto originário;\nc) alterar sua denominação dentro de 1 (um) ano e, após ocorrido o prazo, se pretender fazê-lo, deverá providenciar a averbação junto ao Cartório competente, bem como comunicar à Secretaria Municipal à qual deve prestação de contas;\nd) passar a remunerar os membros de sua Diretoria pelo exercício específico de suas funções;\ne) distribuir lucros, vantagens ou bonificações a dirigentes, associados ou mantenedores, sob qualquer forma;\nLei nº 4.347/2024 - pág. 2/2\nf) deixar de destinar a totalidade das rendas apuradas ao atendimento de finalidades previstas nos seus estatutos.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor a partir da data de sua publicação.\nPrefeitura do Município de Araucária, 03 de janeiro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.347, de 3 de janeiro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-04346",
+   "short": "Lei 4346/2024",
+   "title": "Lei nº 4.346, de 3 de janeiro de 2024",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1796",
+   "first_law": "lei-2024-04346",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-01-05",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2024/1796/4.346-2024_-_materia_publicada_no_dia_05_01_2024._edicao_1479_2023.pdf",
+     "sha256": "f451901c655058d6d9ee05a433a7cd5ffa526d8950ff264d6288a61c978707eb",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.346, DE 03 DE JANEIRO DE 2024.\nDeclara de Utilidade Pública a Associação de Pais, Professores e Funcionários (APPF) do Centro Municipal de Educação Infantil CMEI Professora Verônica Panek Hass, conforme especifica.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeita, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º É declarada de Utilidade Pública a Associação de Pais, Professores e Funcionários (APPF) Centro Municipal de Educação Infantil - CMEI Professora Verônica Panek Hass com sede na Rua Judite Brunato Cantador, nº 100 - Iguaçu, inscrita no Cadastro Nacional de Pessoas Jurídicas - CNPJ sob o nº. 47.661.341/0001- 71, no Município de Araucária, Estado do Paraná.\nParágrafo único. À entidade beneficiada ficam asseguradas as prerrogativas e vantagens da legislação vigente.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A entidade distinguida, salvo motivo justo, a critério do Chefe do Poder Executivo, deverá apresentar em cada exercício, ao Executivo Municipal, relatório circunstanciado dos serviços prestados à coletividade araucariense, no ano precedente, no setor definido pelo seu Estatuto Social.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Cessarão os efeitos da declaração de utilidade pública se a entidade:\na) deixar de apresentar o relatório dos serviços prestados à coletividade por mais de 2 (dois) anos consecutivos, sem motivo justificado;\nb) substituir os fins previstos nos seus estatutos sem prévio conhecimento do Executivo Municipal, cuja alteração, todavia, não poderá modificar os objetivos do estatuto originário;\nc) alterar sua denominação dentro de 1 (um) ano e, após ocorrido o prazo, se pretender fazê-lo, deverá providenciar a averbação junto ao Cartório competente, bem como comunicar à Secretaria Municipal à qual deve prestação de contas;\nd) passar a remunerar os membros de sua Diretoria pelo exercício específico de suas funções;\nLei nº 4.346/2024 - pág. 2/2\ne) distribuir lucros, vantagens ou bonificações a dirigentes, associados ou mantenedores, sob qualquer forma;\nf) deixar de destinar a totalidade das rendas apuradas ao atendimento de finalidades previstas nos seus estatutos.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor a partir da data de sua publicação.\nPrefeitura do Município de Araucária, 03 de janeiro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.346, de 3 de janeiro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-04345",
+   "short": "Lei 4345/2024",
+   "title": "Lei nº 4.345, de 3 de janeiro de 2024",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1795",
+   "first_law": "lei-2024-04345",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-01-05",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2024/1795/4.345-2024_-_materia_publicada_no_dia_05_01_2024._edicao_1479_2023.pdf",
+     "sha256": "9121035596c89940962f57e7a0aabf3952bd2b9cf5c737219710dcdcb1540273",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.345, DE 03 DE JANEIRO DE 2024.\nDeclara de Utilidade Pública a Associação de Pais, Professores e Funcionários (APPF) do Centro Municipal de Educação Infantil CMEI Bernardo Muller Berneck conforme especifica.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeita, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º É declarada de Utilidade Pública a Associação de Pais, Professores e Funcionários (APPF) Centro Municipal de Educação Infantil - CMEI Bernardo Muller Berneck com sede na Rua Flamingo, 769 - Capela velha, inscrita no Cadastro Nacional de Pessoas Jurídicas - CNPJ sob o nº. 47.545.036/0001-14 no Município de Araucária, Estado do Paraná.\nParágrafo único. À entidade beneficiada ficam asseguradas as prerrogativas e vantagens da legislação vigente.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A entidade distinguida, salvo motivo justo, a critério do Chefe do Poder Executivo, deverá apresentar em cada exercício, ao Executivo Municipal, relatório circunstanciado dos serviços prestados à coletividade araucariense, no ano precedente, no setor definido pelo seu Estatuto Social.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Cessarão os efeitos da declaração de utilidade pública se a entidade:\na) deixar de apresentar o relatório dos serviços prestados à coletividade por mais de 2 (dois) anos consecutivos, sem motivo justificado;\nb) substituir os fins previstos nos seus estatutos sem prévio conhecimento do Executivo Municipal, cuja alteração, todavia, não poderá modificar os objetivos do estatuto originário;\nc) alterar sua denominação dentro de 1 (um) ano e, após ocorrido o prazo, se pretender fazê-lo, deverá providenciar a averbação junto ao Cartório competente, bem como comunicar à Secretaria Municipal à qual deve prestação de contas;\nd) passar a remunerar os membros de sua Diretoria pelo exercício específico de suas funções;\ne) distribuir lucros, vantagens ou bonificações a dirigentes, associados ou mantenedores, sob qualquer forma;\nf) deixar de destinar a totalidade das rendas apuradas ao atendimento de finalidades previstas nos seus estatutos.\nLei nº 4.345/2024 - pág. 2/2\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor a partir da data de sua publicação.\nPrefeitura do Município de Araucária, 03 de janeiro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.345, de 3 de janeiro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}
