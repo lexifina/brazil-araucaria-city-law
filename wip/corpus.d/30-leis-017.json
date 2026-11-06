@@ -1,0 +1,1667 @@
+{
+ "country": {
+  "code": "BR-PR-ARAUCARIA",
+  "name": "Araucária",
+  "slug": "brazil-araucaria-city",
+  "lang": "pt",
+  "tz": "America/Sao_Paulo",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Araucária (SAPL)",
+   "email": "sapl@araucaria.pr.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Araucária, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.araucaria.pr.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Araucária, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-06",
+   "licence": "Texts: Câmara Municipal de Araucária, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.araucaria.pr.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "29 acts in this part."
+  }
+ ],
+ "laws": {
+  "lei-2022-03989": {
+   "label": "Lei nº 3.989, de 26 de setembro de 2022",
+   "title": "Dispõe sobre a criação do programa cultural \"O Teatro vai à escola\" no âmbito do Município de Araucária.",
+   "kind": "law",
+   "enacted": "2022-09-26",
+   "published": "2022-09-28",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1431",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03988": {
+   "label": "Lei nº 3.988, de 26 de setembro de 2022",
+   "title": "Inclui campanha de prevenção ao câncer de pele \"Dezembro Laranja\", a ser realizada anualmente no referido mês, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2022-09-26",
+   "published": "2022-09-28",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1430",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03987": {
+   "label": "Lei nº 3.987, de 22 de setembro de 2022",
+   "title": "Transfere imóveis para a Companhia Municipal de Habitação de Araucária por doação, conforme especifica.",
+   "kind": "law",
+   "enacted": "2022-09-22",
+   "published": "2022-09-27",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1429",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03986": {
+   "label": "Lei nº 3.986, de 22 de setembro de 2022",
+   "title": "Transfere imóveis para a Companhia Municipal de Habitação de Araucária por doação, conforme especifica.",
+   "kind": "law",
+   "enacted": "2022-09-22",
+   "published": "2022-09-27",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1428",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03985": {
+   "label": "Lei nº 3.985, de 22 de setembro de 2022",
+   "title": "Transfere imóveis para a Companhia Municipal de Habitação de Araucária por doação, conforme especifica.",
+   "kind": "law",
+   "enacted": "2022-09-22",
+   "published": "2022-09-27",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1434",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03981": {
+   "label": "Lei nº 3.981, de 16 de setembro de 2022",
+   "title": "Transfere imóveis para a Companhia Municipal de Habitação de Araucária por doação, conforme especifica.",
+   "kind": "law",
+   "enacted": "2022-09-16",
+   "published": "2022-09-21",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1425",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03980": {
+   "label": "Lei nº 3.980, de 16 de setembro de 2022",
+   "title": "Autoriza o Poder Executivo de Araucária a Instituir o programa \"Adote um Atleta\".",
+   "kind": "law",
+   "enacted": "2022-09-16",
+   "published": "2022-09-21",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1424",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03979": {
+   "label": "Lei nº 3.979, de 15 de setembro de 2022",
+   "title": "Dispõe sobre a oferta de merenda escolar adequada para alunos diabéticos, hipertensos ou obesos na Rede Pública Municipal de Ensino e dá outras providências.",
+   "kind": "law",
+   "enacted": "2022-09-15",
+   "published": "2022-09-21",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1423",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03978": {
+   "label": "Lei nº 3.978, de 15 de setembro de 2022",
+   "title": "Autoriza o Poder Executivo Municipal a implantar em toda a rede de ensino Municipal de Araucária o Registro de Classe Online e dá outras providências.",
+   "kind": "law",
+   "enacted": "2022-09-15",
+   "published": "2022-09-21",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1422",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03976": {
+   "label": "Lei nº 3.976, de 8 de setembro de 2022",
+   "title": "Dispõe sobre atendimento preferencial para pessoas acometidas pela Esclerose Lateral Amiotrófica e Esclerose múltipla, conforme especifica.",
+   "kind": "law",
+   "enacted": "2022-09-08",
+   "published": "2022-09-09",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1414",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03975": {
+   "label": "Lei nº 3.975, de 8 de setembro de 2022",
+   "title": "Institui o programa \"Selo Amigos do Pet' do município de Araucária e dá outras providências.",
+   "kind": "law",
+   "enacted": "2022-09-08",
+   "published": "2022-09-09",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1413",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03973": {
+   "label": "Lei nº 3.973, de 8 de setembro de 2022",
+   "title": "Declara de utilidade pública a Associação Amigas do Bairro Campina da Barra.",
+   "kind": "law",
+   "enacted": "2022-09-08",
+   "published": "2022-09-09",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1411",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03972": {
+   "label": "Lei nº 3.972, de 8 de setembro de 2022",
+   "title": "Autoriza o Poder Executivo a instalar nas Unidades Básicas de Saúde - UBS informativos a respeito dos atendimentos realizados nas referidas unidades, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2022-09-08",
+   "published": "2022-09-09",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1410",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03971": {
+   "label": "Lei nº 3.971, de 1 de setembro de 2022",
+   "title": "Autoriza o Poder Executivo a abrir crédito adicional especial no orçamento do Município, com base em anulação parcial de dotação orçamentária, no valor de R$ 600.000,00 (seiscentos mil reais), na forma em que especifica abaixo.",
+   "kind": "law",
+   "enacted": "2022-09-01",
+   "published": "2022-09-05",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1409",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03969": {
+   "label": "Lei nº 3.969, de 1 de setembro de 2022",
+   "title": "Autoriza o Poder Executivo a abrir crédito adicional especial no orçamento do Município, com base em anulação parcial de dotação orçamentária, no valor de R$ 50.000,00 (cinquenta mil reais), na forma em que especifica abaixo.",
+   "kind": "law",
+   "enacted": "2022-09-01",
+   "published": "2022-09-05",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1407",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03968": {
+   "label": "Lei nº 3.968, de 1 de setembro de 2022",
+   "title": "Transfere imóveis, por doação, de propriedade do Município de Araucária para a Companhia Municipal de Habitação de Araucária - COHAB-Araucária, conforme especifica.",
+   "kind": "law",
+   "enacted": "2022-09-01",
+   "published": "2022-09-05",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1406",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03967": {
+   "label": "Lei nº 3.967, de 1 de setembro de 2022",
+   "title": "Transfere imóveis para a Companhia Municipal de Habitação de Araucária por doação, conforme especifica.",
+   "kind": "law",
+   "enacted": "2022-09-01",
+   "published": "2022-09-05",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1405",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03966": {
+   "label": "Lei nº 3.966, de 1 de setembro de 2022",
+   "title": "Transfere imóveis para a Companhia Municipal de Habitação de Araucária por doação, conforme especifica.",
+   "kind": "law",
+   "enacted": "2022-09-01",
+   "published": "2022-09-05",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1404",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03965": {
+   "label": "Lei nº 3.965, de 31 de agosto de 2022",
+   "title": "Autoriza o Poder Executivo Municipal a instituir o Programa NATAL SEM FOME no âmbito do Município de Araucária.",
+   "kind": "law",
+   "enacted": "2022-08-31",
+   "published": "2022-09-02",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1403",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03964": {
+   "label": "Lei nº 3.964, de 31 de agosto de 2022",
+   "title": "Dispõe sobre a instituição do Dia e da Semana Municipal de Combate ao Trabalho Infantil no Município de Araucária.",
+   "kind": "law",
+   "enacted": "2022-08-31",
+   "published": "2022-09-01",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1402",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03963": {
+   "label": "Lei nº 3.963, de 31 de agosto de 2022",
+   "title": "Concede o Título de Cidadão Honorário do Município de Araucária ao Padre Luiz Carlos Sartor, conforme especifica.",
+   "kind": "law",
+   "enacted": "2022-08-31",
+   "published": "2022-09-01",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1401",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03956": {
+   "label": "Lei nº 3.956, de 26 de agosto de 2022",
+   "title": "Transfere imóveis para a Companhia Municipal de Habitação de Araucária por doação, conforme especifica.",
+   "kind": "law",
+   "enacted": "2022-08-26",
+   "published": "2022-08-31",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1400",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03955": {
+   "label": "Lei nº 3.955, de 26 de agosto de 2022",
+   "title": "Acresce dispositivo à Lei Municipal nº 3.073/2016.",
+   "kind": "law",
+   "enacted": "2022-08-26",
+   "published": "2022-08-31",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1399",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03954": {
+   "label": "Lei nº 3.954, de 26 de agosto de 2022",
+   "title": "Dispõe sobre a instituição do programa \"Paternidade Responsável\" dentro do Município de Araucária.",
+   "kind": "law",
+   "enacted": "2022-08-26",
+   "published": "2022-08-31",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1398",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03953": {
+   "label": "Lei nº 3.953, de 26 de agosto de 2022",
+   "title": "Obriga bares, restaurantes, casas noturnas, organizadores de festas e similares a adotarem medidas de auxilio à mulher em situação de risco.",
+   "kind": "law",
+   "enacted": "2022-08-26",
+   "published": "2022-08-31",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1397",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03947": {
+   "label": "Lei nº 3.947, de 17 de agosto de 2022",
+   "title": "Altera a redação da Lei nº 3508, de 29 de agosto de 2019 que dispõe sobre os critérios de escolha mediante Consulta Pública à Comunidade Escolar para designação de Diretores e Diretores Auxiliares das Unidades Educacionais da Rede Pública Municipal de Ensino.",
+   "kind": "law",
+   "enacted": "2022-08-17",
+   "published": "2022-08-17",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1390",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03945": {
+   "label": "Lei nº 3.945, de 17 de agosto de 2022",
+   "title": "Adota o Piso Salarial Nacional dos Profissionais do Magistério no âmbito da Rede Pública Municipal de Ensino de Araucária.",
+   "kind": "law",
+   "enacted": "2022-08-17",
+   "published": "2022-08-17",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1388",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03943": {
+   "label": "Lei nº 3.943, de 11 de agosto de 2022",
+   "title": "Autoriza o Poder Executivo a abrir crédito adicional especial no orçamento do Município, com base em anulação total de dotação orçamentária, no valor de R$ 48.382,82 (quarenta e oito mil, trezentos e oitenta e dois reais e oitenta e dois centavos), na forma em que especifica abaixo.",
+   "kind": "law",
+   "enacted": "2022-08-11",
+   "published": "2022-08-15",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1387",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03942": {
+   "label": "Lei nº 3.942, de 11 de agosto de 2022",
+   "title": "Denomina de Dra. Marcelina Areias Horácio a sede do Conselho Tutelar Oeste, localizada na Rua Joaquina Tonchak, n° 880, Bairro Porto das Laranjeiras.",
+   "kind": "law",
+   "enacted": "2022-08-11",
+   "published": "2022-08-16",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1386",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2022-03989",
+   "short": "Lei 3989/2022",
+   "title": "Lei nº 3.989, de 26 de setembro de 2022",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1431",
+   "first_law": "lei-2022-03989",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-09-28",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2022/1431/lei_3.989-2022.pdf",
+     "sha256": "0d1ca1525bd3bbd85c956dcf159e234bd280ae97b987ac01a99d8a6cfe6b23c8",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.989, DE 26 DE SETEMBRO DE 2022 Dispõe sobre a criação do programa cultural \"O Teatro vai à escola\" no âmbito do Município de Araucária.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica criado o Programa Cultural \"O Teatro Vai à Escola\", no município de Araucária.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O programa tem por finalidade a apresentação de peças teatrais nas escolas municipais, pelo menos uma vez por semestre, durante o período letivo.\n§ 1º O programa atenderá os alunos da educação infantil e do ensino fundamental.\n§ 2º Na seleção das peças teatrais a serem apresentadas nas escolas a administração municipal dará preferência a produções locais.\n§ 3º Ao final das apresentações, serão realizadas palestras/oficinas, que poderão ser consideradas atividades pedagógicas.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Para os fins do artigo anterior, a administração municipal poderá elaborar e distribuir, semestralmente, aos estabelecimentos de ensino envolvidos, material informativo com a programação específica.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta lei entrará em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 26 de setembro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.989, de 26 de setembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03988",
+   "short": "Lei 3988/2022",
+   "title": "Lei nº 3.988, de 26 de setembro de 2022",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1430",
+   "first_law": "lei-2022-03988",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-09-28",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2022/1430/lei_3.988-2022.pdf",
+     "sha256": "e95b9c097f46935bd04fddfb3af57fb971d6532d1bd078787df963d91ae6eac3",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.988, DE 26 DE SETEMBRO DE 2022 Inclui a campanha de prevenção ao câncer de pele \"Dezembro Laranja\", a ser realizada anual-mente no referido mês, e dá outras providências.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica incluída no calendário oficial de eventos do município de Araucária a campanha de prevenção e disgnóstico do câncer de pele \"Dezembro Laranja\", a ser realizada anualmente no referido mês.\nParágrafo único. Dezembro Laranja é uma campanha que tem como objetivo conscientizar a população sobre o câncer de pele.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A data a que se refere o caput art. 1º poderá ser realizada anualmente com reuniões, palestras, seminários ou outros eventos.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° Os recursos necessários para atender as despesas com execução desta Lei serão obtidos mediante doações e campanhas, sem acarretar ônus para o Município.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4",
+       "kind": "article",
+       "text": "Art. 4 Esta lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 26 de setembro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.988, de 26 de setembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03987",
+   "short": "Lei 3987/2022",
+   "title": "Lei nº 3.987, de 22 de setembro de 2022",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1429",
+   "first_law": "lei-2022-03987",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-09-27",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2022/1429/lei_3.987-2022.pdf",
+     "sha256": "28545aab1dfef56a04867abce205eeba98876f3ce27098ae5f2a247467ffc835",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.987, DE 22 DE SETEMBRO DE 2022 Transfere imóveis para a Companhia Municipal de Habitação de Araucária por doação, conforme especifica.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica o Poder Executivo autorizado a transferir, por doação, com a finalidade de integrar recursos para a Companhia Municipal de Habitação de Araucária, criada pela Lei Municipal n° 1.559 de 19 de abril de 2005, alterada pelas Leis Municipais n°s 1.575 de 04 de julho de 2005, 1.640 de 18 de maio de 2006 e 2.008 de 03 de julho de 2009, os lotes de terrenos urbanos, pertencentes ao patrimônio do Município de Araucária, que abaixo se especifica:\nI - lote de terreno urbano de forma irregular, sob denominação \"A2\", com a área de 260,63 m2 (duzentos e sessenta metros e sessenta e três decímetros quadrados), sito no lugar CAMPINA DA BARRA, deste Município de Araucária, sem benfeitorias, confrontando-se: pela frente em 11,91 metros para a Rua das Dálias; pelo lado direito em linhas quebradas 2,55 metros para a Rua das Dálias e 21,15 metros com o lote A1; pelo lado esquerdo em 21,50 metros com o lote A3 e pelos fundos em 11,60 metros com o lote A1, conforme matrícula n° 34.383 do Cartório de Registro de Imóveis de Araucária.\nII - lote de terreno urbano de forma irregular, sob denominação \"A3\", com a área de 206,30 m2 (duzentos e seis metros e trinta decímetros quadrados), sito no lugar CAMPINA DA BARRA, deste Município de Araucária, sem benfeitorias, confrontado-se: pela frente em 8,19 metros para a Rua das Dálias; pelo lado direito em 21,50 metros com o lote A2; pelo lado esquerdo em 21,70 metros com o lote A4 e pelos fundos em 11,01 metros com o lote A1, conforme matrícula n° 34.384 do Cartório de Registro de Imóveis de Araucária.\nIII - lote de terreno urbano de forma irregular, sob denominação \"A4\", com a área de 230,03 m2 (duzentos e trinta metros e três decímetros quadrados), sito no lugar CAMPINA DA BARRA, deste Município de Araucária, sem benfeitorias, confrontando-se: pela frente em 11,60 metros para a Rua das Dálias; pelo lado direito em 21,70 metros com o lote A3;\npelo lado esquerdo em 21,53 metros com o lote A5 e pelos fundos em 9,81 metros com o lote A1, conforme matrícula n° 34.385 do Cartório de Registro de Imóveis de Araucária.\nIV - lote de terreno urbano de forma irregular, sob denominação \"A5\", com a área de 189,36 m2 (cento e oitenta e nove metros e trinta e seis decímetros quadrados), sito no pela frente em 9,12 metros para a Rua das Dálias; pelo lado direito em 21,53 metros com o lote A4; pelo lado esquerdo em 21,51 metros com o lote A6 e pelos fundos em 8,51 metros com o lote\nV - lote de terreno urbano de forma irregular, sob denominação \"A6\", com a área de 236,47 m2 (duzentos e trinta e seis metros e quarenta e sete decímetros quadrados), sito no pela frente em 10,02 metros para a Rua das Dálias; pelo lado direito em 21,51 metros com o lote A5; pelo lado esquerdo em 21,65 com o lote A1 e pelos fundos em 12,00 metros com o lote A1, conforme matrícula n° 34.387 do Cartório de Registro de Imóveis de Araucária.\nVI - lote de terreno urbano de forma irregular, sob denominação \"A7\", com a área de 258,74 m2 (duzentos e cinquenta e oito metros e setenta e quatro decímetros quadrados), sito no lugar CAMPINA DA BARRA, deste Município de Araucária, sem benfeitorias, confrontando-se: pela frente em 10,05 metros para a Rua das Dálias; pelo lado direito em 25,09 metros com o lote A1; pelo lado esquerdo em 25,17 metros com o lote A8 e pelos fundos em 10,67 metros com o lote A1, conforme matrícula n° 34.388 do Cartório de Registro de Imóveis de Araucária.\nVII - lote de terreno urbano de forma irregular, sob denominação \"A8\", com a área de 301,60 m2 (trezentos e um metros e sessenta decímetros quadrados), sito no lugar CAMPINA DA BARRA, deste Município de Araucária, sem benfeitorias, confrontando-se: pela frente em 11,90 metros para a Rua das Dálias; pelo lado direito em 25,17 metros com o lote A7;\npelo lado esquerdo em 25,22 com o lote A9 e pelos fundos em 12,25 metros com o lote A1, conforme matrícula n° 34.389 do Cartório de Registro de Imóveis de Araucária.\nVIII - lote de terreno urbano de forma irregular, sob denominação \"A9\", com a área de 257,16 m2 (duzentos e cinquenta e sete metros e dezesseis decímetros quadrados), sito no lugar CAMPINA DA BARRA, desde Município de Araucária, sem benfeitorias, confrontando-se:\npela frente em 10,27 metros para a Rua das Dálias; pelo lado direito em 25,22 metros com o lote A8; pelo lado esquerdo em 25,22 metros com o lote A10 e pelos fundos em 10,32 metros com o lote A1, conforme matrícula n° 34.390 do Cartório de Registro de Imóveis de Araucária.\nIX - lote de terreno urbano de forma irregular, sob denominação \"A10\", com a área de 243,01 m2 (duzentos e quarenta e três metros e um decímetro quadrado), sito no lugar CAMPINA DA BARRA, deste Município de Araucária, sem benfeitorias, confrontando-se: pela frente em 10,44 metros para a Rua das Dálias; pelo lado direito em 25,22 metros com o lote A9;\npelo lado esquerdo em 25,10 metros com o lote A11 e pelos fundos em 9,27 metros com o lote A1, conforme matrícula n° 34.391 do Cartório de Registro de Imóveis de Araucária.\nX - lote de terreno urbano de forma irregular, sob denominação \"A11\", com a área de 248,07 m2 (duzentos e quarenta e oito metros e sete decímetros quadrados), sito no lugar CAMPINA DA BARRA, deste Município de Araucária, sem benfeitorias, confrontando-se: pela frente em 9,80 metros para a Rua das Dálias; pelo lado direito em 25,10 metros com o lote A10;\npelo lado esquerdo em 25,10 metros com o lote A12 e pelos fundos em 9,88 metros com o lote A1, conforme matrícula n° 34.392 do Cartório de Registro de Imóveis de Araucária.\nXI - lote de terreno urbano de forma irregular, sob denominação \"A12\", com a área de 267,01 m2 (duzentos e sessenta e sete metros e um decímetro quadrado), sito no lugar CAMPINA DA BARRA, deste Município de Araucária, sem benfeitorias, confrontando-se: pela frente em 10,00 metros para a Rua das Dálias; pelo lado direito em 25,10 metros com o lote A11;\npelo lado esquerdo em 25,25 metros com o lote A13 e pelos fundos em 11,29 metros com o lote\nXII - lote de terreno urbano de forma irregular, sob denominação \"A13\", com a área de 236,28 m2 (duzentos e trinta e seis metros e vinte e oito decímetros quadrados), sito no pela frente em 10,71 metros para a Rua das Dálias; pelo lado direito em 25,25 metros com o lote A12; pelo lado esquerdo em 25,02 metros com o lote A14 e pelos fundos em 8,22 metros com o lote A1, conforme matrícula n° 34.394 do Cartório de Registro de Imóveis de Araucária.\nXIII - lote de terreno urbano de forma irregular, sob denominação \"A14\", com a área de 231,08 m2 (duzentos e trinta e um metros e oito decímetros quadrados), sito no lugar CAMPINA DA BARRA, deste Município de Araucária, sem benfeitorias, confrontando-se: pela frente em 11,00 metros para a Rua das Dálias; pelo lado direito em 25,02 metros com o lote A13;\npelo lado esquerdo em 25,12 metros com a área de propriedade de José Samek e pelos fundos em 7,50 metros com o lote A1, conforme matrícula n° 34.395 do Cartório de Registro de Imóveis de Araucária.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Chefe do Poder Executivo fica autorizado a desafetar os lotes de terrenos urbanos transferidos, na eventualidade de estarem sujeitos a destinação específica.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O imóvel aludido nesta Lei será utilizado pela Companhia Municipal de Habitação de Araucária para os fins previstos na Lei nº 1.559 de 19 de abril de 2005, alterada pelas Leis nºs 1.575 de 04 de julho de 2005, 1.640 de 18 de maio de 2006 e 2.008 de 03 de julho de 2009.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 22 de setembro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.987, de 22 de setembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03986",
+   "short": "Lei 3986/2022",
+   "title": "Lei nº 3.986, de 22 de setembro de 2022",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1428",
+   "first_law": "lei-2022-03986",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-09-27",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2022/1428/lei_3.986-2022.pdf",
+     "sha256": "25956e50ec765f68ba379721ffd19f880410f9c5e7a8cfc6ccfb9832fb5206c4",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.986, DE 22 DE SETEMBRO DE 2022 Transfere imóveis para a Companhia Municipal de Habitação de Araucária por doação, conforme especifica.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica o Poder Executivo autorizado a transferir, por doação, com a finalidade de integrar recursos para a Companhia Municipal de Habitação de Araucária, criada pela Lei Municipal n° 1.559 de 19 de abril de 2005, alterada pelas Leis Municipais n°s 1.575 de 04 de julho de 2005, 1.640 de 18 de maio de 2006 e 2.008 de 03 de julho de 2009, os lotes de terrenos urbanos, pertencentes ao patrimônio do Município de Araucária, que abaixo se especifica:\nI - lote de terreno urbano sob n° 1 (hum) da quadra \"F\" da Planta JARDIM SANTA HELENA, com a área de 1.408,00 m² (hum mil e quatrocentos e oito metros quadrados), de forma triangular, confrontando-se: por um lado, em 128,00m, com a Rua nº 6; por outro lado, em 130 m, com Albano Boutin; e, por outro lado, em 22,00 m, com a Rua n° 1, conforme matrícula n° 2.574 do Cartório de Registro de Imóveis de Araucária.\nII - o lote de terreno urbano, de forma irregular, sob denominação 1-A, da quadra \"J\" da Planta JARDIM MENINO DEUS, sito no bairro COSTEIRA, desta Cidade, com área de 232,09m2 (duzentos e trinta e dois metros e nove decímetros quadrados), sem benfeitorias, confrontando-se: pela frente em 11,55 metros para a Rua Aristides Hitner; pelo lado direito em 20,15 metros com a Rua Bernardino Lemos; pelo lado esquerdo em 18,34 metros com o lote 1-B;\ne, finalmente pelos fundos em 12,67 metros com o lote 1-A da quadra 30 do Jardim Chantilly, conforme matrícula n° 38.990 do Cartório de Registro de Imóveis de Araucária.\nIII - o lote de terreno urbano, de forma irregular, sob denominação 1-B, da quadra \"J\" da Planta JARDIM MENINO DEUS, sito no bairro COSTEIRA, desta Cidade, com área de 177,14m2 (cento e setenta e sete metros e quatorze decímetros quadrados), sem benfeitorias, confrontando-se: pela frente em 10,10 metros para a Rua Aristides Hitner, distante 11,55 metros da Rua Bernardino Lemos; pelo lado direito em 18,34 metros com o lote 1-A; pelo lado esquerdo em 16,88 metros com o lote 1-C; e, finalmente, pelos fundos em 10,07 metros com o lote A-1 da quadra 30 do Jardim Chantilly, conforme matrícula n° 38.991 do Cartório de Registro de Imóveis de Araucária.\nIV - o lote de terreno urbano, de forma irregular, sob denominação 1-C, da quadra \"J\" da Planta JARDIM MENINO DEUS, sito no bairro COSTEIRA, desta Cidade, com área de 145,68m2 (cento e quarenta e cinco metros e sessenta e oito decímetros quadrados), sem benfeitorias, confrontando-se: pela frente em 9,00 metros para a Rua Aristides Hitner, distante 21,65 metros da Rua Bernardino Lemos; pelo lado direito em 16,88 metros com o lote 1-B; pelo lado esquerdo em 15,58 metros com o lote 1-D; e, finalmente, pelos fundos em 9,00 metros com o Lei nº 3.986/2022 - pág. 2/2 lote A-1 da quadra 30 do Jardim Chantilly, conforme matrícula n° 38.992 do Cartório do Registro de Imóveis de Araucária.\nV - o lote de terreno urbano, de forma irregular, sob denominação 1-D, da quadra \"J\", da Planta JARDIM MENINO DEUS, sito no bairro COSTEIRA, desta Cidade, com área de 142,72m2 (cento e quarenta e dois metros e setenta e dois decímetros quadrados), sem benfeitorias, confrontando-se: pela frente em 10,00 metros para a Rua Aristides Hitner, distante 30,65 metros da Rua Bernardino Lemos; pelo lado direito em 15,68 metros com o lote 1-C; pelo lado esquerdo em linhas quebradas de 12,01 metros com o lote 1-E e 2,30 metros com o lote 16 da quadra 01 do Jardim Planalto, totalizando 14,31 metros; e, finalmente, pelos fundos em 8,81 metros com o lote A-1 da quadra 30 do Jardim Chantilly, conforme matrícula n° 38.993 do Cartório de Registro de Imóveis de Araucária.\nVI - o lote de terreno urbano, de forma irregular, sob denominação 1-E, da quadra \"J\" da Planta JARDIM MENINO DEUS, sito no bairro COSTEIRA, desta Cidade, com área de 358,11m2 (trezentos e cinquenta e oito metros e onze decímetros quadrados), sem benfeitorias, confrontando-se: pela frente em 44,49 metros para a Rua Aristides Hitner, distante 40,65 metros da Rua Bernardino Lemos; pelo lado direito em 12,01 metros com o lote 1-D; pelo lado esquerdo em 7,00 metros com o lote 1 da quadra F do Jardim Santa Helena; e, finalmente, pelos fundos em linhas quebradas de 16,95 metros com os lotes 14 e 15 da quadra 01 do Jardim Planalto e 27,55 metros com os lotes 15 e 16 da quadra 01 do Jardim Planalto, totalizando 44,50 metros, conforme matrícula n° 38.994 do Cartório de Registro de Imóveis de Araucária.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Chefe do Poder Executivo fica autorizado a desafetar os lotes de terrenos urbanos transferidos, na eventualidade de estarem sujeitos a destinação específica.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Os imóveis aludidos nesta Lei serão utilizados pela Companhia Municipal de Habitação de Araucária para os fins previstos na Lei nº 1.559 de 19 de abril de 2005, alterada pelas Leis nºs 1.575 de 04 de julho de 2005, 1.640 de 18 de maio de 2006 e 2.008 de 03 de julho de 2009.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 22 de setembro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.986, de 22 de setembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03985",
+   "short": "Lei 3985/2022",
+   "title": "Lei nº 3.985, de 22 de setembro de 2022",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1434",
+   "first_law": "lei-2022-03985",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-09-27",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2022/1434/lei_3.985-2022.pdf",
+     "sha256": "b2868d7cad75fee93ba3490dd70c7e82f0b23f85846a68eed2864c158d114914",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.985, DE 22 DE SETEMBRO DE 2022 Transfere imóveis para a Companhia Municipal de Habitação de Araucária por doação, conforme especifica.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica o Poder Executivo autorizado a transferir, por doação, com a finalidade de integrar recursos para a Companhia Municipal de Habitação de Araucária, criada pela Lei Municipal n° 1.559 de 19 de abril de 2005, alterada pelas Leis Municipais n°s 1.575 de 04 de julho de 2005, 1.640 de 18 de maio de 2006 e 2.008 de 03 de julho de 2009, o lote de terreno urbano, pertencente ao patrimônio do Município de Araucária, que abaixo se especifica:\nI - lote de terreno urbano, sob o nº 01 (hum) da quadra \"H\" da Planta JARDIM GRALHA AZUL, com área de 528,00 m2 (quinhentos e vinte e oito metros quadrados), confrontando-se: pela frente, em 16,00 metros com a Rua nº 1; pelo lado direito, em 37,00 metros, com a Rua n° 7; aos fundos, com a Coudelaria de Tindiquera; e, pelo lado esquerdo, em 29,00 metros, com o lote n° 2, conforme matrícula n° 1.435 do Cartório de Registro de Imóveis de Araucária.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Chefe do Poder Executivo fica autorizado a desafetar os lotes de terrenos urbanos transferidos, na eventualidade de estarem sujeitos a destinação específica.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O imóvel aludido nesta Lei será utilizado pela Companhia Municipal de Habitação de Araucária para os fins previstos na Lei nº 1.559 de 19 de abril de 2005, alterada pelas Leis nºs 1.575 de 04 de julho de 2005, 1.640 de 18 de maio de 2006 e 2.008 de 03 de julho de 2009.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 22 de setembro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.985, de 22 de setembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03981",
+   "short": "Lei 3981/2022",
+   "title": "Lei nº 3.981, de 16 de setembro de 2022",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1425",
+   "first_law": "lei-2022-03981",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-09-21",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2022/1425/lei_3.981-2022.pdf",
+     "sha256": "dd551c49b9bda461330f7f2463f02f49d91e7beb0ed681540e67892b64c7578f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.981, DE 16 DE SETEMBRO DE 2022 Transfere imóveis para a Companhia Municipal de Habitação de Araucária por doação, conforme especifica.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica o Poder Executivo autorizado a transferir, por doação, com a finalidade de integrar recursos para a Companhia Municipal de Habitação de Araucária, criada pela Lei Municipal n° 1.559 de 19 de abril de 2005, alterada pelas Leis Municipais n°s 1.575 de 04 de julho de 2005, 1.640 de 18 de maio de 2006 e 2.008 de 03 de julho de 2009, o lote de terreno urbano, pertencente ao patrimônio do Município de Araucária, que abaixo se especifica:\nI - lote de terreno urbano sob n° 06 (seis) da quadra 03 (três) da Planta JARDIM SANTA CLARA, desta Cidade com a área de 260,00 m² (duzentos e sessenta metros quadrados) confrontando-se: pela frente em 13,00 metros com a Rua Malva; pelo lado direito em 20,00 metros com a Rua Magnólia; pelo lado esquerdo em 20,00 metros com o lote 05 e pelos fundos em 13,00 metros com o lote 08, conforme matrícula n° 21.646 do Cartório de Registro de Imóveis de Araucária.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Chefe do Poder Executivo fica autorizado a desafetar os lotes de terrenos urbanos transferidos, na eventualidade de estarem sujeitos a destinação específica.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O imóvel aludido nesta Lei será utilizado pela Companhia Municipal de Habitação de Araucária para os fins previstos na Lei nº 1.559 de 19 de abril de 2005, alterada pelas Leis nºs 1.575 de 04 de julho de 2005, 1.640 de 18 de maio de 2006 e 2.008 de 03 de julho de 2009.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 16 de setembro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.981, de 16 de setembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03980",
+   "short": "Lei 3980/2022",
+   "title": "Lei nº 3.980, de 16 de setembro de 2022",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1424",
+   "first_law": "lei-2022-03980",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-09-21",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2022/1424/lei_3.980-2022.pdf",
+     "sha256": "401ac61b6b03901f0a87d138f4127b4a80f11a77d92e19693593c38a1410a0fd",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.980, DE 16 DE SETEMBRO DE 2022 Autoriza o Poder Executivo de Araucária a Insti-tuir o programa \"Adote um Atleta\".\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica autorizado o Município de Araucária a instituir o programa de incentivo fiscal ao esporte amador e profissional \"Adote um Atleta\".\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O programa \"Adote um Atleta\" tem como principal objetivo incentivar o esporte, prática e o desenvolvimento de atletas amadores e profissionais do Município de Araucária.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Para ser beneficiário do programa instituído por esta Lei o atleta amador deverá residir no Município de Araucária há pelo menos um ano, enquanto ao atleta profissional fica dispensada a residência no Município, este poderá fazer jus a tal benefício se representar a cidade de Araucária em evento esportivo profissional e oficial.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Poderão adotar atletas pessoas físicas ou jurídicas que sejam sujeitos passivos da obrigação tributária.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º As especificidades normativas para o alcance da finalidade desta Lei deverá ser elaborada pela Secretaria Municipal de Esporte e Lazer e normatizada por Decreto do Chefe do Poder Executivo.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Esta lei entrará em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 16 de setembro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.980, de 16 de setembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03979",
+   "short": "Lei 3979/2022",
+   "title": "Lei nº 3.979, de 15 de setembro de 2022",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1423",
+   "first_law": "lei-2022-03979",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-09-21",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2022/1423/lei_3.979-2022.pdf",
+     "sha256": "205adb0751e22809066af4e70f43795120314c65eb370650d157be6c83fc9bc9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.979, DE 15 DE SETEMBRO DE 2022 Dispõe sobre a oferta de merenda escolar ade-quada para alunos diabéticos, hipertensos ou obesos na Rede Pública Municipal de Ensino e dá outras providências.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituída a obrigatoriedade de oferta, por parte do Poder Executivo, de alimentação escolar diferenciada para alunos diabéticos, hipertensos, obesos e acometidos por outras moléstias devidamente comprovadas matriculados na Rede pública Municipal de Ensino.\nParágrafo Único. Todos os casos de doenças deverão ser comprovados por atestado médico.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O cardápio da alimentação de que trata o artigo 1° para alunos diabéticos, hipertensos e obesos será elaborado e desenvolvido pela Secretaria Municipal de Saúde.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A Secretaria Municipal de Educação deverá elaborar relação completa de todos os alunos matriculados na Rede Municipal de Ensino que sejam portadores de diabetes, hipertensão e obesidade para que estes recebam alimentação adequada.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4°",
+       "kind": "article",
+       "text": "Art. 4° O Executivo Municipal poderá firmar convênios com entidades da sociedade civil, em conjunto com a Secretaria Municipal de Saúde, para a realização dos exames necessários à constatação de diabetes, de hipertensão e de obesidade.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5°",
+       "kind": "article",
+       "text": "Art. 5° Caberá à Unidade de Alimentação e Merenda Escolar a responsabilidade pela fiscalização do disposto nesta Lei e pela qualidade dos alimentos utilizados.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6°",
+       "kind": "article",
+       "text": "Art. 6° Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 15 de setembro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.979, de 15 de setembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03978",
+   "short": "Lei 3978/2022",
+   "title": "Lei nº 3.978, de 15 de setembro de 2022",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1422",
+   "first_law": "lei-2022-03978",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-09-21",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2022/1422/lei_3.978-2022.pdf",
+     "sha256": "03103a708413d38d274d7cfb202eb39062a2c0d537ede7619441772b0f37a5e4",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.978, DE 15 DE SETEMBRO DE 2022 Autoriza o Poder Executivo Municipal a implantar em toda a rede de ensino Municipal de Araucária o Registro de Classe Online e dá outras providên-cias.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica autorizado o Poder Executivo de Araucária, a implantar em toda a Rede Municipal de Ensino o Registro de Classe Online dispensando o Livro de Registro de Classe impresso.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2°",
+       "kind": "article",
+       "text": "Art. 2° O acesso ao sistema de Registro de classe dar-se-á através de computadores, notebooks, tablets e smartphone do próprio usuário, ou qualquer outro meio eletrônico disponibilizado pela Secretária Municipal de Educação.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A Secretária Municipal de Educação será responsável por:\nI - Disponibilizar equipamentos de informática e sinal de internet de alta velocidade, necessários à utilização do sistema, responsabilizando-se pelas despesas e manutenção dos mesmos;\nII - Zelar pela segurança das informações contidas no sistema, tendo em vista o previsto no artigo 5º, da Lei Federal nº12. 527, de 18 de novembro de 2011, que regulamenta o acesso às informações pessoais;\nIII - Não permitir a utilização do Sistema por pessoas não autorizadas ou não treinadas para tal, bem como impedir a indevida reprodução de Tutoriais;\nIV - Conferir e validar matrizes curriculares autorizados no Estabelecimento de Ensino e devidamente cadastrados no Sistema;\nV - A Secretaria de Educação deverá disponibilizar às Unidades Educacionais sob sua responsabilidade, os Tutoriais em cadernos e vídeos do Sistema Livro Registro de Classe Online;\nVI - Efetuar o treinamento/reciclagem dos técnicos indicados pela Unidade Educacional e operacionalização do Sistema;\nVII - Prestar suporte operacional e esclarecer dúvidas, quando solicitado.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O poder executivo poderá através de Instrução Normativa, estabelecer normas para preenchimento do Registro de Classe Online.\nLei nº 3.978/2022 - pág. 2/2\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º As despesas decorrentes da aplicação desta Lei ocorrerão por conta de dotações orçamentárias próprias, suplementadas, se necessário.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 15 de setembro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.978, de 15 de setembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03976",
+   "short": "Lei 3976/2022",
+   "title": "Lei nº 3.976, de 8 de setembro de 2022",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1414",
+   "first_law": "lei-2022-03976",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-09-09",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2022/1414/lei_3.976-2022.pdf",
+     "sha256": "93c9e99187b310fea8b61c10c652ae7332fed34cf6a443eb97d6b2a3108721de",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.976, DE 08 DE SETEMBRO DE 2022 Dispõe sobre atendimento preferencial para pes-soas acometidas pela Esclerose Lateral Amiotrófi-ca e Esclerose múltipla, conforme especifica.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Ficam os órgãos públicos, empresas públicas, empresas concessionárias de serviços públicos e empresas privadas localizadas no Município de Araucária, obrigados a incluírem na fila de atendimento preferencial destinadas aos idosos, gestantes e deficientes, as pessoas acometidas pela Esclerose Lateral Amiotrófica e Esclerose múltipla.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica permitido as pessoas com Esclerose múltipla e Esclerose Lateral Amiotrófica, estacionarem em vagas já destinadas aos idosos, gestantes e pessoas com deficiência.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Fica permitido às pessoas com Esclerose múltipla e Esclerose Lateral Amiotrófica ter acesso aos assentos preferenciais.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O Poder Executivo regulamentará esta Lei no prazo de sessenta dias, contado de sua publicação.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 08 de setembro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.976, de 8 de setembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03975",
+   "short": "Lei 3975/2022",
+   "title": "Lei nº 3.975, de 8 de setembro de 2022",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1413",
+   "first_law": "lei-2022-03975",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-09-09",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2022/1413/lei_3.975-2022.pdf",
+     "sha256": "b58ec3d8bbe2bfd1fb4a3b3b2b8bbb4e528956e1b64160169052dc99a803bba3",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.975, DE 08 DE SETEMBRO DE 2022 Institui o programa \"Selo Amigos do Pet\" do muni-cípio de Araucária e dá outras providências.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído o Programa \"Selo Amigos do Pet\", destinado à concessão de descontos em consultas, tratamentos e medicamentos veterinários no Município de Araucária.\nParágrafo único. O Selo Amigos do Pet só poderá ser utilizado pelos profissionais e locais que atenderem ao disposto do Art. 2º desta Lei.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Os médicos veterinários, clínicas veterinárias, hospitais veterinários, farmácias veterinárias e demais profissionais e estabelecimentos do ramo médico-veterinário interessados em participar do Programa \"Selo Amigos do Pet\", deverão credenciar-se junto à Secretaria Municipal do Meio Ambiente, atendidas às condições estabelecidas em edital.\nParágrafo único. Como contrapartida à participação no Programa \"Amigos do Pet\", os profissionais e estabelecimentos referidos no \"caput\" deverão oferecer descontos aos consumidores em seus produtos e/ou serviços, em conformidade com o disposto no edital de credenciamento.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Cabe ao poder executivo realizar campanhas de incentivo, com a divulgação dos estabelecimentos e profissionais cadastrados no programa \"Selo Amigos do Pet\".\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 08 de setembro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.975, de 8 de setembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03973",
+   "short": "Lei 3973/2022",
+   "title": "Lei nº 3.973, de 8 de setembro de 2022",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1411",
+   "first_law": "lei-2022-03973",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-09-09",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2022/1411/lei_3.973-2022.pdf",
+     "sha256": "4363c067a13e770de474d86573c26440358c868215e79149dd2acc2a1449403d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.973, DE 08 DE SETEMBRO DE 2022 Declara de utilidade pública a Associação Amigas do Bairro Campina da Barra A CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Declara de utilidade pública a Associação Amigas do Bairro Campina da Barra, entidade sem fins lucrativos, inscrita no CNPJ sob o n° 10.621.250/0001-00, com foro na Travessa Isaura Ferreira da Costa, nº 152, Bairro Campina da Barra, CEP: 83.709-692, no município de Araucária, Estado do Paraná, registrada em 17 de setembro de 2008.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A entidade a que se refere esta Lei, salvo motivo justo, a critério do Chefe do Poder Executivo, deverá apresentar em cada exercício, ao Prefeito, relatório circunstanciado dos serviços prestados à coletividade araucariense, no ano precedente, no setor definido pelo seu estatuto social.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Cessarão os efeitos da declaração de utilidade pública se a entidade:\nI - deixar de apresentar o relatório dos serviços prestados à coletividade por mais de 12 (doze) meses;\nII - substituir os fins previstos nos seus estatutos sem prévio conhecimento do Executivo Municipal, cuja alteração, todavia, não poderá modificar os objetivos do estatuto originário;\nIII - alterar sua denominação dentro de 1 (um) ano e, após ocorrido o prazo, se pretender fazê-lo, deverá providenciar a averbação junto ao cartório competente, bem como comunicar à Secretaria Municipal à qual deve prestação de contas;\nIV - passar a remunerar os membros de sua diretoria pelo exercício específico de suas funções;\nV - distribuir lucros, vantagens ou bonificações a dirigentes, associados ou mantenedores, sob qualquer forma;\nLei nº 3.973/2022 - pág. 2/2\nVI - deixar de destinar a totalidade das rendas apuradas ao atendimento de finalidades previstas nos seus estatutos.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data da sua publicação.\nPrefeitura do Município de Araucária, 08 de setembro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.973, de 8 de setembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03972",
+   "short": "Lei 3972/2022",
+   "title": "Lei nº 3.972, de 8 de setembro de 2022",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1410",
+   "first_law": "lei-2022-03972",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-09-09",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2022/1410/lei_3.972-2022.pdf",
+     "sha256": "e2c695c3ca0ad20b31502f715345663d48f8da0e1c91833c20665d73aa4126a9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.972, DE 08 DE SETEMBRO DE 2022 Autoriza o Poder Executivo a instalar nas Unida-des Básicas de Saúde - UBS informativos a res-peito dos atendimentos realizados nas referidas unidades, e dá outras providências A CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Autoriza o Poder Executivo a afixar cartazes contendo avisos e explicações acerca dos atendimentos realizados nas UBS - Unidades Básicas de Saúde.\nParágrafo único. Deverá ficar explícito nos cartazes e/ou avisos o que poderá ser atendido ou não.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Essa lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 08 de setembro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.972, de 8 de setembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03971",
+   "short": "Lei 3971/2022",
+   "title": "Lei nº 3.971, de 1 de setembro de 2022",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1409",
+   "first_law": "lei-2022-03971",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-09-05",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2022/1409/lei_3.971-2022.pdf",
+     "sha256": "4c9330feb1b1b7418bd3ac30a69fccc0d4486f0c849b89faabebe71624289ffc",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.971, DE 01 DE SETEMBRO DE 2022 Autoriza o Poder Executivo a abrir crédito adicio-nal especial no orçamento do Município, com base em anulação parcial de dotação orçamentá-ria, no valor de R$ 600.000,00 (seiscentos mil re-ais), na forma em que especifica abaixo.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O Poder Executivo Municipal fica autorizado a abrir crédito adicional especial, com base em anulação parcial, no valor de R$ 600.000,00 (seiscentos mil reais), para criação no exercício financeiro de 2022 da(s) seguinte(s) dotação(ões) orçamentária(s):\nCRÉDITO ADICIONAL ESPECIAL Fundo de Previdência do Município de Araucária Unidade Orçamentária: 45.001 Fundo de Previdência Municipal Funcional Programática:\n45.001.0009.0272.0017.2263 Atividade:Manter a folha de pagamento de benefícios Elemento de Despesa Fonte de Recurso Valor 3390860000 - Compensações a regimes de previdência 01040 - Regime Próprio de Previdên-cia Social- Exercício corrente R$ 400.000,00 Fundo de Previdência do Município de Araucária Unidade Orçamentária: 45.001 Fundo de Previdência Municipal Funcional Programática:\n45.001.0009.0272.0017.2263 Atividade:Manter a folha de pagamento de benefícios Elemento de Despesa Fonte de Recurso Valor 3390860000 - Compensações a regimes de previdência 01551 - Compensação entre Regimes Previdenciários R$ 200.000,00 VALOR TOTAL DA SUPLEMENTAÇÃO: R$ 600.000,00\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Para dar cobertura ao(s) crédito(s) indicado(s) no artigo anterior será(ão) anulada(s) parcialmente a(s) seguinte(s) dotação(ões) especificada(s):\nANULAÇÃO DE DOTAÇÃO Fundo de Previdência do Município de Araucária Unidade Orçamentária: 45.001 Fundo de Previdência Municipal Funcional Programática:\n45.001.0009.0272.0017.2263 Atividade: Manter a folha de pagamento de benefícios Elemento de Despesa Fonte de Recurso Valor 3390980000 - Despesas do or-çamento de investimento 01551 - Compensação entre Regimes Previdenciários R$ 200.000,00 Fundo de Previdência do Município de Araucária Lei nº 3.971/2022 - pág. 2/2 Unidade Orçamentária: 45.001 Fundo de Previdência Municipal Funcional Programática:\n45.001.0009.0272.0017.2263 Atividade: Manter a folha de pagamento de benefícios Elemento de Despesa Fonte de Recurso Valor 3390980000 - Despesas do or-çamento de investimento 01040 - Regime Próprio de Previdên-cia Social- Exercício corrente R$ 400.000,00 VALOR TOTAL DA ANULAÇÃO: R$ 600.000,00\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O crédito adicional especial, a ser aberto na conformidade desta lei, terá vigência até 31 de Dezembro de 2022.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 01 de setembro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.971, de 1 de setembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03969",
+   "short": "Lei 3969/2022",
+   "title": "Lei nº 3.969, de 1 de setembro de 2022",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1407",
+   "first_law": "lei-2022-03969",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-09-05",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2022/1407/lei_3.969-2022.pdf",
+     "sha256": "f47ca98b335c34756fab3bd344d3ca17b2c6d52f8553d47fd120306bddbe12d7",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.969, DE 01 DE SETEMBRO DE 2022 Autoriza o Poder Executivo a abrir crédito adicional especial no orçamento do Municí-pio, com base em anulação parcial de dota-ção orçamentária, no valor de R$ 50.000,00 (cinquenta mil reais), na forma em que espe-cifica abaixo.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° O Poder Executivo Municipal fica autorizado a abrir crédito adicional especial, com base em anulação parcial, no valor de R$ 50.000,00 (cinquenta mil reais), para criação no exercício financeiro de 2022 da(s) seguinte(s) dotação(ões) orçamentária(s):\nCRÉDITO ADICIONAL ESPECIAL Secretaria Municipal de Saúde Unidade Orçamentária: 12.001 Fundo Municipal de Saúde Funcional Programática:\n12.001.0010.0122.0005.2276 Atividade:Manter a estrutura administrativa e de infraestru-tura do sistema de saúde Elemento de Despesa Fonte de Recurso Valor 3390140000 - Diárias - civil 01000 - Recursos Ordinários (Livres)-Exercício Corrente R$ 50.000,00 VALOR TOTAL DA SUPLEMENTAÇÃO: R$ 50.000,00\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Para dar cobertura ao(s) crédito(s) indicado(s) no artigo anterior será(ão) anulada(s) parcialmente a(s) seguinte(s) dotação(ões) especificada(s):\nANULAÇÃO DE DOTAÇÃO Secretaria Municipal de Saúde Unidade Orçamentária: 12.001 Fundo Municipal de Saúde Funcional Programática:\n12.001.0010.0122.0005.2276 Atividade: Manter a estrutura administrativa e de infraestru-tura do sistema de saúde Elemento de Despesa Fonte de Recurso Valor 3390300000 - Material de con-sumo 01000 - Recursos Ordinários (Livres)-Exercício Corrente R$ 50.000,00 VALOR TOTAL DA ANULAÇÃO: R$ 50.000,00 Lei nº 3.969/2022 - pág. 2/2\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O crédito adicional especial, a ser aberto na conformidade desta lei, terá vigência até 31 de Dezembro de 2022.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 01 de setembro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.969, de 1 de setembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03968",
+   "short": "Lei 3968/2022",
+   "title": "Lei nº 3.968, de 1 de setembro de 2022",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1406",
+   "first_law": "lei-2022-03968",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-09-05",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2022/1406/lei_3.968-2022.pdf",
+     "sha256": "1cef7dac93a4e8c3bf5b2fe6614745459c55e469ffbf0046677380a9caeaa929",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.968, DE 01 DE SETEMBRO DE 2022 Transfere imóveis, por doação, de propriedade do Município de Araucária para a Companhia Munici-pal de Habitação de Araucária - COHAB - Arau-cária, conforme especifica.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° Fica o Executivo Municipal autorizado a transferir, por doação, para fins de integrar recursos para a Companhia Municipal de Habitação de Araucária - COHAB - Araucária, criada pela Lei nº 1.559, de 19 de abril de 2005, alterada pelas Leis Municipais n°s 1.575, de 04 de julho de 2005, 1.640, de 18 de maio de 2006 e 2.008, de 10 de julho de 2009, os lotes de terreno urbano de patrimônio do Município, abaixo especificados:\nI - o lote de terreno urbano, sob a denominação de \"lote 5C (cinco-cê), com a área de 51,00 m2 (cinquenta e um metros quadrados) da Planta de Subdivisão de Nicolau Muloto, desta cidade de Araucária, sem benfeitorias, confrontando-se: pela frente, em 8,50 metros, com a Rua Eva Wolski; pelo lado direito em 12,00 metros, com o lote 4; e pelo lado esquerdo em 15,00 metros, com o lote 5 A, imóvel esse de forma triangular, conforme matrícula nº 6.282, de 19 de maio de 1981, do Cartório de Registro de Imóveis da Comarca de Araucária;\nII - o lote de terreno urbano sob nº 03 (três), da Quadra nº 01 (hum), da Planta VILA TEREZA, desta Cidade, com a área de 537,00 m2 (quinhentos e trinta e sete metros quadrados), sem benfeitorias, confrontando-se: pela frente, em 12,50 metros, com a Rua nº 06;\npelo lado direito, em 37,00 metros, com o lote 02; aos fundos, com o Ribeirão da Cachoeira; e, finalmente, pelo lado esquerdo, em 44,00 metros, com o lote 04, da referida Planta, conforme matrícula nº 9.365, de 16 de novembro de 1983, do Cartório de Registro de Imóveis da Comarca de Araucária;\nIII - o lote de terreno urbano sob denominação de Lote \"4-B\", com 256,25 m2 (duzentos e cinquenta e seis metros e vinte e cinco decímetros quadrados), medindo por um lado 28,00 m (vinte e oito metros), em divisa com o lote 03; em 20,00 m (vinte metros) divisando com o lote 4-A; em 12,00 m (doze metros), em divisa com o lote 5-C; e, finalmente 12,50 m (doze metros e cinquenta centímetros) de frente para a Rua Eva Wolski, conforme matrícula nº 10.370, de 19 de julho de 1984, do Cartório de Registro de Imóveis da Comarca de Araucária.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2°",
+       "kind": "article",
+       "text": "Art. 2° O Chefe do Poder Executivo fica autorizado a desafetar os lotes de terrenos urbanos transferidos, na eventualidade de estarem sujeitos à destinação específica.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° Os imóveis aludidos nesta Lei serão utilizados pela Companhia Municipal de Habitação Araucária para os fins previstos na referida Lei n° 1.559, de 19 de abril de 2005 e alterações.\nLei nº 3.968/2022 - pág. 2/2\nParágrafo único. Os lotes doados reverterão automaticamente ao domínio do Município se, a qualquer tempo, for modificada a sua destinação.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4°",
+       "kind": "article",
+       "text": "Art. 4° Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 01 de setembro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.968, de 1 de setembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03967",
+   "short": "Lei 3967/2022",
+   "title": "Lei nº 3.967, de 1 de setembro de 2022",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1405",
+   "first_law": "lei-2022-03967",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-09-05",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2022/1405/lei_3.967-2022.pdf",
+     "sha256": "059f1d5b276ee26d963aee05fde269dc0f73484e0a896ea7ad8ce48e69a547f1",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.967, DE 01 DE SETEMBRO DE 2022 Transfere imóveis para a Companhia Municipal de Habitação de Araucária por doação, conforme especifica.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica o Poder Executivo autorizado a transferir, por doação, com a finalidade de integrar recursos para a Companhia Municipal de Habitação de Araucária, criada pela Lei Municipal n° 1.559 de 19 de abril de 2005, alterada pelas Leis Municipais n°s 1.575 de 04 de julho de 2005, 1.640 de 18 de maio de 2006 e 2.008 de 03 de julho de 2009, os lotes de terrenos urbanos, pertencentes ao patrimônio do Município de Araucária, que abaixo se especifica:\nI - lote de terreno urbano de forma irregular, sob denominação \"F1\", com a área de 187,92 m2 (cento e oitenta e sete metros e noventa e dois decímetros quadrados), sito no lugar CAMPINA DA BARRA, deste Município de Araucária, sem benfeitorias, confrontando-se: pela frente em 10,00 metros para a Rua E; pelo lado direito em 19,67 metros com a Rua das Dálias;\npelo lado esquerdo em 18,96 metros com o lote F5 e pelos fundos em 9,60 metros com o lote F2, conforme matrícula n° 34.396 do Cartório de Registro de Imóveis de Araucária.\nII - lote de terreno urbano de forma irregular, sob denominação \"F2\", com a área de 145,03 m2 (cento e quarenta e cinco metros e três decímetros quadrados), sito no lugar CAMPINA DA BARRA, deste Município de Araucária, sem benfeitorias, confrontando-se: pela frente em 7,59 metros para a Rua das Dálias, distante 19,67 metros da Rua E; pelo lado direito em 18,99 metros com o lote F3; pelo lado esquerdo em 19,30 metros, sendo 9,70 metros com o lote F5 e 9,60 metros com o lote F1 e pelos fundos em 7,60 metros com o lote F6, conforme matrícula n° 34.397 do Cartório de Registro de Imóveis de Araucária.\nIII - lote de terreno urbano de forma irregular, sob denominação \"F3\", com a área de 141,81 m2 (cento e quarenta e um metros e oitenta e um decímetros quadrados), sito no lugar CAMPINA DA BARRA, deste Município de Araucária, sem benfeitorias, confrontando-se: pela frente em 7,56 metros para a Rua das Dálias, distante 27,26 metros da Rua E; pelo lado direito em 18,67 metros com o lote F4; pelo lado esquerdo em 18,99 metros com o lote F2 e pelos fundos em 7,54 metros com o lote F6, conforme matrícula n° 34.398 do Cartório de Registro de Imóveis de Araucária.\nIV - lote de terreno urbano de forma irregular, sob denominação \"F4\", com a área de 127,37 m2 (cento e vinte e sete metros e trinta e sete decímetros quadrados), sito no lugar CAMPINA DA BARRA, deste Município de Araucária, sem benfeitorias, confrontando-se:\npela frente em 6,82 metros para a Rua das Dálias, distante 34,82 metros da Rua E; pelo lado direito em 18,40 metros com área de propriedade de José Jamek; pelo lado esquerdo em 18,67 metros com o lote F3 e pelos fundos em 6,96 metros com o lote F6, conforme matrícula n° 34.399 do Cartório do Registro de Imóveis de Araucária.\nV - lote de terreno urbano de forma irregular, sob denominação \"F5\", com a área de 184,30 m2 (cento e oitenta e quatro metros e trinta decímetros quadrados), sito no lugar CAMPINA DA BARRA, deste Município de Araucária, sem benfeitorias, confrontando-se: pela frente em 10,23 metros para a Rua E, distante 10,00 metros da Rua das Dálias; pelo lado direito em 18,96 metros com o lote F1; pelo lado esquerdo em 18,23 metros com o lote F6 e pelos fundos em 9,70 metros com o lote F6, conforme matrícula n° 34.400 do Cartório de Registro de Imóveis de Araucária.\nVI - lote de terreno urbano de forma irregular, sob denominação \"F6\", com a área de 372,37 m2 (trezentos e setenta e dois metros e trinta e sete decímetros quadrados), sito no lugar CAMPINA DA BARRA, deste Município de Araucária, sem benfeitorias, confrontando-se:\npela frente em 10,10 metros para a Rua E, distante 20,23 metros da Rua das Dálias; pelo lado direito em 40,33 metros, sendo 18,23 metros com o lote F1 e 7,60 metros com o lote F2 e 7,54 metros com o lote F3 e 6,96 metros com o lote F4; pelo lado esquerdo em 39,68 metros com o lote F7 e pelos fundos em 8,57 metros com área de propriedade de José Jamek, conforme matrícula n° 34.401 do Cartório de Registro de Imóveis de Araucária.\nVII - lote de terreno urbano de forma irregular, sob denominação \"F7\", com a área de 317,57 m2 (trezentos e dezessete metros e cinquenta e sete decímetros quadrados), sito no lugar CAMPINA DA BARRA, deste Município de Araucária, sem benfeitorias, confrontando-se:\npela frente em 9,93 metros para a Rua E, distante 30,33 metros da Rua das Dálias; pelo lado direito em 39,68 metros com o lote F6; pelo lado esquerdo em 36,99 metros com o lote F8 e pelos fundos em linhas quebradas de 3,26 metros e 3,11 metros com área de propriedade de José Jamek, conforme matrícula n° 34.402 do Cartório de Registro de Imóveis de Araucária.\nVIII - lote de terreno urbano de forma irregular, sob denominação \"F8\", com a área de 412,96 m2 (quatrocentos e doze metros e noventa e seis decímetros quadrados), sito no lugar CAMPINA DA BARRA, deste Município de Araucária, sem benfeitorias, confrontando-se:\npela frente em 9,28 metros para a Rua E, distante 40,26 metros da Rua das Dálias; pelo lado direito em 36,99 metros com o lote F7; pelo lado esquerdo em linhas quebradas de 16,76 metros e 19,19 metros com o lote F9 e pelos fundos em 12,80 metros com área de propriedade de José Jamek, conforme matrícula n° 34.403 do Cartório de Registro de Imóveis de Araucária.\nIX - lote de terreno urbano de forma irregular, sob denominação \"F9\", com a área de 339,93 m2 (trezentos e trinta e nove metros e noventa e três decímetros quadrados), sito no lugar CAMPINA DA BARRA, deste Município de Araucária, sem benfeitorias, confrontando-se:\npela frente em linhas quebradas de 8,36 metros e 2,07 metros totalizando 10,43 metros para a Rua E, distante 49,54 metros da Rua das Dálias; pelo lado direito em linhas quebradas de 16,76 metros e 19,19 metros com o lote F8; pelo lado esquerdo em 33,91 metros com o lote F10 e pelos fundos em 9,50 metros com área de propriedade de José Jamek, conforme matrícula n° 34.404 do Registro de Imóveis de Araucária.\nX - lote de terreno urbano de forma irregular, sob denominação \"F10\", com a área de 335,86 m2 (trezentos e trinta e cinco metros e oitenta e seis decímetros quadrados), sito no lugar CAMPINA DA BARRA, deste Município de Araucária, sem benfeitorias, confrontando-se:\npela frente em 9,98 metros para a Rua E, distante 50,23 metros da Rua das Papoulas; pelo lado direito em 33,91 metros com o lote F9; pelo lado esquerdo em 32,19 metros com o lote F11 e pelos fundos em 10,50 metros com área de propriedade de José Jamek, conforme matrícula n° 34.405 do Registro de Imóveis de Araucária.\nXI - lote de terreno urbano de forma irregular, sob denominação \"F11\", com a área de 315,95 m2 (trezentos e quinze metros e noventa e cinco decímetros quadrados), sito no lugar CAMPINA DA BARRA, deste Município de Araucária, sem benfeitorias, confrontando-se:\npela frente em 9,98 metros para a Rua E, distante 40,25 metros da Rua das Papoulas; pelo lado direito em 32,19 metros com o lote F10; pelo lado esquerdo em linhas quebradas de 16,00 metros com o lote F12 e 14,69 metros com o lote F15 e pelos fundos em 9,50 metros com área de propriedade de José Jamek, conforme matrícula nº 34.406 do Registro de Imóveis de Araucária.\nXII - lote de terreno urbano de forma irregular, sob denominação \"F12\", com área de 160,44 m2 (cento e sessenta metros e quarenta e quatro decímetros quadrados), sito no lugar CAMPINA DA BARRA, deste Município de Araucária, sem benfeitorias, confrontando-se:\npela frente em 10,00 metros para a Rua E, distante 30,25 metros da Rua das Papoulas; pelo lado direito em 16,00 metros com o lote F11; pelo lado esquerdo em 16,46 metros com o lote F13 e pelos fundos em 9,80 metros com o lote F15, conforme matrícula nº 34.407 do Registro de Imóveis de Araucária.\nXIII - lote de terreno urbano de forma irregular, sob denominação \"F13\", com a área de 157,22 m2 (cento e cinquenta e sete metros e vinte e dois decímetros quadrados), sito no lugar CAMPINA DA BARRA, deste Município de Araucária, sem benfeitorias, confrontando-se:\npela frente em 9,96 metros para a Rua E, distante 20,29 metros da Rua das Papoulas; pelo lado direito em 16,46 metros com o lote F12; pelo lado esquerdo em 16,31 metros com o lote F14 e pelos fundos em 9,24 metros com o lote F15, conforme matrícula n° 34.408 do Registro de Imóveis de Araucária.\nXIV - lote de terreno urbano de forma irregular, sob denominação \"F14\", com a área de 270,65 m2 (duzentos e setenta metros e sessenta e cinco decímetros quadrados), sito no lugar CAMPINA DA BARRA, deste Município de Araucária, sem benfeitorias, confrontando-se:\npela frente em 17,71 metros para a Rua das Papoulas; pelo lado direito em 20,29 metros com a Rua E; pelo lado esquerdo em 13,24 metros com o lote 15 e pelos fundos em 16,31 metros com o lote F13, conforme matrícula n° 34.409 do Registro de Imóveis de Araucária.\nXV - lote de terreno urbano de forma irregular, sob denominação \"F15\", com a área de 359,03 m2 (trezentos e cinquenta e nove metros e três decímetros quadrados), sito no lugar CAMPINA DA BARRA, deste Município de Araucária, sem benfeitorias, confrontando-se:\npela frente em 10,92 metros para a Rua das Papoulas; pelo lado direito em 32,28 metros, sendo 13,24 metros com o lote 14, 9,24 metros com o lote 13 e 9,80 metros com o lote 12; pelo lado esquerdo em 29,15 metros com propriedade de José Jamek e pelos fundos em 14,69 metros com o lote F11, conforme matrícula n° 34.410 do Registro de Imóveis de Araucária.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Chefe do Poder Executivo fica autorizado a desafetar os lotes de terrenos urbanos transferidos, na eventualidade de estarem sujeitos a destinação específica.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Os imóveis aludidos nesta Lei serão utilizados pela Companhia Municipal de Habitação de Araucária para os fins previstos na Lei nº 1.559 de 19 de abril de 2005, alterada pelas Leis nºs 1.575 de 04 de julho de 2005, 1.640 de 18 de maio de 2006 e 2.008 de 03 de julho de 2009.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 01 de setembro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.967, de 1 de setembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03966",
+   "short": "Lei 3966/2022",
+   "title": "Lei nº 3.966, de 1 de setembro de 2022",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1404",
+   "first_law": "lei-2022-03966",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-09-05",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2022/1404/lei_3.966-2022.pdf",
+     "sha256": "a63478ae8dae5a6197ad4c7035587d3f1b6e013e5ba6738aefcb16c4dad35a7a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.966, DE 01 DE SETEMBRO DE 2022 Transfere imóveis para a Companhia Municipal de Habitação de Araucária por doação, conforme especifica.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica o Poder Executivo autorizado a transferir, por doação, com a finalidade de integrar recursos para a Companhia Municipal de Habitação de Araucária, criada pela Lei Municipal n° 1.559 de 19 de abril de 2005, alterada pelas Leis Municipais n°s 1.575 de 04 de julho de 2005, 1.640 de 18 de maio de 2006 e 2.008 de 03 de julho de 2009, os lotes de terrenos urbanos, pertencentes ao patrimônio do Município de Araucária, que abaixo se especifica:\nI - lote de terreno urbano, de formato irregular, sob denominação \"A\", com a área de 738,74 m2 (setecentos e trinta e oito metros e setenta e quatro decímetros quadrados), sito no bairro BOQUEIRÃO, Araucária-PR, sem benfeitorias, confrontando-se: pela frente em 35,15 metros para a Rua Targino Silva; pelo lado direito em 19,69 metros com a propriedade dos Herdeiros de Joaquina Tonchak; pelo lado esquerdo em 18,65 metros com a propriedade dos Herdeiros de Joaquina Tonchak; e, finalmente pelos fundos em 33,40 metros com propriedade dos Herdeiros de Joaquina Tonchak, conforme matrícula n° 49.049 do Cartório de Registro de Imóveis de Araucária.\nII - lote de terreno urbano sob denominação \"12-5\", da quadra \"M\" da Planta JARDIM INDUSTRIAL II, desta Cidade com a área de 224,00 m2 (duzentos e vinte e quatro metros quadrados) sem benfeitorias, confrontando-se: pela frente em 8,00 metros com o lote 16-5 atingido pelo alargamento da Rua Coleiro; pelo lado direito em 28,00 metros com o lote 13-5; pelo lado esquerdo em 28,00 metros sendo 13,00 metros com o lote 03 e 15,00 metros com o lote 04;\ne finalmente pelos fundos em 8,00 metros sendo 6,50 metros com o lote 01-5 e 1,50 metros com o lote 02-5, conforme matrícula n° 20.550 do Cartório de Registro de Imóveis de Araucária.\nIII - lote de terreno urbano sob denominação \"13-5\", da quadra \"M\" da Planta JARDIM INDUSTRIAL II, desta Cidade, com a área de 224,00 m2 (duzentos e vinte e quatro metros quadrados) sem benfeitorias confrontando-se: pela frente em 8,00 metros com o lote 16-5 atingido pelo alargamento da Rua Coleiro; pelo lado direito em 28,00 metros com o lote 14-5; pelo lado esquerdo em 28,00 metros com o lote 12-5 e finalmente pelos fundos em 8,00 metros sendo 5,50 metros com o lote 02-5 e 2,50 metros com o lote 03-5, conforme matrícula n° 20.551 do Cartório de Registro de Imóveis de Araucária.\nIV - lote de terreno urbano sob denominação \"14-5\" da quadra \"M\" da Planta JARDIM INDUSTRIAL II, desta Cidade, com a área de 210,00 m2 (duzentos e dez metros quadrados) sem benfeitorias confrontando-se: pela frente em 7,50 metros com o lote 16-5 atingido pelo alargamento da Rua Coleiro; pelo lado direito em 28,00 metros com o lote 15-5; pelo lado Lei nº 3.966/2022 - pág. 2/2 esquerdo em 28,00 metros com o lote 13-5 e finalmente pelos fundos em 2,50 metros sendo 4,50 metros com o lote 03-5 e 3,00 metros com o lote 04-5, conforme matrícula n° 20.552 do Cartório de Registro de Imóveis de Araucária.\nV - lote de terreno urbano sob denominação \"15-5\" da quadra \"M\" da Planta JARDIM INDUSTRIAL II, desta Cidade, com a área de 376,00 m2 (trezentos e setenta e seis metros quadrados) sem benfeitorias, confrontado-se: pela frente em 7,50 metros com o lote 16-5, atingido pelo alargamento da Rua Coleiro; pelo lado direito em 34,40 metros com a faixa não edificável do córrego; pelo lado esquerdo em 28,00 metros com o lote 14-5 e finalmente pelos fundos em 27,50 metros sendo 4,00 metros com o lote 04-5, 7,00 metros com o lote 05-5, 7,00 metros com o lote 06-5 e 3,60 metros com o lote 07-5, conforme matrícula n° 20.553 do Cartório de Registro de Imóveis de Araucária.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Chefe do Poder Executivo fica autorizado a desafetar os lotes de terrenos urbanos transferidos, na eventualidade de estarem sujeitos a destinação específica.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Os imóveis aludidos nesta Lei serão utilizados pela Companhia Municipal de Habitação de Araucária para os fins previstos na Lei nº 1.559 de 19 de abril de 2005, alterada pelas Leis n°s 1.575 de 04 de julho de 2005, 1.640 de 18 de maio de 2006 e 2.008 de 03 de julho de 2009.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 01 de setembro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.966, de 1 de setembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03965",
+   "short": "Lei 3965/2022",
+   "title": "Lei nº 3.965, de 31 de agosto de 2022",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1403",
+   "first_law": "lei-2022-03965",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-09-02",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2022/1403/lei_3.965-2022.pdf",
+     "sha256": "cb18f463fdc1c254ef826f1e272f00423a8d6a3b4c6aef32ba8579e0edd9f08c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.965, DE 31 DE AGOSTO DE 2022 Autoriza o Poder Executivo Municipal a instituir o Programa NATAL SEM FOME no âmbito do Mu-nicípio de Araucária.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° Fica autorizado O Poder Executivo a instituir na cidade de Araucária, o Programa NATAL SEM FOME que objetiva a sensibilização e mobilização da comunidade Araucariense para a arrecadação de alimentos e brinquedos para distribuição às famílias carentes, durante a semana do Natal.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Programa NATAL SEM FOME terá início dia 1º de Dezembro de cada ano.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A distribuição dos itens arrecadados, será feita para pessoas em situação de vulnerabilidade, e poderá ficar a cargo da Secretária Municipal de Assistência Social, que analisará seu cadastro interno de pessoas em situação de vulnerabilidade.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O Programa NATAL SEM FOME poderá se valer de convênios e parcerias com a iniciativa privada, com órgãos públicos, sociedade civil e organizações não governamentais, para ações que possibilitem sua efetiva execução, que é a arrecadação e distribuição de alimentos e brinquedos para a população carente de Araucária nas festividades do Natal.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º A Campanha poderá contar com apoio das entidades da sociedade civil não governamental, e a quem interessar como voluntariado.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º As normas e critérios para a execução do Programa NATAL SEM FOME serão estabelecidos em regulamento, que poderá ser editado pelo Executivo.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Esta Lei entrará em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 31 de agosto de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.965, de 31 de agosto de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03964",
+   "short": "Lei 3964/2022",
+   "title": "Lei nº 3.964, de 31 de agosto de 2022",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1402",
+   "first_law": "lei-2022-03964",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-09-01",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2022/1402/lei_3.964-2022.pdf",
+     "sha256": "f3c656f8cd3ced2d33ac60393b9bc9aef2503b6f4b562e633e7858603e1da245",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.964, DE 31 DE AGOSTO DE 2022 Dispõe sobre a instituição do Dia e da Sema-na Municipal de Combate ao trabalho Infantil no Município de Araucária.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° Fica instituído o Dia de Combate ao Trabalho Infantil, a ser comemorado anualmente no dia 12 de junho, dia em que é lembrado mundialmente o combate ao Trabalho Infantil.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica instituída no âmbito do Município de Araucária, a Semana Municipal de Combate ao Trabalho Infantil, que passa a integrar o calendário oficial de eventos do Município, a ser realizada, anualmente, na semana em que recai o dia 12 de junho, \"Dia Mundial contra o Trabalho Infantil\".\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Durante a Semana Municipal de Combate ao Trabalho Infantil, poderá ser desenvolvido o programa de combate no âmbito da rede pública municipal de educação, com apoio de especialistas da Secretaria Municipal de Desenvolvimento Social, do Conselho Tutelar e demais profissionais que possam contribuir na abordagem do tema:\nI - desenvolver ações educativas, preventivas e assistenciais, de acordo com as informações apresentadas, adaptadas aos diferentes segmentos da população, como crianças, adolescentes, educadores, dentre outros;\nII - promover estratégias para a prevenção e combate ao trabalho infantil;\nIII - organizar um sistema de capacitação de profissionais da área da educação, especialmente da Rede Pública Municipal, por meio de cursos, treinamentos, seminários para atuarem no combate e prevenção ao trabalho infantil.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º As campanhas de Combate ao Trabalho Infantil poderão ser empreendidas através das seguintes iniciativas, dentre outras possíveis, para esclarecimento geral da população:\nI - elaboração de cadernos técnicos para profissionais da rede pública de educação;\nLei nº 3.964/2022 - pág. 2/2\nII - criação de cartilhas e folhetos explicativos para a população em geral;\nIII - campanhas em locais públicos de grande circulação ou campanhas focadas em públicos específicos;\nIV - divulgação dos endereços e telefones das unidades de atendimento para informação e encaminhamento através dos meios de comunicação de ampla divulgação e circulação.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º As despesas decorrentes da execução desta Lei correrão por conta de dotações orçamentárias próprias, suplementadas se necessário.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º O Poder Executivo poderá regulamentar a presente Lei.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Esta Lei entrará em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 31 de agosto de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.964, de 31 de agosto de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03963",
+   "short": "Lei 3963/2022",
+   "title": "Lei nº 3.963, de 31 de agosto de 2022",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1401",
+   "first_law": "lei-2022-03963",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-09-01",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2022/1401/lei_3.963-2022.pdf",
+     "sha256": "0503d0fe4ae7c0399bf2dad2f35679d6cc7c7ad5175c8bb543b11722d60bbfaa",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.963, DE 31 DE AGOSTO DE 2022 Concede o Título de Cidadão Honorário do Município de Araucária ao Padre Luiz Carlos Sartor, conforme especifica.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° Fica, por esta Lei, concedido o Título de Cidadão Honorário do Município de Araucária ao Padre LUIZ CARLOS SARTOR, pelos relevantes serviços prestados ao Município.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 31 de agosto de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.963, de 31 de agosto de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03956",
+   "short": "Lei 3956/2022",
+   "title": "Lei nº 3.956, de 26 de agosto de 2022",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1400",
+   "first_law": "lei-2022-03956",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-08-31",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2022/1400/lei_3.956-2022.pdf",
+     "sha256": "a48a46d2fb0d219105dce68117b90d3f6f69511f1063d690235890ed0f573e66",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.956, DE 26 DE AGOSTO DE 2022 Transfere imóveis para a Companhia Municipal de Habitação de Araucária por doação, conforme especifica.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° Fica o Poder Executivo autorizado a transferir, por doação, com a finalidade de integrar recursos para a Companhia Municipal de Habitação de Araucária, criada pela Lei Municipal n° 1.559 de 19 de abril de 2005, alterada pelas Leis Municipais n°s 1.575 de 04 de julho de 2005, 1.640 de 18 de maio de 2006 e 2.008 de 03 de julho de 2009, os lotes de terreno urbano, pertencentes ao patrimônio do Município de Araucária, que abaixo se especificam:\nI - lote de terreno urbano, de forma triangular, sob denominação \"A\" da quadra 07 (sete), da Planta Jardim Tropical, sito no bairro Passaúna, desta Cidade, com a área de 133,79 m² (cento e trinta e três metros e setenta e nove decímetros quadrados), distante 23,70 metros da Rua Guerino Dea, sem benfeitorias, confrontando-se: pela frente em 16,10 metros para a Rua José Biscaia; pelo lado direito em 16,63 metros com o lote \"B\", pelo lado esquerdo em 22,77 metros com propriedade dos herdeiros de Boleslau Wzorek, conforme matrícula nº 39.324 do Cartório de Registro de Imóveis de Araucária;\nII - lote de terreno urbano, de forma irregular, sob denominação \"B\" da quadra 07 (sete), da Planta Jardim Tropical, sito no bairro Passaúna, desta Cidade, com a área de 138,70 m² (cento e trinta e oito metros e setenta decímetros quadrados), distante 15,60 metros da Rua Guerino Dea, sem benfeitorias, confrontando-se: pela frente em 8,10 metros para a Rua José Biscaia; pelo lado direito em linhas quebradas de 13,43 metros e 8,22 metros, totalizando 21,65 metros, sendo 10,80 metros com o lote \"C\", 8,22 metros e 2,63 metros com o lote \"D\"; pelo lado esquerdo em 16,63 metros com o lote \"A\" e, finalmente pelos fundos em 4,15 metros com propriedade de herdeiros de Boleslau Wzorek, conforme matrícula nº 39.325 do Cartório de Registro de Imóveis de Araucária;\nIII - lote de terreno urbano, de forma irregular, sob denominação \"C\" da quadra 07 (sete), da Planta Jardim Tropical, sito no bairro Passaúna, desta Cidade, com a área de 150,43 m² (cento e cinquenta metros e quarenta e três decímetros quadrados), sem benfeitorias, confrontando-se: pela frente em 8,30 metros para a Rua Guerino Dea; pelo lado direiro em 16,14 metros com o lote \"D\"; pelo lado esquerdo em 15,60 metros com a Rua Jose Biscaia. E, finalmente pelos fundos em 10,80 metros com o lote \"B\", conforme matrícula nº 39.326 do Cartório de Registro de Imóveis de Araucária;\nIV - lote de terreno urbano, de forma irregular, sob denominação \"D\" da quadra 07 (sete), da Planta Jardim Tropical, sito no bairro Passaúna, desta Cidade, com a área de 128,48 m² (cento e vinte e oito metros e quarenta e oito decímetros quadrados), distante 8,30 metros da Rua José Biscaia, sem benfeitorias, confrontando-se: pela frente em 6,22 metros para a Rua Lei nº 3.956/2022 - pág. 2/2 Guerino Dea; pelo lado direito em linhas quabradas de 6,40 metros e 15,03 metros, totalizando 21,43 metros com o lote \"E\"; pelo lado esquerdo em linhas quebradas de 16,14 metros, 2,63 metros e 8,22 metros, totalizando 26,99 metros, sendo 16,14 metros com o lote \"C\", 2,63 metros e 8,22 metros com o lote \"B\"; e finalmente pelos fundos em 3,62 metros com propriedade de herdeiros de Boleslau Wzorek, conforme matrícula nº 39.327 do Cartório de Registro de Imóveis de Araucária;\nV - lote de terreno urbano, de forma irregular, sob denominação \"E\" da quadra 07 (sete), da Planta Jardim Tropical, sito no bairro Passaúna, desta Cidade, com a área de 156,57 m² (cento e cinquenta e seis metros e cinquenta e sete decímetros quadrados), distante 14,52 metros da Rua José Biscaia, sem benfeitorias, confrontando-se: pela frente em 9,48 metros para a Rua Guerino Dea; pelo lado direito em 15,09 metros o lote \"F\"; pelo lado esquerdo em linhas quebradas de 15,03 metros e 6,40 metros, totalizando 21,43 metros com o lote \"D\"; e, finalmente pelos fundos em 6,50 metros com propriedade de herdeiros de Boleslau Wzorek, conforme matrícula nº 39.328 do Cartório de Registro de Imóveis de Araucária;\nVI - lote de terreno urbano, de forma triangular, sob denominação \"F\" da quadra 07 (sete), da Planta Jardim Tropical, sito no bairro Passaúna, desta Cidade, com a área de 137,78 m² (cento e trinta e sete metros e setenta e oito decímetros quadrados), distante 24,00 metros da Rua José Biscaia, sem benfeitorias, confrontando-se: pela frente em 18,50 metros para a Rua Guerino Dea; pelo lado direito em 21,19 metros com propriedade de herdeiros de Boleslau Wzorek; pelo lado esquerdo em 15,09 metros com o lote \"E\", conforme matrícula nº 39.329 do Cartório de Registro de Imóveis de Araucária.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Chefe do Poder Executivo fica autorizado a desafetar os lotes de terrenos urbanos transferidos, na eventualidade de estarem sujeitos a destinação específica.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Os imóveis aludidos nesta Lei serão utilizados pela Companhia Municipal de Habitação de Araucária para os fins previstos na Lei nº 1.559 de 19 de abril de 2005, alterada pelas Leis nºs 1.575 de 04 de julho de 2005, 1.640 de 18 de maio de 2006 e 2.008 de 03 de julho de 2009.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 26 de agosto de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.956, de 26 de agosto de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03955",
+   "short": "Lei 3955/2022",
+   "title": "Lei nº 3.955, de 26 de agosto de 2022",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1399",
+   "first_law": "lei-2022-03955",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-08-31",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2022/1399/lei_3.955-2022.pdf",
+     "sha256": "eb10ceda5325cce4899b6e037090890f1116f3882ab217cd9782b0c051e7dab6",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.955, DE 26 DE AGOSTO DE 2022 Acresce dispositivo à Lei Municipal nº 3.073/2016.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° Acrescenta-se o parágrafo 6º ao art. 49 da Lei Municipal nº 3.073/2016, para que passe a vigorar com a seguinte redação:\n\"Art. 49………………….\n…………………………\n§ 6º Para fins do disposto na alínea \"e\" do art. 49, quando caracterizada a ameaça à vida ou a violação da integridade física e psicológica dos Conselheiros Tutelares no exercício regular de suas funções, cabe ao Município adotar as providências necessárias a fim de garantir a segurança dos membros, inclusive quando do efetivo trabalho nas sedes de suas atividades.\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 26 de agosto de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.955, de 26 de agosto de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03954",
+   "short": "Lei 3954/2022",
+   "title": "Lei nº 3.954, de 26 de agosto de 2022",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1398",
+   "first_law": "lei-2022-03954",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-08-31",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2022/1398/lei_3.954-2022.pdf",
+     "sha256": "88f0fcfe44822f57e548fa6da886193b9d66dc8d2fdf8bca9de6df866d231c0b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.954, DE 26 DE AGOSTO DE 2022 Dispõe sobre a instituição do programa \"Paterni-dade Responsável\" dentro do Município de Arau-cária.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° Fica instituído, nos termos desta Lei, o Programa Municipal \"Paternidade Responsável\", que consiste na prioridade de atendimento das demandas que versem sobre investigação de paternidade no âmbito do Departamento de Assistência Judiciária, vinculado à Procuradoria-Geral do Município de Araucária.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O atendimento ofertado ao público, em situação de vulnerabilidade econômica e social, pela Assistência Judiciária do Município, terá por objetivo a orientação jurídica adequada para o reconhecimento de paternidade, entre outras questões jurídicas relacionadas ao caso submetido à análise.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A Assistência Judiciária do Município conjuntamente com a Secretária Municipal de Saúde, poderão formular convênios, acordos, ajustes ou outros instrumentos similares com instituições públicas e privadas, para que seja garantido aos interessados o exame de DNA, para que seja comprovada a paternidade biológica, bem como incentivar o reconhecimento da paternidade pelo genitor de forma voluntária.\n"
+      },
+      "art-0004": {
+       "label": "Art.4º",
+       "kind": "article",
+       "text": "Art.4º O Poder Executivo regulamentará esta Lei, estabelecendo as normas necessárias à sua implementação, bem como os documentos necessários que os interessados no reconhecimento de paternidade devem apresentar no atendimento.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 26 de agosto de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.954, de 26 de agosto de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03953",
+   "short": "Lei 3953/2022",
+   "title": "Lei nº 3.953, de 26 de agosto de 2022",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1397",
+   "first_law": "lei-2022-03953",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-08-31",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2022/1397/lei_3.953-2022.pdf",
+     "sha256": "54121c209ee63203eb2712d9fdcb395baf5aae0a5927b085ef5fe9b2badd04ae",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.953, DE 26 DE AGOSTO DE 2022 Obriga bares, restaurantes, casas noturnas, organizadores de festas e similares a adota-rem medidas de auxílio à mulher em situação de risco.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° Os bares, restaurantes, casas noturnas, organizadores de festas em geral e similares, situados no município de Araucária ou que promovam eventos festivos na cidade, ficam obrigados a adotar medidas de auxílio a mulheres que se sintam em situação de risco e vulnerabilidade nas dependências desses estabelecimentos.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O auxílio será prestado pelo estabelecimento ou organizador do evento mediante a oferta de acompanhamento da mulher até um ambiente seguro, interno ou externo, até seu veículo ou demais meios de transporte disponíveis.\n§ 1° Caso necessário, o estabelecimento ou organizador deverá acionar a polícia.\n§ 2° O estabelecimento ou organizador deverá fixar cartazes nos banheiros femininos ou em qualquer ambiente do local, informando sua disponibilidade para prestar auxílio à mulher que se sinta em situação de risco, podendo ser utilizado \"códigos\" se preferirem.\n§ 3° Outros mecanismos que viabilizem a efetiva comunicação entre a mulher e o estabelecimento ou organizador poderão ser adotados.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Os estabelecimentos e organizadores de eventos que trata essa lei deverão treinar e capacitar todos os seus funcionários para a aplicação de medidas de auxílio ora instruídas.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Compete ainda, ao órgão municipal responsável:\nI - Fiscalizar o cumprimento da lei;\nII - Estabelecer sanções e multas a serem aplicados aos estabelecimentos que não cumprirem a presente lei.\nLei nº 3.953/2022 - pág. 2/2\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 26 de agosto de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.953, de 26 de agosto de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03947",
+   "short": "Lei 3947/2022",
+   "title": "Lei nº 3.947, de 17 de agosto de 2022",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1390",
+   "first_law": "lei-2022-03947",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-08-17",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2022/1390/lei_3.947-2022.pdf",
+     "sha256": "fe5a2b01cc9ce97d02f08601346a671c9b16bc83d30665380f4b718795ac3bc5",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.947, DE 17 DE AGOSTO DE 2022 Altera a redação da Lei nº 3508, de 29 de agosto de 2019 que dispõe sobre os critérios de escolha mediante Consulta Pública à Comunidade Escolar para designação de Diretores e Diretores Auxiliares das Unidades Educacionais da Rede Pública Muni-cipal de Ensino.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° Altera a redação dos incisos I e II do art. 13, da Lei nº 3508, de 29 de agosto de 2019, passando a vigorar com a seguinte redação:\n\"Art. 13. ...................\nI - nos Centros Municipais de Educação Infantil que atenderem até 200 crianças, de acordo com o relatório extraído do Sistema Estadual de Registro Escolar - SERE, referente ao total de crianças matriculadas na Educação Infantil e Sala de Recursos Multifuncionais, relativo ao mês de setembro que antecede o processo consultivo haverá inscrição apenas para a função de Diretor;\nII - nos Centros Municipais de Educação Infantil que atenderem acima de 201 crianças, de acordo com o relatório extraído do Sistema Estadual de Registro Escolar - SERE, referente ao total de crianças matriculadas na Educação Infantil e Sala de Recursos Multifuncionais, relativo ao mês de setembro que antecede o processo consultivo haverá inscrição para a função de Diretor e Diretor Auxiliar.\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Altera a redação dos incisos I e II e insere o inciso IV no art. 14, da Lei nº 3508, de 29 de agosto de 2019, passando a vigorar com a seguinte redação:\n\"Art. 14. ...................\nI - nas Escolas que atenderem até 350 estudantes, de acordo com o relatório extraído do Sistema Estadual de Registro Escolar - SERE, referente ao total de crianças e/ou estudantes matriculados na Educação Infantil, no 1º ao 9º ano do Ensino Fundamental, Educação de Jovens e Adultos e Sala de Recursos Multifuncionais, relativo ao mês de setembro que antecede o processo consultivo haverá inscrição apenas para a função de Diretor;\nII - nas Escolas que atenderem de 351 a 1000 estudantes, de acordo com o relatório extraído do Sistema Estadual de Registro Escolar - SERE, referente ao total de crianças e/ou estudantes matriculados na Educação Infantil, no 1º ao 9º ano do Ensino Fundamental, Educação de Jovens e Adultos e Sala de Recursos Multifuncionais, relativo ao mês de setembro que antecede o processo consultivo, haverá inscrição para a função de Diretor e 1 (um) Diretor Auxiliar;\n...................\nIV - nas Escolas com Educação em Tempo Integral, haverá inscrição para a função de Diretor e 1 (um) Diretor Auxiliar.\"\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Insere o art. 14-A na Lei nº 3508, de 29 de agosto de 2019, com a seguinte redação:\n\"Art. 14-A. O registro da candidatura para os Centros Municipais de Atendimento Educacional Especializado - CMAEEs haverá inscrição apenas para a função de Diretor.\"\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Altera a redação da alínea \"b\" do inciso VI e do § 2º, ambos do art. 16, da Lei nº 3508, de 29 de agosto de 2019, passando a vigorar com a seguinte redação:\n\"Art. 16. ...................\n...................\nVI - ...................\n................…\nb) Certificado de participação no \"Curso de Gestores(as)\" ofertado pela mantenedora, no ano que ocorrer a Consulta Pública, com carga horária de 16 horas e frequência mínima do participante de 75%, para fins de avaliação de mérito e desempenho, de acordo com a Lei Federal nº 14.113, de 25 de dezembro de 2020;\n...................\n§ 2º O Plano de Gestão de que trata a alínea c, deverá ser apresentado para uma comissão avaliadora composta por 3 (três) representantes do Conselho Escolar, conforme regulamento próprio, a ser expedido pela Comissão Consultiva, de acordo com a Lei Federal nº 14.113, de 25 de dezembro de 2020.\n...................\"\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Altera a redação dos §§ 1º e 2º do art. 37, da Lei nº 3508, de 29 de agosto de 2019, passando a vigorar com a seguinte redação:\n\"Art. 37. ................…\n§ 1º Na hipótese de aumento do número de matrículas ou caso a escola passar para atendimento de Educação em Tempo Integral no decorrer do mandato, poderá ser nomeado(a) Diretor(a) Auxiliar, nos termos dos art. 14, hipótese em que o Conselho Escolar oficializará lista tríplice indicativa para nomeação pelo Prefeito.\n§ 2º Os(As) indicados(as) na lista tríplice citada no § 1º do art. 37 devem estar de acordo com os critérios para inscrição na consulta pública, devendo ser apresentado o Plano de Gestão para a comissão avaliadora composta por 3 (três) representantes do Conselho Escolar, conforme regulamento expedido pela Comissão Consultiva referente à última Consulta Pública, para fins de avaliação de mérito e desempenho, de acordo com a Lei Federal nº 14.113, de 25 de dezembro de 2020.\"\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Insere o art. 38-A na Lei nº 3508, de 29 de agosto de 2019, com a seguinte redação:\n\"Art. 38-A. Para composição da lista tríplice indicativa pelo Conselho Escolar, deverão ser observados os critérios estabelecidos no inciso VI do art. 16, exceto o curso de gestores previsto na alínea \"b\".\n§ 1º O Plano de Gestão de que trata a alínea 'c' do inciso VI do artigo 16, deverá ser apresentado para a comissão avaliadora composta por 3 (três) representantes do Conselho Escolar, conforme regulamento expedido pela Comissão Consultiva referente à última Consulta Pública, para fins de avaliação de mérito e desempenho, de acordo com a Lei Federal nº 14.113, de 25 de dezembro de 2020.\n§ 2º Na ausência de interessados para compor a lista tríplice, o Conselho Escolar deverá encaminhar ofício à Secretaria Municipal de Educação, para que o Prefeito Municipal indique um servidor estatutário lotado na Secretaria Municipal de Educação para as funções de Diretor e/ou Diretor auxiliar, devendo apresentar o Plano de Gestão nos termos do § 1º deste artigo.\"\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Altera a redação do parágrafo único do art. 38, da Lei nº 3508, de 29 de agosto de 2019, passando a vigorar com a seguinte redação:\n\"Art. 38. ...................\nParágrafo único. Os indicados deverão apresentar o Plano de Gestão de que trata a alínea \"c\" do inciso VI do artigo 16, para a comissão avaliadora composta por 3 (três) representantes da Secretaria Municipal de Educação, conforme regulamento expedido pela Comissão Consultiva referente à última Consulta Pública, para fins de avaliação de mérito e desempenho, de acordo com a Lei Federal nº 14.113, de 25 de dezembro de 2020.\"\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º Revoga o § 4º do art. 16 da lei nº 3508/2019.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º Altera-se a redação dos §§ 2º e 3º do art.32, da lei 3508, de 29 de agosto de 2019, passando a vigorar com a seguinte redação:\n\"Art. 32…………………\n§ 1º……………………..\n§ 2º Ao término do terceiro mandato o(a) Diretor(a) e Diretores(as) Auxiliares poderão participar de uma nova Consulta Pública à comunidade, podendo exercer mais um mandato.\n§ 3º Ao término do quarto mandato consecutivo, ficam impedidos de participar de uma nova Consulta Pública à comunidade, tanto o(a) Diretor(a) quanto o(a) Diretor(a) Auxiliar, sendo permitido a inversão destas funções, podendo participar da lista tríplice.\"\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10. Esta Lei entrará em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 17 de agosto de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.947, de 17 de agosto de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03945",
+   "short": "Lei 3945/2022",
+   "title": "Lei nº 3.945, de 17 de agosto de 2022",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1388",
+   "first_law": "lei-2022-03945",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-08-17",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2022/1388/lei_3.945-2022.pdf",
+     "sha256": "dd20b4aa5e2aab78c9559773d64ca33e035c6a3c6289eef2c47c5db563ef1ffd",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.945, DE 17 DE AGOSTO DE 2022 Adota o Piso Salarial Nacional dos Profissionais do Magistério no âmbito da Rede Pública Municipal de Ensino de Araucária.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° O Piso Salarial dos Profissionais do Magistério no âmbito da Rede Pública Municipal de Ensino de Araucária, para jornada semanal de 40 (quarenta) horas, passa a ser de R$ 3.845,63 (três mil, oitocentos e quarenta e cinco reais e sessenta e três centavos), a partir de 01 de julho de 2022, atendendo ao estabelecido na legislação federal.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Nos termos do art. 45-A da Lei nº 1835, de 3 de janeiro de 2008, fica autorizada a complementação salarial, sempre que for constatado que o valor do vencimento-base do servidor do Quadro Próprio do Magistério Público Municipal tenha se tornado inferior ao valor do piso estabelecido nesta Lei.\n§ 1º A complementação salarial é destinada aos ocupantes de cargos das classes tratadas no caput deste artigo, considerando-se isoladamente os padrões de vencimento de cada servidor, sendo vedada sua utilização como base para progressões ou promoções.\n§ 2º A complementação de que trata o caput deste artigo não servirá de base para qualquer outro tipo de adicional ou gratificação.\n§ 3º O limite da complementação salarial, tratada no caput deste artigo, corresponde à diferença monetária que se constatar entre o valor do vencimento-base dos servidores do Quadro Próprio do Magistério Público Municipal e o valor nominal do piso previsto nesta Lei, observadas a proporcionalidade da jornada e a disponibilidade orçamentária e financeira do Município.\n§ 4º Para fins de reajuste destinado à revisão geral anual dos vencimentos dos servidores indicados no caput, a complementação salarial tratada neste artigo deverá ser considerada como antecipação e os valores que tiverem sido pagos sob esta modalidade serão:\nI - absorvidos pelo índice de reajuste, sem cumulação, quando o valor nominal do piso salarial previsto nesta Lei vier a ser igual ou menor do que os novos valores totais da remuneração dos servidores;\nII - absorvidos pelo índice de reajuste, sem cumulação, até o limite do índice de reajuste da revisão geral anual, quando o valor nominal do piso salarial vier a ser maior do que os novos valores totais da remuneração dos servidores, hipótese em que deverá ocorrer nova complementação salarial, utilizando-se a metodologia definida neste artigo.\nLei nº 3.945/2022 - pág. 2/2\n§ 5º Os valores a título de complementação salarial percebidos pelos servidores integram a base para contribuição previdenciária.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° Esta Lei entra em vigor na data da sua publicação, ressalvada sua eficácia na forma disposta no artigo 1º.\nPrefeitura do Município de Araucária, 17 de agosto de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.945, de 17 de agosto de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03943",
+   "short": "Lei 3943/2022",
+   "title": "Lei nº 3.943, de 11 de agosto de 2022",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1387",
+   "first_law": "lei-2022-03943",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-08-15",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2022/1387/lei_3.943-2022.pdf",
+     "sha256": "0fb832f2dc3cd3542a3eb8ffd4ced920d26fec594d0f4ce3d4520c9fdde126a2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.943, DE 11 DE AGOSTO DE 2022 Autoriza o Poder Executivo a abrir crédito adici-onal especial no orçamento do Município, com base em anulação total de dotação orçamentá-ria, no valor de R$ 48.382,82 (quarenta e oito mil, trezentos e oitenta e dois reais e oitenta e dois centavos), na forma em que especifica abaixo.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O Poder Executivo Municipal fica autorizado a abrir crédito adicional especial, com base em anulação total, no valor de R$ 48.382,82 (quarenta e oito mil, trezentos e oitenta e dois reais e oitenta e dois centavos), para criação no exercício financeiro de 2022 da(s) seguinte(s) dotação(ões) orçamentária(s):\nCRÉDITO ADICIONAL ESPECIAL Secretaria Municipal de Agricultura e Abastecimento Unidade Orçamentária: 13.001 Gabinete do Secretário - Smag Funcional Programática:\n13.001.0020.0605.0007.2139 Atividade:Adquirir equipamentos para departamentos da SMAG Elemento de Despesa Fonte de Recurso Valor 4432930000 - Indenizações e restituições 03946 - CONVÊNIO Nº 253/2020 - AQUISIÇÃO DE BARRACAS R$ 48.382,82 VALOR TOTAL DA SUPLEMENTAÇÃO: R$ 48.382,82\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Para dar cobertura ao(s) crédito(s) indicado(s) no artigo anterior será(ão) anulada(s) parcialmente a(s) seguinte(s) dotação(ões) especificada(s):\nANULAÇÃO DE DOTAÇÃO Secretaria Municipal de Agricultura e Abastecimento Unidade Orçamentária: 13.001 Gabinete do Secretário - Smag Funcional Programática:\n13.001.0020.0605.0007.2139 Atividade: Adquirir equipamentos para departamentos da SMAG Elemento de Despesa Fonte de Recurso Valor 4490520000 - Equipamentos e material permanente 03946 - CONVÊNIO Nº 253/2020 - AQUISIÇÃO DE BARRACAS R$ 48.382,82 VALOR TOTAL DA ANULAÇÃO: R$ 48.382,82 Lei nº 3.943/2022 - pág. 2/2\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O crédito adicional especial, a ser aberto na conformidade desta lei, terá vigência até 31 de Dezembro de 2022.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 11 de agosto de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.943, de 11 de agosto de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03942",
+   "short": "Lei 3942/2022",
+   "title": "Lei nº 3.942, de 11 de agosto de 2022",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1386",
+   "first_law": "lei-2022-03942",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-08-16",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2022/1386/lei_3.942-2022.pdf",
+     "sha256": "7c5ef5e016ea7c4d1ebafd78b518621099c6f41482bb61aa7136aee4ee6b04db",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.942, DE 11 DE AGOSTO DE 2022 Denomina de Dra. Marcelina Areias Horácio a sede do Conselho Tutelar Oeste, localizada na rua Joaquina Tonchak, n° 880, Bairro Porto das Laranjeiras.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de Dra. Marcelina Areias Horácio a sede do Conselho Tutelar Oeste, localizada na rua Joaquina Tonchak, n° 880, Bairro Porto das Laranjeiras, Araucária-PR.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 11 de agosto de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.942, de 11 de agosto de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}
