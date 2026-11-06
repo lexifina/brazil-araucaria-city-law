@@ -1,0 +1,660 @@
+{
+ "country": {
+  "code": "BR-PR-ARAUCARIA",
+  "name": "Araucária",
+  "slug": "brazil-araucaria-city",
+  "lang": "pt",
+  "tz": "America/Sao_Paulo",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Araucária (SAPL)",
+   "email": "sapl@araucaria.pr.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Araucária, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.araucaria.pr.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Araucária, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-06",
+   "licence": "Texts: Câmara Municipal de Araucária, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.araucaria.pr.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "11 acts in this part."
+  }
+ ],
+ "laws": {
+  "lei-2022-03824": {
+   "label": "Lei nº 3.824, de 5 de janeiro de 2022",
+   "title": "Cria o selo \"Empresa Amiga da Mulher\" no âmbito de Araucária.",
+   "kind": "law",
+   "enacted": "2022-01-05",
+   "published": "2022-01-10",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1233",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03823": {
+   "label": "Lei nº 3.823, de 3 de janeiro de 2022",
+   "title": "Institui a Política inclusiva \"Para Cego Ver\" no Município de Araucária.",
+   "kind": "law",
+   "enacted": "2022-01-03",
+   "published": "2022-01-06",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1241",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-03821": {
+   "label": "Lei nº 3.821, de 28 de dezembro de 2021",
+   "title": "Institui a Semana Municipal de Preservação ao Meio Ambiente.",
+   "kind": "law",
+   "enacted": "2021-12-28",
+   "published": "2022-01-24",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1235",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-03808": {
+   "label": "Lei nº 3.808, de 15 de dezembro de 2021",
+   "title": "Altera a redação da Lei nº 1493, de 14 de maio de 2004, conforme especifica.",
+   "kind": "law",
+   "enacted": "2021-12-15",
+   "published": "2021-12-16",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1216",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-03805": {
+   "label": "Lei nº 3.805, de 14 de dezembro de 2021",
+   "title": "Institui no calendário de Comemorações Oficiais do Município de Araucária a Campanha Setembro Dourado.",
+   "kind": "law",
+   "enacted": "2021-12-14",
+   "published": "2021-12-17",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1224",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-03804": {
+   "label": "Lei nº 3.804, de 14 de dezembro de 2021",
+   "title": "Institui a instalação de uma placa histórica em homenagem ao Sr. Lodovico Bylnoski no Centro Esportivo Ludovico Bylnoski (Tupy)",
+   "kind": "law",
+   "enacted": "2021-12-14",
+   "published": "2021-12-17",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1223",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-03801": {
+   "label": "Lei nº 3.801, de 9 de dezembro de 2021",
+   "title": "Autoriza o Executivo a criar pipódromos no âmbito do Município de Araucária e dá outras providências.",
+   "kind": "law",
+   "enacted": "2021-12-09",
+   "published": "2021-12-13",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1212",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-03795": {
+   "label": "Lei nº 3.795, de 2 de dezembro de 2021",
+   "title": "Denomina de Rua Léo Estanislau Raymundo Knopik logradouro público do Município de Araucária, conforme especifica.",
+   "kind": "law",
+   "enacted": "2021-12-02",
+   "published": "2021-12-06",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1206",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-03794": {
+   "label": "Lei nº 3.794, de 30 de novembro de 2021",
+   "title": "Institui a Semana Municipal da Cultura Cristã e o Dia Municipal do Cristianismo no âmbito do Município de Araucária e dá outras providências.",
+   "kind": "law",
+   "enacted": "2021-11-30",
+   "published": "2021-12-03",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1205",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-03792": {
+   "label": "Lei nº 3.792, de 25 de novembro de 2021",
+   "title": "Concede o título de Cidadão Benemérito do Município de Araucária ao Excelentíssimo Senhor Rogério Donato Kampa, conforme especifica",
+   "kind": "law",
+   "enacted": "2021-11-25",
+   "published": "2021-11-29",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1202",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-03789": {
+   "label": "Lei nº 3.789, de 18 de novembro de 2021",
+   "title": "Institui o Título Empresa Parceira da Criança e do Adolescente no âmbito do Município de Araucária, conforme especifica.",
+   "kind": "law",
+   "enacted": "2021-11-18",
+   "published": "2021-11-23",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1200",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2022-03824",
+   "short": "Lei 3824/2022",
+   "title": "Lei nº 3.824, de 5 de janeiro de 2022",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1233",
+   "first_law": "lei-2022-03824",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-01-10",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2022/1233/lei_n_3.824-2022.pdf",
+     "sha256": "98249dfb94bb667ba78b5169a8866bbfccdd2e39116de19e195426cf041a0a70",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.824 DE 05 DE JANEIRO DE 2022.\nCria o Selo Empresa Amiga da Mulher no âmbito de Araucária.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído o Selo Empresa Amiga da Mulher, a ser conferido às empresas, no âmbito de Araucária, que contribuem com ações e projetos em favor da valorização da mulher e que cumpram regularmente suas obrigações fiscais e responsabilidades sociais.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Para recebimento do Selo caberá à empresa:\nI - o desenvolvimento de programas de incentivo, auxílio, apoio e capacitação profissional à mulher;\nII - a apresentação de carta de compromisso constando planejamento de ações, projetos e programas, convênios, parcerias com órgãos, empresas públicas ou privadas, entidades filantrópicas, associações que visem à qualificação profissional, a inclusão, o bem-estar e o desenvolvimento da mulher no mercado de trabalho;\nIII - a divulgação, na empresa e no seu entorno, das políticas e campanhas adotadas nacionalmente e no âmbito de Araucária na defesa dos direitos da mulher;\nIV - a promoção de ações informativas e afirmativas sobre temas voltados à saúde da mulher, qualidade de vida, empreendedorismo e mercado de trabalho;\nV - a manutenção de controle e incentivo à realização do pré-natal das funcionárias gestantes;\nVI - a manutenção de local e condições adequadas para uso das mulheres lactantes para amamentação ou coleta de leite materno;\nVII - a realização de campanhas, projetos e programas de prevenção e promoção da saúde da mulher.\nParágrafo único. A comprovação dos requisitos necessários à habilitação das empresas ao Selo Empresa Amiga da Mulher deverá ser apresentada por meio de portfólio próprio da empresa.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O Selo Empresa Amiga da Mulher será atribuído às empresas que cumprirem todas as responsabilidades, em todos os seus quesitos.\nLei nº 3.824/2021 - Pág. 2/2\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º A certificação será requerida anualmente, no período de 1º de janeiro a 31 de março, mediante aprovação da observância nos termos do Parágrafo único do Art. 2º.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º A certificação ocorrerá no mês de maio em data a ser fixada pela Câmara de Vereadores.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º O Selo Empresa Amiga da Mulher terá validade de 2 (dois) anos, podendo ser renovado por igual período, desde que sejam atendidos, no ato da renovação, os requisitos previstos nesta Lei.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º A empresa certificada deverá utilizar o Selo em sua logomarca durante o período de certificação.\n§ 1º A comprovação do uso do Selo conforme disposto no caput é condição para a sua renovação ou nova concessão.\n§ 2º A logomarca poderá ser utilizada pela empresa em produtos e material publicitário.\n§ 3º A Câmara de Vereadores poderá, a pedido ou não, veicular em seu portal na internet, a logomarca da empresa contemplada com o Selo.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º O Poder Executivo regulamentará esta Lei no que couber.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 05 de janeiro de 2022\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.824, de 5 de janeiro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03823",
+   "short": "Lei 3823/2022",
+   "title": "Lei nº 3.823, de 3 de janeiro de 2022",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1241",
+   "first_law": "lei-2022-03823",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-01-06",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2022/1241/lei_3.823-2022.pdf",
+     "sha256": "d4118e09b26d407a5bf8093ec4287d8779111656a4f5054868abab5b80b80760",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.823 DE 03 DE JANEIRO DE 2022.\nInstitui a Política inclusiva \"Para Pra Cego Ver\" no Município de Araucária.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° Esta Lei consolida a legislação municipal relativa à pessoa com deficiência e dispõe sobre a obrigatoriedade que as publicações feitas pela Prefeitura de Araucária e seus órgãos e pela Câmara Municipal de Araucária em redes sociais contenham a legenda \"Para Cego Ver\", contendo o anúncio do tipo de imagem.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Os sites da Prefeitura Municipal de Araucária e da Câmara Municipal de Araucária devem garantir o acesso à informação e funcionalidade em igualdade de condições para todos os usuários, seguindo as recomendações do e-MAG - Modelo de Acessibilidade em Governo Eletrônico que estabelece padrões de comportamento acessível para sites governamentais.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º As publicações feitas pela Prefeitura de Araucária e seus órgãos e pela Câmara Municipal de Araucária em redes sociais devem conter a legenda \"Para Cego Ver\", contendo o anúncio do tipo de imagem, a descrição da esquerda para a direita, de cima para baixo [a ordem natural de escrita e leitura ocidental], a informação das cores, os elementos da foto, de modo a criar uma sequência lógica.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 03 de janeiro de 2022\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.823, de 3 de janeiro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-03821",
+   "short": "Lei 3821/2021",
+   "title": "Lei nº 3.821, de 28 de dezembro de 2021",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1235",
+   "first_law": "lei-2021-03821",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-01-24",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2021/1235/lei_n_3.821-2021.pdf",
+     "sha256": "9b823f9e231542f05e3d8f97c7fb797fb75ad9c428d88b040d3d6aed579ddfcc",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.821, DE 28 DE DEZEMBRO DE 2021.\nInstitui a Semana Municipal de Preservação ao Meio Ambiente.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituída a Semana Municipal de Preservação ao Meio Ambiente, a ser celebrada anualmente, na primeira semana do mês de junho, com o objetivo de conscientizar toda a sociedade sobre a necessidade de ações preventivas.\nParágrafo único. Neste período serão desenvolvidas atividades de caráter preventivo e educativo em conjunto com escolas, secretária do Meio Ambiente e organizações, para disseminar informações que contribuam para o ecossistema.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A Semana Municipal de Prevenção ao Meio Ambiente fica incluída no Calendário Oficial do Município.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Poderá a Prefeitura incentivar a população em ter lixeiras recicláveis, para que o coletor saiba em qual local estará o reciclado.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O Chefe do Poder Executivo fica autorizado a promover eventos alusivos à data.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 28 de dezembro de 2021\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.821, de 28 de dezembro de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-03808",
+   "short": "Lei 3808/2021",
+   "title": "Lei nº 3.808, de 15 de dezembro de 2021",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1216",
+   "first_law": "lei-2021-03808",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-12-16",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2021/1216/lei_3.808-2021.pdf",
+     "sha256": "d37c101df1fdee72b0f5eab83fd8d267e550ad76be0717ad49a514edc6d30cec",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.808, DE 15 DE DEZEMBRO DE 2021.\nAltera a redação da Lei nº 1493, de 14 de maio de 2004, conforme especifica.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei.\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Altera a redação do art. 4º, da Lei nº 1493, de 14 de maio de 2004, que passa a vigorar com a seguinte redação:\n\"Art. 4º Para efeito do Plano de Custeio e obtenção do equilíbrio financeiro e atuarial do Fundo de Previdência Municipal, institui-se que o Município fará repasse anual ao Fundo de Previdência Municipal, equivalente aos valores gastos com o pagamento dos benefícios dos seguintes segurados:\nI - os servidores públicos efetivos da Prefeitura e da Câmara Municipal de Araucária, da administração direta, autárquica e fundacional que estavam aposentados, seus dependentes e os pensionistas municipais, na data em que entrou em vigor a Lei Municipal nº 1.164/99, e que recebiam do Município, os valores dos benefícios;\nII - proporcionalmente, os Servidores Públicos efetivos da Prefeitura e da Câmara Municipal de Araucária, da Administração direta, autárquica e fundacional, que se aposentaram após a entrada em vigor a Lei Municipal nº 1.164/99; e\nIII - os dependentes e pensionistas municipais vinculados aos servidores públicos efetivos referidos no inciso I integralmente e inciso II proporcionalmente.\n§ 1º O Fundo de Previdência Municipal deverá apresentar até 1º de julho relatório contendo os valores despendidos com o pagamento dos benefícios previstos nos incisos I, II e III deste artigo, cuja verba necessária para o repasse será incluída no orçamento, fazendo-se o pagamento até o final do exercício seguinte, quando terão seus valores atualizados monetariamente.\nLei nº 3.8082021 - Pág. 2/2\n§ 2º O repasse anual previsto neste artigo, caracteriza-se como receita e despesa previdenciária, e não excederá o prazo de suas obrigações, mediante ocorrência do fato extintivo do benefício.\n§ 3º Havendo disponibilidade orçamentária e financeira, poderá o Município efetuar repasses parciais ao longo do exercício, cuja atualização monetária da parcela será paga na última transferência do respectivo exercício.\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Altera a redação do art. 84, da Lei nº 1493, de 14 de maio de 2004, que passa a vigorar com a seguinte redação:\n\"Art. 84. Nas hipóteses de ocorrência de eventuais insuficiências financeiras futuras que representem dificuldade ou impedimento para pagamento de benefícios previdenciários caberá ao tesouro municipal à responsabilidade de realizar aportes financeiros suficientes para garantir a cobertura previdenciária aos segurados do Fundo de Previdência Municipal.\"\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 15 de dezembro de 2021\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.808, de 15 de dezembro de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-03805",
+   "short": "Lei 3805/2021",
+   "title": "Lei nº 3.805, de 14 de dezembro de 2021",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1224",
+   "first_law": "lei-2021-03805",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-12-17",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2021/1224/lei_3.805-2021.pdf",
+     "sha256": "0736d59b1a0f24acba6d7fb93aa28e8f0ecf37a1a7290e06fa2d5a6918a7513b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.805, DE 14 DE DEZEMBRO DE 2021.\nInstitui no Calendário de Comemorações Oficiais do Município de Araucária a Campanha Setembro Dourado.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei.\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituída, no Calendário de Comemorações Oficiais do Município de Araucária, a Campanha Setembro Dourado, a ser realizada, anualmente, no referido mês.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º As autoridades municipais e a sociedade civil, nesta data, poderão, conforme lhes aprouver, realizar palestras, fóruns e informativos relacionados à importância de ações educativas e preventivas ao câncer infantil.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Cabe às entidades associativas pertinentes, sediadas no Município, adicionar a referida data em seu calendário de comemorações e festividades, a fim de promover a divulgação e apoiar as manifestações respectivas.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 14 de dezembro de 2021\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.805, de 14 de dezembro de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-03804",
+   "short": "Lei 3804/2021",
+   "title": "Lei nº 3.804, de 14 de dezembro de 2021",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1223",
+   "first_law": "lei-2021-03804",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-12-17",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2021/1223/lei_3.804-2021.pdf",
+     "sha256": "9f0be8204dd584746e18eb2d17a0aa6c58326d2d2cff56db0cd372f888697123",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.804, DE 14 DE DEZEMBRO DE 2021.\nInstitui a instalação de uma placa histórica em homenagem ao Sr. Ludovico Bylnoski no Centro Esportivo Ludovico Bylnoski (Tupy).\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei.\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído, por esta Lei, a instalação de uma placa histórica em homenagem ao Sr. Ludovico Bylnoski.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A placa histórica deverá ser instalada na entrada do Centro Esportivo, contendo foto e biografia.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 14 de dezembro de 2021\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.804, de 14 de dezembro de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-03801",
+   "short": "Lei 3801/2021",
+   "title": "Lei nº 3.801, de 9 de dezembro de 2021",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1212",
+   "first_law": "lei-2021-03801",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-12-13",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2021/1212/lei_3.801-2021.pdf",
+     "sha256": "a922769804dbf6ea26c9f73dc9e85b04e719b7ebd05b8e9d9cb4340dba5816da",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.801, DE 09 DE DEZEMBRO DE 2021.\nAutoriza o Executivo a criar pipódromos no âmbito do Município de Araucária e dá outras providências.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei.\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica autorizada a criação de pipódromos no Município de Araucária.\nParágrafo único. Os pipódromos constituem espaços específicos para a prática de atividade esportiva, artística e de lazer de soltar pipa.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Os pipódromos funcionarão em espaços estratégicos, delimitados por meio da Secretaria competente, com distância segura de rodovias públicas e de redes elétricas, de forma que a prática de soltar pipa seja realizada com segurança tanto para os praticantes quanto para a sociedade em geral.\nParágrafo único. Os espaços a que se refere o artigo anterior funcionarão em regiões com área aberta, podendo ser em praças, parques, quadras e/ou campos de futebol, onde não possuam rede elétrica tampouco avenidas com fluxo intenso de veículos automotores, ciclistas e pedestres.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Para efeitos desta Lei, deve-se observar a proibição expressa na Lei Municipal nº 2.422/2012, que veda a utilização de cerol ou qualquer outro tipo de material cortante nas linhas de pipas.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º As despesas com a execução desta Lei correrão por conta das dotações orçamentárias próprias, suplementadas se necessário.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entrará em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 09 de dezembro de 2021\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.801, de 9 de dezembro de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-03795",
+   "short": "Lei 3795/2021",
+   "title": "Lei nº 3.795, de 2 de dezembro de 2021",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1206",
+   "first_law": "lei-2021-03795",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-12-06",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2021/1206/lei_3.795-2021.pdf",
+     "sha256": "2011bb0ee2fdefeeb345f8b63ef2d01a5b2915977be00c5acc0db26bafe70060",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.795, DE 02 DE DEZEMBRO DE 2021.\nDenomina de Rua Léo Estanislau Raymundo Knopik logradouro público do Município de Araucária, conforme especifica.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei.\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica, por esta Lei, denominado de Léo Estanislau Raymundo Knopik logradouro público do Município de Araucária ainda não nominado na localidade de Guajuvira de Cima, conforme mapa anexo.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 02 de dezembro de 2021\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.795, de 2 de dezembro de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-03794",
+   "short": "Lei 3794/2021",
+   "title": "Lei nº 3.794, de 30 de novembro de 2021",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1205",
+   "first_law": "lei-2021-03794",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-12-03",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2021/1205/lei_3.794-2021.pdf",
+     "sha256": "c1b30544d57ca75b0e1f5d5c8e14f7463b17861913f5dc5b5839790dd2139828",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.794, DE 30 DE NOVEMBRO DE 2021.\nInstitui a Semana Municipal da Cultura Cristã e o Dia Municipal do Cristianismo no âmbito do Município de Araucária e dá outras providências.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído, no Calendário Oficial de Eventos do Município de Araucária, a Semana Municipal da Cultura Cristã, a ser comemorada na última semana do mês de novembro de cada ano, ficando instituído também, o Dia Municipal do Cristianismo no último sábado do referido mês.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A Semana a que se refere esta Lei tem por finalidade divulgar a cultura cristã, mediante a realização de diversas atividades incluindo a Marcha para Jesus, e será um evento que terá participação de todas as entidades religiosas cristãs, independentemente da ordem denominacional.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º No Dia Municipal do Cristianismo de que trata a presente Lei, a ser comemorado no último sábado do mês de Novembro, será realizada a Marcha para Jesus com o apoio do Poder Executivo e participação de todas as instituições cristãs interessadas.\n§ 1º Com a finalidade de observar o cumprimento desta Lei, será constituída uma Comissão Especial, composta por representantes do Poder Público e da Associação de Pastores e Líderes Evangélicos de Araucária - APLEAR, organização religiosa devidamente registrada no CNPJ sob nº 04.615.259/0001-06.\n§ 2º A Comissão Especial designada deverá providenciar, com antecedência mínima de 90 (noventa) dias da data do evento, a elaboração da programação das atividades, reserva de locais e dos itinerários a serem utilizados, bem como o contato com os órgãos competentes, para possibilitar segurança pessoal e segurança no trânsito aos participantes, entre outras atividades que julgarem necessárias.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º As comemorações ora instituídas passam a integrar o Calendário Oficial de Datas e Eventos do Município de Araucária.\nLei nº 3.7942021 - Pág. 2/2\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º As despesas decorrentes da execução da presente Lei correrão por conta das dotações orçamentárias próprias, suplementadas se necessário.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Esta Lei entrará em vigor na data de sua publicação.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Revogam-se as Leis Municipais nº 1.539/2004 e 2.876/2015 do Município de Araucária.\nPrefeitura do Município de Araucária, 30 de novembro de 2021\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.794, de 30 de novembro de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-03792",
+   "short": "Lei 3792/2021",
+   "title": "Lei nº 3.792, de 25 de novembro de 2021",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1202",
+   "first_law": "lei-2021-03792",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-11-29",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2021/1202/lei_3.792-2021.pdf",
+     "sha256": "0ed500546d6ec4ffbd2efffa1d543103e03465ea1a4751cb48d186494278fea1",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.792, DE 25 DE NOVEMBRO DE 2021.\nConcede o título de Cidadão Benemérito do Município de Araucária ao Excelentíssimo Senhor Rogério Donato Kampa, conforme especifica A CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica concedido o título de Cidadão Benemérito do Município de Araucária ao Excelentíssimo Senhor Rogério Donato Kampa, em reconhecimento pelos relevantes serviços prestados à comunidade araucariense.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O título ora outorgado será entregue em Sessão Solene desta Casa de Leis em data especialmente designada para tal pela Mesa Diretora da Câmara Municipal de Araucária.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 25 de novembro de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.792, de 25 de novembro de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-03789",
+   "short": "Lei 3789/2021",
+   "title": "Lei nº 3.789, de 18 de novembro de 2021",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1200",
+   "first_law": "lei-2021-03789",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-11-23",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2021/1200/lei_3.789-2021.pdf",
+     "sha256": "c371293c78e5ebfdc10c26f18cc7830bb1096f7383d9514ba39b6416aff2a1d7",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.789, DE 18 DE NOVEMBRO DE 2021.\nInstitui o Título Empresa Parceira da Criança e do Adolescente no âmbito do Município de Araucária, conforme especifica.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído o Título Empresa Parceira da Criança e do Adolescente, para contemplar empresas privadas no âmbito do Município de Araucária, que desenvolvem atividades em parceria com a sociedade visando à defesa ao atendimento, à valorização e à concessão de benefícios às crianças e aos adolescentes.\nParágrafo único. As atividades em benefício das crianças e dos adolescentes, além das previstas na Lei nº 8.069, de 13 de julho de 1990, poderão ser desenvolvidas nas seguintes áreas:\nI - educação;\nII - assistência social;\nIII - saúde;\nIV - cultura;\nV - esporte;\nVI - meio ambiente.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Título da Empresa Parceira da Criança e do Adolescente será concedido em reconhecimento público às ações de responsabilidade social desenvolvidas pelas empresas na intenção principal de valorizar, atender e defender os direitos da criança e do adolescente.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O Título Empresa Parceira da Criança e do Adolescente será concedido anualmente em Sessão Solene no Poder Legislativo, a ser realizada preferencialmente em data comemorativa que indica o Dia da Criança (12 de outubro).\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 18 de novembro de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.789, de 18 de novembro de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}
