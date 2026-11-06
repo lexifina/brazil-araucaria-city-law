@@ -1,0 +1,2281 @@
+{
+ "country": {
+  "code": "BR-PR-ARAUCARIA",
+  "name": "Araucária",
+  "slug": "brazil-araucaria-city",
+  "lang": "pt",
+  "tz": "America/Sao_Paulo",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Araucária (SAPL)",
+   "email": "sapl@araucaria.pr.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Araucária, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.araucaria.pr.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Araucária, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-06",
+   "licence": "Texts: Câmara Municipal de Araucária, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.araucaria.pr.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "35 acts in this part."
+  }
+ ],
+ "laws": {
+  "lei-2021-03788": {
+   "label": "Lei nº 3.788, de 18 de novembro de 2021",
+   "title": "Autoriza o Poder Executivo a criar e implantar o Observatório da Violência contra a Mulher no âmbito do Município de Araucária e dá outras providências.",
+   "kind": "law",
+   "enacted": "2021-11-18",
+   "published": "2021-11-23",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1199",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-03787": {
+   "label": "Lei nº 3.787, de 18 de novembro de 2021",
+   "title": "Altera o texto do § 2º do Art. 8º-A da Lei Municipal nº 2.360 de 14 de julho de 2011, que estabelece normas gerais para o transporte individualizado de passageiros em veículos de aluguel providos de taxímetro - táxis - no Município de Araucária, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2021-11-18",
+   "published": "2021-11-23",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1198",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-03786": {
+   "label": "Lei nº 3.786, de 18 de novembro de 2021",
+   "title": "Denomina de Rua Pedro Moleta Neto logradouro público do Município, conforme especifica.",
+   "kind": "law",
+   "enacted": "2021-11-18",
+   "published": "2021-11-23",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1197",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-03785": {
+   "label": "Lei nº 3.785, de 11 de novembro de 2021",
+   "title": "Institui o Regime de Previdência Complementar no âmbito do Município de Araucária/PR; fixa o limite máximo para a concessão de aposentadorias e pensões pelo regime de previdência de que trata o art. 40, da Constituição Federal; autoriza a adesão a plano de benefícios de previdência complementar; e dá outras providências.",
+   "kind": "law",
+   "enacted": "2021-11-11",
+   "published": "2021-11-12",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1196",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-03783": {
+   "label": "Lei nº 3.783, de 5 de novembro de 2021",
+   "title": "Autoriza o Poder Executivo Municipal a celebrar Convênio com o Município de Campo Largo/PR com objetivo mútuo de reforma da Ponte sobre a Represa do Rio Verde na Avenida São Casemiro.",
+   "kind": "law",
+   "enacted": "2021-11-05",
+   "published": "2021-11-05",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1191",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-03782": {
+   "label": "Lei nº 3.782, de 5 de novembro de 2021",
+   "title": "Autoriza o Poder Executivo a ceder o uso de bem imóvel em favor do Estado do Paraná para fins de construção da sede do Conselho Tutelar Leste, conforme especifica.",
+   "kind": "law",
+   "enacted": "2021-11-05",
+   "published": "2021-11-05",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1190",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-03778": {
+   "label": "Lei nº 3.778, de 28 de outubro de 2021",
+   "title": "Dispõe sobre a visita hospitalar virtual, por meio de videochamadas, de familiares a pacientes infectados pelo Novo Coronavírus (Covid-19), internados em enfermarias, apartamentos e Unidades de Terapia Intensiva (UTIs) no município de Araucária.",
+   "kind": "law",
+   "enacted": "2021-10-28",
+   "published": "2021-11-12",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1195",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-03777": {
+   "label": "Lei nº 3.777, de 28 de outubro de 2021",
+   "title": "Dispõe sobre a prioridade dos estudantes que apresentam doença incapacitante ou mobilidade reduzida permanente e também dos estudantes cujos pais ou responsáveis legais apresentam doença incapacitante ou mobilidade reduzida permanente a se matricularem em escolas municipais mais próximas de suas residências.",
+   "kind": "law",
+   "enacted": "2021-10-28",
+   "published": "2021-11-01",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1187",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-03776": {
+   "label": "Lei nº 3.776, de 28 de outubro de 2021",
+   "title": "Dispõe sobre a divulgação dos dados dos Conselhos Municipais na página oficial da Prefeitura e Câmara Municipal na internet, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2021-10-28",
+   "published": "2021-11-01",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1186",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-03775": {
+   "label": "Lei nº 3.775, de 25 de outubro de 2021",
+   "title": "Denomina logradouro público Severino Bil e dá outras providências.",
+   "kind": "law",
+   "enacted": "2021-10-25",
+   "published": "2021-11-12",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1194",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-03774": {
+   "label": "Lei nº 3.774, de 25 de outubro de 2021",
+   "title": "Dispõe sobre a criação de um Abrigo para Cães e Gatos na Cidade de Araucária Estado do Paraná, conforme especifica.",
+   "kind": "law",
+   "enacted": "2021-10-25",
+   "published": "2021-11-12",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1193",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-03773": {
+   "label": "Lei nº 3.773, de 25 de outubro de 2021",
+   "title": "Altera a redação da Lei nº 3.556 de 27 de novembro de 2019, que dispõe sobre a violência obstétrica e os direitos da gestante e da parturiente no Município de Araucária, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2021-10-25",
+   "published": "2021-10-28",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1185",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-03772": {
+   "label": "Lei nº 3.772, de 21 de outubro de 2021",
+   "title": "Institui no calendário de eventos do Município de Araucária o Dia Municipal do Nascituro e de Conscientização sobre os Riscos do Aborto, a ser comemorado, anualmente, em 8 de outubro.",
+   "kind": "law",
+   "enacted": "2021-10-21",
+   "published": "2021-10-25",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1183",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-03771": {
+   "label": "Lei nº 3.771, de 21 de outubro de 2021",
+   "title": "Inclui a Semana de Reconhecimento dos Profissionais da Saúde Pública e Privada no Calendário de Comemorações do Município de Araucária, conforme especifica.",
+   "kind": "law",
+   "enacted": "2021-10-21",
+   "published": "2021-10-25",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1182",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-03770": {
+   "label": "Lei nº 3.770, de 21 de outubro de 2021",
+   "title": "Dispõe sobre as sanções administrativas aplicadas pelo Município às pessoas flagradas em praças, parques, unidades de ensino, hospitais e postos de saúde, e demais logradouros/espaços públicos, fazendo uso de drogas ilícitas, sem autorização ou em desacordo com determinação legal ou regulamentar, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2021-10-21",
+   "published": "2021-10-25",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1181",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-03769": {
+   "label": "Lei nº 3.769, de 21 de outubro de 2021",
+   "title": "Autoriza o Poder Executivo Municipal a instituir a Ação Primeiro RG no Município de Araucária e dá outras providências.",
+   "kind": "law",
+   "enacted": "2021-10-21",
+   "published": "2021-10-25",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1180",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-03768": {
+   "label": "Lei nº 3.768, de 21 de outubro de 2021",
+   "title": "Autoriza o Poder Executivo Municipal a destinar espaço para a prática de manobras com motocicletas, o \"wheeling\", cria a Rua do Grau, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2021-10-21",
+   "published": "2021-10-25",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1179",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-03767": {
+   "label": "Lei nº 3.767, de 21 de outubro de 2021",
+   "title": "Dispõe sobre a criação do Programa de Empregabilidade para Pessoas em Situação de Vulnerabilidade Social no Município de Araucária.",
+   "kind": "law",
+   "enacted": "2021-10-21",
+   "published": "2021-10-26",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1184",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-03765": {
+   "label": "Lei nº 3.765, de 18 de outubro de 2021",
+   "title": "Altera a redação da Lei nº 1.547, de 14 de janeiro de 2005, conforme especifica.",
+   "kind": "law",
+   "enacted": "2021-10-18",
+   "published": "2021-10-21",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1178",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-03760": {
+   "label": "Lei nº 3.760, de 11 de outubro de 2021",
+   "title": "Autoriza o Poder Executivo a instituir o Programa Empreendedorismo Feminino no Município de Araucária.",
+   "kind": "law",
+   "enacted": "2021-10-11",
+   "published": "2021-10-18",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1173",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-03759": {
+   "label": "Lei nº 3.759, de 11 de outubro de 2021",
+   "title": "Autoriza o Poder Executivo Municipal a instituir o programa Conheça Araucária Rural.",
+   "kind": "law",
+   "enacted": "2021-10-11",
+   "published": "2021-10-15",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1172",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-03757": {
+   "label": "Lei nº 3.757, de 7 de outubro de 2021",
+   "title": "Dispõe sobre a afixação de cartazes informando o número telefônico dos Conselhos Tutelares nos estabelecimentos de ensino e de saúde, públicos e privados no município de Araucária e dá outras providências.",
+   "kind": "law",
+   "enacted": "2021-10-07",
+   "published": "2021-10-13",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1170",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-03756": {
+   "label": "Lei nº 3.756, de 7 de outubro de 2021",
+   "title": "Considera-se de Utilidade Pública a Associação Araucariense de Handebol (AAH).",
+   "kind": "law",
+   "enacted": "2021-10-07",
+   "published": "2021-10-13",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1169",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-03755": {
+   "label": "Lei nº 3.755, de 6 de outubro de 2021",
+   "title": "Institui no Calendário de Eventos do Município de Araucária a data comemorativa ao Dia do Trabalhador da Saúde Municipal, a ser comemorado anualmente no dia 7 de abril.",
+   "kind": "law",
+   "enacted": "2021-10-06",
+   "published": "2021-10-08",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1168",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-03753": {
+   "label": "Lei nº 3.753, de 4 de outubro de 2021",
+   "title": "Altera a redação da Lei nº 2490, de 07 de novembro de 2012, que institui a Política Municipal de Turismo e cria o Sistema Municipal de Turismo, conforme especifica.",
+   "kind": "law",
+   "enacted": "2021-10-04",
+   "published": "2021-10-07",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1167",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-03751": {
+   "label": "Lei nº 3.751, de 4 de outubro de 2021",
+   "title": "Dispõe sobre a forma de atuação dos estabelecimentos que especifica durante a Situação de Emergência de Saúde Pública decorrente do novo Coronavírus COVID-19 e dá outras providências.",
+   "kind": "law",
+   "enacted": "2021-10-04",
+   "published": "2021-10-11",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1166",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-03750": {
+   "label": "Lei nº 3.750, de 24 de setembro de 2021",
+   "title": "Autoriza a Permissão de Uso de imóvel público à Associação de Pais e Amigos dos Excepcionais de Araucária - APAE, do imóvel localizado na Estrada de Lagoa Grande, nº 3680, localidade de Campo Redondo, Município de Araucária-PR, pelo prazo de até 25 (vinte e cinco) anos, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2021-09-24",
+   "published": "2021-09-27",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1164",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-03747": {
+   "label": "Lei nº 3.747, de 23 de setembro de 2021",
+   "title": "Autoriza o Poder Executivo a abrir crédito adicional especial no orçamento do Município, com base em superávit financeiro, no valor de R$ 639.069,94 (seiscentos e trinta e nove mil, sessenta e nove reais e noventa e quatro centavos), na forma em que especifica abaixo.",
+   "kind": "law",
+   "enacted": "2021-09-23",
+   "published": "2021-09-24",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1161",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-03746": {
+   "label": "Lei nº 3.746, de 23 de setembro de 2021",
+   "title": "Autoriza e regulamenta o compartilhamento de imagens de câmeras de segurança privada com a central de monitoramento do município de Araucária, criando o \"Projeto Câmera para todos\" e dá outras providências",
+   "kind": "law",
+   "enacted": "2021-09-23",
+   "published": "2021-09-24",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1160",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-03745": {
+   "label": "Lei nº 3.745, de 23 de setembro de 2021",
+   "title": "Dispõe sobre a instituição no Município de Araucária do Dia Municipal do Escoteiro e dá outras providências.",
+   "kind": "law",
+   "enacted": "2021-09-23",
+   "published": "2021-09-24",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1159",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-03744": {
+   "label": "Lei nº 3.744, de 21 de setembro de 2021",
+   "title": "Dispõe sobre a autorização da implantação de planejamento prévio e o efetivo treinamento, através da contratação de empresa especializada para evacuações emergenciais e de iminente perigo, na Rede de Ensino Público do Município de Araucária.",
+   "kind": "law",
+   "enacted": "2021-09-21",
+   "published": "2021-09-23",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1157",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-03742": {
+   "label": "Lei nº 3.742, de 15 de setembro de 2021",
+   "title": "Torna obrigatória a prestação de socorro aos animais atropelados pelo condutor no âmbito do Município de Araucária, na forma que menciona.",
+   "kind": "law",
+   "enacted": "2021-09-15",
+   "published": "2021-09-28",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1158",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-03741": {
+   "label": "Lei nº 3.741, de 14 de setembro de 2021",
+   "title": "Dispõe sobre a proibição de produção e plantio das árvores da espécie Spathodea Campanulata e da obrigatoriedade da supressão e/ou substituição das árvores existentes em toda extensão territorial do Município de Araucária, Estado do Paraná.",
+   "kind": "law",
+   "enacted": "2021-09-14",
+   "published": "2021-09-17",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1155",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-03740": {
+   "label": "Lei nº 3.740, de 14 de setembro de 2021",
+   "title": "Institui no Calendário Oficial de Eventos do Município de Araucária a Semana em Defesa da Mulher no Mercado de Trabalho, conforme especifica.",
+   "kind": "law",
+   "enacted": "2021-09-14",
+   "published": "2021-09-17",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1154",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-03738": {
+   "label": "Lei nº 3.738, de 10 de setembro de 2021",
+   "title": "Dispõe sobre a obrigatoriedade de alinhamento de cabos e fiação aérea e remoção dos excedentes e sem uso, instalados por pessoa jurídica que opere ou utilize rede aérea na Cidade de Araucária Estado do Paraná.",
+   "kind": "law",
+   "enacted": "2021-09-10",
+   "published": "2021-09-15",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1152",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2021-03788",
+   "short": "Lei 3788/2021",
+   "title": "Lei nº 3.788, de 18 de novembro de 2021",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1199",
+   "first_law": "lei-2021-03788",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-11-23",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2021/1199/lei_3.788-2021.pdf",
+     "sha256": "4b5054420c7111bf850c864e017eadcdae1a5bbd1bb15d40f956e4a25fc6d329",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.788, DE 18 DE NOVEMBRO DE 2021.\nAutoriza o Poder Executivo a criar e implantar o Observatório da Violência contra a Mulher no âmbito do Município de Araucária e dá outras providências.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Autoriza o Poder Executivo a criar e implantar o Observatório da Violência contra a Mulher no âmbito do Município de Araucária-PR.\nParágrafo único. Para efeitos desta Lei, considera-se como observatório o banco de dados elaborado a partir de notificações de todas as formas de violência contra a mulher registradas em Araucária, a organização destes dados, a formação de um grupo específico envolvendo os profissionais da administração municipal das áreas de saúde, assistência social, educação e segurança e formulação de políticas públicas específicas na atuação do combate a violência contra a mulher.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º São diretrizes do Observatório de que trata esta Lei:\nI - a promoção do diálogo e da integração entre as ações dos órgãos públicos, da sociedade civil e dos Poderes Legislativo, Judiciário e Executivo que atendam a mulher em situação de violência, especialmente os órgãos de segurança pública, justiça, saúde, assistência social e educação;\nII - a criação de meios de acesso rápido às informações sobre as situações de violência, sobretudo a órgãos do Poder Judiciário que possam agilizar processos judiciais sobre esses casos;\nIII - a produção de conhecimento e a publicização de dados, estatísticas e mapas que revelem a situação e a evolução ou não da violência contra a mulher em Araucária;\nIV - o estímulo à participação social e a colaboração nas etapas de formulação, execução, monitoramento e avaliação de políticas públicas efetivas e adequadas à realidade da mulher em situação de violência, seja na saúde, assistência social, segurança pública ou educação;\nV - criar políticas públicas de inclusão para as mulheres vítimas de violência ou expostas à violência.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º São objetivos do Observatório de que trata esta Lei:\nI - promover a convergência de ações nos casos de violência contra a mulher, entre órgãos públicos que atendem mulheres vítimas em situação de violência, nas áreas de segurança pública, saúde, assistência social e justiça, incluindo a Defensoria Pública e Ministério Público;\nII - padronizar, sistematizar, harmonizar e integrar o sistema de registro e de armazenamento das informações de violência contra as mulheres, que são atendidas por órgãos públicos ou entidades conveniadas com o Município, especialmente nas áreas de segurança pública, justiça, saúde, assistência social e educação;\nIII - constituir e manter cadastro eletrônico contendo, dentre outras, as seguintes informações:\na) dados do ato de violência: data, horário, local, meio de agressão, arma, tipo de delito;\nb) dados da vítima: idade, etnia, raça, profissão e atividade econômica da empresa, escolaridade, relação com o agressor, filhos com o agressor, renda;\nc) dados do agressor: idade, etnia, raça, profissão, escolaridade, se no momento do fato estava sob efeito de substâncias psicoativas, se há antecedentes criminais;\nd) dados do histórico de agressão entre vítima e agressor: se há registro de agressões anteriores, se a vítima estava sob medida protetiva, se a vítima já tinha sido agredida por este e/ou outro agressor, se o agressor já tinha agredido esta e/ou outra mulher;\ne) número de ocorrências registradas pelas Polícias Militar e Civil, número de medidas protetivas solicitadas e emitidas pelo Ministério Público, número de inquéritos policiais instaurados pela Polícia Civil, número de inquéritos encaminhados ao Ministério Público e ao Poder Judiciário, número de processos julgados e suas respectivas sentenças;\nf) serviços prestados às vítimas por diferentes órgãos públicos: hospitais, postos de saúde, delegacias especializadas de atendimento à mulher, centros especializados de referência à mulher em situação de violência, ou da assistência social, organizações não governamentais.\nIV - acompanhar e analisar a evolução da violência contra a mulher, ampliando o nível de conhecimento e produzindo materiais para divulgação de informações sobre esse fenômeno, subsidiando desta forma, a formulação de políticas públicas para as mulheres de Araucária;\nV - disponibilizar informações para que órgãos públicos e entidades da sociedade civil organizada, que atuam na redução e erradicação da violência contra a mulher, possam formular programas e planejar suas ações em consonância com as situações de violência vivenciadas pela mulher.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O Poder Executivo poderá elaborar Política e Plano Municipal do Observatório de Violência Contra a Mulher no Município de Araucária, a partir de diagnóstico, traçando metas, ações e instrumentos de formulação, execução, monitoramento e avaliação que consubstanciem e organizem o Observatório previsto nesta Lei.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Para a organização, implantação e manutenção do Observatório de que trata esta Lei, o Poder Executivo poderá dispor de recursos ordinários e vinculados, programados em seu orçamento anual, além de recursos de outras fontes.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º O Poder Executivo regulamentará por decreto essa Lei no que couber.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 18 de novembro de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.788, de 18 de novembro de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-03787",
+   "short": "Lei 3787/2021",
+   "title": "Lei nº 3.787, de 18 de novembro de 2021",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1198",
+   "first_law": "lei-2021-03787",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-11-23",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2021/1198/lei_3.787-2021.pdf",
+     "sha256": "70d54d22e465e081745e8d47cccfe140dee5e65eb064991aede74519603d3f17",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.787, DE 18 DE NOVEMBRO DE 2021.\nAltera o texto do § 2º do Art. 8º-A da Lei Municipal nº 2.360 de 14 de julho de 2011, que estabelece normas gerais para o transporte individualizado de passageiros em veículos de aluguel providos de taxímetro - táxis - no Município de Araucária, e dá outras providências.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Altera-se o § 2º do art. 8º-A da Lei Municipal nº 2.360 de 14 de julho de 2011, dando a seguinte redação:\n\"Art. 8º-A .......\n§ 2º Os prazos e os requisitos para a efetivação de que trata o \"caput\" deste artigo será de 180 (cento e oitenta) dias, contados do evento, sob pena de extinção da Permissão.\n.......\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua data de publicação.\nPrefeitura do Município de Araucária, 18 de novembro de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.787, de 18 de novembro de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-03786",
+   "short": "Lei 3786/2021",
+   "title": "Lei nº 3.786, de 18 de novembro de 2021",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1197",
+   "first_law": "lei-2021-03786",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-11-23",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2021/1197/lei_3.786-2021.pdf",
+     "sha256": "354cda823e238a399a31e43acbc5aa1acd2a66dcf4092ae4a77250a4f43edd6e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.786, DE 18 DE NOVEMBRO DE 2021.\nDenomina de Rua Pedro Moleta Neto logradouro público do Município, conforme especifica.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Denomina de Rua Pedro Moleta Neto logradouro público localizado do Município de Araucária ainda não nominado.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 18 de novembro de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.786, de 18 de novembro de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-03785",
+   "short": "Lei 3785/2021",
+   "title": "Lei nº 3.785, de 11 de novembro de 2021",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1196",
+   "first_law": "lei-2021-03785",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-11-12",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2021/1196/lei_3.785-2021.pdf",
+     "sha256": "6d8396247f07b8713e3186d6bd40236a5da5909d6c94fc6ae063dee256ce0e4f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.785, DE 11 DE NOVEMBRO DE 2021.\nInstitui o Regime de Previdência Complementar no âmbito do Município de Araucária/PR; fixa o limite máximo para a concessão de aposentadorias e pensões pelo regime de previdência de que trata o art. 40, da Constituição Federal; autoriza a adesão a plano de benefícios de previdência complementar; e dá outras providências.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "## CAPÍTULO I DO REGIME DE PREVIDÊNCIA COMPLEMENTAR\nArt. 1º Fica instituído, no âmbito do Município de Araucária, o Regime de Previdência Complementar (RPC), a que se referem os §§ 14, 15 e 16, do art. 40, da Constituição Federal.\nParágrafo único. O Regime de Previdência Complementar (RPC) de que trata esta Lei será aplicado aos servidores públicos titulares de cargos efetivos e membros de quaisquer dos poderes, incluídas suas autarquias e fundações, que ingressarem no serviço público a partir da data da publicação desta Lei.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Município de Araucária é o patrocinador do plano de benefícios do Regime de Previdência Complementar (RPC) de que trata esta Lei, representado pela Secretaria Municipal de Finanças de Araucária, que poderá delegar esta competência.\nParágrafo único. A representação de que trata o caput deste artigo compreende poderes para celebração de convênio de adesão e suas alterações, transferência de gerenciamento e para manifestação acerca da aprovação ou da alteração de plano de benefícios de que trata esta Lei e demais atos correlatos.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A partir do início da vigência do Regime de Previdência Complementar (RPC) de que trata esta Lei, independentemente da inscrição do servidor como participante no plano de benefícios oferecido, aplicar-se-á o limite máximo dos benefícios pagos pelo RGPS, de que trata o art. 40, da Constituição Federal, às aposentadorias e pensões a serem concedidas pelo Regime Próprio de Previdência Social (RPPS) do Município de Araucária aos segurados definidos no parágrafo único do art. 1º.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Os servidores e membros que tenham ingressado no serviço público em data anterior ao início da vigência do Regime de Previdência Complementar (RPC) poderão, mediante prévia e expressa opção, aderir ao RPC, na forma a ser regulada por lei específica.\nParágrafo único. O exercício da opção a que se refere o caput deste artigo é irrevogável e irretratável, devendo observar o disposto no art. 3º, desta Lei.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º O Regime de Previdência Complementar (RPC) de que trata o art. 1º será instituído por meio de adesão a plano de benefícios já existente ou plano próprio de benefícios a ser criado em entidade de previdência complementar.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "## CAPÍTULO II DO PLANO DE BENEFÍCIOS\n## Seção I - Das Linhas Gerais do Plano de Benefícios\nArt. 6º O plano de benefícios estará descrito em regulamento do plano da entidade, observadas as disposições das pertinentes Leis Complementares Federais, e dos normativos decorrentes desses diplomas legais, e deverá ser oferecido, obrigatoriamente, a todos os servidores e membros do Município de Araucária de que trata o parágrafo único, do art. 1º desta Lei.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º O Município de Araucária somente poderá ser patrocinador de plano de benefícios estruturado na modalidade de Contribuição Definida (CD), cujos benefícios programados tenham seu valor permanentemente ajustado à reserva constituída em favor do participante, inclusive na fase de percepção de benefícios, considerando o resultado líquido de sua aplicação, os valores aportados, resgatados e/ou portados e os benefícios pagos.\n§ 1º O plano de benefícios de que trata o caput deste artigo deverá prever benefícios não programados que assegurem os benefícios decorrentes dos eventos invalidez, ou incapacidade permanente para o trabalho, e morte do participante.\n§ 2º Na gestão dos benefícios de que trata o § 1º, deste artigo, o plano de benefícios poderá prever a contratação de cobertura de risco adicional junto à sociedade seguradora, desde que tenha custeio específico.\n§ 3º O plano de que trata o caput deste artigo poderá prever cobertura de sobrevivência do assistido, desde que contratada junto à sociedade seguradora.\n§ 4º Os requisitos para aquisição, manutenção e perda da qualidade de participante e de assistido, assim como os requisitos de elegibilidade, forma de concessão, cálculo e pagamento dos benefícios constarão do regulamento do plano de benefícios.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "## Seção II - Do Patrocinador\nArt. 8º O Município de Araucária é o responsável pelo aporte de contribuições e pelas transferências das contribuições descontadas dos seus servidores ao plano de benefícios, observado o disposto nesta Lei, no convênio de adesão e no regulamento do plano de benefícios.\n§ 1º As contribuições devidas pelo patrocinador deverão ser pagas pelos poderes, incluídas suas autarquias e fundações, e em hipótese alguma poderão ser superiores às contribuições normais dos participantes.\n§ 2º O Município de Araucária será considerado inadimplente em caso de descumprimento, por quaisquer dos poderes, incluídas suas autarquias e fundações, de qualquer obrigação prevista no convênio de adesão e no regulamento do plano de benefícios.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º Deverão estar expressamente previstas nos instrumentos jurídicos decorrentes do patrocínio ao plano de benefícios administrado pela entidade de previdência complementar, cláusulas que estabeleçam, no mínimo:\nI - a não existência de solidariedade do Município de Araucária, enquanto patrocinador, em relação a outros patrocinadores, instituidores, averbadores, planos de benefícios e entidade de previdência complementar;\nII - os prazos de cumprimento das obrigações pelo patrocinador e das sanções previstas para os casos de atraso no envio de informações cadastrais de participantes e assistidos, de pagamento ou do repasse das contribuições;\nIII - que o valor correspondente à atualização monetária e aos juros suportados pelo patrocinador por atraso de pagamento ou de repasse de contribuições, a serem definidos em regulamento do plano de benefícios, será revertido à conta individual do participante a que se referir a contribuição em atraso;\nIV - eventual valor de aporte financeiro, a título de adiantamento de contribuições, a ser realizado pelo Município de Araucária;\nV - as diretrizes com relação às condições de rescisão contratual e transferência de gerenciamento da administração do plano de benefícios;\nVI - o compromisso da entidade de previdência complementar de informar a todos os patrocinadores vinculados ao plano de benefícios sobre o inadimplemento de patrocinador em prazo superior a noventa dias no pagamento ou repasse de contribuições ou quaisquer obrigações, sem prejuízo das demais providências cabíveis.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "## Seção III - Dos Participantes\nArt. 10. Podem se inscrever como participantes do plano de benefícios todos os servidores do Município de Araucária.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11. Poderá permanecer inscrito no respectivo plano de benefícios o participante que:\nI - esteja cedido a outro órgão ou entidade da administração pública direta ou indireta da União, Estados, Distrito Federal e Municípios, inclusive suas empresas públicas e sociedades de economia mista;\nII - esteja afastado ou licenciado do cargo efetivo temporariamente, com ou sem recebimento de remuneração, inclusive para o exercício de mandato eletivo em qualquer dos entes da federação;\nIII - optar pelo benefício proporcional diferido ou autopatrocínio, na forma do regulamento do plano de benefícios.\n§ 1º O regulamento do plano de benefícios disciplinará as regras para a manutenção do custeio do plano de benefícios, observada a legislação aplicável.\n§ 2º Havendo cessão com ônus para o cessionário subsiste a responsabilidade do patrocinador em recolher junto ao cessionário e repassar a contribuição ao plano de benefícios, nos mesmos níveis e condições que seriam devidos pelo patrocinador, na forma definida no regulamento do respectivo plano.\n§ 3º Havendo cessão com ônus para o cedente, o patrocinador arcará com a sua contribuição ao plano de benefícios.\n§ 4º O patrocinador arcará com a sua contribuição somente quando o afastamento ou a licença do cargo efetivo se der sem prejuízo do recebimento da remuneração.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12. Os servidores que ingressarem com remuneração superior ao limite máximo estabelecido para os benefícios do Regime Geral de Previdência Social (RGPS), serão automaticamente inscritos no respectivo plano de benefícios do Regime de Previdência Complementar (RPC) desde a data de entrada em exercício.\n§ 1º É facultado aos servidores referidos no caput deste artigo manifestarem a ausência de interesse em aderir ao plano de benefícios do Regime de Previdência Complementar (RPC) de que trata esta Lei, patrocinado pelo Município de Araucária, sendo seu silêncio ou inércia, no prazo de 90 (noventa) dias após sua inscrição automática na forma do caput deste artigo, reconhecida como aceitação tácita à inscrição.\n§ 2º Na hipótese de a manifestação de que trata o § 1º, deste artigo ocorrer no prazo estipulado da data da inscrição automática, fica assegurado o direito à restituição integral das contribuições vertidas, a ser paga em até 60 (sessenta) dias do pedido de anulação atualizadas nos termos do regulamento de plano de benefício.\n§ 3º A anulação da inscrição prevista no § 1º, deste artigo e a restituição prevista no § 2º, deste artigo não constituem resgate.\n§ 4º No caso de anulação da inscrição prevista no § 1º, deste artigo, a contribuição aportada pelo patrocinador será devolvida à respectiva fonte pagadora no mesmo prazo da devolução da contribuição aportada pelo participante.\n§ 5º Sem prejuízo ao prazo para manifestação da ausência de interesse em aderir ao plano de benefícios, fica assegurado ao participante o direito de requerer, a qualquer tempo, o cancelamento de sua inscrição, nos termos do regulamento do plano de benefícios.\n§ 6º Os servidores que ingressarem com remuneração inferior ao limite máximo estabelecido para os benefícios do Regime Geral de Previdência Social (RGPS) e, posteriormente, passarem a receber remuneração superior ao referido limite, terão direito à inscrição no plano de benefícios com a contrapartida contributiva do patrocinador, nos termos do regulamento do mencionado plano.\n§ 7º O servidor com remuneração inferior ao limite máximo estabelecido para os benefícios do Regime Geral de Previdência Social (RGPS) poderá aderir, de forma facultativa, aos planos de benefícios administrados pela entidade de previdência complementar de que trata esta Lei, sem contrapartida do patrocinador, conforme definido em regulamento.\n"
+      },
+      "art-0013": {
+       "label": "Art. 13",
+       "kind": "article",
+       "text": "## Seção IV - Das Contribuições\nArt. 13. As contribuições do patrocinador e do participante para o Regime de Previdência Complementar incidirão sobre a base de cálculo das contribuições ao RPPS, estabelecidas na Lei nº 1.493, de 14 de maio de 2004, que exceder o limite máximo dos benefícios pagos pelo Regime Geral de Previdência Social (RGPS), observado o disposto no inciso XI, do art. 37, da Constituição Federal.\n§ 1º A alíquota da contribuição do participante será por ele definida, observado o disposto no regulamento do plano de benefícios.\n§ 2º Os participantes poderão realizar contribuições facultativas ou adicionais, de caráter voluntário, sem contrapartida do patrocinador, na forma prevista no regulamento do plano de benefícios.\n"
+      },
+      "art-0014": {
+       "label": "Art. 14",
+       "kind": "article",
+       "text": "Art. 14. O patrocinador somente se responsabilizará por realizar contribuições em contrapartida às contribuições normais dos participantes que atendam, concomitantemente, às seguintes condições:\nI - sejam segurados do RPPS, na forma prevista no art. 1º ou art. 4º, desta Lei;\ne\nII - recebam subsídios ou remuneração que exceda o limite máximo a que se refere o art. 3º, desta Lei, observado o disposto no inciso XI, do art. 37, da Constituição Federal.\n§ 1º A contribuição do patrocinador será paritária à do participante sobre a parcela que exceder o limite máximo a que se refere o art. 3º, desta Lei.\n§ 3º Os participantes que não se enquadrem nas condições previstas nos incisos I e II, do caput, deste artigo não terão direito à contrapartida do patrocinador.\n§ 4º Sem prejuízo ao disposto no caput deste artigo, o patrocinador deverá realizar o repasse das contribuições descontadas diretamente da remuneração ou subsídio dos participantes a ele vinculados, inclusive daqueles que, embora não enquadrados no inciso II, deste artigo, estejam inscritos no plano de benefícios.\n§ 5º Sem prejuízo às demais penalidades e responsabilidades previstas nesta Lei e na legislação aplicável, as contribuições recolhidas com atraso estarão sujeitas à atualização monetária e consectários de mora estabelecidos no Convênio, regulamento e plano de custeio do respectivo plano de benefícios, ficando o Patrocinador, desde já, autorizado a adotar as providências necessárias para o regular adimplemento de suas obrigações junto ao plano de benefícios.\n"
+      },
+      "art-0015": {
+       "label": "Art. 15",
+       "kind": "article",
+       "text": "Art. 15. A entidade de previdência complementar administradora do plano de benefícios manterá controle individual das reservas constituídas em nome do participante e registro das contribuições deste e dos patrocinadores.\n"
+      },
+      "art-0016": {
+       "label": "Art. 16",
+       "kind": "article",
+       "text": "## Seção V - Do Processo de Seleção da Entidade\nArt. 16. A escolha da entidade de previdência responsável pela administração do plano de benefícios será precedida de processo seletivo conduzido segundo os princípios da administração pública e que contemple requisitos de qualificação técnica e economicidade indispensáveis à garantia da boa gestão dos planos de benefícios.\n§ 1º A relação jurídica com a entidade será formalizada por convênio de adesão ou instrumento jurídico equivalente, com vigência por prazo indeterminado.\n§ 2º O processo seletivo poderá ser realizado também através de adesão a processo seletivo concluído ou em cooperação com outros entes federativos, desde que seja demonstrado o efetivo cumprimento dos requisitos estabelecidos no caput deste artigo.\n"
+      },
+      "art-0017": {
+       "label": "Art. 17",
+       "kind": "article",
+       "text": "## Seção VI - Do Acompanhamento do Regime de Previdência Complementar\nArt. 17. O Poder Executivo deverá instituir Comitê de Acompanhamento de Previdência Complementar (CAPC) nos termos da legislação vigente e na forma regulamentada pelo Município de Araucária:\n§ 1º Compete ao CAPC acompanhar a gestão dos planos de previdência complementar, os resultados do plano de benefícios, recomendar a transferência de gerenciamento, manifestar-se sobre alterações no regulamento do plano, além de outras atribuições e responsabilidades definidas em regulamento na forma do caput, deste artigo.\n§ 3º O conselheiro presidente será indicado pelo patrocinador na forma regulamentada pelo Município de Araucária e terá, além do seu, o voto de qualidade.\n§ 4º Os membros do CAPC deverão ter formação superior completa e atender aos requisitos técnicos mínimos e experiência profissional definidos em regulamento pelo Município de Araucária na forma do caput deste artigo.\n"
+      },
+      "art-0018": {
+       "label": "Art. 18",
+       "kind": "article",
+       "text": "Art. 18. Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 11 de novembro de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.785, de 11 de novembro de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-03783",
+   "short": "Lei 3783/2021",
+   "title": "Lei nº 3.783, de 5 de novembro de 2021",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1191",
+   "first_law": "lei-2021-03783",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-11-05",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2021/1191/lei_3.783-2021.pdf",
+     "sha256": "dbf9a5f35bc7d98253a29aac8c9faa0bd4f46694833cd160b63285c35d241496",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.783, DE 05 DE NOVEMBRO DE 2021.\nAutoriza o Poder Executivo Municipal a celebrar Convênio com o Município de Campo Largo/PR com objetivo mútuo de reforma da Ponte sobre a Represa do Rio Verde na Avenida São Casemiro.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° Fica o Poder Executivo Municipal autorizado a celebrar convênio com o Município de Campo Largo/PR, com objetivo mútuo de reforma da Ponte sobre a Represa do Rio Verde na Avenida São Casemiro que faz ligação entre os dois Municípios, através do repasse de recursos financeiros e a realização de obra de engenharia, consoante a Minuta do Termo de Convênio constante do Anexo único desta Lei.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º As despesas decorrentes da aplicação desta Lei serão custeadas pela Secretaria Municipal de Obras Públicas e Transportes de Araucária, sob a seguinte classificação orçamentária:\n-Exercício: 2021 -Fonte: 1694 -Dotação: 3449051000000000000 Obras e instalações 3449051020300000000 Pontes e viadutos -Valor R$ 5.021.905,13 (cinco milhões, vinte e um mil novecentos e cinco reais e treze centavos)\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Fica autorizado ao Poder Executivo Municipal realizar o pagamento integral da obra, mediante ressarcimento do Município de Campo Largo/PR.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Revoga-se a Lei 3.544 de 14 de novembro de 2019.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 05 de novembro de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.783, de 5 de novembro de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-03782",
+   "short": "Lei 3782/2021",
+   "title": "Lei nº 3.782, de 5 de novembro de 2021",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1190",
+   "first_law": "lei-2021-03782",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-11-05",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2021/1190/lei_3.782-2021.pdf",
+     "sha256": "d02df7bc66b99d7472d40c340fc051e6d8420c7a732ad37389bdff01b86314f4",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.782, DE 05 DE NOVEMBRO DE 2021.\nAutoriza o Poder Executivo a ceder o uso de bem imóvel em favor do Estado do Paraná para fins de construção da sede do Conselho Tutelar Leste, conforme especifica.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica o Poder Executivo autorizado a ceder o uso do bem imóvel descrito neste artigo em favor do Estado do Paraná, para fins de construção da sede do Conselho Tutelar Leste, no padrão estabelecido pelo Estado do Paraná.\nParágrafo único. A Cessão de Uso de que trata o caput será a título precário e gratuito e se refere ao imóvel com a seguinte descrição:\n\"Lote de terreno urbano, matriculado sob n° 50.219, no Registro de Imóveis deste Município, sob demoninação \"02A\", com área de 1.876,94m2 (um mil, oitocentos e setenta e seis metros e noventa e quatro decímetros quadrados), sito no bairro Iguaçu, Araucária-PR, sem benfeitorias, confrontando-se: iniciando-se no vértice V8A, cravado na divisa de Alberto Soczek e Edmundo Fiatkoski e a Área \"B\", segue no azimute 251º54'27\" e distância de 1,67 metros; até encontrar o vértice V9, deste segue confrontando com Alberto Soczek e Edmundo Fiatkoski no azimute 214°55'32\" e distância de 5,62 metros, até encontrar outro vértice V10, deste segue confrontando com Alberto Soczek e Edmundo Fiatkoski no azimute 203°02'36\" e distância de 25,07 metros, até encontrar outro vértice V10A, deste segue confrontando com Lote \"R\" no azimute 306°03'32\" e distância de 63,28 metros, até encontrar outro vértice V22, deste ponto segue confrontando com o Lote n° 01A no azimute 306°03'32\" e distância de 10,59 metros, até encontrar outro vértice V23, deste ponto segue confrontando com o Lote n° 01A no azimute 35º38'05\" e distância de 31,20 metros, até encontrar o vértice V19, deste confrontando com a área \"B\" segue no azimute 125°17'16\" e distância de 58,73 metros, até encontrar o vértice V8A, vértice inicial desse perímetro\".\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A Cessão de Uso do bem público, nos termos estabelecidos nesta Lei, valerá pelo prazo de 2 (dois) anos, contados desde a assinatura do Termo de Cessão e prorrogáveis por acordo entre as partes.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A Cessão de Uso será formalizada por meio de Termo de Cessão de Uso, em que serão estipuladas demais condições.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 05 de novembro de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.782, de 5 de novembro de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-03778",
+   "short": "Lei 3778/2021",
+   "title": "Lei nº 3.778, de 28 de outubro de 2021",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1195",
+   "first_law": "lei-2021-03778",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-11-12",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2021/1195/lei_3.778-2021.pdf",
+     "sha256": "17035afead7eae79e993073204b2983e0e12ba6855aa129abf93fbba386667dd",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.778, DE 28 DE OUTUBRO DE 2021 Dispõe sobre a visita hospitalar virtual, por meio de videochamadas, de familiares a pacientes infectados pelo Novo Coronavírus (Covid-19), internados em enfermarias, apartamentos e Unidades de Terapia Intensiva (UTIs) no Município de Araucária.\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica permitida a realização de visita hospitalar virtual, por meio de videochamadas, de familiares a pacientes infectados pelo Novo Coronavírus (COVID-19), internados em enfermarias, apartamentos ou Unidades de Terapia Intensiva (UTIs), na rede de saúde pública ou privada do Município de Araucária.\n§ 1º Visando proteger os profissionais da saúde, para a implementação do disposto no caput, deverão ser aplicados todos os protocolos sanitários e de segurança.\n§ 2º A realização da videochamada deve ser previamente autorizada pelo paciente e pelo profissional de saúde responsável pelo tratamento.\n§ 3º Será assegurada 01 (uma) visita hospitalar virtual diária por paciente, cujos horários serão estabelecidos pela unidade hospitalar.\n§ 4º A realização da videochamada será feita pelo profissional de saúde onde o paciente estiver internado.\n§ 5º O disposto no caput dar-se-á mediante a utilização de aparelhos celulares ou tablets fornecidos pelos pacientes, familiares ou pelas instituições hospitalares, objetivando garantir a comunicação.\n§ 6º A operacionalização e o apoio logístico do disposto no caput deste artigo caberão às instituições de saúde públicas ou privadas, respeitando-se as particularidades e limitações de cada equipamento e paciente.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Poder Executivo poderá regulamentar esta Lei, no que couber.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Araucária, 28 de outubro de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.778, de 28 de outubro de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-03777",
+   "short": "Lei 3777/2021",
+   "title": "Lei nº 3.777, de 28 de outubro de 2021",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1187",
+   "first_law": "lei-2021-03777",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-11-01",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2021/1187/lei_3.777-2021.pdf",
+     "sha256": "f505b047203e42b7b6a93aa6e3d4f11bd53f17a7b48797b466599792abd59eb1",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.777, DE 28 DE OUTUBRO DE 2021.\nDispõe sobre a prioridade dos estudantes que apresentam doença incapacitante ou mobilidade reduzida permanente e também dos estudantes cujos pais ou responsáveis legais apresentam doença incapacitante ou mobilidade reduzida permanente a se matricularem em escolas municipais mais próximas de suas residências.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Dispõe sobre a prioridade dos estudantes que apresentam doença incapacitante ou mobilidade reduzida permanente e também dos estudantes cujos pais ou responsáveis legais apresentam doença incapacitante ou mobilidade reduzida permanente a se matricularem em escolas municipais mais próximas de suas residências.\nParágrafo único. A prioridade de que dispõe o caput deste artigo está condicionada à existência de grade de atendimento pela instituição escolar e também ao quantitativo de vagas ofertadas por turno.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º No ato da matrícula, o estudante, pai, mãe ou responsável legal que apresenta doença incapacitante ou mobilidade reduzida permanente deve apresentar comprovante de residência, documento oficial e atestado médico relativo à doença incapacitante ou que comprove a redução permanente da mobilidade para certificação e atendimento ao que dispõe a Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entrará em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 28 de outubro de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.777, de 28 de outubro de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-03776",
+   "short": "Lei 3776/2021",
+   "title": "Lei nº 3.776, de 28 de outubro de 2021",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1186",
+   "first_law": "lei-2021-03776",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-11-01",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2021/1186/lei_3.776-2021.pdf",
+     "sha256": "d4355c382cdffd634d5086c866a0b8d3cded13898fb0d71269e5cdec019ba5a5",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.776, DE 28 DE OUTUBRO DE 2021.\nDispõe sobre a divulgação dos dados dos Conselhos Municipais na página oficial da Prefeitura e Câmara Municipal na internet, e dá outras providências.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O Executivo Municipal deverá disponibilizar em sua página oficial na internet, um ícone para acesso público contendo os seguintes dados dos Conselhos Municipais:\nI - nome dos integrantes titulares e suplentes, assim como o cargo e instituição ou órgão que cada membro representa;\nII - dados para contato com o Conselho (telefone, e-mail e endereço);\nIII - calendário anual contendo as datas de reuniões a realizar-se;\nIV - horário e endereço do local onde ocorrem as reuniões;\nV - arquivos contendo as atas das reuniões e resoluções aprovadas.\nParágrafo único. Os arquivos citados no inciso V deverão ser disponibilizados no ícone Conselhos Municipais no site da Prefeitura Municipal até 30 (trinta) dias após confeccionados.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A Câmara Municipal deverá disponibilizar em seu site oficial um ícone denominado Conselhos Municipais redirecionando os usuários de sua página para o link da Prefeitura Municipal.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 28 de outubro de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.776, de 28 de outubro de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-03775",
+   "short": "Lei 3775/2021",
+   "title": "Lei nº 3.775, de 25 de outubro de 2021",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1194",
+   "first_law": "lei-2021-03775",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-11-12",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2021/1194/lei_3.775-2021.pdf",
+     "sha256": "dc6c4a26314aa94b11b6c51fd18ae96dabccc0cbb09e0fd3da71fb33651c8a45",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.775, DE 25 DE OUTUBRO DE 2021 Denomina logradouro público Severino Bil e dá outras providências.\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica, por esta Lei, denominado Praça Severino Bil, logradouro público do Município, ainda não nominado, em reconhecimento pelos relevantes serviços prestados à comunidade araucariense.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Araucária, 25 de outubro de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.775, de 25 de outubro de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-03774",
+   "short": "Lei 3774/2021",
+   "title": "Lei nº 3.774, de 25 de outubro de 2021",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1193",
+   "first_law": "lei-2021-03774",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-11-12",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2021/1193/lei_3.774-2021.pdf",
+     "sha256": "b64a1bc3f2f1c4cb96fbae2ef83cb02b6182a49c8a7fbb41f71d3ac8bf49b2a7",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.774, DE 25 DE OUTUBRO DE 2021 Dispõe sobre a criação de um Abrigo para Cães e Gatos na cidade de Araucária, Estado do Paraná, conforme especifica.\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica criado o Abrigo Municipal de Cães e Gatos que tem por finalidade precípua controlar a população de cães e gatos do Município e a proliferação de doenças, e a resgatar e recuperar animais abandonados, atropelados ou em estado de sofrimento.\nParágrafo único. Considera-se em estado de sofrimento o animal submetido a dor ou a estresse físico ou mental.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Competirá ao Abrigo de que trata o art. 1° desta Lei as seguintes atividades, dentre outras que se fizerem necessárias:\nI - resgate;\nII - recuperação;\nIII - castração;\nIV - identificação;\nV - vacinação;\nVI - vermifugação;\nVII - encaminhamento a adoção;\nVIII - promoção de campanhas sobre a posse consciente e maus tratos de animais.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Os animais que estiverem vagando pelas vias urbanas serão recolhidos e o transporte desses animais será feito por meio de veículo adequado, devendo este conter repartições que permitam o isolamento dos animais evitando assim, a propagação de doenças porventura existentes.\nParágrafo único. O veículo utilizado para a apreensão dos animais soltos em vias urbanas será de use exclusivo do Canil Municipal para que se evite a proliferação de doenças.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Serão assegurados aos servidores responsáveis pela apreensão, no exercício de suas funções, todos os equipamentos e materiais necessários a sua proteção.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Após a apreensão dos animais, estes deverão ser imediatamente encaminhados ao Canil Municipal para realização dos procedimentos necessários.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º O Abrigo Municipal de Cães e Gatos desenvolverá suas atividades em sede própria, diverso do Centro de Controle de Zoonoses e será composto pelos seguintes setores, dentre outros:\nI - canil;\nII - gatil;\nIII - centro cirúrgico.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Caberá ao Abrigo Municipal de Cães e Gatos disponibilizar para consulta pública em site próprio, na rede mundial de computadores, foto do animal que estiver em sua posse.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º O Abrigo contará com o apoio de equipe multidisciplinar, contendo os seguintes profissionais, dentre outros:\nI - médico veterinário;\nII - consultor comportamental;\nIII - auxiliar veterinário e administrativo.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º Animal apreendido deverá permanecer no Canil Municipal até que seja procurado pelo seu dono ou que seja doado.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10. O proprietário do animal deverá apresentar seu nome completo, documento de Identidade, CPF, endereço de sua residência, bem como assinar Termo de Responsabilidade se comprometendo a manter o animal nos limites de sua residência para que este não volte a ser apreendido.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11. Os animais apreendidos que não forem procurados pelos seus donos poderão ser doados, devidamente microchipados, castrados e vacinados.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12. O Município poderá realizar feiras de doação de animais apreendidos, com divulgação nos meios de comunicação, como forma de incentivar e facilitar a adoção dos animais pela população.\n"
+      },
+      "art-0013": {
+       "label": "Art. 13",
+       "kind": "article",
+       "text": "Art. 13. Os animais apreendidos poderão ser adotados por pessoas interessadas, maiores de 18 (dezoito) anos, mediante apresentação do documento de identidade e informação sobre o endereço completo.\nParágrafo único. O animal adotado deverá ser liberado para o seu novo dono, devidamente microchipado contendo informações sobre sua raça, tamanho, idade aproximada, sinais característicos, vacinas recebidas e outras informações que se fizerem necessárias.\n"
+      },
+      "art-0014": {
+       "label": "Art. 14",
+       "kind": "article",
+       "text": "Art. 14. Durante o período de permanência no Canil Municipal deverá ser fornecido pelo Município alimentação com ração própria, água limpa e tratada a todos os animais apreendidos.\n"
+      },
+      "art-0015": {
+       "label": "Art. 15",
+       "kind": "article",
+       "text": "Art. 15. Sem prejuízo das atividades descritas no art. 2° desta Lei, será instituído canal de comunicação para receber denúncias de maus-tratos de animais, seguido do encaminhamento ao setor policial competente.\n"
+      },
+      "art-0016": {
+       "label": "Art. 16",
+       "kind": "article",
+       "text": "Art. 16. O responsável técnico pelo Canil Municipal deverá ter a habilitação de medico (a) veterinário (a) com registro no respectivo Conselho.\n"
+      },
+      "art-0017": {
+       "label": "Art. 17",
+       "kind": "article",
+       "text": "Art. 17. A estrutura do Canil Municipal deverá oferecer o espaço adequado para a manutenção dos animais apreendidos em condições confortáveis, seguras e que protejam os animais do sol e das chuvas.\n"
+      },
+      "art-0018": {
+       "label": "Art. 18",
+       "kind": "article",
+       "text": "Art. 18. A limpeza do Canil Municipal por ser medida necessária no controle preventivo e no combate a proliferação de doenças deverá ser feita diariamente e de forma rigorosa com uso de produtos próprios e adequados para a desinfecção dos locais.\n"
+      },
+      "art-0019": {
+       "label": "Art. 19",
+       "kind": "article",
+       "text": "Art. 19. O Município deverá promover palestras em escolas, praças e outros locais públicos sobre a Proteção dos Direitos dos Animais, bem como, o incentivo a doação dos mesmos, a fim de conscientizar adultos e crianças.\n"
+      },
+      "art-0020": {
+       "label": "Art. 20",
+       "kind": "article",
+       "text": "Art. 20. O Município incentivara a ONG's e Associações Protetoras dos Animais que terá dentre outras finalidades, a função de promover a adoção dos animais apreendidos.\n"
+      },
+      "art-0021": {
+       "label": "Art. 21",
+       "kind": "article",
+       "text": "Art. 21. O Poder Público, para a consecução dos fins previstos na presente Lei, poderá celebrar convênios com as instituições ou empresas públicas e privadas.\n"
+      },
+      "art-0022": {
+       "label": "Art. 22",
+       "kind": "article",
+       "text": "Art. 22. As despesas com a execução da presente Lei correrão por conta das dotações orçamentárias próprias, suplementadas se necessário.\n"
+      },
+      "art-0023": {
+       "label": "Art. 23",
+       "kind": "article",
+       "text": "Art. 23. Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Araucária, 25 de outubro de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.774, de 25 de outubro de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-03773",
+   "short": "Lei 3773/2021",
+   "title": "Lei nº 3.773, de 25 de outubro de 2021",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1185",
+   "first_law": "lei-2021-03773",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-10-28",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2021/1185/lei_3.773-2021.pdf",
+     "sha256": "968da7ca22c665d283349a1791ef4d7053f373203db5bff25f5f5c9cfddfc017",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.773, DE 25 DE OUTUBRO DE 2021.\nAltera a redação da Lei nº 3.556 de 27 de novembro de 2019, que dispõe sobre a violência obstétrica e os direitos da gestante e da parturiente no Município de Araucária, e dá outras providências.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Altera o inciso VII do art. 3º da Lei nº 3.556 de 27 de novembro de 2019, que passa a vigorar com a seguinte redação:\n\"Art. 3º .......\nVII - o parto adequado, respeitadas as fases biológica e psicológica do nascimento, garantindo que a gestante participe do processo de decisão acerca de qual modalidade de parto atende melhor às suas convicções, aos seus valores e às suas crenças;\n.......\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Insere os §§ 1º, 2º, 3º e 4º ao art. 3º da Lei nº 3.556, de 27 de novembro de 2019, com a seguinte redação:\n\"Art. 3º .......\n§ 1º O parto adequado mencionado no inciso VII deste artigo é aquele que:\nI - promove uma experiência agradável, confortável, tranquila e segura para a mãe e para o bebê;\nII - garante à parturiente o direito a ter um acompanhante durante o parto e nos períodos pré-parto e pós-parto;\nIII - respeita as opções e a tomada de decisão da parturiente na gestão de sua dor e nas posições escolhidas durante o trabalho de parto.(NR)\n§ 2º Nas situações eletivas, é direito da gestante optar pela realização de cesariana, desde que tenha recebido todas as informações de forma pormenorizada sobre o parto vaginal e cesariana, seus respectivos benefícios e riscos, e tenha se submetido às avaliações de risco gestacional durante o pré-natal, na forma do inciso I deste artigo.\n§ 3º A decisão tomada pela gestante deve ser registrada em termo de consentimento livre e esclarecido, elaborado em linguagem de fácil compreensão, de modo a atender as características do parto adequado.\nLei nº 3.773/2021 - Pág. 2/2\n§ 4º Para garantir a segurança do feto, a cesariana a pedido da gestante, nas situações de risco habitual, somente poderá ser realizada a partir da 39ª semana de gestação, devendo o registro em prontuário.\"\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Insere o inciso IX no art. 3º da Lei Municipal nº 3.556 de 27 de novembro de 2019, com a seguinte redação:\n\"Art. 3º .......\nIX - a mulher que sofrer aborto espontâneo, for submetida a procedimento abortivo legalizado, dar a luz a natimorto ou a recém-nascido que venha a falecer durante o período em que estiver internada, terá todo o apoio psicológico necessário durante a internação e se manifesta a vontade da mãe, poderá ser instalada em local diverso daquelas que derem luz a filhos vivos.\n.......\"\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entrará em vigor a partir de sua data de publicação.\nPrefeitura do Município de Araucária, 25 de outubro de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.773, de 25 de outubro de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-03772",
+   "short": "Lei 3772/2021",
+   "title": "Lei nº 3.772, de 21 de outubro de 2021",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1183",
+   "first_law": "lei-2021-03772",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-10-25",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2021/1183/lei_3.772-2021.pdf",
+     "sha256": "8c3405494e6b90bf974e0987d4bda4b8b0bed979946b130138b7b29d4d765f0b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.772, DE 21 DE OUTUBRO DE 2021.\nInstitui no calendário de eventos do Município de Araucária o Dia Municipal do Nascituro e de Conscientização sobre os Riscos do Aborto, a ser comemorado, anualmente, em 8 de outubro.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído o Dia Municipal do Nascituro e de Conscientização sobre os Riscos do Aborto, a ser comemorado, anualmente, em 8 de outubro.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Dia Municipal do Nascituro e de Conscientização sobre os Riscos do Aborto tem por objetivo conscientizar a sociedade a respeito das graves consequências da prática do aborto induzido para a saúde física e mental feminina.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O Dia Municipal do Nascituro e de Conscientização sobre os Riscos do Aborto tem como diretrizes:\nI - informar a população sobre os meios de contracepção admitidos pala legislação brasileira e sobre os efeitos psicológicos e colaterais de um aborto na mulher e no feto;\nII - incentivar a promoção de palestras, seminários, campanhas, mobilizações e outras atividades que permitam estimular a sensibilização da população acerca dos direitos do nascituro, direito à vida e as implicações no caso de aborto ilegal;\nIII - contribuir com a redução dos indicadores relativos à realização dos abortos clandestinos;\nIV - divulgar os preceitos de defesa da vida contidos na Declaração Universal dos Direitos Humanos da Organização das Nações Unidas - ONU.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O Poder Executivo regulamentará esta Lei, no que couber.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 21 de outubro de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.772, de 21 de outubro de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-03771",
+   "short": "Lei 3771/2021",
+   "title": "Lei nº 3.771, de 21 de outubro de 2021",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1182",
+   "first_law": "lei-2021-03771",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-10-25",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2021/1182/lei_3.771-2021.pdf",
+     "sha256": "eb17196860f4b8fb202694d4019b3f87ec13fc822bdf460756e97b5a9304f2bc",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.771, DE 21 DE OUTUBRO DE 2021.\nInclui a Semana de Reconhecimento dos Profissionais da Saúde Pública e Privada no Calendário de Comemorações do Município de Araucária, conforme especifica.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica incluída a Semana de Reconhecimento dos Profissionais de Saúde Pública e Privada no Calendário de Comemorações do Município de Araucária, a ser celebrada, anualmente, na primeira semana do mês de agosto.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O reconhecimento se dará por meio de homenagens, palestras motivacionais, incentivos, atividades diferenciadas e ações de reconhecimento.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O Poder Executivo poderá regulamentar esta Lei, no que couber.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 21 de outubro de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.771, de 21 de outubro de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-03770",
+   "short": "Lei 3770/2021",
+   "title": "Lei nº 3.770, de 21 de outubro de 2021",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1181",
+   "first_law": "lei-2021-03770",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-10-25",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2021/1181/lei_3.770-2021.pdf",
+     "sha256": "9963b7710d66759799de831b5e46fef220e652dccc7ad963956d4c237a90ac45",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.770, DE 21 DE OUTUBRO DE 2021.\nDispõe sobre as sanções administrativas aplicadas pelo Município às pessoas flagradas em praças, parques, unidades de ensino, hospitais e postos de saúde, e demais logradouros/espaços públicos, fazendo uso de drogas ilícitas, sem autorização ou em desacordo com determinação legal ou regulamentar, e dá outras providências.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º É proibido o consumo de drogas ilícitas, em vias púbicas, calçadas, praças, parques, jardins, unidades de ensino, hospitais e postos de saúde, e demais espaços/logradouros públicos, localizados no Município de Araucária.\nParágrafo único. Para os fins desta lei, consideram-se como drogas ilícitas as substâncias ou os produtos capazes de causar dependência, assim especificados em lei ou relacionados em listas atualizadas, periodicamente, pelo Poder Executivo da União, nos termos da lei federal 11.343/2006.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A pessoa que for flagrada em quaisquer dos locais mencionados no art.\n1º, usando drogas ilícitas, ficará sujeita, sem prejuízo de eventuais medidas no âmbito penal, à seguinte sanção administrativa:\nI - Multa, no valor de R$ 500,00 (quinhentos reais);\n§ 1º Notificado da obrigação do pagamento da multa, poderá o infrator optar pela prestação de serviços de caráter social/comunitário junto às entidades públicas ou cofinanciadas indicadas pelo Município, ficando suspensa a exigibilidade da multa administrativa enquanto perdurar as atividades, nos termos em que regulamentadas pelo Poder Executivo.\n§ 2º Cumprida, integralmente, a medida referida no parágrafo antecedente, restará extinta a exigibilidade da multa administrativa.\n§ 3º Em caso de reincidência na prática da conduta vedada pelo art. 1º, será aplicada ao infrator multa no valor dobrado àquele estabelecido no inciso I, e assim sucessivamente, até o máximo de cinco vezes.\n§ 4º Será considerado reincidente o agente infrator que praticar as condutas vedadas pelo art. 1º, mais de uma vez, no período de até 03 meses.\nLei nº 3.770/2021 - Pág. 2/2\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Caberá recurso administrativo contra a sanção prevista no art. 2º, inciso I, de forma a ser regulamentado pelo Poder Executivo.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Se o infrator for criança ou adolescente, deverão ser seguidos os preceitos do Estatuto da Criança e do Adolescente.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º A sanção administrativa prevista no art. 2º, inciso I, não será aplicada aos infratores que estejam vivendo em situação de rua, os quais serão encaminhados aos programas públicos de atendimento, adequados ao tratamento da dependência química e da sua peculiar situação de vulnerabilidade social.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º O montante arrecadado com as multas poderá ser aplicado em programas de prevenção às drogas do Município, bem como revertido em benefício de entidades públicas e cofinanciadas.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º O Município poderá fazer ampla divulgação dos dispositivos da presente norma, nos locais citados no art. 1º, bem como através de mídia social, outdoors, a critério da Administração Pública Municipal, com intuito de informação.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º Constatada a irregularidade, a autoridade municipal responsável pela fiscalização e/ou agente público responsável com tal finalidade lavrará a multa administrativa.\n§ 1º Fica a Guarda Municipal de Araucária autorizada a fiscalizar a aplicação desta Lei.\n§ 2º Fica o Poder Executivo Municipal autorizado a firmar convênios com a Polícia Militar do Estado do Paraná, bem como com outros órgãos públicos, no âmbito da Administração Direta e Indireta, visando a implantação e concretização da presente Lei.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º O Poder Executivo regulamentará por decreto essa lei no que couber.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10. Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 21 de outubro de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.770, de 21 de outubro de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-03769",
+   "short": "Lei 3769/2021",
+   "title": "Lei nº 3.769, de 21 de outubro de 2021",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1180",
+   "first_law": "lei-2021-03769",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-10-25",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2021/1180/lei_3.769-2021.pdf",
+     "sha256": "0e46e519eaa9c0c19918840db1109f21f39a1c9585e3ddd5ad31dcf4be6130a4",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.769, DE 21 DE OUTUBRO DE 2021.\nAutoriza o Poder Executivo Municipal a instituir a Ação Primeiro RG no Município de Araucária e dá outras providências.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica autorizado o Poder Executivo Municipal a instituir a Ação Primeiro RG, com a finalidade de garantir a expedição do documento de Registro Geral (RG) para crianças a partir de 6 (seis) meses de vida.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O projeto visa contribuir para evitar o desaparecimento de crianças, bem como auxiliar como documento de identificação nas Unidades Educacionais.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Para a consecução dos objetivos desta Lei, o Poder Executivo poderá, caso necessário, celebrar convênio ou termo de cooperação com o Governo Estadual visando à implementação de medidas que facilitem a expedição do documento de Registro Geral (RG) para crianças com idade a partir de 6 (seis) meses de vida, de forma que este documento seja expedido de modo mais rápido e menos burocrático possível.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º As Unidades Educacionais poderão exigir dos pais ou demais responsáveis legais pelos estudantes, por ocasião da matrícula, a apresentação do documento de Registro Geral (RG), como medida preventiva para evitar o desaparecimento de crianças e também auxiliar para eventuais saídas a passeios junto às Unidades e também viagens familiares que necessitem do Registro Geral (RG) como documento de identificação.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º O Poder Executivo poderá regulamentar esta Lei, no que couber.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 21 de outubro de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.769, de 21 de outubro de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-03768",
+   "short": "Lei 3768/2021",
+   "title": "Lei nº 3.768, de 21 de outubro de 2021",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1179",
+   "first_law": "lei-2021-03768",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-10-25",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2021/1179/lei_3.768-2021.pdf",
+     "sha256": "67ab08d54f4039c3f83fc67d7a79de25a1af5e3e9fb13e6e4392ca8ce7f84f9d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.768, DE 21 DE OUTUBRO DE 2021.\nAutoriza o Poder Executivo Municipal a destinar espaço para a prática de manobras com motocicletas, o \"wheeling\", cria a Rua do Grau, e dá outras providências.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica o Poder Executivo Municipal autorizado a destinar um espaço para a prática de manobras com motocicletas, o \"wheeling\".\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Os adeptos desta modalidade esportiva, para poder usufruir do espaço a que se refere o artigo anterior, deverão comprovar o uso de equipamentos de segurança necessários à prática, além do Imposto sobre a Propriedade de Veículos Automotores (IPVA) comprovadamente em dia.\nParágrafo único. Deverá o Poder Executivo se atentar às legislações específicas sobre o tema, como o Código de Trânsito Brasileiro, O Plano Diretor e o Código de Posturas Municipal, no momento da destinação da via para a atividade, respeitando as legislações ambientais.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Fica criada a Rua do Grau, espaço destinado à prática de atividades esportivas e culturais em logradouros públicos, no âmbito do Município de Araucária.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º As práticas esportivas desenvolvidas nesses espaços ficarão a critério da secretaria competente.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º A Secretaria competente destinará vias com pavimento asfáltico para a prática preferencialmente nos finais de semana, sendo ofertados da forma que achar conveniente.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Fica o Poder Executivo autorizado a regulamentar a presente Lei via decreto.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 21 de outubro de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.768, de 21 de outubro de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-03767",
+   "short": "Lei 3767/2021",
+   "title": "Lei nº 3.767, de 21 de outubro de 2021",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1184",
+   "first_law": "lei-2021-03767",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-10-26",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2021/1184/lei_3.767-2021.pdf",
+     "sha256": "a6043cb14eaf0b6c704faec8b4a2ac30bbf2543c32a9186fb0a4497a3f968bbf",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.767, DE 21 DE OUTUBRO DE 2021.\nDispõe sobre a criação do Programa de Empregabilidade para Pessoas em Situação de Vulnerabilidade Social no Município de Araucária.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Cria o Programa de Empregabilidade para Pessoas em Situação de Vulnerabilidade Social no âmbito da administração pública municipal, fundações públicas, empresas públicas e empresas contratadas pelo Poder Público Municipal.\nParágrafo único. Para os efeitos desta Lei, são os grupos contemplados pelo Programa de Empregabilidade para Pessoas em Situação de Vulnerabilidade Social:\nI - população cadastrada no Programa Bolsa Família;\nII - mulheres em situação de violência;\nIII - moradores de rua;\nIV - idosos.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Estima-se o grupo pertencente ao Programa Bolsa Família os que recebem o auxílio mensal e que estejam em devida ordem cadastral.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Configura violência doméstica e familiar contra a mulher qualquer ação ou omissão baseada no gênero que lhe cause morte, lesão, sofrimento físico, sexual ou psicológico e dano moral ou patrimonial.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Considera-se população em situação de rua o grupo populacional heterogêneo que possui em comum a pobreza extrema, os vínculos familiares interrompidos ou fragilizados e a inexistência de moradia convencional regular, e que utiliza os logradouros públicos e as áreas degradadas como espaço de moradia e de sustento, de forma temporária ou permanente, bem como as unidades de acolhimento para pernoite temporário ou como moradia provisória.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Denomina-se população idosa, pessoas com mais de 60 anos, que por ventura não tenham conseguido direitos à aposentadoria e que se sintam capazes à continuidade do mercado de trabalho.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Fica o poder público municipal responsável, em articulação com os centros de referência especializados, organizações não governamentais e demais coletivos, cuja finalidade seja amparar os grupos contemplados por esta Lei e atuar como facilitador ao acesso as vagas em função desta Lei, por meio de:\nLei nº 3.767/2021 - Pág. 2/2\nI - Cadastro Único das pessoas do grupo-alvo através do CRAS de sua região;\nII - comunicação integrada a rede de assistência social mantida pela Administração Pública e os colaboradores;\nIII - fomento de cursos de qualificação para as pessoas em vulnerabilidade social;\nIV - parceria entre a Secretaria do Trabalho e Emprego e os CRAS para divulgação das vagas de emprego e cursos disponíveis.\nParágrafo único. O Cadastro Único deverá ser criado no prazo de 90 (noventa) dias.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º É facultada à pessoa em situação de rua a utilização de endereço de onde estiver abrigado para comprovação de residência.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º A fim de garantir a manutenção do emprego ou da fonte de geração de renda, deverão ser ofertados às pessoas pertencentes aos grupos-alvo serviços profissionalizantes e de capacitação sobre postura profissional no mercado de trabalho.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º O Poder Executivo poderá regulamentar esta Lei, no que couber.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10. Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 21 de outubro de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.767, de 21 de outubro de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-03765",
+   "short": "Lei 3765/2021",
+   "title": "Lei nº 3.765, de 18 de outubro de 2021",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1178",
+   "first_law": "lei-2021-03765",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-10-21",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2021/1178/lei_3.765-2021.pdf",
+     "sha256": "6902fabad25f1d60fa2bc292b605a9a0e4d5598ccefaadbd83f78c43a26f72c8",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.765, DE 18 DE OUTUBRO DE 2021.\nAltera a redação da Lei nº 1.547, de 14 de janeiro de 2005, conforme especifica.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Altera a redação do art. 28, da Lei nº 1.547, de 14 de janeiro de 2005, que passa a vigorar com a seguinte redação:\n\"Art. 28. É de competência da Secretaria Municipal de Obras Públicas e Transportes, a programação, a coordenação, a execução e a fiscalização das atividades de manutenção dos próprios municipais; as atividades de implantação e manutenção de elétrica predial em próprios municipais; o gerenciamento, a supervisão, a fiscalização, a coordenação e a execução das atividades de manutenção e reparos; a manutenção e controle operacional de frotas de máquinas, equipamentos e veículos pesados, bem como o gerenciamento do posto de abastecimento de combustível da frota de veículos leves e pesados do Município; a programação, a coordenação e a execução da política de utilização e manutenção de equipamentos rodoviários; a administração, o controle operacional, a utilização e a manutenção da Usina de Asfalto; a coordenação e execução da política de obras públicas do Município, abrangendo construções, reformas e reparos; a abertura de vias públicas e de rodovias municipais; a execução da implantação e manutenção de calçadas em vias públicas; o gerenciamento, a supervisão e a fiscalização das obras de drenagem urbana; a execução de serviços de pavimentação, construção civil, drenagem, obras de arte corrente e especiais; no âmbito de sua competência.\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Altera a redação do inciso II, do art. 29, da Lei nº 1.547, de 14 de janeiro de 2005, que passa a vigorar com a seguinte redação:\n\"Art. 29.....................\n.....................\nII - Superintendência de Serviços Públicos: o gerenciamento dos serviços de limpeza, conservação e o controle de terrenos no perímetro urbano; o gerenciamento e a execução das atividades concernentes à iluminação pública em vias e logradouros públicos; a execução de obras de iluminação em pátios descobertos de próprios municipais; a execução das atividades de manutenção do sistema de sinalização, controle e apoio do trânsito; a administração e a exploração do estacionamento em vias públicas; a administração do trânsito no Município, atuando como órgão executivo de trânsito e executivo rodoviário, conforme disposto no artigo 8º da Lei Federal nº 9.503/1997 - Código Brasileiro de Trânsito; a fiscalização das atividades comerciais, industriais e de prestação de serviços irregulares no Município; controlar, fiscalizar e regulamentar os Lei nº 3.765/2021 - Pág. 2/2 serviços de transporte escolar, de transporte de passageiros em veículos automotores tipo táxi e os fretamentos em geral.\"\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 18 de outubro de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.765, de 18 de outubro de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-03760",
+   "short": "Lei 3760/2021",
+   "title": "Lei nº 3.760, de 11 de outubro de 2021",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1173",
+   "first_law": "lei-2021-03760",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-10-18",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2021/1173/lei_3.760-2021.pdf",
+     "sha256": "b391beede264b7d6b4f090d997464b8caa9c7d79747adc9526b6afcbb2213e36",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.760, DE 11 DE OUTUBRO DE 2021.\nAutoriza o Poder Executivo a instituir o Programa Empreendedorismo Feminino no Município de Araucária.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Esta lei dispõe sobre as medidas de implantação da Política Municipal de Estímulo, Incentivo e Promoção da Mulher Empreendedora no Município de Araucária, com o objetivo de promover a igualdade e a equidade de acesso das mulheres às atividades produtivas, e abertura de novos negócios no mercado local com competitividade, e a consolidação de seus empreendimentos.\nParágrafo único. Para os fins desta lei, entende-se por Empreendedorismo Feminino as iniciativas empreendedoras que partem da mulher, e que buscam a abertura de novos negócios, com ideias voltadas a globalização do mercado e o acesso a ferramentas tecnológicas para se destacar com competitividade nos mais diversos setores econômicos.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º É o objetivo desta lei, por meio do desenvolvimento de projetos locais, promover o empreendedorismo da mulher, com o incentivo à formação de novas empresas, bem como em atividades de pesquisa voltadas para o desenvolvimento ou a implementação da criação de trabalho, de emprego e de renda para a mulher.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Os objetivos da Política Municipal de Estímulo, Incentivo e Promoção da Mulher Empreendedora serão:\nI - a disseminação de culturas de empreendedorismo e a promoção do protagonismo estratégico da mulher no mercado de negócios;\nII - a criação de um sistema que envolva o governo municipal, as empreendedoras, as investidoras, as aceleradoras, as incubadoras, as universidades, as empresas, as associações de classe e prestadores de serviço, com o objetivo de promover o conhecimento, o debate e a delimitação de direcionamento para a elaboração de ações público-privadas de incentivo para as micro e pequenas empresas, assim como a criatividade econômica voltada ao empreendedorismo da mulher;\nIII - fomentar a capacitação das mulheres como líderes empreendedoras, ampliando suas competências, conhecimentos e práticas, de forma a possibilitar uma gestão empresarial eficiente, desenvolvimento de liderança, de planejamento e de comercialização;\nIV - garantir, nos termos desta lei, a boa execução do programa, fornecendo o devido acesso à educação empreendedora, a capacitação técnica, o acesso ao crédito e a difusão de tecnologias;\nV - desburocratizar as atividades regulatórias e fiscalizatórias do Ente Público Municipal, para assim facilitar o acesso à criação de novas empresas locais;\nVI - auxiliar as mulheres empreendedoras, no que couber, no processo de formação de novos negócios;\nVII - criar e manter um canal permanente de acesso à informação e ao diálogo entre o Poder Público Municipal, às novas empreendedoras e à rede mencionada no inciso II desta Lei;\nVIII - providenciar a instituição de formas de incentivo e acesso para que novos investidores possam vir a conhecer as ideias locais de negócio;\nIX - promover, no âmbito municipal, o desenvolvimento econômico e a criação de novas empresas e negócios para Araucária;\nX - auxiliar na captação de recursos financeiros, buscando mecanismos para fomentar as ações e atividades voltadas para as políticas públicas estabelecidas nesta Lei.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Para a boa execução desta Lei, serão utilizados recursos provenientes de doações, e de campanhas em parcerias com instituições de ensino e entidades de apoio comercial, jurídico, empresarial e social.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Quanto à Política Municipal, está se dará por intermédio das seguintes ações:\nI - através da instituição de projetos, de planos e de grupos técnicos onde haverá a participação do Poder Público, e também de investidoras e de incubadoras, em conformidade e cooperação com a Sociedade Civil Organizada, com o intuito de promover o compartilhamento, a maturação e a validação de ideias, e a criação de novos negócios;\nII - através da promoção de debates, de seminários e demais eventos voltados ao empreendedorismo prático, com foco em novas ideias e na orientação técnica de qualidade para as futuras mulheres empreendedoras;\nIII - o estímulo da cultura da mulher empreendedora através do incentivo na realização de atividades direcionadas à inovação tecnológica;\nIV - a criação de parcerias com entidades fomentadoras da atividade econômica e empreendedora neste Município, como forma de apoio ao empreendedorismo local;\nV - através da formação de ambientes para a consolidação das atividades empreendedoras;\nVI - por meio da criação de canais facilitadores de acesso ao microcrédito.\nParágrafo único. As ações da Política Municipal mencionadas neste artigo para o estímulo, incentivo e a promoção da mulher como empreendedora, poderão ser executadas em conjunto pelo Poder Público e as empresas privadas, entidades públicas e privadas, bancos, órgãos interessados e pessoas físicas.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Os procedimentos necessários para a abertura e registro local de micro e de pequenas empresas que tenham por base o empreendedorismo da mulher deverão ser simplificados por este Município.\nParágrafo único. Compete ao Município de Araucária a regularização e a promoção de políticas públicas de incentivo ao empreendedorismo feminino, por meio da criação de um sistema que proporcione tratamento especial para as mulheres que busquem as atividades empreendedoras dispostas nesta Lei.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Este Município adotará meios de promoção e de divulgação dos produtos e serviços oriundos dos projetos já mencionados nesta Lei, como política de estímulo e incentivo a renovação econômica local e as boas práticas de apoio ao empreendedorismo da mulher.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º O Poder Executivo regulamentará a presente Lei, no que couber, no prazo máximo de 120 (cento e vinte) dias, contando-se a partir da data de sua publicação, podendo firmar parcerias com entidades públicas e privadas para a consecução progressiva dos objetivos previstos neste diploma legal.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 11 de outubro de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.760, de 11 de outubro de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-03759",
+   "short": "Lei 3759/2021",
+   "title": "Lei nº 3.759, de 11 de outubro de 2021",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1172",
+   "first_law": "lei-2021-03759",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-10-15",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2021/1172/lei_3.759-2021.pdf",
+     "sha256": "33e224bcf899868d4d3c66aa333ebd45b178a74d8903edd471b76fbac4d1252a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.759, DE 11 DE OUTUBRO DE 2021.\nAutoriza o Poder Executivo Municipal a instituir o programa Conheça Araucária Rural.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica autorizado o Poder Executivo Municipal a instituir o Programa Conheça Araucária Rural.\nParágrafo único. O objetivo do Programa é fomentar o turismo rural, dando conhecimento à população sobre a localização e atuação dos comércios e estabelecimentos turísticos da zona rural de Araucária e incentivando o aumento da economia do setor.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O programa seguirá as seguintes diretrizes:\nI - coletar e cadastrar os dados dos estabelecimentos rurais e suas atividades;\nII - criar um portal especifico para o Programa no site oficial do município, e/ou criar um aplicativo do Programa Conheça Araucária Rural, onde será disponibilizada a lista de comércios e estabelecimentos turísticos cadastrados e sua localização geográfica (GPS).\n§ 1º A coleta de dados poderá ser realizada, porta-a-porta, presencialmente na Secretaria Municipal de Cultura e Turismo ou virtualmente através do site oficial.\n§ 2º São dados imprescindíveis para o cadastro, o nome do estabelecimento, sua atividade, telefone para contato, dias e horário de funcionamento, link com a sua localização e se for comércio, o tipo de produto que comercializam.\n§ 3º A divulgação só ocorrerá mediante a autorização de seu proprietário.\n§ 4º O programa poderá, ainda, divulgar cartazes de incentivo ao turismo rural em órgãos públicos e no transporte público, disponibilizando um Qrcode que direcionará o cidadão ao portal ou aplicativo do programa Conheça Araucária Rural.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Consideram-se como atividades para realizar o cadastro no Programa Conheça Araucária Rural:\nI - comercialização de produtos alimentícios in natura de origem local;\nII - comercialização de produtos transformados, produtos de origem animal e produtos de origem vegetal, inclusive demonstrando o processo de produção dos mesmos;\nIII - comercialização de artesanato, demonstração de suas práticas de produção com aproveitamento de produtos, resíduos ou não, de origem vegetal, animal ou mineral;\nIV - produção rural, onde as atividades produtivas da propriedade são utilizadas como atrativos, por meio de demonstrações sobre as técnicas de produção;\nV - educação ambiental, através de visitações e atividades educativas ligadas ao meio ambiente e/ou atividades agrícolas;\nVI - serviços de lazer, através de atividades que proporcionem entretenimento aos visitantes, inclusive práticas físicas, passeios a locais de interesse natural ou cultural, pesca, entre outros;\nVII - serviços de alimentação, através de estabelecimentos como restaurantes e lanchonetes, que ofereçam alimentação típica ou de preparo especial;\nVIII - serviços de hospedagem, através de pousadas, hospedarias, entre outros estabelecimentos que estejam envolvidos com a produção rural;\nIX - serviços ambientais em áreas naturais, áreas localizadas no meio rural, áreas protegidas legalmente (Reserva Legal, Área de Preservação Permanente, Reserva Particular do Patrimônio Natural) ou desprovidas de tais normas jurídicas, que se transformam em atrativos turísticos de importância regional;\nX - patrimônio histórico, através da história da agricultura e das comunidades de uma localidade ou região, que se valoriza com a proposta do turismo, com os projetos de recuperação, uso compatível com o seu objetivo e com a inserção de capital público e privado;\nXI - Centros de Pesquisa Tecnológica que proporcionem a difusão de tecnologias ao meio rural e a realização de pesquisas e promoção de eventos;\nXII - eventos diversos promovidos em comunidades e/ou propriedades familiares, por meio de festas regionais - de cunho religioso e/ou cultural - eventos técnicos científicos, feiras de produtos e exposições agropecuárias.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º As atividades do Programa Conheça Araucária Rural estão alicerçadas e comprometidas com os seguintes princípios:\nI - ser um turismo ambientalmente correto e socialmente justo;\nII - incentivar a diversificação da produção e propiciar a comercialização direta dos produtos locais, ofertados pelo agricultor;\nIII - valorizar e resgatar o artesanato regional, a cultura da família do campo e os eventos típicos do meio rural;\nIV - contribuir para a revitalização do território rural e para o resgate e melhoria da autoestima dos agricultores familiares;\nV - ser complementar às demais atividades da unidade de produção familiar;\nVI - proporcionar a convivência entre os visitantes e a família rural;\nVII - estimular as atividades produtivas com enfoque no sistema agroecológico.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entra em vigor a partir de sua data de publicação.\nPrefeitura do Município de Araucária, 11 de outubro de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.759, de 11 de outubro de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-03757",
+   "short": "Lei 3757/2021",
+   "title": "Lei nº 3.757, de 7 de outubro de 2021",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1170",
+   "first_law": "lei-2021-03757",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-10-13",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2021/1170/lei_3.757-2021.pdf",
+     "sha256": "bf8c40ecda7334cc5a05243a97f7542b6ac0a3b6dc82adf5ae0962f809c9ec2d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.757, DE 07 DE OUTUBRO DE 2021.\nDispõe sobre a afixação de cartazes informando o número telefônico dos Conselhos Tutelares nos estabelecimentos de ensino e de saúde, públicos e privados no município de Araucária e dá outras providências.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Os estabelecimentos de ensino e de saúde, públicos e privados, no município de Araucária, deverão afixar, em local visível e de fácil acesso, cartazes com o número dos Conselhos Tutelares da respectiva circunscrição.\nParágrafo único. Havendo mudança do número de telefone dos Conselhos Tutelares, os estabelecimentos de ensino mencionados no caput deste artigo deverão atualizar os cartazes.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Os cartazes de que trata o artigo 1º desta Lei deverão seguir os seguintes parâmetros:\nI - dimensões mínimas de 21cm por 29,7cm/A4;\nII - ser legível, com caracteres compatíveis;\nIII - ser fixada em locais de fácil visualização ao público em geral.\nParágrafo único. A confecção do cartaz pode ser feita em folha de papel A4 ou em qualquer outro tipo de material desde que não seja inferior ao mencionado no caput deste artigo.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 07 de outubro de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.757, de 7 de outubro de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-03756",
+   "short": "Lei 3756/2021",
+   "title": "Lei nº 3.756, de 7 de outubro de 2021",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1169",
+   "first_law": "lei-2021-03756",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-10-13",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2021/1169/lei_3.756-2021.pdf",
+     "sha256": "c2835ff62dbb1064c87ff74b3a5cc5986012b11629c0e1e205ac11564b71dbcb",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.756, DE 07 DE OUTUBRO DE 2021.\nConsidera-se de Utilidade Pública a Associação Araucariense de Handebol (AAH).\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Considera de Utilidade Pública a Associação Araucariense de Handebol, entidade sem fins lucrativos, inscrita no CNPJ sob o n° 33.612.275/0001-35, com sede e foro na Rua Celeste Zeni Cantador, nº 289, Bairro Fazenda Velha, no município de Araucária, Estado do Paraná, fundada em 14 de abril de 2018 e registrada em 8 de abril de 2019.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A entidade a que se refere esta Lei, salvo motivo justo, a critério do Chefe do Poder Executivo, deverá apresentar em cada exercício, ao Prefeito, relatório circunstanciado dos serviços prestados à coletividade araucariense, no ano precedente, no setor definido pelo seu estatuto social.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Cessarão os efeitos da declaração de utilidade pública se a entidade:\na) deixar de apresentar o relatório dos serviços prestados à coletividade por mais de 12 (doze) meses;\nb) substituir os fins previstos nos seus estatutos sem prévio conhecimento do Executivo Municipal, cuja alteração, todavia, não poderá modificar os objetivos do Estatuto originário;\nc) alterar sua denominação dentro de 1 (um) ano e, após ocorrido o prazo, se pretender fazê-lo, deverá providenciar a averbação junto ao Cartório competente, bem como comunicar à Secretaria Municipal à qual deve prestação de contas;\nd) passar a remunerar membros de sua Diretoria pelo exercício específico de suas funções;\ne) distribuir lucros, vantagens ou bonificações a dirigentes, associados ou mantenedores, sob qualquer forma;\nLei nº 3.756/2021 - Pág. 2/2\nf) deixar de destinar a totalidade das rendas apuradas ao atendimento de finalidades previstas nos seus estatutos.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 07 de outubro de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.756, de 7 de outubro de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-03755",
+   "short": "Lei 3755/2021",
+   "title": "Lei nº 3.755, de 6 de outubro de 2021",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1168",
+   "first_law": "lei-2021-03755",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-10-08",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2021/1168/lei_3.755-2021.pdf",
+     "sha256": "bf1f0ce19feb2b341fd2acd69818e8422653843ea77fc9f744f9d5f2a3077553",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.755, DE 06 DE OUTUBRO DE 2021.\nInstitui no Calendário de Eventos do Município de Araucária a data comemorativa ao Dia do Trabalhador da Saúde Municipal, a ser comemorado anualmente no dia 7 de abril.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Institui a data comemorativa em homenagem ao Dia do Trabalhador da Saúde Municipal, a ser celebrada anualmente no dia 7 de abril, data em que se comemora o Dia Mundial da Saúde.\nParágrafo único. A data instituída no caput desta Lei passa a integrar o Calendário Oficial de Eventos do Município de Araucária.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entrará em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 06 de outubro de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.755, de 6 de outubro de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-03753",
+   "short": "Lei 3753/2021",
+   "title": "Lei nº 3.753, de 4 de outubro de 2021",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1167",
+   "first_law": "lei-2021-03753",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-10-07",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2021/1167/lei_3.753-2021.pdf",
+     "sha256": "8f40d37ff6e959ae846e7f43761adb27ba0cd568a8dc783bfb1bbf6e5c1bf23e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.753, DE 04 DE OUTUBRO DE 2021.\nAltera a redação da Lei nº 2490, de 07 de novembro de 2012, que institui a Política Municipal de Turismo e cria o Sistema Municipal de Turismo, conforme especifica.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Altera a redação do art. 9º, da Lei nº 2490, de 07 de novembro de 2012, que passa a vigorar com a seguinte redação:\n\"Art. 9º O Conselho Municipal de Turismo, órgão colegiado deliberativo, consultivo, normativo e fiscalizador, com composição paritária entre Poder Público e Sociedade Civil, se constitui no principal espaço de participação social institucionalizada, de caráter permanente, na estrutura do Sistema Municipal de Turismo.\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Altera a redação do art. 10, da Lei nº 2490, de 07 de novembro de 2012, que passa a vigorar com a seguinte redação:\n\"Art. 10. O Conselho Municipal de Turismo - COMTUR será constituído por 16 (dezesseis) membros titulares e igual número de suplentes, representantes do Poder Público e da Sociedade Civil, sendo:\nI - Representantes do Poder Público:\na) 02 (dois) representantes da Secretaria Municipal de Cultura e Turismo, sendo: 01 (um) representante do Departamento de Turismo, e 01 (um) representante do Departamento de Cultura;\nb) 01 (um) representante da Secretaria Municipal de Educação;\nc) 01 (um) representante da Secretaria Municipal de Meio Ambiente;\nd) 01 (um) representante da Secretaria Municipal de Planejamento;\ne) 01 (um) representante da Secretaria Municipal de Agricultura e Abastecimento;\nf) 01 (um) representante da Secretaria Municipal de Esporte e Lazer;\ng) 01 (um) representante da Secretaria Municipal de Urbanismo;\nII - Representantes da Sociedade Civil:\na) 04 (quatro) representantes de prestadores de serviços turísticos, sendo: 01 (um) representante do setor de gastronomia, 01 (um) representante do setor de hospedagem, 01 (um) representante do setor de viagens de turismo, e 01 (um) representante do setor de guia turístico;\nb) 04 (quatro) representantes de entidades, segmentos e associações de interesse comercial e turístico, sendo: 02 (dois) representantes do segmento de turismo rural, 01 (um) representante do segmento do artesanato, e 01 (um) representante da Associação Comercial, Industrial e Agropecuária de Araucária - ACIAA.\n§ 1º A cada conselheiro titular corresponderá um suplente, que substituirá seu titular em eventuais afastamentos, impedimentos ou nos casos previstos no Regimento Interno, e que apenas nesta situação terão direito a voto.\n§ 2º Os representantes do Poder Público serão indicados e nomeados por Decreto do Poder Executivo Municipal.\n§ 3º Os demais representantes serão indicados pelas entidades correspondentes aos segmentos participantes da Sociedade Civil através de ofício apresentado ao Poder Executivo Municipal, que os nomeará por Decreto.\n§ 4º Os membros representantes dos prestadores de serviços turísticos, entidades, segmentos e associações de interesse comercial e turístico devem ser domiciliados no Município de Araucária há no mínimo 02 (dois) anos.\n§ 5º Nenhum membro representante dos prestadores de serviços turísticos e representantes de entidades, segmentos e associações de interesse comercial e turístico, titular ou suplente, poderá ser detentor de cargo em comissão ou o servidor ocupante de cargo e emprego público vinculado ao Poder Executivo Municipal.\n§ 6º O mandato dos membros do Conselho Municipal de Turismo terá duração de 02 (dois) anos, permitida uma recondução.\n§ 7º O Presidente do COMTUR será escolhido entre seus membros por maioria simples e nomeado por Decreto do Poder Executivo Municipal, com duração de 01 (um) ano, alternando o mandato entre representantes do Poder Público e representantes da Sociedade Civil.\n§ 8º O Presidente do Conselho é detentor somente do voto de desempate.\n§ 9º A Secretaria Municipal de Cultura e Turismo indicará 01 (um) servidor para a função de Secretário do COMTUR.\"\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 04 de outubro de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.753, de 4 de outubro de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-03751",
+   "short": "Lei 3751/2021",
+   "title": "Lei nº 3.751, de 4 de outubro de 2021",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1166",
+   "first_law": "lei-2021-03751",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-10-11",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2021/1166/lei_3.751-2021.pdf",
+     "sha256": "7036866501f822bdd049e68911c3754f4e538c8590b6265e0c50ba01306d405a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.751, DE 04 DE OUTUBRO DE 2021 Dispõe sobre a forma de atuação dos estabelecimentos que especifica durante a Situação de Emergência de Saúde Pública decorrente do novo Coronavírus COVID-19 e dá outras providências.\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica autorizado o funcionamento com as atividades de lanchonete ou de restaurante aos estabelecimentos com licenciamento vigente e que hoje atuam no Município de Araucária com as seguintes atividades:\nI - bares e outros estabelecimentos especializados em servir bebidas, com ou sem entretenimento;\nII - discotecas, danceterias, salões de dança, casas noturnas e similares;\nIII - organização de eventos, exceto culturais e esportivos;\nIV - serviços de bufê e outros serviços de comida preparada.\nParágrafo único. A faculdade de funcionamento atribuída por esta Lei é excepcional, válida enquanto vigorar a situação de emergência em saúde pública ou estado de calamidade provocado pelo novo Coronavírus (COVID-19), e afasta a exigência de inclusão prévia dos ramos de atividade de lanchonete ou de restaurante no Cadastro fiscal ou no Alvará de Licença para localização.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Para que funcionem com as atividades facultadas nesta Lei, os referidos estabelecimentos deverão adaptar o serviço prestado para que preencham as características típicas de lanchonete ou de restaurante, e os requisitos normativos existentes, em todas as esferas federativas, notadamente àqueles relativos à segurança alimentar e às Secretarias de Saúde e Meio Ambiente do Município de Araucária, observando a exceção do parágrafo único do Artigo 1º.\n§ 1º Os estabelecimentos comerciais estarão sujeitos à fiscalização pelos órgãos competentes e, o não cumprimento dos requisitos legais mencionados no caput desse artigo ensejará a aplicação da respectiva sanção, nos termos da legislação vigente.\n§ 2º Para o desenvolvimento das atividades, os estabelecimentos também deverão atender a todas as medidas de enfrentamento à pandemia do novo Coronavírus (COVID-19) previstas em legislação específica e nas orientações, protocolos e demais normativas da Secretaria Municipal de Saúde.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Araucária, 04 de outubro de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.751, de 4 de outubro de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-03750",
+   "short": "Lei 3750/2021",
+   "title": "Lei nº 3.750, de 24 de setembro de 2021",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1164",
+   "first_law": "lei-2021-03750",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-09-27",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2021/1164/lei_3.750-2021.pdf",
+     "sha256": "1194887c820a7ac1b4377ddbaa75f22e6fada1317ef4c5d1930aa3b597f9ac0b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.750, DE 24 DE SETEMBRO DE 2021.\nAutoriza a Permissão de Uso de imóvel público à Associação de Pais e Amigos dos Excepcionais de Araucária - APAE, do imóvel localizado na Estrada de Lagoa Grande, nº 3680, localidade de Campo Redondo, Município de Araucária-PR, pelo prazo de até 25 (vinte e cinco) anos, e dá outras providências.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica o Poder Executivo Municipal autorizado a outorgar permissão de uso de bem imóvel à Associação de Pais e Amigos dos Excepcionais de Araucária - APAE, imóvel este pertencente ao Município de Araucária, situado na Estrada de Lagoa Grande nº 3680, localidade de Campo Redondo no Município de Araucária - Estado do Paraná, matriculado sob o nº 9394 no Cartório de Registro de Imóveis de Araucária, nos termos e condições determinados por esta Lei.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A permissão de uso de que trata esta Lei tem por objetivo o desempenho de atividades em benefício do interesse da coletividade, promovendo a melhoria da qualidade de vida das pessoas com deficiência em seus ciclos de vida, buscando assegurar-lhes o pleno exercício da cidadania.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O imóvel público cujo direito de uso for permitido deverá atender aos fins que dispõe o Estatuto da entidade.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Fica o Poder Executivo Municipal autorizado a proceder a ampliação e reforma da edificação existente, sem ônus para a parte permissionária.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º A permissão poderá ser realizada pelo prazo de até 25 (vinte e cinco) anos, assegurado o direito à renovação, por iguais períodos, salvo na hipótese de a permissionária haver descumprido as condições estabelecidas no termo, conforme apurado em processo administrativo, com a garantia de ampla e prévia defesa.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º O Poder Público manterá, após a outorga da permissão de uso, todas as prerrogativas e deveres relativamente ao imóvel, cabendo-lhe especialmente:\nI - fiscalizar o uso do bem permitido;\nII - promover a vigilância sanitária.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Caberá ao permissionário:\nLei nº 3.750/2021 - Pág. 2/2\nI - manter e conservar o bem permitido em perfeitas condições de uso e funcionamento;\nII - atender às finalidades estabelecidas no termo de permissão de uso;\nIII - submeter-se à fiscalização do poder público.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º A Permissão de Uso do Bem Imóvel Público Municipal poderá ser rescindida a qualquer tempo, a critério das partes, ou quando a entidade permissionária tenha sua atividade transferida para outro imóvel, sendo ele próprio ou não, bem como quando der ao bem destinação diversa da estabelecida nesta Lei.\n§1º Apurado o desvio de uso/finalidade, na forma do artigo anterior, com a rescisão da permissão, a permissionária deverá devolver imediatamente o bem.\n§2º Sobrevindo a rescisão da permissão, todas as benfeitorias realizadas no bem cedido reverterão ao Poder Público a título gratuito.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º Integra esta Lei o projeto com adequações de reformas e ampliação da edificação existente no imóvel objeto da permissão.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10. A permissão de uso de que trata esta Lei será outorgada por Decreto.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11. O Poder Executivo regulamentará esta Lei, no que couber.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12. Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 24 de setembro de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.750, de 24 de setembro de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-03747",
+   "short": "Lei 3747/2021",
+   "title": "Lei nº 3.747, de 23 de setembro de 2021",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1161",
+   "first_law": "lei-2021-03747",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-09-24",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2021/1161/lei_3.747-2021.pdf",
+     "sha256": "395a21ab3267b459c2b27ff0d8f0195cdde96a6c033d724f6769219969e129cc",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.747, DE 23 DE SETEMBRO DE 2021.\nAutoriza o Poder Executivo a abrir crédito adicional especial no orçamento do Município, com base em superávit financeiro, no valor de R$ 639.069,94 (seiscentos e trinta e nove mil, sessenta e nove reais e noventa e quatro centavos), na forma em que especifica abaixo.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O Poder Executivo Municipal fica autorizado a abrir crédito adicional especial, com base em superávit financeiro, no valor de R$ 639.069,94 (seiscentos e trinta e nove mil, sessenta e nove reais e noventa e quatro centavos), para criação no exercício financeiro de 2021 da(s) seguinte(s) dotação(ões) orçamentária(s):\nCRÉDITO ADICIONAL ESPECIAL Secretaria Municipal de Esporte e Lazer Unidade Orçamentária: 19.001 Gabinete do Secretário - Smel Funcional Programática:\n19.001.0027.0812.0004.2192 Atividade:Adquirir equipamentos e materiais permanente Elemento de Despesa Fonte de Recurso Valor 4432930000 - Indenizações e restituições 03865 - Convênio n° 02/2018 - IPCE R$ 105.455,16 Secretaria Municipal de Esporte e Lazer Unidade Orçamentária: 19.001 Gabinete do Secretário - Smel Funcional Programática:\n19.001.0027.0812.0004.1184 Projeto:Construir, reformar ou ampliar unidades Poliesportivas Elemento de Despesa Fonte de Recurso Valor 4422930000 - Indenizações e restituições 03832 - Ministério do Esporte - Quadra Jardim do Plínio R$ 158.065,77 Secretaria Municipal de Esporte e Lazer Unidade Orçamentária: 19.001 Gabinete do Secretário - Smel Funcional Programática:\n19.001.0027.0812.0004.1184 Projeto:Construir, reformar ou ampliar unidades Poliesportivas Elemento de Despesa Fonte de Recurso Valor 4422930000 - Indenizações e restituições 03825 - Ministério do Esporte - Campo Tupy R$ 332.675,43 Secretaria Municipal de Esporte e Lazer Unidade Orçamentária: 19.001 Gabinete do Secretário - Smel Funcional Programática:\n19.001.0027.0812.0004.1184 Projeto:Construir, reformar ou ampliar unidades Poliesportivas Elemento de Despesa Fonte de Recurso Valor 4422930000 - Indenizações e restituições 03831 - Ministério do Esporte - Quadra Jardim Planalto R$ 42.873,58 VALOR TOTAL DA SUPLEMENTAÇÃO: R$ 639.069,94\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Para dar cobertura ao(s) crédito(s) indicado(s) no artigo anterior será(ão) utilizado(s) recurso(s) proveniente(s) do superávit financeiro apurado no Balanço Patrimonial de 2020, nos termos do inciso I, do § 1º e § 2º, do artigo 43, da Lei 4.320, de 17 de março de 1964.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Fica inserido no Anexo I da Lei Municipal nº 3645 de 29 de setembro de 2020, que dispõe sobre a Lei de Diretrizes Orçamentárias para o exercício de 2021, o seguinte:\nPrograma: 0004 - Programa Municipal de Esporte e Lazer N° Ação Produto Unidade Medida Meta Valor Recurso 1184 Construir, reformar ou ampliar unidades Poliesportivas R$ 332.675,43 03825 - Ministério do Esporte - Campo Tupy 1184 Construir, reformar ou ampliar unidades Poliesportivas R$ 42.873,58 03831 - Ministério do Esporte - Quadra Jardim Planalto 1184 Construir, reformar ou ampliar unidades Poliesportivas R$ 158.065,77 03832 - Ministério do Esporte - Quadra Jardim do Plínio 2192 Adquirir equipamentos e materiais permanente R$ 105.455,16 03865 - Convênio n° 02/2018 - IPCE\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Fica inserido no Anexo I da Lei Municipal nº 3152 de 13 de setembro de 2017, que dispõe sobre o Plano Plurianual para o período de 2018 a 2021, o seguinte:\nÓrgão:\n19 - Secretaria Municipal de Esporte e Lazer Programa: 0004 - Programa Municipal de Esporte e Lazer Ação:\n1184 - Construir, reformar ou ampliar unidades Poliesportivas Produto:\nUnidade de Medida:\nVínculo:\n03825 - Ministério do Esporte - Campo Tupy Vínculo:\n03831- Ministério do Esporte - Quadra Jardim Planalto Vínculo:\n03832 - Ministério do Esporte - Quadra Jardim do Plínio Ação:\n2192 - Adquirir equipamentos e materiais permanente Produto:\nUnidade de Medida:\nVínculo:\n03865- Convênio n° 02/2018 - IPCE Ano Meta Física Meta Financeira Valor Total do Programa\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º O crédito adicional especial, a ser aberto na conformidade desta lei, terá vigência até 31 de Dezembro de 2021.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 23 de setembro de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.747, de 23 de setembro de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-03746",
+   "short": "Lei 3746/2021",
+   "title": "Lei nº 3.746, de 23 de setembro de 2021",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1160",
+   "first_law": "lei-2021-03746",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-09-24",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2021/1160/lei_3.746-2021.pdf",
+     "sha256": "394c0c35207970baaf1c88fa7050d1c08ddf0336290fa473c027cced650c1f55",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.746, DE 23 DE SETEMBRO DE 2021.\nAutoriza e regulamenta o compartilhamento de imagens de câmeras de segurança privadas com a central de monitoramento do município de Araucária, criando o \"Projeto Câmera para todos\" e dá outras providências.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica criado, no âmbito do Município de Araucária, o \"Projeto câmera para todos\", que faculta o compartilhamento de imagens de câmeras privadas com a central de monitoramento do município, visando criar um sistema de integração entre o Poder Público e a comunidade no combate à criminalidade.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica autorizado o proprietário de imóvel residencial e/ou comercial, pessoa física ou jurídica, a compartilhar as imagens de suas câmeras de segurança, exclusivamente de áreas externas do prédio, com a central de monitoramento do município, mediante assinatura de termo de adesão que é parte integrante deste projeto.\n§1º A autorização estende-se aos locatários, possuidores ou usufrutuários de imóveis.\n§2º Em condomínios, desde que aprovado em assembleia geral, poderá haver o compartilhamento das imagens de áreas externas, ficando a assinatura ao termo a cargo do síndico.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º As câmeras dos prédios públicos poderão ter suas imagens, de área externa, compartilhadas desde que haja autorização assinada por seu responsável.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Após a assinatura do termo de adesão, a utilização das imagens compartilhadas pelas câmeras privadas ficará sujeita à avaliação dos responsáveis pela central de monitoramento do município de Araucária, podendo negar seu uso ou sobrestá-lo, a seu exclusivo critério.\nParágrafo Único. A utilização das imagens de câmeras privadas fica condicionada à compatibilidade técnica destas com os equipamentos da central de monitoramento do município de Araucária.\nLei nº 3.746/2021 - Pág. 2/2\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º A liberação e/ou cedência do uso das imagens por parte dos órgãos públicos de segurança ficará sujeita a autorização do proprietário destas. Caso contrário ficarão os responsáveis sujeitos às sanções previstas na legislação vigente.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º As empresas de segurança privada e/ou videomonitoramento deverão informar seus clientes sobre a existência e o objetivo da presente Lei.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 23 de setembro de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.746, de 23 de setembro de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-03745",
+   "short": "Lei 3745/2021",
+   "title": "Lei nº 3.745, de 23 de setembro de 2021",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1159",
+   "first_law": "lei-2021-03745",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-09-24",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2021/1159/lei_3.745-2021.pdf",
+     "sha256": "ab41a4d9c05b4e38a25b464f613ace94f777615b1ef857d97bc12d2ced3e2498",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.745, DE 23 DE SETEMBRO DE 2021.\nDispõe sobre a instituição no Município de Araucária do Dia Municipal do Escoteiro e dá outras providências.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído no Município de Araucária, o Dia Municipal do Escoteiro a ser comemorado, no dia 05 de julho.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O dia ora instituído passará a constar no calendário oficial de eventos do Município.\nParágrafo Único: Para comemorar o Dia Municipal do Escoteiro, será realizada atividades relacionadas ao escotismo na semana que antecede o dia instituído em parceria com os grupos de Escoteiros de Araucária.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 23 de setembro de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.745, de 23 de setembro de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-03744",
+   "short": "Lei 3744/2021",
+   "title": "Lei nº 3.744, de 21 de setembro de 2021",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1157",
+   "first_law": "lei-2021-03744",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-09-23",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2021/1157/lei_3.744-2021.pdf",
+     "sha256": "7bd465bd47fcbfe50b0de8017924d2c41622f392753da063d937e093e0e9ec15",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.744, DE 21 DE SETEMBRO DE 2021.\nDispõe sobre a autorização da implantação de planejamento prévio e o efetivo treinamento, através da contratação de empresa especializada para evacuações emergenciais e de iminente perigo, na Rede de Ensino Público do Município de Araucária.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Todas as Unidades Educacionais da Rede de Ensino Pública em atuação no Município de Araucária ficam autorizadas a elaborar um plano de evacuação apropriado às suas instalações (in loco, ministrado por uma equipe especializada através de contratação), de forma a estabelecer procedimentos e critérios para uma evacuação rápida e segura de seus alunos, professores e funcionários em caso de alguma situação emergencial ou de iminente perigo.\nI - O plano de evacuação deverá ser elaborado especificadamente para cada Unidade Educacional levando em conta as peculiaridades de suas instalações, apontando de forma clara as vias de saída e eventuais vias de emergência e predeterminando quais grupos utilizarão cada uma delas, bem como as prioridades que possam ser estabelecidas para evitar o tumulto na execução do plano de emergência.\nII - Os planos de emergência apresentados pela equipe especializada em treinamentos deverão ter como objetivo a adequação, preparação e organização dos meios existentes para garantir e salvaguardar vidas e o patrimônio em casos de ocorrências de situações de risco, e que sejam elaborados com base na análise de risco da edificação e do comportamento de pânico.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Deverá ser especificado no plano de evacuação o tipo de alarme que será dado para deflagrar os procedimentos preestabelecidos, desde que seja percebido por todos no prédio, cabendo a cada professor conferir a evacuação de todos em sua sala antes de fechá-la.\nI - O plano de evacuação deverá ainda especificar os pontos de encontro da população escolar em local seguro fora da área edificada, determinando a responsabilidade de cada integrante do corpo docente para evitar a dispersão descontrolada de seus alunos, momento em que se deverá proceder à contagem de grupo.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O plano de evacuação deverá conter todos os procedimentos e medidas a serem adotados nas mais diversas situações de emergência:\nI - situação de incêndios, vazamento de gás, tremores, panes;\nII - situação de invasão por terceiros não identificados e outras situações de perigo ou risco iminente.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O plano de evacuação de cada Unidade Educacional deverá ser submetido a análise e aprovação do Corpo de Bombeiros do Estado do Paraná, ficando o funcionamento da instituição condicionado à aprovação por meio de parecer técnico emitido pelo órgão responsável.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5°",
+       "kind": "article",
+       "text": "Art. 5° O plano de evacuação deverá conter:\nI - as atribuições e conduta de cada um quando soar o aviso de alarme;\nII - a planta do local, detalhando cada porta e janela, a localização dos extintores de incêndio, as rotas de fuga e as saídas de emergência;\nIII - os procedimentos específicos prioritários para evacuar as crianças pequenas e as pessoas com necessidades especiais.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Para que haja melhor entendimento quanto à forma de evacuação emergencial, a Unidade Educacional deverá possuir dois alarmes distintos, sendo eles:\nI - alarmes sonoros para situação de incêndios e afins;\nII - alarme para situação de invasão mal intencionada.\nParágrafo único. Os alarmes poderão ser atrelados ao sistema de monitoramento da Guarda Municipal, para que, ao surgir qualquer situação de emergência, a equipe possa ser comunicada com rapidez.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º O plano de evacuação deverá ser do conhecimento de todos que frequentam a instituição de ensino por meio de divulgação em aulas e palestras, bem como pela exposição de uma cópia em local visível e de fácil acesso, devendo ser executado em treinamento simulado para exercitar a prática sistemática das técnicas e procedimentos adotados, ao menos uma vez a cada semestre.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º As despesas decorrentes da execução desta Lei correrão por conta de dotações orçamentárias próprias, suplementadas se necessário.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 21 de setembro de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.744, de 21 de setembro de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-03742",
+   "short": "Lei 3742/2021",
+   "title": "Lei nº 3.742, de 15 de setembro de 2021",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1158",
+   "first_law": "lei-2021-03742",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-09-28",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2021/1158/lei_3.742-2021.pdf",
+     "sha256": "2687beea8ec1264eb07446dd4c4c8859eca34f3c40353a5c3df9facd0832dd1a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.742, DE 15 DE SETEMBRO DE 2021 Torna obrigatória a prestação de socorro aos animais atropelados pelo condutor no âmbito do Município de Araucária, na forma que menciona.\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Esta Lei determina a todo motorista, motociclista e ciclista que atropelar qualquer animal nas vias públicas do Município de Araucária será obrigado a prestar socorro.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A prestação de socorro a qual trata o art. 1º deverá ser realizada da seguinte forma:\nI - o condutor do veículo que atropelar qualquer animal deverá realizar o transporte do animal até uma clínica ou hospital veterinário, quando a prática deste ato não acarretar risco à integridade física do condutor;\nII - nos casos de atendimento pelo condutor a animais que ofereçam risco a sua integridade física, o socorro deverá ser prestado por meio de comunicação ao órgão responsável;\nIII - os demais cidadãos que presenciarem o atropelamento de animais ficam sujeitos à prestação do socorro a que se refere o inciso II deste artigo.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Fica obrigado o condutor que, culposa ou dolosamente, provocar o atropelamento de animais a arcar com todos os custos relativos ao tratamento veterinário do animal até sua total recuperação.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O disposto nesta Lei não exclui, ao infrator, a aplicação de outros diplomas legais, como as sanções previstas no art. 32 da Lei Federal nº 9.605, de 12 de fevereiro de 1988 e como as sanções previstas no Título XIII da Lei Complementar nº 23, de 22 de outubro de 2020 e outras normas correlatas.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º O Poder Executivo regulamentará esta Lei.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Araucária, 15 de setembro de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.742, de 15 de setembro de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-03741",
+   "short": "Lei 3741/2021",
+   "title": "Lei nº 3.741, de 14 de setembro de 2021",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1155",
+   "first_law": "lei-2021-03741",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-09-17",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2021/1155/lei_3.741-2021.pdf",
+     "sha256": "2557bc2c5a287a3466a955ecb3147cdc924457ef92ae159bff74cadfbb6a6d7e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.741, DE 14 DE SETEMBRO DE 2021.\nDispõe sobre a proibição de produção e plantio das árvores da espécie Spathodea Campanulata e da obrigatoriedade da supressão e/ou substituição das árvores existentes em toda extensão territorial do Município de Araucária, Estado do Paraná.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Ficam proibidos em toda a extensão territorial do Município de Araucária, a produção de mudas e o plantio das árvores da espécie Spathodea Campanulata, também conhecida como Espatódea, Bisnagueira, Tulipeira-do-Gabão, Xixide-Macaco ou Chama-da-Floresta, e, fica obrigatório a supressão e/ou substituição das árvores existentes.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Compete ao Poder Executivo Municipal, promover campanhas publicitárias no sentido de tornar público os efeitos danosos da árvore que trata esta Lei e de incentivar a substituição das existentes por espécies nativas.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O descumprimento desta Lei sujeita o infrator às seguintes penalidades:\nI - advertência por escrito; e\nII - aplicação de multa;\nParágrafo Único: Para aquele que se negue ao cumprimento desta lei, a ser aplicada em dobro no caso de reincidência a penalidade de multa.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º A fiscalização quanto à aplicação da presente Lei compete aos agentes públicos vinculados a Vigilância Sanitária por ato de ofício ou denúncia.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º As despesas decorrentes da presente Lei correrão à custa de dotações orçamentárias próprias, suplementadas se necessário.\nLei nº 3.741/2021 - Pág. 2/2\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 14 de setembro de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.741, de 14 de setembro de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-03740",
+   "short": "Lei 3740/2021",
+   "title": "Lei nº 3.740, de 14 de setembro de 2021",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1154",
+   "first_law": "lei-2021-03740",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-09-17",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2021/1154/lei_3.740-2021.pdf",
+     "sha256": "488ff6f4d3d33fafaa6ed98f9c521d0ecff1e74da0166c398af73fb40e3bd74f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.740, DE 14 DE SETEMBRO DE 2021.\nInstitui no Calendário Oficial de Eventos do Município de Araucária a Semana em Defesa da Mulher no Mercado de Trabalho, conforme especifica.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art.1º",
+       "kind": "article",
+       "text": "Art.1º Fica instituída, no calendário oficial de eventos do Município de Araucária, a Semana em Defesa da Mulher no Mercado de Trabalho.\nParágrafo único. A Semana em Defesa da Mulher no Mercado de Trabalho, deverá ser realizada anualmente, na primeira semana do mês de março.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A despesa decorrente da presente Lei correrão por conta de dotação orçamentária própria, podendo ser suplementada, se houver necessidade.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 14 de setembro de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.740, de 14 de setembro de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-03738",
+   "short": "Lei 3738/2021",
+   "title": "Lei nº 3.738, de 10 de setembro de 2021",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1152",
+   "first_law": "lei-2021-03738",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-09-15",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2021/1152/lei_3.738-2021.pdf",
+     "sha256": "d8993dca66c9b189ad14ab4e85072301b1049cef3ef0d83441784f1e144b4896",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.738, DE 10 DE SETEMBRO DE 2021.\nDispõe sobre a obrigatoriedade de alinhamento de cabos e fiação aérea e remoção dos excedentes e sem uso, instalados por pessoa jurídica que opere ou utilize rede aérea na Cidade de Araucária Estado do Paraná.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica a pessoa jurídica, concessionária, permissionária ou terceirizada, responsável pelos serviços de energia elétrica, telefonia, televisão a cabo, internet ou qualquer outro relacionado ao uso da rede aérea, obrigada a realizar o alinhamento dos fios por ela instalados e a retirada dos fios e cabos não mais utilizados, dos postes cedidos a qualquer título pelo Município.\nParágrafo único. A concessionária ou permissionária fica obrigada a notificar suas contratadas, que utilizam os postes como suporte de seus cabeamentos, a fim de que estas façam o alinhamento dos cabos e demais instrumentos por elas utilizados e que procedam a retirada daqueles não mais utilizados.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A concessionária ou permissionária deve fazer a manutenção, conservação, remoção ou substituição, referida no artigo anterior, sem qualquer ônus para Município.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O compartilhamento da faixa de ocupação deve ser feito de forma ordenada, de modo que a instalação realizada por um, não utilize pontos de fixação e nem invada a área destinada a outro, bem como o espaço de uso exclusivo das redes de energia elétrica e de iluminação pública.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º As novas fiações devem ser identificadas e instaladas separadamente, contendo o nome da responsável, inclusive quando o desenvolvimento tecnológico permitir compartilhamento, quando a identificação deverá conter a identificação de quem compartilha a rede.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º O não cumprimento das obrigações contidas nesta lei acarretará nas seguintes penalidades:\nLei nº 3.738/2021 - Pág. 2/2\nI - a expedição de notificação pela administração municipal, com prazo de 30 (trinta) dias para defesa e regularização; e\nII - multa.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º A manutenção dos postes ficará exclusivamente a cargo da concessionária de energia elétrica que detenha a concessão ou permissão, ficando a cargo do Município a fiscalização e respectiva notificação.\nParágrafo único. Em caso de notificação à concessionária ou permissionária, esta, deverá proceder a substituição do poste danificado no prazo máximo de 45 (quarenta e cinco) dias a contar da intimação da notificação.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º O prazo para implementação do determinado nesta Lei será de no máximo 1 (um) ano, a contar da data de sua publicação.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 10 de setembro de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.738, de 10 de setembro de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}
