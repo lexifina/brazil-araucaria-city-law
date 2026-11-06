@@ -1,0 +1,1092 @@
+{
+ "country": {
+  "code": "BR-PR-ARAUCARIA",
+  "name": "Araucária",
+  "slug": "brazil-araucaria-city",
+  "lang": "pt",
+  "tz": "America/Sao_Paulo",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Araucária (SAPL)",
+   "email": "sapl@araucaria.pr.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Araucária, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.araucaria.pr.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Araucária, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-06",
+   "licence": "Texts: Câmara Municipal de Araucária, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.araucaria.pr.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "19 acts in this part."
+  }
+ ],
+ "laws": {
+  "lei-2023-04138": {
+   "label": "Lei nº 4.138, de 17 de abril de 2023",
+   "title": "Proíbe a instalação, e a adequação de banheiros, vestiários e assemelhados na modalidade unissex, nos espaços públicos, estabelecimentos privados e demais ambientes de trabalho no Município de Araucária.",
+   "kind": "law",
+   "enacted": "2023-04-17",
+   "published": "2023-04-20",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1586",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-04137": {
+   "label": "Lei nº 4.137, de 17 de abril de 2023",
+   "title": "Autoriza o Executivo a colocar cinzeiro ou recipiente similar na entrada dos estabelecimentos que possuem ambientes de uso coletivo, públicos ou privados, conforme especifica.",
+   "kind": "law",
+   "enacted": "2023-04-17",
+   "published": "2023-04-20",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1585",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-04136": {
+   "label": "Lei nº 4.136, de 17 de abril de 2023",
+   "title": "Declara de Utilidade Pública a Associação de Pais, Mestres e Funcionários (APMF) do Colégio Estadual Professor João Nerli Da Cruz, conforme especifica.",
+   "kind": "law",
+   "enacted": "2023-04-17",
+   "published": "2023-04-20",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1584",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-04135": {
+   "label": "Lei nº 4.135, de 17 de abril de 2023",
+   "title": "Institui a Semana da Cidadania nas Escolas Municipais de Araucária.",
+   "kind": "law",
+   "enacted": "2023-04-17",
+   "published": "2023-04-20",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1581",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-04134": {
+   "label": "Lei nº 4.134, de 14 de abril de 2023",
+   "title": "Dispõe sobre a obrigatoriedade de disponibilização de acesso gratuito à rede de comunicação de dados via internet sem fio (Wi-Fi) aos consumidores que desejarem efetuar pagamento via PIX, por parte das empresas do ramo de comércio e de serviços estabelecidas no Município de Araucária.",
+   "kind": "law",
+   "enacted": "2023-04-14",
+   "published": "2023-04-20",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1583",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-04133": {
+   "label": "Lei nº 4.133, de 14 de abril de 2023",
+   "title": "Transfere imóvel, matrícula 8.009, para a Companhia Municipal de Habitação de Araucária por doação, conforme especifica.",
+   "kind": "law",
+   "enacted": "2023-04-14",
+   "published": "2023-04-20",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1582",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-04132": {
+   "label": "Lei nº 4.132, de 14 de abril de 2023",
+   "title": "Autoriza a concessão de prazo para o Estado do Paraná cumprir encargo disposto na Lei nº 3.520, de 24 de setembro de 2019, conforme especifica.",
+   "kind": "law",
+   "enacted": "2023-04-14",
+   "published": "2023-04-17",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1580",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-04131": {
+   "label": "Lei nº 4.131, de 4 de abril de 2023",
+   "title": "Dispõe sobre a criação da Banda da Guarda Municipal de Araucária e dá outras providências.",
+   "kind": "law",
+   "enacted": "2023-04-04",
+   "published": "2023-04-11",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1579",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-04130": {
+   "label": "Lei nº 4.130, de 4 de abril de 2023",
+   "title": "Dispõe sobre Política Municipal de incentivo à leitura e literatura e estabelece suas diretrizes.",
+   "kind": "law",
+   "enacted": "2023-04-04",
+   "published": "2023-04-10",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1577",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-04129": {
+   "label": "Lei nº 4.129, de 4 de abril de 2023",
+   "title": "Altera a redação do art. 8º da Lei Municipal nº 1848/2008, que dispõe sobre a exploração do transporte escolar no município de Araucária, conforme especifica.",
+   "kind": "law",
+   "enacted": "2023-04-04",
+   "published": "2023-04-11",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1578",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-04127": {
+   "label": "Lei nº 4.127, de 3 de abril de 2023",
+   "title": "Autoriza o Poder Executivo a abrir crédito adicional especial no orçamento do Município, com base em anulação parcial de dotação orçamentária, no valor de R$ 11.568.000,00 (onze milhões, quinhentos e sessenta e oito mil reais), na forma em que especifica abaixo",
+   "kind": "law",
+   "enacted": "2023-04-03",
+   "published": "2023-04-05",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1575",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-04126": {
+   "label": "Lei nº 4.126, de 31 de março de 2023",
+   "title": "Altera a redação do art. 1º da Lei 4.029/2022 de 04 de Novembro de 2022 que declara de Utilidade Pública a Associação de Pais, Alunos e Funcionários (APAF) do Centro Estadual de Educação Básica para Jovens e Adultos (CEEBJA).",
+   "kind": "law",
+   "enacted": "2023-03-31",
+   "published": "2023-04-04",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1591",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-04101": {
+   "label": "Lei nº 4.101, de 8 de março de 2023",
+   "title": "Cria e regulamenta o funcionamento do Centro de Atendimento Especializado Multidisciplinar - CAEM para atendimento de pessoas com deficiência no Município de Araucária, conforme especifica.",
+   "kind": "law",
+   "enacted": "2023-03-08",
+   "published": "2023-03-10",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1544",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-04100": {
+   "label": "Lei nº 4.100, de 8 de março de 2023",
+   "title": "Denomina de rua João Vilandir Joslin, logradouro público do Município de Araucária, conforme especifica.",
+   "kind": "law",
+   "enacted": "2023-03-08",
+   "published": "2023-03-10",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1543",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-04099": {
+   "label": "Lei nº 4.099, de 8 de março de 2023",
+   "title": "Autoriza o Poder Executivo a criar o atendimento odontológico de plantão 24 horas no UPA.",
+   "kind": "law",
+   "enacted": "2023-03-08",
+   "published": "2023-03-10",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1542",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-04098": {
+   "label": "Lei nº 4.098, de 8 de março de 2023",
+   "title": "Autoriza o Poder Executivo a implementar o Programa \"Corujão da Saúde\" no âmbito do Município e dá outras providências.",
+   "kind": "law",
+   "enacted": "2023-03-08",
+   "published": "2023-03-10",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1541",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-04097": {
+   "label": "Lei nº 4.097, de 8 de março de 2023",
+   "title": "Institui no Município de Araucária, a Campanha \"Setembro Verde\", com o objetivo de dar visibilidade à inclusão social da pessoa com deficiência.",
+   "kind": "law",
+   "enacted": "2023-03-08",
+   "published": "2023-03-10",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1540",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-04096": {
+   "label": "Lei nº 4.096, de 8 de março de 2023",
+   "title": "Dispõe sobre o Programa Municipal de Animais de Estimação Perdidos ou aptos para Adoção, voltado à divulgação de fotografias e informações sobre animais perdidos ou em condição de abandono, no âmbito do município de Araucária.",
+   "kind": "law",
+   "enacted": "2023-03-08",
+   "published": "2023-03-10",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1539",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-04090": {
+   "label": "Lei nº 4.090, de 10 de fevereiro de 2023",
+   "title": "Autoriza o Poder Executivo Municipal a contratar operação de crédito com a Caixa Econômica Federal, com a garantia da União e/ou do Fundo de Participação dos Municípios.",
+   "kind": "law",
+   "enacted": "2023-02-10",
+   "published": "2023-02-10",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1531",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2023-04138",
+   "short": "Lei 4138/2023",
+   "title": "Lei nº 4.138, de 17 de abril de 2023",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1586",
+   "first_law": "lei-2023-04138",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-04-20",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2023/1586/4.138-2023_materia_publicada_no_dia_20042023._edicao_1309_2023.pdf",
+     "sha256": "9f6067ca7ecd84297001602aa7b19342090f62fda6351beab0ecfc67f4b4d43e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.138, DE 17 DE ABRIL DE 2023 Proíbe a instalação e adequação de banheiros, vestiários e assemelhados na modalidade unissex, nos espaços públicos, estabelecimentos comerciais e demais ambientes de trabalho no Município de Araucária.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica proibida a instalação ou adequação de banheiros, vestiários e assemelhados na modalidade unissex, nos espaços públicos, estabelecimentos comerciais e ambientes de trabalho no município de Araucária.\nParágrafo único. Considera-se banheiro, vestiário e assemelhados na modalidade unissex espaços de uso coletivo que não são destinados a um público específico, sendo caracterizado seu uso por qualquer indivíduo.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Os espaços públicos, estabelecimentos comerciais e ambientes de trabalho, onde haja um único banheiro, vestiário ou assemelhado até a publicação desta Lei, poderão categorizar o espaço como unissex.\nParágrafo único. O estabelecimento deverá orientar que o espaço disposto no caput deste artigo é de uso individual, sendo vedado o acesso de pessoas de sexos diferentes de maneira concomitante, com exceção do uso familiar (pais e filhos).\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A vedação não se aplica a fraldários ou similares.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data da sua publicação.\nPrefeitura do Município de Araucária, 17 de abril de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.138, de 17 de abril de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-04137",
+   "short": "Lei 4137/2023",
+   "title": "Lei nº 4.137, de 17 de abril de 2023",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1585",
+   "first_law": "lei-2023-04137",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-04-20",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2023/1585/4.137-2023_materia_publicada_no_dia_20042023._edicao_13092023.pdf",
+     "sha256": "bada26213b9831f97f1580bcd61f1d7daf76ae13dd2155fa1f8cb7afa22aa746",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.137, DE 17 DE ABRIL DE 2023 Autoriza o Executivo a colocar cinzeiro ou recipiente similar na entrada dos estabelecimentos que possuem ambientes de uso coletivo, públicos ou privados, conforme especifica.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Autoriza o Executivo a colocar cinzeiro ou recipiente similar na entrada dos estabelecimentos que possuem ambientes de uso coletivo, públicos ou privados, que será destinado exclusivamente para o depósito de pontas ou bitucas.\n§ 1º Os cinzeiros ou recipientes deverão ser confeccionados em material resistente e antichamas e dispostos junto à entrada dos estabelecimentos, de forma estratégica, obedecendo às seguintes recomendações:\nI - Que não permita a entrada de fumaça na área coberta do estabelecimento, pela ação da corrente de ar;\nII - Não implique na dispersão da fumaça para os imóveis vizinhos;\nIII - Não impeça ou comprometa a acessibilidade de transeuntes no passeio público;\nIV - Esteja colocado a uma altura mínima de 80cm e máxima de 1,20m.\n§ 2° O cinzeiro ou recipiente deverá estar em local de fácil visibilidade e devidamente identificado.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 17 de abril de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.137, de 17 de abril de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-04136",
+   "short": "Lei 4136/2023",
+   "title": "Lei nº 4.136, de 17 de abril de 2023",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1584",
+   "first_law": "lei-2023-04136",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-04-20",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2023/1584/4.136-2023_materia_publicada_no_dia_20042023._edicao_1309_2023.pdf",
+     "sha256": "bf13b39ae872ea523571353ff895d4f2b8133631cee7288d67eae9583537b746",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.136, DE 17 DE ABRIL DE 2023 Declara de Utilidade Pública a Associação de Pais, Mestres e Funcionários (APMF) do Colégio Estadual Professor João Nerli Da Cruz, conforme especifica.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Declara de Utilidade Pública a Associação de Pais, Mestres e Funcionários (APMF) do Colégio Estadual Professor João Nerli Da Cruz, entidade sem fins lucrativos, inscrita no CNPJ sob o nº 10.948.765/0001-01, com sede na Rua Presidente Juscelino Kubitschek de Oliveira, Bairro Dalla Torre, CEP 83.704-130, no Município de Araucária, Estado do Paraná.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A entidade a que se refere esta Lei, salvo por motivo justo, a critério do Chefe do Poder Executivo, deverá apresentar em cada exercício, ao Prefeito, relatório circunstanciado dos serviços prestados à coletividade araucariense, no ano precedente, no setor definido pelo seu Estatuto Social.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Cessarão os efeitos da declaração de utilidade pública se a entidade:\nI - deixar de apresentar o relatório dos serviços prestados à coletividade por mais de 12 (doze) meses;\nII - substituir os fins previstos nos seus estatutos sem prévio conhecimento do Executivo Municipal, cuja alteração, todavia, não poderá modificar os objetivos do Estatuto originário;\nIII - alterar sua denominação dentro de 1 (um) ano e, após ocorrido o prazo, se pretender fazê-lo, deverá providenciar a averbação junto ao Cartório competente, bem como comunicar à Secretaria Municipal à qual deve prestação de contas;\nIV - passar a remunerar membros de sua Diretoria pelo exercício específico de suas funções;\nV - distribuir lucros, vantagens ou bonificações a dirigentes, associados ou mantenedores, sob qualquer forma;\nLei nº 4.136/2023 - pág. 2/2\nVI - deixar de destinar a totalidade das rendas apuradas ao atendimento de finalidades previstas nos seus estatutos.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 17 de abril de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.136, de 17 de abril de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-04135",
+   "short": "Lei 4135/2023",
+   "title": "Lei nº 4.135, de 17 de abril de 2023",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1581",
+   "first_law": "lei-2023-04135",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-04-20",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2023/1581/4.135-2023_materia_publicada_no_dia_20042023._edicao_1309_2023.pdf",
+     "sha256": "c90fe11d349e5cd3470611ba96af12aa554c17a43c7c26b78da45cb8e33797fb",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.135, DE 17 DE ABRIL DE 2023 Institui a Semana da Cidadania nas Escolas Municipais de Araucária.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituída, no Município de Araucária, a \"Semana da Cidadania\", com atividades que serão desenvolvidas anualmente pela Secretaria Municipal de Educação, na primeira semana do mês de outubro, em alusão ao Dia Nacional da Cidadania.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A \"Semana da Cidadania\" deverá ser realizada nas escolas da Rede Municipal de Ensino, tendo como finalidade atividades culturais, educacionais e promoção da cidadania para alunos, pais de alunos e comunidade.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A campanha tem por objetivos:\nI - Apresentação e conscientização sobre as atividades e deveres dos poderes Executivo e Legislativo Municipal;\nII - Ressaltar e incentivar o papel do cidadão araucariense, seus direitos e deveres e a importância na estruturação e desenvolvimento do Município;\nIII - Realização de atividades cívicas com apresentação das bandeiras e outros símbolos cívicos, execução e história dos hinos da Cidade de Araucária, do Estado do Paraná e da República Federativa do Brasil;\nIV - Promoção da formação cidadã no ambiente escolar, promovendo valores humanos, cidadania e incentivo de realização de projetos solidários;\nV - Apresentação e conscientização sobre o patrimônio público municipal, bem como da importância do seu cuidado e preservação;\nVI - Conscientizar e reforçar sobre o direito das pessoas ao exercício livre de sua religião, respeitando a diversidade de crenças, ritos e símbolos sagrados, com a finalidade de combater a intolerância religiosa.\nLei nº 4.135/2023 - pág. 2/2\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º A coordenação das atividades será de responsabilidade da Secretaria Municipal de Educação, que demandará a organização, realização e a seleção de atividades dispostas no art. 3º para a direção das escolas.\nParágrafo único. As atividades da \"Semana da Cidadania\" poderão ser realizadas em sala de aula ou em local diverso, sendo abertas à comunidade, a critério da direção das escolas.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entra em vigor na data da sua publicação.\nPrefeitura do Município de Araucária, 17 de abril de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.135, de 17 de abril de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-04134",
+   "short": "Lei 4134/2023",
+   "title": "Lei nº 4.134, de 14 de abril de 2023",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1583",
+   "first_law": "lei-2023-04134",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-04-20",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2023/1583/4.134-2023_materia_publicada_no_dia_20042023._edicao_1309_2023.pdf",
+     "sha256": "9e3298d51c522a1d1ab20df035b44f1535ae3855b0fa91b5b6a8d8ab4ad4b6fb",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.134, DE 14 DE ABRIL DE 2023 Dispõe sobre a obrigatoriedade de disponibilização de acesso gratuito à rede de comunicação de dados via internet sem fio (Wi-Fi) aos consumidores que desejarem efetuar pagamento via PIX, por parte das empresas do ramo de comércio e de serviços estabelecidas no Município de Araucária.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º As empresas e comércios do Município, ficam obrigadas a disponibilizar, de forma gratuita, acesso à rede de comunicação de dados da internet sem fio (Wi-Fi), para dispositivos móveis, aos consumidores que desejarem efetuar pagamento via PIX.\n§ 1° A obrigatoriedade prevista no caput deste artigo somente será exigida quando o estabelecimento ofertar a forma de pagamento via PIX.\n§ 2° O sinal de internet deverá ser disponibilizado pelo tempo necessário a conclusão da transação.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2°",
+       "kind": "article",
+       "text": "Art. 2° Os estabelecimentos abrangidos por esta Lei deverão:\nI - adotar, tanto quanto possível, os meios tecnológicos existentes para garantir a segurança da rede de acesso à internet sem fio a ser disponibilizada, como forma de evitar ou de, no mínimo dificultar a obtenção indevida de dados bancários dos usuários;\nII - divulgar, através de cartazes ou adesivos, a disponibilidade de acesso gratuito à internet para fins de pagamento via PIX.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° Esta Lei entrará em vigor a partir da data da sua publicação.\nPrefeitura do Município de Araucária, 14 de abril de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.134, de 14 de abril de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-04133",
+   "short": "Lei 4133/2023",
+   "title": "Lei nº 4.133, de 14 de abril de 2023",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1582",
+   "first_law": "lei-2023-04133",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-04-20",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2023/1582/4.133-2023_materia_publicada_no_dia_20042023._edicao_1309_2023.pdf",
+     "sha256": "907bf00e715b24065027f4b2f947ee2282beec7d6ff179943bd9948d61d766f0",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.133, DE 14 DE ABRIL DE 2023 Transfere imóvel para a Companhia Municipal de Habitação de Araucária por doação, conforme especifica.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica o Poder Executivo autorizado a transferir, por doação, com a finalidade de integrar recursos para a Companhia Municipal de Habitação de Araucária, criada pela Lei Municipal n° 1.559 de 19 de abril de 2005, alterada pelas Leis Municipais n°s 1.575 de 04 de julho de 2005, 1.640 de 18 de maio de 2006 e 2.008 de 03 de julho de 2009, o lote de terreno urbano, pertencentes ao patrimônio do Município de Araucária, que abaixo se especifica:\nI - O lote de terreno urbano sob o n° 01 (hum) da Quadra n° 22 (vinte e dois), da Planta JARDIM CONDOR, com a área de 287,50 m2 (duzentos e oitenta e sete metros e cinquenta decímetros quadrados), confrontando-se: pela frente, em 23,00 metros, com a Rua nº 5;\npelo lado direito, em 25,00 metros, com a Rua n° 9; e pelos fundos, em 30,00 metros, com a faixa de preservação de fundo de vale, conforme matrícula n° 8.009 do Cartório de Registro de Imóveis de Araucária.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Chefe do Poder Executivo fica autorizado a desafetar o lote de terreno urbano transferido, na eventualidade de estar sujeito a destinação específica.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O imóvel aludido nesta Lei será utilizado pela Companhia Municipal de Habitação de Araucária para os fins previstos na Lei nº 1.559 de 19 de abril de 2005, alterada pelas Leis nºs 1.575 de 04 de julho de 2005, 1.640 de 18 de maio de 2006 e 2.008 de 03 de julho de 2009.\nParágrafo único. Os lotes doados reverterão automaticamente ao domínio do Município se, a qualquer tempo, for modificada a sua destinação.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 14 de abril de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.133, de 14 de abril de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-04132",
+   "short": "Lei 4132/2023",
+   "title": "Lei nº 4.132, de 14 de abril de 2023",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1580",
+   "first_law": "lei-2023-04132",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-04-17",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2023/1580/4.132-2023_materia_publicada_no_dia_17042023._edicao_1306_2023.pdf",
+     "sha256": "6df0bbd127116747e87141ad756742afb32be5547bd30a4267b46a389e8e45cd",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.132, DE 14 DE ABRIL DE 2023 Autoriza a concessão de prazo para o Estado do Paraná cumprir encargo disposto na Lei nº 3.520, de 24 de setembro de 2019, conforme especifica.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica concedido o prazo de 02 (dois) anos, prorrogáveis por até mais 02 (dois) anos, para o Estado do Paraná atender a finalidade de construção de Colégios Estaduais sobre os lotes de terrenos urbanos descritos nas matrículas nºs 52.740 e 53.018 do Cartório de Registro de Imóveis da Comarca de Araucária, conforme Lei nº 3.520, de 24 de setembro de 2019.\nParágrafo único. As áreas descritas no caput deste artigo reverterão automaticamente ao domínio do Município, se, no referido prazo, contado a partir da vigência desta Lei, não forem iniciadas as construções a que se destinam, ou ainda, se a qualquer tempo, forem modificadas as suas destinações.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 14 de abril de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.132, de 14 de abril de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-04131",
+   "short": "Lei 4131/2023",
+   "title": "Lei nº 4.131, de 4 de abril de 2023",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1579",
+   "first_law": "lei-2023-04131",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-04-11",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2023/1579/4.131-2023_materia_publicada_no_dia_11042023._edicao_1302_2023.pdf",
+     "sha256": "2cf46fbf2a34e06c572c1c33ba06013ed0ffc2d0a61b6cbe2e325bd68a7921de",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.131, DE 04 DE ABRIL DE 2023 Dispõe sobre a criação da Banda da Guarda Municipal de Araucária e dá outras providências.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica criada a Banda de Música da Guarda Municipal de Araucária.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º São atribuições da Banda de Música da Guarda Municipal de Araucária.\nI - Executar números musicais em atos solenes oficiais do Município e em eventos sociais, culturais ou artísticos, quando solicitada e devidamente autorizada;\nII - Promover sessões musicais em comunidades da cidade;\nIII - Incentivar a formação de novos músicos guardas municipais, como meio de continuidade de suas ações de apoio e colaborando para o estabelecimento do conceito de Guarda Municipal.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Fica a Banda de Música de que trata esta Lei, subordinada diretamente ao Comando da Guarda Municipal.\n§ 1º A Banda de Música será dirigida por um servidor guarda municipal, que tenha conhecimento e formação musical, designado para este fim e poderá, quando necessário, contar com o apoio de outros profissionais qualificados.\n§ 2º Os Guardas Municipais com habilidades musicais e interesse em integrar a Banda serão selecionados mediante processo de avaliação próprio, sob a supervisão do servidor de que trata o § 1º deste artigo.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Fica o Poder Executivo Municipal autorizado a adequar seu orçamento para contemplar ações para implementação da Banda de Música da Guarda Municipal.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º O Poder Executivo Municipal deverá estabelecer, em regulamento próprio, a composição, estrutura e o funcionamento da Banda de Música da Guarda Municipal de Araucária.\nLei nº 4.131/2023 - pág. 2/2\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.\nPrefeitura do Município de Araucária, 04 de abril de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.131, de 4 de abril de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-04130",
+   "short": "Lei 4130/2023",
+   "title": "Lei nº 4.130, de 4 de abril de 2023",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1577",
+   "first_law": "lei-2023-04130",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-04-10",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2023/1577/4.130-2023_materia_publicada_no_dia_10042023._edicao_1301_2023.pdf",
+     "sha256": "4b7f69cd853f78aa791ca6d766a344f20b6cfc1339f4ab81d0fc7e69c86f3607",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.130, DE 04 DE ABRIL DE 2023 Dispõe sobre a Política Municipal de Incentivo à Leitura e Literatura e estabelece suas diretrizes.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica estabelecida para o Município de Araucária, a Política Municipal de Incentivo à Leitura e Literatura, em conformidade com art. 215 da Constituição Federal e com o Decreto Federal n° 7.559 de 1º de setembro de 2011,que autoriza a instituição da Política Estadual do Livro.\n§ 1º A Política Municipal de Incentivo à Leitura e Literatura terá como objetivo principal incentivar a leitura e o acesso à literatura, bem como a difusão literária no Município de Araucária.\n§ 2º A Política Municipal de Incentivo à Leitura e Literatura terá como diretrizes:\nI - universalizar o incentivo à leitura;\nII - universalizar o acesso à leitura;\nIII - incentivar a produção literária e editorial no Município;\nIV - incentivar a Literatura Regional;\nV - ampliar e implementar bibliotecas no Município;\nVI - ampliar e diversificar o acervo bibliográfico disponível na biblioteca e escolas municipais.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Na elaboração e implementação do Incentivo à Leitura e Literatura, fica o Município de Araucária autorizado a realizar os seguintes projetos de ações:\n§ 1º Visando garantir o acesso à leitura:\nI - Implantar bibliotecas públicas nos bairros ou regiões desprovidos desses equipamentos;\nII - Apoio e iniciativa populares de criação de bibliotecas comunitárias e ações voltadas à leitura;\nIII - Apoio à implantação e manutenção das bibliotecas itinerantes;\nLei nº 4.130/2023 - pág. 2/2\nIV - criação de bibliotecas infantis, com acervo e estrutura pertinente, em todas as escolas municipais;\nV - promover a capacitação e formação de gestores, bibliotecários, professores e mediadores de leitura;\nVI - ampliar o horário e os dias de atendimento da biblioteca pública, escolares e as salas de leitura;\nVII - criar concursos e premiações para leitores em todas as faixas etárias.\n§ 2º Visando o incentivo à cultura e cidadania:\nI - Manter em todas as bibliotecas escolares municipais um acervo legislativo básico, com a Constituição Federal e Lei Orgânica Municipal, bem como obras relativas a direitos e deveres do cidadão;\nII - manter em todas as bibliotecas escolares municipais uma bibliografia básica sobre a História do Município de Araucária;\nIII - incentivar a realização de eventos diversificados, junto à leitura e produção literária, como música, teatro, etc.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 04 de abril de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.130, de 4 de abril de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-04129",
+   "short": "Lei 4129/2023",
+   "title": "Lei nº 4.129, de 4 de abril de 2023",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1578",
+   "first_law": "lei-2023-04129",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-04-11",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2023/1578/4.129-2023_materia_publicada_no_dia_11042023._edicao_1302_2023.pdf",
+     "sha256": "8615668e2ebdc24f790d02b51cab78f88983a49926755caa4a939440bc472ffb",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.129, DE 04 DE ABRIL DE 2023 Altera a redação do art. 8º da Lei Municipal nº 1848/2008, que dispõe sobre a exploração do transporte escolar no município de Araucária, conforme especifica.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica alterado o caput do art. 8º da Lei Municipal nº 1.848, de 18 de março de 2008 que passa a vigorar com a seguinte redação:\n\"Art. 8° A vida útil dos veículos escolares será de 15 (quinze) anos, contados do ano do modelo do veículo.\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 04 de abril de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.129, de 4 de abril de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-04127",
+   "short": "Lei 4127/2023",
+   "title": "Lei nº 4.127, de 3 de abril de 2023",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1575",
+   "first_law": "lei-2023-04127",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-04-05",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2023/1575/4.127-2023_materia_publicada_no_dia_05042023._edicao_1299_2023.pdf",
+     "sha256": "b31780929addcacf97d800b98e50fee2f1d86802e1577a59ecc60f739a518fd9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.127, DE 03 DE ABRIL DE 2023 Autoriza o Poder Executivo a abrir crédito adici-onal especial no orçamento do Município, com base em anulação parcial de dotação orçamen-tária, no valor de R$ 11.568.000,00 (onze mi-lhões, quinhentos e sessenta e oito mil reais), na forma em que especifica abaixo.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O Poder Executivo Municipal fica autorizado a abrir crédito adicional especial, com base em anulação parcial, no valor de R$ 11.568.000,00 (onze milhões, quinhentos e sessenta e oito mil reais), para criação no exercício financeiro de 2023 da(s) seguinte(s) dotação(ões) orçamentária(s):\nCRÉDITO ADICIONAL ESPECIAL Secretaria Municipal de Saúde Unidade Orçamentária: 12.001 Fundo Municipal de Saúde Funcional Programática:\n12.001.0010.0301.0005.2107 Atividade:Manter as atividades de gestão de recursos hu-manos para o sistema municipal de saúde Elemento de Despesa Fonte de Recurso Valor 3390390000 - Outros serviços de terceiros - pessoa jurídica 01000 - Recursos Ordinários (Livres)- Exercício Corrente R$ 117.200,00 Secretaria Municipal de Saúde Unidade Orçamentária: 12.001 Fundo Municipal de Saúde Funcional Programática:\n12.001.0010.0301.0005.2107 Atividade:Manter as atividades de gestão de recursos hu-manos para o sistema municipal de saúde Elemento de Despesa Fonte de Recurso Valor 3390460000 - Auxílio-alimentação 01000 - Recursos Ordinários (Livres)- Exercício Corrente R$ 11.450.800,00 VALOR TOTAL DA SUPLEMENTAÇÃO: R$ 11.568.000,00\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Para dar cobertura ao(s) crédito(s) indicado(s) no artigo anterior se-rá(ão) anulada(s) parcialmente a(s) seguinte(s) dotação(ões) especificada(s):\nANULAÇÃO DE DOTAÇÃO Secretaria Municipal de Saúde Unidade Orçamentária: 12.001 Fundo Municipal de Saúde Funcional Programática:\nAtividade: Manter e fortalecer as ações de saúde na aten-Lei nº 4.127/2023 - pág. 2/2 12.001.0010.0301.0005.2105 ção primária a saúde Elemento de Despesa Fonte de Recurso Valor 3390460000 - Auxílio-alimenta-ção 01000 - Recursos Ordinários (Livres)- Exercício Corrente R$ 11.568.000,00 VALOR TOTAL DA ANULAÇÃO: R$ 11.568.000,00\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O crédito adicional especial, a ser aberto na conformidade desta lei, terá vigência até 31 de Dezembro de 2023.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 03 de abril de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.127, de 3 de abril de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-04126",
+   "short": "Lei 4126/2023",
+   "title": "Lei nº 4.126, de 31 de março de 2023",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1591",
+   "first_law": "lei-2023-04126",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-04-04",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2023/1591/4.126-2023_-_materia_publicada_no_dia_04042023._edicao_12982023.pdf",
+     "sha256": "2483654c6f82a7b95f65ad2f605c524bc39dce5207d8a95f258af65a892eb599",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.126, DE 31 DE MARÇO DE 2023 Altera a redação do art. 1º da Lei 4.029/2022 de 04 de Novembro de 2022 que declara de Utilidade Pública a Associação de Pais, Alunos e Funcionários (APAF) do Centro Estadual de Educação Básica para Jovens e Adultos (CEEBJA).\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1",
+       "kind": "article",
+       "text": "Art. 1 Altera a redação do art. 1º da Lei 4.029/2022 de 04 de Novembro de 2022, que passa a vigorar com a seguinte redação:\n\"Art. 1º Declara de Utilidade Pública a Associação de Pais, Alunos e Funcionários (APAF) do Centro Estadual de Educação Básica para Jovens e Adultos (CEEBJA), entidade sem fins lucrativos, inscrita no CNPJ sob o nº 01.106.158/0001-03 com sede na Rua Major Sezino Pereira de Souza, 419, Bairro Centro, no Município de Araucária, Estado do Paraná.\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 31 de março de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.126, de 31 de março de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-04101",
+   "short": "Lei 4101/2023",
+   "title": "Lei nº 4.101, de 8 de março de 2023",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1544",
+   "first_law": "lei-2023-04101",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-03-10",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2023/1544/lei_4.101-2023.pdf",
+     "sha256": "942305376cde6ccade6688a3333b836d7061cd637ce7a0bbaffb319d75a83853",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.101, DE 08 DE MARÇO DE 2023 Cria e regulamenta o funcionamento do Centro de Atendimento Especializado Multidisciplinar - CAEM para atendimento de pessoas com deficiência no Município de Araucária, conforme especifica.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Cria o Centro de Atendimento Especializado Multidisciplinar - CAEM para atendimento de pessoas com deficiência no Município de Araucária.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Centro de Atendimento Especializado Multidisciplinar - CAEM é destinado ao atendimento de pessoas com deficiência por meio da criação, ampliação e articulação de pontos de atenção à assistência, saúde e educação para pessoas com deficiência temporária ou permanente; progressiva, regressiva, ou estável; intermitente ou contínua, no âmbito do Município de Araucária.\n§ 1º O funcionamento do Centro de Atendimento Especializado Multidisciplinar - CAEM será de segunda a sexta-feira, das 8h às 17h, exceto em feriados e pontos facultativos.\n§ 2º O atendimento aos usuários será realizado mediante cronograma, com o mínimo de 04 (quatro) horas diárias.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º As atividades do Centro de Atendimento Especializado Multidisciplinar - CAEM realizar-se-ão por meio de um conjunto integrado de serviços das seguintes Secretarias Municipais de Araucária:\nI - Secretaria Municipal de Assistência Social;\nII - Secretaria Municipal de Educação;\nIII - Secretaria Municipal de Saúde.\n§ 1º As Secretarias constantes nos incisos deste artigo serão responsáveis pelo atendimento integrado dos serviços a serem prestados aos usuários.\n§ 2º A definição exata da atuação de cada Secretaria, além do previsto nos arts.\n7º a 9º desta Lei, será descrita no Plano de Trabalho que contemplará o programa de atendimento aos inscritos.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Os usuários do CMAEE Padre José Anusz serão automaticamente realocados e inscritos para atendimento no Centro de Atendimento Especializado Multidisciplinar - CAEM.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Entende-se por pessoas com deficiência para fins de utilização dos serviços prestados no Centro de Atendimento Especializado Multidisciplinar - CAEM, aquela que tem impedimento de longo prazo de natureza física, mental, intelectual ou sensorial, o qual, em interação com uma ou mais barreiras, pode obstruir sua participação plena e efetiva na sociedade em igualdade de condições com as demais pessoas, com deficiência intelectual (transtorno do desenvolvimento intelectual) e múltiplas, com déficits intelectuais e adaptativos equivalentes a moderado, grave e profundo, nos domínios conceitual, social e prático (DSM-V).\n§ 1º A faixa etária do público alvo para atendimento será a partir de 17 anos, 11 meses e 29 dias.\n§ 2º No que tange a faixa etária do público de atendimento a partir de 14 anos até a idade mencionada no § 1º deste artigo, ficará sob responsabilidade da SMED.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º O Centro de Atendimento Especializado Multidisciplinar - CAEM, tem como objetivos específicos:\nI - qualificar o atendimento às pessoas com deficiência temporária ou permanente; progressiva, regressiva, ou estável;\nII - garantir a articulação e a integração dos pontos de atenção das redes no território, qualificando o cuidado por meio do acolhimento;\nIII - padronizar e sistematizar rede de atendimento em reabilitação para as pessoas com deficiência;\nIV - consolidar os processos de gestão de recursos para garantir a qualidade de vida dos usuários;\nV - identificar, a certificação de qualidade e a aplicação de ajudas técnicas que viabilizem a melhor qualidade de vida para as pessoas com deficiência;\nVI - a pesquisa e a prospecção de novas tecnologias a serem implementadas como ajuda técnica e tecnologia assistiva;\nVII - ampliar o fortalecimento dos recursos de informação e comunicação, disseminando conhecimento sobre o tratamento adequado a ser despendido à pessoa com deficiência.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º À Secretaria Municipal de Assistência Social cabe, em relação ao Centro de Atendimento Especializado Multidisciplinar - CAEM, conforme Tipificação Nacional dos Serviços Socioassistenciais:\nI - promover a autonomia e a melhoria da qualidade de vida de pessoas com deficiência e idosas com dependência, seus cuidadores e suas famílias;\nII - desenvolver ações especializadas para a superação das situações violadoras de direitos que contribuem para a intensificação da dependência;\nIII - prevenir o abrigamento e a segregação dos usuários do serviço, assegurando o direito à convivência familiar e comunitária;\nIV - promover acessos a benefícios, programas de transferência de renda e outros serviços socioassistenciais, das demais políticas públicas setoriais e do Sistema de Garantia de Direitos;\nV - promover apoio às famílias na tarefa de cuidar, diminuindo a sua sobrecarga de trabalho e utilizando meios de comunicar e cuidar que visem à autonomia dos envolvidos e não somente cuidados de manutenção;\nVI - acompanhar o deslocamento, viabilizar o desenvolvimento do usuário e o acesso a serviços básicos, tais como: bancos, mercados, farmácias, etc., conforme necessidades;\nVII - prevenir situações de sobrecarga e desgaste de vínculos provenientes da relação de prestação/ demanda de cuidados permanentes/prolongados.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º À Secretaria Municipal de Educação cabe, em relação ao Centro de Atendimento Especializado Multidisciplinar - CAEM:\nI - disponibilizar profissionais para atuar com as turmas nas atividades de Programa de Inserção no Mundo do Trabalho (PISMUT), Atividade de Vida Autônoma e Social (AVAS), Tecnologia Assistiva (TA) e Recursos Acessíveis, Música, dança e Teatro;\nII - fornecer alimentação para as pessoas com deficiência a ser adquirida com recursos livres;\nIII - disponibilizar equipe de apoio com profissionais terceirizados da merenda, inspetor e serviços gerais/limpeza;\nIV - fornecer transporte para os usuários a ser licitado com recursos livres.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º À Secretaria Municipal de Saúde cabe, em relação ao Centro de Atendimento Especializado Multidisciplinar - CAEM:\nI - matriciar os profissionais do CAEM pelo SUS do território, envolvendo as áreas de saúde de Atenção Básica; Atenção Especializada; Atendimento Psicossocial nas unidades de saúde, nos Centros de Atenção Psicossocial e em outras unidades de atenção em saúde mental; Atendimento Odontológico Especializado, dentre outros, para qualificação das ofertas de serviços aos usuários na Rede de Atenção à Saúde do Município;\nII - apoiar e orientar os educadores, as famílias e a comunidade escolar, contemplando as especificidades das pessoas com deficiência;\nIII - desenvolver atividades em conformidade com os objetivos estabelecidos no Programa Saúde na Escola - PSE;\nIV - articular e cooperar em ações intersetoriais na construção de intervenções compartilhadas, estabelecendo vínculos, corresponsabilidade e cogestão para objetivos comuns.\nParágrafo único. Os atendimentos em saúde aos pacientes serão realizados nos serviços de saúde, conforme protocolos e fluxos estabelecidos na Rede de Cuidados à Pessoa com Deficiência, em consonância com a Portaria nº 793/GM/MS, de 24 de abril de 2012.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10. As Secretarias Municipais, previstas no art. 3º, deverão realizar um Plano de Trabalho acerca dos serviços executados no CAEM.\nParágrafo único. O referido Plano de Trabalho deverá ser disponibilizado no site oficial da Prefeitura.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11. Para prestação dos atendimentos junto ao CAEM:\nI - poderão ser contratados prestadores de serviços terceirizados, mediante o devido procedimento licitatório;\nII - poderão ser realizadas parcerias ou convênios com a finalidade de viabilizar e/ou complementar os atendimentos.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12. Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 08 de março de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.101, de 8 de março de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-04100",
+   "short": "Lei 4100/2023",
+   "title": "Lei nº 4.100, de 8 de março de 2023",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1543",
+   "first_law": "lei-2023-04100",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-03-10",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2023/1543/lei_4.100-2023.pdf",
+     "sha256": "42fd1c5a6ccdad017e84c625fcde746bfd5196aefa6ce9aaa159651293e8878e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.100, DE 08 DE MARÇO DE 2023 Denomina de rua João Vilandir Joslin, logradouro público do Município de Araucária, conforme especifica.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica, por esta Lei, denominado de João Vilandir Joslin, logradouro público do Município de Araucária, ainda não nominado.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 08 de março de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.100, de 8 de março de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-04099",
+   "short": "Lei 4099/2023",
+   "title": "Lei nº 4.099, de 8 de março de 2023",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1542",
+   "first_law": "lei-2023-04099",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-03-10",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2023/1542/lei_4.099-2023.pdf",
+     "sha256": "344fe6f18d126b25f1743a6f48cbc0f358e8598e60fa9ef38b4e0652380b2f42",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.099, DE 08 DE MARÇO DE 2023 Autoriza o Poder Executivo a criar o atendimento odontológico de plantão 24 horas no UPA.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica autorizado no Município de Araucária, o atendimento odontológico de plantão 24 horas na Unidade de Pronto Atendimento - UPA.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Plantão 24 horas tratará dos casos que caracterizarem emergência e extrema gravidade.\n§ 1º Os atendimentos deverão ocorrer por ordem de chegada, sempre observada a prioridade para os casos mais graves, e respeitados os benefícios em favor de crianças, idosos, gestantes, na forma da Lei e, na sequência, os demais.\n§ 2º O Plantão 24 horas executará procedimentos para alívio da dor, controle de hemorragias e infecções da região buco-maxilar, atendimento dos traumatismos dento-alveolares, além de cirurgias dentais básicas, que formam o conjunto mais comum da demanda na área odontológica.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º As despesas desta Lei ficarão sob encargo do Poder Executivo com base nas próprias dotações orçamentárias.\n§1º Os auxiliares e dentistas que serão designados para o plantão 24 horas serão os que já compõem o quadro de pessoal da Administração.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data da sua publicação.\nPrefeitura do Município de Araucária, 08 de março de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.099, de 8 de março de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-04098",
+   "short": "Lei 4098/2023",
+   "title": "Lei nº 4.098, de 8 de março de 2023",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1541",
+   "first_law": "lei-2023-04098",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-03-10",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2023/1541/lei_4.098-2023.pdf",
+     "sha256": "c01adb43e261c04315f62b9cfe681def8942de98adf63dc5d524092cd411524c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.098, DE 08 DE MARÇO DE 2023 Autoriza o Poder Executivo a implementar o Programa \"Corujão da Saúde\" no âmbito do Município e dá outras providências.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica o Poder Executivo autorizado a implementar no âmbito do Município de Araucária o Programa \"Corujão da Saúde\", que tem por objetivo ofertar consultas, exames e cirurgias em horários alternativos, preferencialmente das 18 horas à meia-noite, conforme capacidade ociosa de cada local.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Poder Executivo fica autorizado a implantar o programa descrito no art.\n1º desta Lei de acordo com a quantidade de demanda pendente de atendimento, especificamente no que se refere a exames, tanto de baixa quanto de alta complexidade.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Fica autorizado o Poder Executivo a implementar o Programa descrito no art. 1º desta Lei, de acordo com a programação estipulada pela mesma junto à Secretaria competente.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Fica o Poder Executivo autorizado a firmar convênios com entidades hospitalares, clínicas da rede pública, particular e filantrópica, para implantação do Programa \"Corujão da Saúde\" no âmbito do Município.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º As despesas para implantação da presente Lei correrão por dotações orçamentárias próprias, suplementadas se necessário.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º O Poder Executivo regulamentará, no que couber, a presente Lei, objetivando sua melhor aplicação.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 08 de março de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.098, de 8 de março de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-04097",
+   "short": "Lei 4097/2023",
+   "title": "Lei nº 4.097, de 8 de março de 2023",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1540",
+   "first_law": "lei-2023-04097",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-03-10",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2023/1540/lei_4.097-2023.pdf",
+     "sha256": "ee903d571924258cef05e9825bc5e93c72824700aebe7efff22611cd69debfb6",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.097, DE 08 DE MARÇO DE 2023 Institui no Município de Araucária, a Campanha \"Setembro Verde\", com o objetivo de dar visibilidade à inclusão social da pessoa com deficiência.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituída no Município de Araucária, a Campanha \"Setembro Verde\", a ser realizada, anualmente, durante o mês de setembro, com o objetivo de promover políticas públicas voltadas às pessoas com deficiência, assim como sensibilizar a população quanto à relevância da inclusão social das pessoas com deficiência.\n§ 1º No decorrer do mês de setembro, poderão ser realizadas ações, inclusive intersetoriais, com a finalidade de:\nI - Estimular a participação social das pessoas com deficiência;\nII - Conscientizar a família, a sociedade e o Município sobre a importância da inclusão social da pessoa com deficiência;\nIII - Promover a informação e difusão dos direitos das pessoas com deficiência;\nIV - Divulgar avanços, conquistas e boas práticas de políticas públicas relacionadas às pessoas com deficiência;\nV - Identificar desafios para a inclusão social da pessoa com deficiência.\n§ 2º Para o desenvolvimento das ações de que trata o § 1º deste artigo, poderão ser adotadas as seguintes medidas:\nI - Realizar palestras e eventos sobre o tema;\nII - Divulgar boas práticas de inclusão social da pessoa com deficiência em diversas mídias;\nIII - Promover encontros comunitários para a disseminação de práticas inclusivas e identificação de desafios à plena inclusão social da pessoa com deficiência;\nIV - Instalar iluminação ou realizar decoração de espaços públicos com a cor verde;\nLei nº 4.097/2023 - pág. 2/2\nV - Estimular a participação social das pessoas com deficiência por meio de encontros comunitários, caminhada inclusiva com entidades representativas das pessoas com deficiência e com a população em geral;\nVI - Promover a informação e a difusão dos direitos das pessoas com deficiência;\nVII - Fomentar jogos cooperativos em parceria com unidades escolares públicas e privadas, bem como ministrar palestras educativas;\nVIII - Promover outras medidas que visem dar suporte e visibilidade à participação e à inclusão social das pessoas com deficiência na vida comunitária.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A Administração Pública Municipal poderá firmar convênios e parcerias no âmbito Estadual e Federal, com entidades públicas ou privadas para a concretização dos objetivos da presente Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º As despesas decorrentes da aprovação desta Lei correrão por conta de verbas próprias consignadas no Orçamento.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º A presente Lei será regulamentada no prazo de 30 dias, contado de sua publicação, condição necessária à sua plena implementação.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta lei entrará em vigor a partir da sua data de publicação.\nPrefeitura do Município de Araucária, 08 de março de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.097, de 8 de março de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-04096",
+   "short": "Lei 4096/2023",
+   "title": "Lei nº 4.096, de 8 de março de 2023",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1539",
+   "first_law": "lei-2023-04096",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-03-10",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2023/1539/lei_4.096-2023.pdf",
+     "sha256": "ce489c8c7be6450c46d9e1352d47a33dbd3e95f5b571aafe8859d10d1d5bb144",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.096, DE 08 DE MARÇO DE 2023 Dispõe sobre o Programa Municipal de Animais de Estimação Perdidos ou aptos para Adoção, voltado à divulgação de fotografias e informações sobre animais perdidos ou em condição de abandono, no âmbito do município de Araucária.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído o Programa Municipal de Animais de Estimação Perdidos ou aptos para Adoção, destinado a facilitar a localização, por seus proprietários, de animais de estimação perdidos, além de facilitar que animais abandonados sejam adotados.\nParágrafo único. O Programa Municipal de Animais de Estimação Perdidos ou Aptos para Adoção se dará mediante concentração e divulgação, a ser organizada em página na rede mundial de computadores pelo Executivo Municipal em parceria com a Secretaria Municipal de Meio Ambiente (SMMA), e será composta de fotografias e informações relativas aos animais perdidos ou em condição de abandono, resgatados pelos centros de controle de zoonoses, canis públicos ou privados e estabelecimentos congêneres - incluindo organizações não governamentais - em funcionamento no município de Araucária.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Para sua execução serão estabelecidos critérios padronizados de informações simples e passíveis de serem coletadas pelas instituições responsáveis pelo resgate, inclusive fotografias, que serão enviadas mediante arquivo eletrônico, no prazo de até 24 horas do resgate ou da perda do animal de estimação, por meio de formulário disponibilizado pela Secretaria Municipal de Meio Ambiente (SMMA) ou por outro órgão indicado pelo Poder Executivo, tendo em vista divulgação nas redes sociais da Prefeitura Municipal, pelo período mínimo de 30 (trinta) dias.\n§ 1º O Poder Executivo poderá, para melhor funcionamento do programa, delegar a concentração das informações sobre os animais resgatados, sua divulgação nas redes sociais e a tarefa de atendimento aos interessados em sua adoção, a outro órgão municipal.\n§ 2º As informações de que trata o caput deverão fazer referência à raça, coloração do pelo, tamanho, peso, bem como características individuais dos animais Lei nº 4.096/2023 - pág. 2/2 resgatados e serão apresentadas, de modo sucinto, abaixo da foto do animal na página de divulgação.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O Programa Municipal de Animais de Estimação Perdidos ou aptos para Adoção poderá ter seu alcance ampliado mediante sua divulgação, bem como da respectiva página de internet, nos centros de controle de zoonoses, canis, organizações não governamentais, associações de proteção e amigos dos animais e afins, bem como junto aos inúmeros estabelecimentos comerciais voltados ao segmento dos animais estimação.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 08 de março de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.096, de 8 de março de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-04090",
+   "short": "Lei 4090/2023",
+   "title": "Lei nº 4.090, de 10 de fevereiro de 2023",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1531",
+   "first_law": "lei-2023-04090",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-02-10",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2023/1531/lei_4.090-2023.pdf",
+     "sha256": "50b5409209f5a7278b769ec7b7485cbc14703ad306650779756a1081e6725cf6",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.090, DE 10 DE FEVEREIRO DE 2023 Autoriza o Poder Executivo Municipal a contratar operação de crédito com a Caixa Econômica Federal, com a garantia da União e/ou do Fundo de Participação dos Municípios e dá outras providências.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica o Poder Executivo autorizado a contratar operação de crédito junto à Caixa Econômica Federal, até o valor de R$ 200.000.000,00 (duzentos milhões de reais) no âmbito do PROGRAMA FINISA - Financiamento à Infraestrutura e ao Saneamento, destinados à Infraestrutura Urbana - Construção/Ampliação/Reforma de Escolas, Centro Municipal de Educação Infantil (CMEI), Unidades Básicas de Saúde (UBS), observada a legislação vigente, em especial as disposições da Lei Complementar nº 101, de 04 de maio de 2000.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica o Chefe do Poder Executivo Municipal autorizado a ceder à Caixa Econômica Federal, como garantia da operação de crédito de que trata esta Lei, em caráter irrevogável e irretratável, a modo \"pro solvendo\", as quotas-partes do Fundo a que se referem os artigos 158 e 159, inciso I, alínea \"b\", ou outras que venham a substituir, nos termos do inciso IV do art. 167, todos da Constituição Federal, em montantes necessários para o pagamento do principal e demais encargos.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Os recursos provenientes da operação de crédito a que se refere esta Lei deverão ser consignados como receita no Orçamento ou em créditos adicionais, nos termos do inc. II, § 1º, art. 32, da Lei Complementar n° 101/2000.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Os orçamentos ou os créditos adicionais deverão consignar as dotações necessárias às amortizações e aos pagamentos dos encargos anuais, relativos aos contratos de financiamento a que se refere o art. 1º.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Fica o Chefe do Poder Executivo autorizado a abrir créditos adicionais e especiais relativos à operação de crédito ora autorizada, nos termos da Lei Federal n° 4.320, de 17 de março de 1964, no montante do valor efetivamente contratado e de seus rendimentos.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 10 de fevereiro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.090, de 10 de fevereiro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}
