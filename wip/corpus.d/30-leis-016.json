@@ -1,0 +1,1721 @@
+{
+ "country": {
+  "code": "BR-PR-ARAUCARIA",
+  "name": "Araucária",
+  "slug": "brazil-araucaria-city",
+  "lang": "pt",
+  "tz": "America/Sao_Paulo",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Araucária (SAPL)",
+   "email": "sapl@araucaria.pr.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Araucária, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.araucaria.pr.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Araucária, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-06",
+   "licence": "Texts: Câmara Municipal de Araucária, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.araucaria.pr.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "30 acts in this part."
+  }
+ ],
+ "laws": {
+  "lei-2022-04041": {
+   "label": "Lei nº 4.041, de 16 de novembro de 2022",
+   "title": "Autoriza a Prefeitura de Araucária a executar a implantação de remanso (recuo) exclusivo em frente às Unidades Educacionais do Município de Araucária.",
+   "kind": "law",
+   "enacted": "2022-11-16",
+   "published": "2022-11-21",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1479",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-04040": {
+   "label": "Lei nº 4.040, de 16 de novembro de 2022",
+   "title": "Institui o Dia Branco e Vermelho no município de Araucária, para conscientização sobre a surdocegueira.",
+   "kind": "law",
+   "enacted": "2022-11-16",
+   "published": "2022-11-21",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1478",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-04039": {
+   "label": "Lei nº 4.039, de 16 de novembro de 2022",
+   "title": "Inclui no calendário de eventos do Município de Araucária o Dia Municipal do Cabeleireiro e Barbeiro.",
+   "kind": "law",
+   "enacted": "2022-11-16",
+   "published": "2022-11-21",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1477",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-04038": {
+   "label": "Lei nº 4.038, de 16 de novembro de 2022",
+   "title": "Dispõe sobre a obrigatoriedade da afixação de cartazes informativos acerca do rol de direitos do cidadão portador de neoplasia maligna (câncer) em todos os estabelecimentos hospitalares da rede pública e privada, bem como em órgãos públicos no município de Araucária e dá outras providências.",
+   "kind": "law",
+   "enacted": "2022-11-16",
+   "published": "2022-11-21",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1476",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-04035": {
+   "label": "Lei nº 4.035, de 7 de novembro de 2022",
+   "title": "Autoriza o Poder Executivo a incluir na grade curricular das Escolas municipais, a disciplina de História de Araucária.",
+   "kind": "law",
+   "enacted": "2022-11-07",
+   "published": "2022-11-09",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1471",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-04034": {
+   "label": "Lei nº 4.034, de 7 de novembro de 2022",
+   "title": "Dispõe sobre a instalação de Sistema de Vídeo e Monitoramento nos Ônibus do transporte Público Coletivo do Município de Araucária.",
+   "kind": "law",
+   "enacted": "2022-11-07",
+   "published": "2022-11-09",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1470",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-04030": {
+   "label": "Lei nº 4.030, de 4 de novembro de 2022",
+   "title": "Institui a Campanha Municipal Permanente de Pacificação nas Escolas da rede pública de ensino, no âmbito do Município de Araucária, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2022-11-04",
+   "published": "2022-11-09",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1469",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-04029": {
+   "label": "Lei nº 4.029, de 4 de novembro de 2022",
+   "title": "Declara de Utilidade Pública a Associação de Pais, Alunos e Funcionários (APAF) do Centro Estadual de Educação Básica para Jovens e Adultos (CEEBJA), conforme especifica.",
+   "kind": "law",
+   "enacted": "2022-11-04",
+   "published": "2022-11-09",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1468",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-04027": {
+   "label": "Lei nº 4.027, de 31 de outubro de 2022",
+   "title": "Transfere imóvel para a Companhia Municipal de Habitação de Araucária por doação, conforme especifica.",
+   "kind": "law",
+   "enacted": "2022-10-31",
+   "published": "2022-11-07",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1466",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-04026": {
+   "label": "Lei nº 4.026, de 31 de outubro de 2022",
+   "title": "Autoriza o Poder Executivo a abrir crédito adicional especial no orçamento do Município, com base em anulação parcial de dotação orçamentária, no valor de R$ 862,11 (oitocentos e sessenta e dois reais e onze centavos), na forma em que especifica abaixo.",
+   "kind": "law",
+   "enacted": "2022-10-31",
+   "published": "2022-11-07",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1465",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-04024": {
+   "label": "Lei nº 4.024, de 26 de outubro de 2022",
+   "title": "Dispõe sobre a obrigatoriedade de fixação em local visível e acessível contendo o nome, função e horário de trabalho dos profissionais de saúde que atuam nas unidades de saúde do município de Araucária, e da outras providências.",
+   "kind": "law",
+   "enacted": "2022-10-26",
+   "published": "2022-10-31",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1467",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-04023": {
+   "label": "Lei nº 4.023, de 26 de outubro de 2022",
+   "title": "Dispõe sobre denominação da praça a ser construída no bairro Porto das Laranjeiras, no município de Araucária.",
+   "kind": "law",
+   "enacted": "2022-10-26",
+   "published": "2022-10-31",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1464",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-04022": {
+   "label": "Lei nº 4.022, de 21 de outubro de 2022",
+   "title": "Dispõe sobre a regulamentação dos horários de funcionamento das UBS- Unidade Básica de Saúde.",
+   "kind": "law",
+   "enacted": "2022-10-21",
+   "published": "2022-10-25",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1463",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-04021": {
+   "label": "Lei nº 4.021, de 21 de outubro de 2022",
+   "title": "Autoriza o Poder Executivo a instituir a isenção de pagamento de tarifa nas linhas municipais de Araucária às pessoas com idade igual ou superior a sessenta anos.",
+   "kind": "law",
+   "enacted": "2022-10-21",
+   "published": "2022-10-25",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1462",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-04019": {
+   "label": "Lei nº 4.019, de 19 de outubro de 2022",
+   "title": "Autoriza o Poder Executivo Municipal a instituir o Programa Veterinário Mirim no âmbito do Município de Araucária.",
+   "kind": "law",
+   "enacted": "2022-10-19",
+   "published": "2022-10-21",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1461",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-04018": {
+   "label": "Lei nº 4.018, de 17 de outubro de 2022",
+   "title": "Institui a Semana Municipal de Incentivo ao Empreendedorismo na Terceira Idade, no âmbito do município de Araucária, na forma que indica.",
+   "kind": "law",
+   "enacted": "2022-10-17",
+   "published": "2022-10-19",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1457",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-04017": {
+   "label": "Lei nº 4.017, de 17 de outubro de 2022",
+   "title": "Dispõe sobre a criação do Programa de Capacitação sobre o Transtorno do Espectro Autista no Município de Araucária.",
+   "kind": "law",
+   "enacted": "2022-10-17",
+   "published": "2022-10-18",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1456",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-04015": {
+   "label": "Lei nº 4.015, de 14 de outubro de 2022",
+   "title": "Autoriza o Poder Executivo a abrir crédito adicional especial no orçamento do Município, com base em anulação parcial de dotação orçamentária, no valor de R$ 15.001,25 (quinze mil, um real e vinte e cinco centavos), na forma em que especifica abaixo.",
+   "kind": "law",
+   "enacted": "2022-10-14",
+   "published": "2022-10-18",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1454",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-04013": {
+   "label": "Lei nº 4.013, de 13 de outubro de 2022",
+   "title": "Denomina de Professora Rita de Cacia Lourenço, logradouro público do Município de Araucária conforme específica.",
+   "kind": "law",
+   "enacted": "2022-10-13",
+   "published": "2022-10-17",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1452",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-04012": {
+   "label": "Lei nº 4.012, de 13 de outubro de 2022",
+   "title": "Altera a redação da Lei nº 1.292, de 26 de dezembro de 2001, que institui o Fundo Especial do Meio Ambiente - FEMA e altera a redação da Lei nº 2.277, de 07 de outubro de 2010 que institui a Política Municipal de Meio Ambiente, cria o Sistema Municipal de Meio Ambiente - SISMUMA e atualiza o Conselho Municipal de Defesa do Meio Ambiente - COMDEMA.",
+   "kind": "law",
+   "enacted": "2022-10-13",
+   "published": "2022-10-17",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1451",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-04011": {
+   "label": "Lei nº 4.011, de 13 de outubro de 2022",
+   "title": "Altera a redação da lei nº 1.514, de 17 de setembro de 2004, que declara de utilidade pública a Associação dos Catadores de Materiais Recicláveis - Reciclar Araucária, conforme especifica.",
+   "kind": "law",
+   "enacted": "2022-10-13",
+   "published": "2022-10-17",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1450",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-04004": {
+   "label": "Lei nº 4.004, de 5 de outubro de 2022",
+   "title": "Cria a Campanha Permanente de Conscientização e Importância da Vacinação Animal.",
+   "kind": "law",
+   "enacted": "2022-10-05",
+   "published": "2022-10-07",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1444",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-04002": {
+   "label": "Lei nº 4.002, de 4 de outubro de 2022",
+   "title": "Dispõe sobre a implementação do tênis de mesa e futmesa nas escolas municipais e praças públicas da cidade de Araucária como modalidades alternativas para prática de atividades físicas.",
+   "kind": "law",
+   "enacted": "2022-10-04",
+   "published": "2022-10-07",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1443",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-04000": {
+   "label": "Lei nº 4.000, de 4 de outubro de 2022",
+   "title": "Denomina de Rua José João de Andrade, logradouro público do Município de Araucária, conforme especifica.",
+   "kind": "law",
+   "enacted": "2022-10-04",
+   "published": "2022-10-06",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1440",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03998": {
+   "label": "Lei nº 3.998, de 4 de outubro de 2022",
+   "title": "Fica instituída e incluída no Calendário de Eventos Oficiais do Município de Araucária a Semana Municipal da Juventude, que será realizada, anualmente, na semana do dia 1º de setembro.",
+   "kind": "law",
+   "enacted": "2022-10-04",
+   "published": "2022-10-06",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1438",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03994": {
+   "label": "Lei nº 3.994, de 29 de setembro de 2022",
+   "title": "Institui o Dia Municipal do Casamento Civil Comunitário, a ser celebrado no segundo sábado do mês de maio e dá outras providências.",
+   "kind": "law",
+   "enacted": "2022-09-29",
+   "published": "2022-10-03",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1437",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03993": {
+   "label": "Lei nº 3.993, de 27 de setembro de 2022",
+   "title": "Autoriza o município de Araucária a instituir a Semana Municipal de Orientação aos Idosos contra fraudes no comércio eletrônico e varejista, golpes de internet, empréstimos consignado e pessoal.",
+   "kind": "law",
+   "enacted": "2022-09-27",
+   "published": "2022-09-30",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1436",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03992": {
+   "label": "Lei nº 3.992, de 27 de setembro de 2022",
+   "title": "Dispõe sobre a instituição do Programa de Atendimento aos familiares de surdos e dá outras providências no Município de Araucária.",
+   "kind": "law",
+   "enacted": "2022-09-27",
+   "published": "2022-09-30",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1435",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03991": {
+   "label": "Lei nº 3.991, de 26 de setembro de 2022",
+   "title": "Institui no Calendário Oficial do Município de Araucária, o Dia Municipal do Antigomobilista, a ser comemorado anualmente no primeiro domingo do mês de Outubro, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2022-09-26",
+   "published": "2022-09-28",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1433",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03990": {
+   "label": "Lei nº 3.990, de 26 de setembro de 2022",
+   "title": "Dispõe sobre o afixamento de cartazes nos Pet Shops, clínicas veterinárias e estabelecimentos do ramo, no Município de Araucária, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2022-09-26",
+   "published": "2022-09-28",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1432",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2022-04041",
+   "short": "Lei 4041/2022",
+   "title": "Lei nº 4.041, de 16 de novembro de 2022",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1479",
+   "first_law": "lei-2022-04041",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-11-21",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2022/1479/lei_4.041-2022.pdf",
+     "sha256": "6ec9e1261ae0995536342310556e056efd0791834bbfda67b86d0dab32a437fb",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.041, DE 16 DE NOVEMBRO DE 2022 Autoriza a Prefeitura de Araucária a executar a implantação de remanso (recuo) exclusivo em frente às Unidades Educacionais do Mu-nicípio de Araucária.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Autoriza a implantação de remanso (recuo) exclusivo em frente às Unidades Educacionais do Município de Araucária.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O projeto de utilização do recuo deverá ser submetido à apreciação da Secretaria Municipal do Urbanismo, para análise e aprovação.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entrará em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 16 de novembro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.041, de 16 de novembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-04040",
+   "short": "Lei 4040/2022",
+   "title": "Lei nº 4.040, de 16 de novembro de 2022",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1478",
+   "first_law": "lei-2022-04040",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-11-21",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2022/1478/lei_4.040-2022.pdf",
+     "sha256": "7764479c23f73ad269735e4d12a8946cefc49e50a7dc7ecd6719bd8166382cde",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.040, DE 16 DE NOVEMBRO DE 2022 Institui o Dia Branco e Vermelho no municí-pio de Araucária, para conscientização sobre a surdocegueira.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído o Dia Branco e Vermelho no município de Araucária, a ser celebrado anualmente no dia 25 de novembro, com o intuito de conscientizar sobre a surdocegueira.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º São objetivos da data de conscientização:\nI - estimular ações educativas visando à prevenção da rubéola durante a gestação;\nII - dar visibilidade às pessoas com surdocegueira e sua condição única;\nIII - sensibilizar todos os setores da sociedade, para que compreendam a condição das pessoas com surdocegueira combatendo qualquer forma de discriminação.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A data passa a integrar o Calendário Oficial da cidade.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta lei entrará em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 16 de novembro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.040, de 16 de novembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-04039",
+   "short": "Lei 4039/2022",
+   "title": "Lei nº 4.039, de 16 de novembro de 2022",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1477",
+   "first_law": "lei-2022-04039",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-11-21",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2022/1477/lei_4.039-2022.pdf",
+     "sha256": "cdd0407b887a4e7f6c1083fabe3e7cffcd3775e67c80b5ac97611598f81c8189",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.039, DE 16 DE NOVEMBRO DE 2022 Inclui no calendário de eventos do Município de Araucária o Dia Municipal do Cabeleireiro e Barbeiro.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído o Dia Municipal do Cabeleireiro e Barbeiro, a ser comemorado anualmente no dia 29 de Novembro.\nParágrafo único. A data será comemorada através da promoção de eventos com palestras e cursos na semana da data, para profissionais da área e pessoas que pretendam ingressar na profissão.\n"
+      },
+      "art-0002": {
+       "label": "Art.2º",
+       "kind": "article",
+       "text": "Art.2º As despesas decorrentes dessa Lei, correrão por conta das dotações orçamentárias próprias suplementadas se necessária.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O Poder Executivo Municipal regulamentará a presente Lei, no que couber.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta lei entra em vigor na data da sua publicação.\nPrefeitura do Município de Araucária, 16 de novembro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.039, de 16 de novembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-04038",
+   "short": "Lei 4038/2022",
+   "title": "Lei nº 4.038, de 16 de novembro de 2022",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1476",
+   "first_law": "lei-2022-04038",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-11-21",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2022/1476/lei_4.038-2022.pdf",
+     "sha256": "989cffc4a9e133fc042be8afde541293b7e0b961aab169a6e3ac428d072dcdac",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.038, DE 16 DE NOVEMBRO DE 2022 Dispõe sobre a obrigatoriedade da afixação de cartazes informativos acerca do rol de direitos do cidadão portador de neoplasia maligna (câncer) em todos os estabelecimentos hospitalares da rede pública e privada, bem como em órgãos pú-blicos no município de Araucária e dá outras pro-vidências.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica obrigatória a afixação de cartazes informativos acerca do rol de direitos do cidadão portador de neoplasia maligna (câncer) em todos os estabelecimentos hospitalares das redes pública e privada, bem como, em órgãos públicos no município de Araucária, como forma de ampliar o acesso às garantias e benefícios previstos em Lei.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A divulgação será feita nos lugares especificados no caput deste artigo, observando-se a alta frequência popular para que facilite o acesso visual.\n§ 1º Para os efeitos desta Lei, o cartaz deverá conter as seguintes informações:\nI - A relação dos seguintes direitos, garantias e benefícios de eventual:\na) Aposentadoria por invalidez;\nb) Auxílio-doença;\nc) Licença para tratamento de saúde;\nd) Isenção de Imposto de Renda na aposentadoria;\ne) Isenção de ICMS na compra de veículos adaptados;\nf) Isenção de IPI na compra de veículos adaptados;\ng) Isenção de IPVA para veículos adaptados;\nh) Quitação de financiamento de imóvel pelo sistema financeiro de habitação, junto à Caixa Econômica Federal;\ni) Saque do FGTS;\nj) Saque do PIS/PASEP;\nk) Benefício de Prestação Continuada - BPC;\nl) Cirurgia plástica reparadora de mama;\nm) Fornecimento de órtese e prótese pelo SUS;\nn) Transporte coletivo gratuito;\no) Transporte intermunicipal gratuito;\np) Desconto na tarifa de energia elétrica, inscritos no cadastro único para Programas Sociais do Governo Federal;\nq) Andamentos processos prioritários no Poder Judiciário;\nr) Tratamento fora do domicílio - TFD;\nLei nº 4.038/2022 - pág. 2/2\ns) Meia entrada em espetáculos teatrais e musicais, exposições de arte, exibições cinematográficas, eventos esportivos, de lazer, entretenimento e demais manifestações culturais no Estado do Paraná;\nt) Isenção de pedágio;\nu) Diretivas antecipada de vontade;\nv) Fornecimento de medicamentos do SUS;\nw) Credencial para vagas especiais de trânsito, as quais são destinadas a idosos e Pessoas com Necessidades Especiais (PNE), dentro do município de Araucária.\nII - A seguinte mensagem em seu rodapé: \"As pessoas portadoras de câncer podem ter os direitos descritos neste informativo. Informe-se sobre o assunto\";\nIII - Seguido pelos canais de atendimento: \"Em caso de dúvidas consulte a ouvidoria de saúde pelos telefones: 0800 644 44 14 ou 155 ou WhatsApp (41) 3330-4414\".\n§ 2º Os cartazes de que trata este artigo deverão conter, no mínimo, as medidas de 59,4 cm X 42,0 cm.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º As informações constantes do cartaz referido no art. 2º devem ser atualizadas sempre que a legislação a fizer.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 16 de novembro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.038, de 16 de novembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-04035",
+   "short": "Lei 4035/2022",
+   "title": "Lei nº 4.035, de 7 de novembro de 2022",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1471",
+   "first_law": "lei-2022-04035",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-11-09",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2022/1471/lei_4.035-2022.pdf",
+     "sha256": "8fb5b8ccef00e659276a0df21f50555e9a1635cc13793d1d01445b7e1e180713",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.035, DE 07 DE NOVEMBRO DE 2022 Autoriza o Poder Executivo a incluir na grade curricular das Escolas municipais, a discipli-na de História de Araucária.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica autorizado o Poder Executivo a incluir na grade curricular das Escolas municipais a disciplina de História de Araucária.\nParágrafo Único. A inclusão de que trata o caput deste artigo, deverá ser feita na grade curricular do 4º e 5º ano.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Caberá ao órgão competente estabelecer o conteúdo, bem como oferecer cursos acessíveis a seus professores, capacitando-se a lecionar a matéria.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 07 de novembro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.035, de 7 de novembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-04034",
+   "short": "Lei 4034/2022",
+   "title": "Lei nº 4.034, de 7 de novembro de 2022",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1470",
+   "first_law": "lei-2022-04034",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-11-09",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2022/1470/lei_4.034-2022.pdf",
+     "sha256": "aaec406d5b54135b41d262bc254e5f052b6cd87f0b5bc3ebacc3f5edd03d9cf6",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.034, DE 07 DE NOVEMBRO DE 2022 Dispõe sobre a instalação de Sistema de Ví-deo e Monitoramento nos Ônibus do trans-porte Público Coletivo do Município de Arau-cária.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica obrigatória a instalação de Sistema de Vídeo e Monitoramento nos Ônibus do transporte público Coletivo do Município de Araucária.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O sistema contará com câmeras internas e externas para gravação das imagens e rastreamento em tempo real.\nParágrafo único. As câmeras deverão ser anti-vibração e vandalismo.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º As Câmeras serão instaladas em diversas partes internas e externas dos veículos.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º As despesas decorrentes da implantação do Sistema de Vídeo e Monitoramento nos Ônibus do transporte Público Coletivo, correrão por conta de despesas orçamentárias próprias, suplementadas se necessárias.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º O Poder Executivo regulamentará a presente Lei no prazo de 60 (sessenta) dias a contar da data de sua publicação.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 07 de novembro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.034, de 7 de novembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-04030",
+   "short": "Lei 4030/2022",
+   "title": "Lei nº 4.030, de 4 de novembro de 2022",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1469",
+   "first_law": "lei-2022-04030",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-11-09",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2022/1469/lei_4.030-2022.pdf",
+     "sha256": "2215988d30bb4181b36d7eaa2d9be78000a1955d5b06ddc46cb179d843e68a55",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.030, DE 04 DE NOVEMBRO DE 2022 Institui a Campanha Municipal Permanente de Pacificação nas Escolas da rede pública de ensino, no âmbito do Município de Arau-cária, e dá outras providências.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituída no Município de Araucária a Campanha Municipal Permanente de Pacificação nas Escolas da rede pública de ensino, mediante a abordagem interdisciplinar, com dinâmica para os alunos, de forma a incentivar a participação de todos.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º São objetivos da Campanha a que se refere o art. 1º desta Lei:\nI - Fortalecer o papel social da escola na promoção da paz, da cidadania, da solidariedade, da tolerância e do respeito ao próximo e à diversidade étnica e cultural;\nII - Desenvolver atividades relacionadas ao Plano Nacional de Educação em Direitos Humanos, priorizando a educação para paz e seus elementos caracterizadores;\nIII - Promover a reflexão nas instituições de ensino acerca da resolução pacífica dos conflitos e da violência no espaço escolar;\nIV - Elaborar formas de estímulo para a solidariedade, pacificação e respeito no ambiente escolar.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Para execução das finalidades a que se destina essa lei, poderão ser promovidas atividades que congreguem gestores, educadores, alunos, pais e responsáveis, assim como membros da comunidade, no intuito de prevenir e combater os conflitos e a violência no espaço escolar.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º A Campanha Municipal Permanente de Pacificação nas Escolas da rede pública de ensino passa a integrar o Calendário Oficial de Eventos do Município de Araucária.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º O Poder Executivo regulamentará a presente Lei no que couber.\nLei nº 4.030/2022 - pág. 2/2\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Esta Lei entrará em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 04 de novembro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.030, de 4 de novembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-04029",
+   "short": "Lei 4029/2022",
+   "title": "Lei nº 4.029, de 4 de novembro de 2022",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1468",
+   "first_law": "lei-2022-04029",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-11-09",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2022/1468/lei_4.029-2022.pdf",
+     "sha256": "5add6efd0f55ef92b2be6e53bab4c01f7f97632411bf9e59fda586e0820de283",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.029, DE 04 DE NOVEMBRO DE 2022 Declara de Utilidade Pública a Associação de Pais, Alunos e Funcionários (APAF) do Cen-tro Estadual de Educação Básica para Jo-vens e Adultos (CEEBJA), conforme especifi-ca.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Declara de Utilidade Pública a Associação de Pais, Alunos e Funcionários (APAF) do Centro Estadual de Educação Básica para Jovens e Adultos (CEEBJA), entidade sem fins lucrativos, inscrita no CNPJ sob o nº 01.106.158/0001-036 com sede na Rua Major Sezino Pereira de Souza, 419, Bairro Centro, no Município de Araucária, Estado do Paraná.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A entidade a que se refere esta Lei, salvo por motivo justo, a critério do Chefe do Poder Executivo, deverá apresentar em cada exercício, ao Prefeito, relatório circunstanciado dos serviços prestados à coletividade araucariense, no ano precedente, no setor definido pelo seu Estatuto Social.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Cessarão os efeitos da declaração de utilidade pública se a entidade:\na) deixar de apresentar o relatório dos serviços prestados à coletividade por mais de 12 (doze) meses;\nb) substituir os fins previstos nos seus estatutos sem prévio conhecimento do Executivo Municipal, cuja alteração, todavia, não poderá modificar os objetivos do Estatuto originário;\nc) alterar sua denominação dentro de 1 (um) ano e, após ocorrido o prazo, se pretender fazê-lo, deverá providenciar a averbação junto ao Cartório competente, bem como comunicar à Secretaria Municipal à qual deve prestação de contas;\nd) passar a remunerar membros de sua Diretoria pelo exercício específico de suas funções;\ne) distribuir lucros, vantagens ou bonificações a dirigentes, associados ou mantenedores, sob qualquer forma;\nf) deixar de destinar a totalidade das rendas apuradas ao atendimento de finalidades previstas nos seus estatutos.\nLei nº 4.029/2022 - pág. 2/2\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 04 de novembro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.029, de 4 de novembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-04027",
+   "short": "Lei 4027/2022",
+   "title": "Lei nº 4.027, de 31 de outubro de 2022",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1466",
+   "first_law": "lei-2022-04027",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-11-07",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2022/1466/lei_4.027-2022.pdf",
+     "sha256": "fdcb890489e3ab273d5673c55bf847b5763892ec5bcb47a75a7a9c9b7546d335",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.027, DE 31 DE OUTUBRO DE 2022 Transfere imóvel para a Companhia Municipal de Habitação de Araucária por doação, conforme es-pecifica.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica o Poder Executivo autorizado a transferir, por doação, com a finalidade de integrar recursos para a Companhia Municipal de Habitação de Araucária, criada pela Lei Municipal n° 1.559 de 19 de abril de 2005, alterada pelas Leis Municipais n°s 1.575 de 04 de julho de 2005, 1.640 de 18 de maio de 2006 e 2.008 de 03 de julho de 2009, o lote de terreno urbano de patrimônio do Município de Araucária, abaixo especificado:\nI - lote de terreno urbano, de forma irregular, sob nº 05 (cinco) com a área de 13.492,52 m² (treze mil, quatrocentos e noventa e dois metros e cinquenta e quatro decímetros quadrados) sito no lugar Boqueirão, deste Município, sem benfeitorias, confrontando-se à 36,41 metros da Rua Teófilo Pires de Souza, medindo 22,72 metros de frente para a Rua Pedro Senko, no lado direito de quem da referida rua olha o imóvel, mede 85,46 metros em três linhas, sendo que a primeira mede 1,26 metros, a segunda mede 55,00 metros e a terceira mede 29,20 metros, todas confrontando com a propriedade de Antonio Luiz Pires, no lado esquerdo mede 248,14 metros em quatro linhas sendo que a primeira mede 44,32 metros, a segunda mede 23,30 metros, a terceira mede 14,20 metros e a quarta mede 166,32 metros, todas confrontando com a propriedade de Henrique Moteleski. E na linha de fundo mede 192,70 metros confrontando com o lote 1, segundo a matrícula nº 33.332 do Cartório de Registro de Imóveis de Araucária.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Chefe do Poder Executivo fica autorizado a desafetar o lote de terreno urbano transferido, na eventualidade de estar sujeito a destinação específica.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O imóvel aludido nesta Lei será utilizado pela Companhia Municipal de Habitação de Araucária para os fins previstos na Lei nº 1.559 de 19 de abril de 2005, alterada pelas Leis nºs 1.575 de 04 de julho de 2005, 1.640 de 18 de maio de 2006 e 2.008 de 03 de julho de 2009, sob pena de ser revertido ao patrimônio do Município.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 31 de outubro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.027, de 31 de outubro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-04026",
+   "short": "Lei 4026/2022",
+   "title": "Lei nº 4.026, de 31 de outubro de 2022",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1465",
+   "first_law": "lei-2022-04026",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-11-07",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2022/1465/lei_4.026-2022.pdf",
+     "sha256": "79cb0bdc71658253184b95b939975da240c8dd441aa183d1b489a296941c81fd",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.026, DE 31 DE OUTUBRO DE 2022 Autoriza o Poder Executivo a abrir crédito adicional especial no orçamento do Municí-pio, com base em anulação parcial de dota-ção orçamentária, no valor de R$ 862,11 (oi-tocentos e sessenta e dois reais e onze cen-tavos), na forma em que especifica abaixo.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O Poder Executivo Municipal fica autorizado a abrir crédito adicional especial, com base em anulação parcial, no valor de R$ 862,11 (oitocentos e sessenta e dois reais e onze centavos), para criação no exercício financeiro de 2022 da(s) seguinte(s) dotação(ões) orçamentária(s):\nCRÉDITO ADICIONAL ESPECIAL Secretaria Municipal de Educação Unidade Orçamentária: 11.001 Administração Geral da Educação Funcional Programática:\n11.001.0012.0361.0003.2070 Atividade:Administrar, planejar e coordenar a educação municipal assegurando o pleno funcionamento das unidades do Ensino Fundamental.\nElemento de Despesa Fonte de Recurso Valor 4432930000 - Indenizações e restituições 01000 - Recursos Ordinários (Livres)-Exercício Corrente R$ 862,11 VALOR TOTAL DA SUPLEMENTAÇÃO: R$ 862,11\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Para dar cobertura ao(s) crédito(s) indicado(s) no artigo anterior será(ão) anulada(s) parcialmente a(s) seguinte(s) dotação(ões) especificada(s):\nANULAÇÃO DE DOTAÇÃO Secretaria Municipal de Educação Unidade Orçamentária: 11.001 Administração Geral da Educação Funcional Programática:\n11.001.0012.0361.0003.2070 Atividade: Administrar, planejar e coordenar a educação municipal assegurando o pleno funcionamento das unidades do Ensino Fundamental.\nElemento de Despesa Fonte de Recurso Valor 3390390000 - Outros serviços de terceiros - pessoa jurídica 01000 - Recursos Ordinários (Livres)-Exercício Corrente R$ 862,11 VALOR TOTAL DA ANULAÇÃO: R$ 862,11 Lei nº 4.026/2022 - pág. 2/2\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O crédito adicional especial, a ser aberto na conformidade desta lei, terá vigência até 31 de Dezembro de 2022.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 31 de outubro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.026, de 31 de outubro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-04024",
+   "short": "Lei 4024/2022",
+   "title": "Lei nº 4.024, de 26 de outubro de 2022",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1467",
+   "first_law": "lei-2022-04024",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-10-31",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2022/1467/lei_4.024-2022.pdf",
+     "sha256": "b04c458a89e3853695f617592f1d8dd0416427f8e9df42efcd32dac27dda400d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.024, DE 26 DE OUTUBRO DE 2022 Dispõe sobre a obrigatoriedade de afixação em local visível e acessível contendo o nome, função e horário de trabalho dos profissionais de saúde que atuam nas Unidades de Saúde do município de Araucária, e dá outras providências.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º É obrigatória a afixação em local visível e acessível o nome, função e horário de trabalho de todos os profissionais de saúde que atuam nas unidades de saúde do município, concursados, contratados ou conveniados com a Prefeitura Municipal de Araucária, vinculados ao sistema único de saúde - SUS.\nParágrafo único. As unidades de saúde do município deverão atualizar diariamente ou em conformidade com a escala de trabalho(plantão) as informações solicitadas no\nArt. 1º.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º As clínicas privadas, que possuam convênio ou contrato de prestação de serviço com o município para atendimento gratuito à população, devem obrigatoriamente atender às exigências do caput do art. 1º desta Lei.\nParágrafo único. A Secretaria Municipal de Saúde será responsável pelo cumprimento e a fiscalização do estabelecido nesta lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 26 de outubro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.024, de 26 de outubro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-04023",
+   "short": "Lei 4023/2022",
+   "title": "Lei nº 4.023, de 26 de outubro de 2022",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1464",
+   "first_law": "lei-2022-04023",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-10-31",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2022/1464/lei_4.023-2022.pdf",
+     "sha256": "cdfebe6a0586bfee72f7adb6dcc143d8873dfb1c204eef5ebf283c67771cd7dd",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.023, DE 26 DE OUTUBRO DE 2022 Dispõe sobre denominação da praça a ser construída no bairro Porto das Laranjeiras, no município de Araucária.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Praça Reni Alice Wagner Fernandes a praça a ser construída entre a Avenida Independência e a Rua Adilha Saad no bairro Porto das Laranjeiras, no município de Araucária.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 26 de outubro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.023, de 26 de outubro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-04022",
+   "short": "Lei 4022/2022",
+   "title": "Lei nº 4.022, de 21 de outubro de 2022",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1463",
+   "first_law": "lei-2022-04022",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-10-25",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2022/1463/lei_4.022-2022.pdf",
+     "sha256": "19bb2967f0277d958488f7d4154e944b23104bb802eb58d563e4c356887496c2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.022, DE 21 DE OUTUBRO DE 2022 Dispõe sobre a regulamentação dos horários de funcionamento das Unidades Básicas de Saúde (UBS), conforme especifica.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica proibida a interrupção do funcionamento das Unidades Básicas de Saúde (UBS) até o horário previsto para o fechamento.\nParágrafo único. A participação dos servidores das UBS em cursos, reuniões internas ou outras atividades não acarretará suspensão de atendimento à população.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º As unidades que necessitarem do profissional para realização de cursos, ou reuniões, e outras atividades deverá solicitar à secretaria competente a substituição do mesmo.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O Poder Executivo Municipal regulamentará a presente Lei, no que couber.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta lei entra em vigor na data da sua publicação.\nPrefeitura do Município de Araucária, 21 de outubro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.022, de 21 de outubro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-04021",
+   "short": "Lei 4021/2022",
+   "title": "Lei nº 4.021, de 21 de outubro de 2022",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1462",
+   "first_law": "lei-2022-04021",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-10-25",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2022/1462/lei_4.021-2022.pdf",
+     "sha256": "3d5165f3e2f5e4ad072d84d51da9506bf8548529f9d44f75c13db83a7b5edf22",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.021, DE 21 DE OUTUBRO DE 2022 Autoriza o Poder Executivo a instituir a isenção de pagamento de tarifa nas linhas municipais de Araucária às pessoas com idade igual ou superior a sessenta anos.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica autorizado o Poder Executivo a promover a isenção de tarifa nas linhas urbanas e rurais do município de Araucária para pessoas com idade igual ou superior a sessenta anos.\nParágrafo único. A isenção se dará exclusivamente para as linhas municipais de transporte em Araucária.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Serão beneficiados pela isenção pessoas idosas, conforme prevê a Lei Federal n° 10.741/2003.\nParágrafo único. Caberá à secretaria competente fornecer a devida orientação aos beneficiários para que estes tenham acesso à isenção.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O Poder Executivo regulamentará a presente Lei, no que couber.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º As despesas com a execução desta lei correrão por conta das dotações orçamentárias próprias, podendo ser suplementadas, se necessário.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 21 de outubro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.021, de 21 de outubro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-04019",
+   "short": "Lei 4019/2022",
+   "title": "Lei nº 4.019, de 19 de outubro de 2022",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1461",
+   "first_law": "lei-2022-04019",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-10-21",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2022/1461/lei_4.019-2022.pdf",
+     "sha256": "e3bdafd0d3e7606a11cdfc0fb009ee7252ba375455849fcd1c7bc529e4acd26d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.019, DE 19 DE OUTUBRO DE 2022 Autoriza o Poder Executivo Municipal a instituir o Programa Veterinário Mirim no âmbito do Municí-pio de Araucária.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica autorizado o Poder Executivo Municipal a instituir nas Escolas Públicas Municipais o Programa Veterinário Mirim, o qual poderá, também, ser efetivado por meio de parcerias com ONGs de Defesa dos direitos dos animais, do Conselho Municipal de Proteção e Defesa do Bem-Estar Animal, universidades públicas e particulares e empresas públicas ou privadas.\nParágrafo único. O Programa Veterinário Mirim será aplicado anualmente com alunos do 5º ano da rede pública municipal, tendo por objetivo o trabalho de educação com crianças sobre guarda responsável, bem-estar, zoonoses e adoção do animal, através de palestras, práticas e orientações por médicos veterinários e estudantes do curso de medicina veterinária.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º As normas regulamentares pertinentes ao respectivo Programa serão elaboradas pelas Secretarias de Educação, Saúde e Secretaria Municipal do Ambiente.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 19 de outubro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.019, de 19 de outubro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-04018",
+   "short": "Lei 4018/2022",
+   "title": "Lei nº 4.018, de 17 de outubro de 2022",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1457",
+   "first_law": "lei-2022-04018",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-10-19",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2022/1457/lei_4.018-2022.pdf",
+     "sha256": "7c5bde5bc28356e72323675852382c7ecb4595cd558933ec68a37c74784c6a55",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.018, DE 17 DE OUTUBRO DE 2022 Institui a Semana Municipal de Incentivo ao Empreendedorismo na Terceira Idade, no âmbito do município de Araucária, na forma que indica.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituída a Semana Municipal de Incentivo ao Empreendedorismo na Terceira Idade, a ocorrer anualmente na primeira semana do mês de outubro, em alusão ao Dia Mundial do Idoso, celebrado em 1º de outubro.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A Semana Municipal de Incentivo ao Empreendedorismo na Terceira Idade terá caráter educativo com o objetivo de estimular os idosos a adquirir conhecimentos sobre empreendedorismo, por meio da promoção de ações, campanhas, palestras, debates, cursos e iniciativas em geral sobre o tema.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A Semana Municipal de Incentivo ao Empreendedorismo na Terceira Idade passa a integrar o Calendário Oficial de Eventos do Município de Araucária.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4°",
+       "kind": "article",
+       "text": "Art. 4° Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 17 de outubro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.018, de 17 de outubro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-04017",
+   "short": "Lei 4017/2022",
+   "title": "Lei nº 4.017, de 17 de outubro de 2022",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1456",
+   "first_law": "lei-2022-04017",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-10-18",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2022/1456/lei_4.017-2022.pdf",
+     "sha256": "f9a92fe0dff41c20e65121e39d4823b7f67775ab21d97a521b26be1e9f5620c2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.017, DE 17 DE OUTUBRO DE 2022 Dispõe sobre a criação do Programa de Ca-pacitação sobre o Transtorno do Espectro Autista no Município de Araucária.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica criado o Programa de capacitação de servidores públicos da Prefeitura de Araucária, bem com de pais e responsáveis sobre o Transtorno de Espectro Autista - TEA, no âmbito municipal.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei tem por objetivo contribuir na capacitação de pais e responsáveis de pessoas com Transtorno de Espectro Autista - TEA e servidores públicos da Prefeitura Municipal e Araucária, promovendo maior integração e orientação nestes serviços.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O Programa tem como diretrizes:\nI - informar as necessidades de atendimento:\nII - incentivo à formação e à capacitação de profissionais no atendimento a pessoa com Transtorno de Espectro Autista - TEA, bem como pais e responsáveis.\nIII - criar roda de interações periódicas com servidores, pais e responsáveis para a obtenção de informações e aprendizado com profissionais que detenham conhecimento sobre TEA.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O Programa contará com ações socioeducativas que consiste em:\nI - palestras e debates com profissionais capacitados, realizados de forma periódica;\nII - promoção de eventos;\nIII - divulgação de cursos capacitatórios disponibilizados no Município sobre o TEA.\nParágrafo Único. O Poder Executivo poderá utilizar servidores próprios capacitados para promover as ações socioeducativas citadas no caput deste artigo.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º O Poder Executivo poderá firmar convênios com as outras esferas do Poder Público a fim de garantir maior visibilidade a campanha.\nLei nº 4.017/2022 - pág. 2/2\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Esta lei será regulamentada através de Decreto, no que couber.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Esta lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 17 de outubro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.017, de 17 de outubro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-04015",
+   "short": "Lei 4015/2022",
+   "title": "Lei nº 4.015, de 14 de outubro de 2022",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1454",
+   "first_law": "lei-2022-04015",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-10-18",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2022/1454/lei_4.015-2022.pdf",
+     "sha256": "17e24f85c7a5c9828997f6e208d917dbdd923a4d2dd6aff3d00721657b2e259f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.015, DE 14 DE OUTUBRO DE 2022 Autoriza o Poder Executivo a abrir crédito adicional especial no orçamento do Municí-pio, com base em anulação parcial de dota-ção orçamentária, no valor de R$ 15.001,25 (quinze mil, um real e vinte e cinco centa-vos), na forma em que especifica abaixo.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O Poder Executivo Municipal fica autorizado a abrir crédito adicional especial, com base em anulação parcial, no valor de R$ 15.001,25 (quinze mil, um real e vinte e cinco centavos), para criação no exercício financeiro de 2022 da(s) seguinte(s) dotação(ões) orçamentária(s):\nCRÉDITO ADICIONAL ESPECIAL Secretaria Municipal de Agricultura e Abastecimento Unidade Orçamentária:\n13.001 Gabinete do Secretário - Smag Funcional Programática:\n13.001.0020.0605.0007.2142 Atividade:Adquirir maquinas para o programa da patrulha rural mecanizada Elemento de Despesa Fonte de Recurso Valor 4422930000 - Indenizações e restituições 01000 - Recursos Ordinários (Li-vres)- Exercício Corrente R$ 15.001,25 VALOR TOTAL DA SUPLEMENTAÇÃO: R$ 15.001,25\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Para dar cobertura ao(s) crédito(s) indicado(s) no artigo anterior será(ão) anulada(s) parcialmente a(s) seguinte(s) dotação(ões) especificada(s):\nANULAÇÃO DE DOTAÇÃO Secretaria Municipal de Agricultura e Abastecimento Unidade Orçamentária:\n13.001 Gabinete do Secretário - Smag Funcional Programática:\n13.001.0020.0605.0007.2142 Atividade: Adquirir maquinas para o programa da patrulha rural mecanizada Elemento de Despesa Fonte de Recurso Valor 4490520000 - Equipamentos e material permanente 01000 - Recursos Ordinários (Li-vres)- Exercício Corrente R$ 15.001,25 VALOR TOTAL DA ANULAÇÃO: R$ 15.001,25 Lei nº 4.015/2022 - pág. 2/2\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O crédito adicional especial, a ser aberto na conformidade desta lei, terá vigência até 31 de Dezembro de 2022.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 14 de outubro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.015, de 14 de outubro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-04013",
+   "short": "Lei 4013/2022",
+   "title": "Lei nº 4.013, de 13 de outubro de 2022",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1452",
+   "first_law": "lei-2022-04013",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-10-17",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2022/1452/lei_4.013-2022.pdf",
+     "sha256": "8972b292b7f3f5c4b28e0d22c66bb5ad6007e7848f2475753dabde7d1c128eaf",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.013, DE 13 DE OUTUBRO DE 2022 Denomina de Professora Rita de Cacia Lourenço, logradouro público do Município de Araucária conforme específica.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica por esta Lei, denominado Professora Rita de Cacia Lourenço, logradouro público do Município, ainda não nominado, em reconhecimento pelos relevantes serviços prestados à comunidade araucariense.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 13 de outubro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.013, de 13 de outubro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-04012",
+   "short": "Lei 4012/2022",
+   "title": "Lei nº 4.012, de 13 de outubro de 2022",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1451",
+   "first_law": "lei-2022-04012",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-10-17",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2022/1451/lei_4.012-2022.pdf",
+     "sha256": "053bb767a2efe653bea835e54000d8e57f004411df396cccfdaa6381e9bffd19",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.012, DE 13 DE OUTUBRO DE 2022 Altera a redação da Lei nº 1.292, de 26 de de-zembro de 2001, que institui o Fundo Especial do Meio Ambiente - FEMA e altera a redação da Lei nº 2.277, de 07 de outubro de 2010 que institui a Política Municipal de Meio Ambiente, cria o Siste-ma Municipal de Meio Ambiente - SISMUMA e atualiza o Conselho Municipal de Defesa do Meio Ambiente - COMDEMA.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Insere o inciso XVII e parágrafo único ao art. 8º da Lei nº 1.292, de 26 de dezembro de 2001, com a seguinte redação:\n\"Art. 8º ..................................\n..................................\nXVII - repasses mensais da Companhia de Saneamento do Paraná - SANEPAR de 2% (dois por cento) do seu faturamento no Município de Araucária.\nParágrafo único. Os recursos provenientes dos repasses a que se refere o inciso XVII do art. 8º desta Lei, destinados ao Fundo Especial do Meio Ambiente - FEMA, ficam vinculados à efetiva aplicação em saneamento básico, em ações de proteção, recuperação e conservação ao meio ambiente, consoante prevê o Convênio de Cooperação firmado entre o Estado do Paraná e o Município.\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Insere o parágrafo único ao art. 9º da Lei nº 1.292, de 26 de dezembro de 2001, com a seguinte redação:\n\"Art. 9º ..................................\nParágrafo único. Fica autorizada a abertura de conta específica, em nome do FEMA, caso necessário, para o depósito dos repasses mensais previstos no inciso XVII, do art. 8º desta Lei.\"\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Insere os incisos II a V e §§ 1º e 2º ao art. 13 da Lei nº 1.292, de 26 de dezembro de 2001, com a seguinte redação:\n\"Art. 13 ..................................\n..................................\nII - o financiamento de atividades visando a conservação do meio ambiente, o uso racional e sustentável dos recursos naturais, a manutenção, melhoria e recuperação da qualidade ambiental do Município, a promoção da Educação Ambiental em todos os seus níveis;\nIII - o custeio da elaboração e execução de estudos, pesquisas cientificas e projetos técnicos ambientais de acordo com as ações previstas no inciso II, deste artigo;\nIV - a reparação de danos causados ao meio ambiente no âmbito do Município de Araucária;\nV - outras despesas de interesse ambiental do Município de Araucária, assim consideradas e destinadas a:\na) participação e promoção de eventos técnicos, científicos e educacionais, tais como seminários, simpósios, congressos, feiras, amostras e outros, que cumpram com os objetivos do FEMA;\nb) promoção e execução de programas de capacitação e treinamento de mão-de-obra, por meio de cursos, estágios ou outras formas, visando habilitar os recursos humanos para o desempenho de diversas funções para o desenvolvimento ambiental do Município.\n§ 1º O financiamento referido no Inciso III, deste artigo, poderá ser destinado a organizações não governamentais, mediante a apresentação de proposta fundamentada em parecer técnico sobre os benefícios ambientais do empreendimento para o Município.\n§ 2º Somente poderá receber recursos do FEMA, entidade não-governamental, sem fins lucrativos, em funcionamento por no mínimo um ano, que esteja devidamente cadastrada na Prefeitura Municipal de Araucária.\"\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Insere o art. 14-A na Lei nº 1.292, de 26 de dezembro de 2001, com a seguinte redação:\n\"Art. 14-A. Os recursos do FEMA, destinados na forma dos incisos II e IV do art.\n13, serão geridos mediante convênio, por instituições financeiras, observados os princípios básicos de preservação da integridade patrimonial do Fundo e a minimização do retorno econômico, social e ambiental.\nParágrafo único. Para a concessão de financiamentos com os recursos referidos no \"caput\" deste artigo, fica vedada a aplicação de taxas de juros negativas.\"\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Altera a redação do § 2º do art. 9º da Lei nº 2.277, de 07 de outubro de 2010, que passa a vigorar com a seguinte redação:\n\"Art. 9º ....................\n§ 2º O COMDEMA tem por objetivo promover a participação organizada da sociedade civil no processo de discussão e definição da Política Ambiental Municipal, em questões referentes à preservação, conservação, defesa, recuperação, reabilitação e melhoria do meio ambiente natural e construído no Município de Araucária, planejamento e execução da política de saneamento básico no Município de Araucária.\n....................\"\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Altera a redação dos incisos I, IV, VIII, XI e XII do art. 10 da Lei nº 2.277, de 07 de outubro de 2010, que passam a vigorar com a seguinte redação:\n\"Art. 10. ....................\nI - propor diretrizes e acompanhar a execução da Política Municipal de Meio Ambiente, à luz do conceito de desenvolvimento sustentável;\nIV - propor e estabelecer normas técnicas, procedimentos e ações, visando a defesa, conservação, recuperação e melhoria da qualidade ambiental do Município, observada a legislação Federal, Estadual e Municipal pertinente;\nVIII - propor e fomentar ações de educação ambiental de forma integrada, democrática e participativa, buscando o atendimento da Política Municipal de Educação Ambiental;\nXI - solicitar, quando for o caso, a realização de estudo alternativo sobre as possíveis consequências ambientais de projetos públicos ou privados, requisitando das entidades envolvidas as informações necessárias ao exame da matéria, visando a compatibilização do desenvolvimento econômico sustentável com a proteção e preservação ambiental;\nXII - deliberar ou manifestar-se, quando solicitado, sobre o parecer do órgão ambiental municipal para atividades e empreendimentos, efetiva ou potencialmente degradadoras e poluidoras, de modo a compatibilizá-las com as normas e padrões ambientais vigentes;\n....................\"\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Ficam revogados os incisos II, V, VI e XV, do art. 10 da Lei nº 2.277, de 07 de outubro de 2010.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º Insere os incisos XVII a XXV ao art. 10 da Lei nº 2.277, de 07 de outubro de 2010, com a seguinte redação:\n\"Art. 10 ....................\nXVII - colaborar em campanhas educacionais relativas ao meio ambiente e aos problemas de saúde, de saneamento básico, de uso e ocupação racional de águas e solos;\nXVIII - manter intercâmbio com entidades oficiais e privadas de pesquisas e/ou atividades ligadas ao conhecimento e proteção ambiental;\nXIX - participar ativamente da elaboração da Política Municipal de Saneamento, bem como no seu planejamento e avaliação;\nXX - participar, opinar e deliberar sobre a elaboração e a implementação dos Planos Diretores de Abastecimento de Água, Esgotamento Sanitário, Drenagem, Limpeza Urbana e Resíduos Sólidos do Município;\nXXI - participar na promoção da universalização dos serviços de saneamento básico, assegurando a sua qualidade por meio do acompanhamento de seus indicadores e do cumprimento das metas fixadas nos planos municipais;\nXXII - acompanhar o cumprimento das metas fixadas em Contrato de Concessões / Contrato de Programa das empresas concessionárias dos serviços de água e esgoto;\nXXIII - promover estudos destinados a adequar os anseios da população à Política Municipal de Saneamento;\nXXIV - buscar o apoio de órgãos e entidades realizadoras de estudos sobre meio ambiente e saneamento, de modo a dispor de subsídios técnicos e legais na implementação de suas ações;\nXXV - propor aos órgãos competentes a instituição de Unidades de Conservação visando à proteção de sítios de interesse ambiental, mananciais, patrimônio histórico, artístico, arqueológico, paleontológico, espeleológico e áreas representativas de ecossistemas, e atuar como gestor das Unidades de Conservação Municipais existentes.\"\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º Altera a redação do caput do art. 11 da Lei nº 2.277, de 07 de outubro de 2010, que passa a vigorar com a seguinte redação:\n\"Art. 11. O COMDEMA reunir-se-á, ordinariamente uma vez por mês, na forma estabelecida em regimento interno e, em caráter extraordinário, sempre que convocado pelo Presidente, por iniciativa própria ou a requerimento de, pelo menos, 50% (cinquenta por cento) de seus membros titulares ou suplentes.\n....................\"\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10. Altera a redação do art. 18 da Lei nº 2.277, de 07 de outubro de 2010, que passa a vigorar com a seguinte redação:\n\"Art. 18. O COMDEMA será constituído pela nomeação via Decreto Municipal de 20 (vinte) membros titulares e respectivos suplentes, compostos por:\nI - 10 (dez) membros do Poder Público, com a seguinte distribuição:\na) 01 (um) representante da Secretaria Municipal de Meio Ambiente - SMMA;\nb) 01 (um) representante da Vigilância em Saúde Ambiental da Secretaria Municipal de Saúde - SMSA;\nc) 01 (um) representante da Secretaria Municipal de Finanças - SMFI;\nd) 01 (um) representante da Secretaria Municipal de Agricultura - SMAG;\ne) 01 (um) representante da Secretaria Municipal de Urbanismo - SMUR;\nf) 01 (um) representante da Secretaria Municipal de Planejamento - SMPL;\ng) 01 (um) representante da Secretaria Municipal de Educação - SMED;\nh) 01 (um) representante da Defesa Civil da Secretaria Municipal de Segurança Pública - SMSP;\ni) 01 (um) representante da Secretaria Municipal de Assistência Social - SMAS;\nj) 01 (um) representante da Defesa do Consumidor (PROCON-Araucária);\nII - 10 (dez) membros da sociedade civil organizada, atuantes no Município de Araucária e representantes de categorias com a seguinte distribuição:\na) 01 (um) representantes de Associações de Moradores ou entidades comunitárias;\nb) 01 (um) representante do Setor Comercial;\nc) 01 (um) representante do Setor Industrial;\nd) 01 (um) representante do Setor Rural;\ne) 01 (um) representante de Organizações Não Governamentais - ONG´s;\nf) 02 (dois) representantes de Conselhos ou Entidades de Classe Profissional dos temas vinculados ao meio ambiente;\ng) 01 (um) representante de Entidades de Ensino Superior (faculdades), com sede em Araucária;\nh) 01 (um) representante dos prestadores de serviços de abastecimento de água e tratamento de esgoto sanitário;\ni) 01 (um) representante dos usuários de servidos de saneamento básico.\n§ 1º A indicação dos representantes, titular e suplente, do Poder Público será feita pelo titular de cada pasta, cuja nomeação se dará por Decreto do Executivo Municipal.\n§ 2º Caso alguma Secretaria que compõe as cadeiras do Poder Público seja extinta fica a pasta competente responsável pela indicação de novo titular e suplente.\n§ 3º Para a composição das vagas estipuladas aos membros da sociedade civil organizada e representantes de categorias será aberto Edital de Chamamento Público pela Secretaria Executiva do Conselho Municipal de Defesa do Meio Ambiente.\n§ 4º Caso o número de inscritos no Edital de Chamamento Público supere a quantidade de vagas de representatividade existentes, a escolha do representante se dará mediante votação entre os candidatos elegíveis.\n§ 5º Caso as vagas destinadas aos membros da sociedade civil e representantes de categorias não sejam preenchidas, o Edital de Chamamento deverá ser republicado, sem ônus à formação e funcionamento do COMDEMA.\n§ 6º Todas as instituições que compõem o COMDEMA deverão indicar seus representantes titulares e suplentes, cuja nomeação se dará por Decreto do Executivo Municipal.\n§ 7º A indicação dos representantes, titular e suplente, dos órgãos e entidades da sociedade civil organizada e representantes de categorias será feita mediante os seguintes critérios:\nI - os representantes do setor industrial, comercial, rural e dos moradores do Município serão indicados pelas respectivas Federações, Associações ou correlatos;\nII - os representantes das entidades ambientalistas serão indicados pelas respectivas organizações não governamentais;\nIII - os representantes das instituições de ensino superior, públicas ou privadas, serão indicados pelas respectivas instituições;\nIV - os representantes dos conselhos de classe deverão ser registrados nas respectivas instituições.\n§ 8º Os representantes dos usuários de serviços de saneamento básico deverão apresentar documento comprobatório de uso do serviço.\n§ 9º Para viabilizar a continuidade dos trabalhos do COMDEMA, na hipótese de ausência injustificada por 3 (três) reuniões por parte de dos membros constantes no inciso II deste artigo, fica autorizada, excepcionalmente, a substituição da instituição ou categoria representada até o final do mandato, por outra instituição relacionada as finalidades do COMDEMA, desde que aprovada por maioria simples dos membros do Conselho.\n§ 10. O COMDEMA instituirá as seguintes Câmaras Técnicas Permanentes, cuja definição de competências será prevista em Regimento Interno:\nI - Câmara Técnica de Saneamento Básico;\nII - Câmara Técnica de Educação Ambiental;\nIII - Câmara Técnica de Controle Ambiental;\nIV - Câmara Técnica de Unidades de Conservação.\"\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11. Altera a redação do art. 20 e revoga o seu parágrafo primeiro, da Lei nº 2.277, de 07 de outubro de 2010, que passa a vigorar com a seguinte redação:\n\"Art. 20. A composição do COMDEMA poderá ser alterada mediante alteração desta Lei, respeitado a paridade entre entidades governamentais e não governamentais.\nParágrafo único. REVOGADO.\"\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12. Esta Lei entrará em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 13 de outubro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.012, de 13 de outubro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-04011",
+   "short": "Lei 4011/2022",
+   "title": "Lei nº 4.011, de 13 de outubro de 2022",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1450",
+   "first_law": "lei-2022-04011",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-10-17",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2022/1450/lei_4.011-2022.pdf",
+     "sha256": "7e101d660370cbe8a8cef2bb05f179527ee1295ad4242bb6acaedd288c3f62bd",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.011, DE 13 DE OUTUBRO DE 2022 Altera a redação da lei nº 1.514, de 17 de setem-bro de 2004, que declara de utilidade pública a Associação dos Catadores de Materiais Reciclá-veis - Reciclar Araucária, conforme especifica.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Altera a redação do art. 1º da lei 1.514/2004, de 17 de setembro de 2004 que passa a vigorar com a seguinte redação:\n\"Art. 1º É declarada de Utilidade Pública a Associação dos Catadores de Materiais Recicláveis - Reciclar Araucária, com sede no Município de Araucária, Estado do Paraná, na Rua Yolando Zanardini Camargo, nº 42, bairro Tindiquera, CEP 83.718- 250.\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta lei entra em vigor na data da sua publicação.\nPrefeitura do Município de Araucária, 13 de outubro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.011, de 13 de outubro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-04004",
+   "short": "Lei 4004/2022",
+   "title": "Lei nº 4.004, de 5 de outubro de 2022",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1444",
+   "first_law": "lei-2022-04004",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-10-07",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2022/1444/lei_4.004-2022.pdf",
+     "sha256": "b4b4a25d628ab38dc894da3f50c9ff9c7456c722080ae4018d82b8a4c590f54d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.004, DE 05 DE OUTUBRO DE 2022 Cria a Campanha Permanente de Conscientiza-ção e Importância da Vacinação Animal.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica criada no Município de Araucária a Campanha Permanente de Conscientização e Importância da Vacinação Animal.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A Campanha Permanente de Conscientização e Importância da Vacinação Animal tem por objetivo:\nI - divulgar a relevância da vacinação animal com o intuito de protegê-los de doenças de forma passivamente;\nII - prevenir a ocorrência e a disseminação de doenças, mantendo-os saudáveis e minimizando os prejuízos aos seres humanos e ao meio ambiente;\nIII - reduzir a possibilidade de transmissão de zoonoses e promover o controle sanitário; e\nIV - incentivar ações conscientizadoras e educativas sobre o tema.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º São condutas abarcadas por esta Lei a realização de palestras, debates e eventos sobre a importância da vacinação animal, bem como ações correlatas em hospitais, escolas, universidades, clínicas veterinárias, dentre outros.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Poder Executivo poderá participar da organização das atividades em caráter público, podendo órgãos afetos, em seu âmbito de atuação, organizar as atividades a serem realizadas no tocante à vacinação animal.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 05 de outubro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.004, de 5 de outubro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-04002",
+   "short": "Lei 4002/2022",
+   "title": "Lei nº 4.002, de 4 de outubro de 2022",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1443",
+   "first_law": "lei-2022-04002",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-10-07",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2022/1443/lei_4.002-2022.pdf",
+     "sha256": "a3ac7cb9d29b97eb26c2ef68fe6f427e26b38fee507f0d60e56b569780c45e89",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.002, DE 04 DE OUTUBRO DE 2022 Dispõe sobre a implementação do tênis de mesa e futmesa nas escolas municipais e praças públi-cas da cidade de Araucária como modalidades al-ternativas para prática de atividades físicas.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º A prática do tênis de mesa e do futmesa deverão ser incentivadas na dependência das escolas municipais por meio da aquisição de mesas, bolas, raquetes e redes adequadas à prática destas modalidades, sendo fundamental:\nI - a liberação das práticas destas atividades nos intervalos escolares;\nII - permissão de acessos às dependências das escolas para a prática das referidas atividades físicas no turno inverso ao das aulas.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Poder Executivo, apoiará as iniciativas que visem à valorização e a divulgação destes esportes, além de outras modalidades desportivas, fomentando competições, demonstrações, em praças e demais locais públicos do município de Araucária.\nParágrafo único. O Poder Executivo, poderá fomentar parcerias, para a disponibilização de mesas das referidas modalidades nas principais praças e parques, incentivando a prática de atividades físicas.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 04 de outubro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.002, de 4 de outubro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-04000",
+   "short": "Lei 4000/2022",
+   "title": "Lei nº 4.000, de 4 de outubro de 2022",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1440",
+   "first_law": "lei-2022-04000",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-10-06",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2022/1440/lei_4.000-2022.pdf",
+     "sha256": "405d9fb18194412f5f2f56b198f6d3e96c74b89ed0a774b9076d2867faa89ef4",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.000, DE 04 DE OUTUBRO DE 2022 Denomina de Rua José João de Andrade, lo-gradouro público do Município de Araucária, conforme especifica.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Denomina de Rua José João de Andrade, logradouro público localizado do Município de Araucária ainda não nominado.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 04 de outubro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.000, de 4 de outubro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03998",
+   "short": "Lei 3998/2022",
+   "title": "Lei nº 3.998, de 4 de outubro de 2022",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1438",
+   "first_law": "lei-2022-03998",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-10-06",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2022/1438/lei_3.998-2022.pdf",
+     "sha256": "32a6f8843e819c5268902f1f8cf7138455eff63d6f3f46d60f0b3d3f8280c1cf",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.998, DE 04 DE OUTUBRO DE 2022 Fica instituída e incluída no Calendário de Eventos Oficiais do Município de Araucária a Semana Municipal da Juventude, que será realizada, anualmente, na semana do dia 1º de setembro.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituída e incluída no Calendário de Eventos Oficiais do Município de Araucária a Semana Municipal da Juventude, que será realizada, anualmente, na semana do dia 1º de setembro.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A Semana Municipal da Juventude terá como principal objetivo o incentivo para a participação da juventude no desenvolvimento de políticas públicas e formação dos jovens nas dimensões social, política, cultural, educacional e pessoal.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Na Semana Municipal da Juventude poderão ser ministradas palestras e ações socioeducativas, também seminários e debates a serem desenvolvidos no âmbito do Município e extensivos a toda a juventude. Os temas serão:\nI - problemas de saúde causados pelo uso de drogas, álcool e tabagismo;\nII - doenças sexualmente transmissíveis;\nIII - prostituição infantil;\nIV - convívio familiar;\nV - debates sobre a prática de esportes;\nVI - temas como pedofilia e cyberbulling;\nVII- O papel dos jovens na sociedade;\nVIII- Orientação para o mercado de trabalho.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4°",
+       "kind": "article",
+       "text": "Art. 4° Durante essa Semana, o Município, em parceria com a iniciativa privada, promoverá palestras, gincanas, festivais, apresentações teatrais, shows, Lei nº 3.998/2022 - pág. 2/2 atividades esportivos e de lazer, competições nas diversas modalidades, apresentações de esportes radicais, todos dirigidos a juventudes organizadas pela secretária de assistência social e Educação.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5°",
+       "kind": "article",
+       "text": "Art. 5° Essa Lei entrará em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 04 de outubro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.998, de 4 de outubro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03994",
+   "short": "Lei 3994/2022",
+   "title": "Lei nº 3.994, de 29 de setembro de 2022",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1437",
+   "first_law": "lei-2022-03994",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-10-03",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2022/1437/lei_3.994-2022.pdf",
+     "sha256": "fec0206a701eb03e8af436b40d352d3592d7b8237a438555f461bf78fb140257",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.994, DE 29 DE SETEMBRO DE 2022 Institui o Dia Municipal do Casamento Civil Comunitário, a ser celebrado no segundo sá-bado do mês de maio e dá outras providênci-as.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído o segundo sábado do mês de maio como o Dia Municipal do Casamento Civil Comunitário.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Executivo Municipal poderá celebrar convênios, parcerias e outros instrumentos jurídicos previstos em lei, com os Cartórios de Registro Civil, Poder judiciário, Defensoria Pública e outras instituições de direito público, a fim de viabilizar a realização do Casamento Civil Comunitário.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° Para participar do Casamento civil, os casais interessados, deverão se inscrever, atentando ao Edital a ser publicado anualmente.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O casal deverá preencher os seguintes requisitos:\nI - ser residente no Município de Araucária;\nII - comprovar situação de baixa renda;\nIII - viver em união estável ou possuir filhos que sejam frutos dessa união;\nIV - estar em conformidade com a Lei Nº 10.406, de janeiro de 2002 - Código Civil - no tocante à capacidade, habilitação e casamento, bem como cumprir os requisitos previstos no art. 1.512, parágrafo único, da mesma Lei.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5°",
+       "kind": "article",
+       "text": "Art. 5° Não haverá custos para os nubentes, nos termos do artigo 1.512,\nParágrafo único, do Código Civil, que assegura a habilitação para o casamento, o registro e a primeira certidão, isentos de selos, emolumentos e custas para pessoas que apresentem declaração de hipossuficiência econômica.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6°",
+       "kind": "article",
+       "text": "Art. 6° O Poder Executivo, poderá, ainda firmar parceiras e outros instrumentos jurídicos previstos em lei, como Sindicatos, escolas profissionalizantes, entidades não governamentais, empresas privadas e órgãos públicos com o objetivo de Lei nº 3.994/2022 - pág. 2/2 propiciar aos noivos serviços de preparação de cabelo e maquiagem, decoração, fotografias, filmagens, \"buffet\", entre outros, desde que pertinentes à realização da cerimônia, sendo autorizada a divulgação do nome e das marcas do parceiro durante o evento.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Esta lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 29 de setembro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.994, de 29 de setembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03993",
+   "short": "Lei 3993/2022",
+   "title": "Lei nº 3.993, de 27 de setembro de 2022",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1436",
+   "first_law": "lei-2022-03993",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-09-30",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2022/1436/lei_3.993-2022.pdf",
+     "sha256": "4a121130f5e1a0cb15df1a0ce0a07c765b351468c5dada119585d528b78eeba7",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.993, DE 27 DE SETEMBRO DE 2022 Autoriza o município de Araucária a instituir a Semana Municipal de Orientação aos Idosos contra fraudes no comércio eletrônico e vare-jista, golpes de internet, empréstimos consig-nados e pessoal.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica autorizado o Município de Araucária a instituir a semana municipal de orientação contra fraudes no comércio eletrônico e varejista, golpes de internet, empréstimo consignado e pessoal; que tem como fundamentos:\nI - a proteção integral da pessoa idosa;\nII - a efetivação do direito à dignidade;\nIII - a não violência, discriminação e negligência contra a pessoa idosa;\nIV - a preservação digna de sua saúde mental, moral, intelectual e financeira;\nV - o repúdio ao tratamento intimidatório despendido ao idoso.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A Semana Municipal de Orientação aos Idosos realizar-se-á preferencialmente de forma anual na semana em que incluir o dia 1º de outubro (Dia Internacional do Idoso).\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A Semana Municipal de Orientação aos Idosos tem o objetivo disseminar informações sobre medidas preventivas e educativas, que contribuam para reeducação da incidência de golpes e fraudes na internet, comércio eletrônico e varejista, empréstimos consignados e pessoal.\n§ 1º A frente educativa prestar-se-á a orientar o público idoso quanto aos riscos, dentre outros, de:\nI - navegação na internet;\nII - aquisição de bens, produtos e serviços por meio de comércio eletrônico e varejista;\nIII - ocorrência de golpes e abusos econômicos contra idosos por ocasião de contratação de empréstimos consignado e pessoal, financiamentos, investimentos e seguros em geral;\nIV - golpes financeiros aplicados por telefone;\nV - emissão e o envio de cartões de crédito não solicitados e estelionatos;\nVI - refinanciamento de empréstimos consignado e pessoal.\n§ 2º A frente preventiva prestar-se-á a orientar o público idoso quanto aos métodos aptos a:\nI - evitar golpes e fraudes no âmbito do comércio eletrônico e varejista;\nII - garantir a segurança do tráfego de dados durante a navegação na internet.\nIII - prevenir contra fraudes e atentados aos idosos, principalmente no tocante às ofertas de empréstimos consignados e pessoais, seguros e financiamentos, oferecidos por meio telefônico e pessoal por bancos, financeiras e fintechs, prática de juros, prazos e condições abusivas de contratação.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º No escopo de atingir os fins colimados por esta norma, poderão ser realizadas palestras e programas de orientação sobre as medidas de proteção e os riscos descritos nesta Lei, com ampla divulgação disseminando informações claras e concisas.\n§ 1º Os materiais e recursos utilizados nesta campanha serão produzidos de forma objetiva, clara e de fácil compreensão pelo público maior de sessenta anos.\n§ 2º As campanhas serão realizadas e divulgadas preferencialmente em locais, espaços e canais utilizados ou frequentados pelo público maior de sessenta anos, nesta cidade, podendo o Poder Público buscar apoio à promoção para a divulgação junto aos meios de comunicação escrita e falada.\n§ 3º Caberá ao Poder Executivo escolher livremente os meios de divulgação, publicidade ou veiculação desta campanha, observado o disposto neste artigo.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º O Poder Público ao buscar a realização de programas de orientação e palestras de que trata o art. 4º, deve preferencialmente contar com a participação de psicólogos, sociólogos, magistrados, advogados, promotores de justiça, professores, militares, delegados, pedagogos e demais profissionais que atuem de forma direta e indireta na prevenção e proteção dos direitos da pessoa idosa.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Visando promover palestras, debates públicos, programas de orientação sobre o assunto e temas correlatos, pode o Poder Público celebrar parcerias com instituições públicas e privadas de ensino superior e técnico, conjuntamente com a colaboração de autoridades, instituições, bem como do Ministério Público, da Ordem dos Advogados do Brasil e demais entidades e órgãos de representação da sociedade civil.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º O Poder Executivo poderá ainda estabelecer convênios e parcerias com a iniciativa privada e com entidades não governamentais a fim de garantir a implementação das atividades previstas e pretendidas para efetividade da semana de orientação aos idosos no município.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 27 de setembro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.993, de 27 de setembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03992",
+   "short": "Lei 3992/2022",
+   "title": "Lei nº 3.992, de 27 de setembro de 2022",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1435",
+   "first_law": "lei-2022-03992",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-09-30",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2022/1435/lei_3.992-2022.pdf",
+     "sha256": "1d7ea4dc8d8d5d1bece9a99a45109ec14b36e52a5d5d144891892271360b6065",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.992, DE 27 DE SETEMBRO DE 2022 Dispõe sobre a instituição do Programa de Aten-dimento aos familiares de surdos e dá outras pro-vidências no Município de Araucária..\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Institui o Programa de Atendimento aos Familiares de Surdos, que objetiva proporcionar a compreensão da linguagem gestual e aprendizagem da Língua Oficial dos Surdos (Lei. 10.436/2002), em consonância com os seguintes objetivos:\nI - criação, desenvolvimento e realização de campanhas educativas que destaquem a importância do aprendizado em Libras para o familiar da criança surda;\nII - formação e capacitação em Libras para os familiares de surdos, de modo a garantir que os mesmos possam ter melhor comunicação;\nIII - a Prefeitura do Município de Araucária, por meio das Unidades Educacionais integrantes da Rede Municipal de Ensino promoverá cursos de aprendizagem da Língua Oficial dos Surdos.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A aprendizagem de Libras do familiar do surdo é condição indispensável para o acesso do familiar responsável pela sua criação aos programas de atendimento social mantidos pela Municipalidade.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º As despesas decorrentes da aplicação desta lei correrão por conta das dotações orçamentárias próprias, suplementadas, se necessário.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei será regulamentada pelo Poder Executivo Municipal, no que couber, para que haja sua fiel execução.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 27 de setembro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.992, de 27 de setembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03991",
+   "short": "Lei 3991/2022",
+   "title": "Lei nº 3.991, de 26 de setembro de 2022",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1433",
+   "first_law": "lei-2022-03991",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-09-28",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2022/1433/lei_3.991-2022.pdf",
+     "sha256": "ebd0316503d26e7bbbce767ffa9654a149fdd01b5254011721b876a74de398a8",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.991, DE 26 DE SETEMBRO DE 2022 Institui no Calendário Oficial do Município de Araucária, o Dia Municipal do Antigomobilista, a ser comemorado anualmente no primeiro domin-go do mês de Outubro, e dá outras providências.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído o Dia Municipal do Antigomobilista, a ser comemorado anualmente, no primeiro domingo do mês de Outubro.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º As comemorações alusivas a esta data farão parte do Calendário Oficial de Araucária.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A sociedade civil organizada poderá realizar eventos em homenagens ao Antigomobilista, a exemplo de exposições de carros antigos restaurados, divulgações por meio de mídias sociais, debates e palestras de conscientização nos clubes, associações e escolas públicas.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 26 de setembro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.991, de 26 de setembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03990",
+   "short": "Lei 3990/2022",
+   "title": "Lei nº 3.990, de 26 de setembro de 2022",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1432",
+   "first_law": "lei-2022-03990",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-09-28",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2022/1432/lei_3.990-2022.pdf",
+     "sha256": "88b29c0ab4b09b1f37d34be4d8043b083f567c5633eade9772ff9212848e8ab2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.990, DE 26 DE SETEMBRO DE 2022 Dispõe sobre o afixamento de cartazes nos Pet Shops, clínicas veterinárias e estabelecimentos do ramo, no Município de Araucária, e dá outras providências.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Todos os pet shops, clínicas veterinárias e estabelecimentos do ramo, no Município de Araucária, devem afixar cartaz que facilite e incentive a adoção de animais, que informe sobre o crime de maus tratos previsto no art. 319 do Código Penal e o disque denúncia - 190.\n§ 1º O cartaz de que trata o \"caput\" deste artigo poderá ser produzido pelo próprio estabelecimento ou advindo de órgãos públicos ou entidades de proteção animal.\n§ 2º Os estabelecimentos poderão promover cartazes com informações a fim de incentivar a doação de rações ou outros produtos à ONGs e protetoras.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º É obrigatório os estabelecimentos comerciais, quando solicitado, aceitar a colocação de cartazes de procura de animais perdidos, sob pena de multa.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 26 de setembro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.990, de 26 de setembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}
