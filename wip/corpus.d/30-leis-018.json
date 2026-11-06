@@ -1,0 +1,2219 @@
+{
+ "country": {
+  "code": "BR-PR-ARAUCARIA",
+  "name": "Araucária",
+  "slug": "brazil-araucaria-city",
+  "lang": "pt",
+  "tz": "America/Sao_Paulo",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Araucária (SAPL)",
+   "email": "sapl@araucaria.pr.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Araucária, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.araucaria.pr.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Araucária, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-06",
+   "licence": "Texts: Câmara Municipal de Araucária, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.araucaria.pr.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "32 acts in this part."
+  }
+ ],
+ "laws": {
+  "lei-2022-03938": {
+   "label": "Lei nº 3.938, de 3 de agosto de 2022",
+   "title": "Dispõe sobre a adoção obrigatória de giz antialérgico, no âmbito da Rede Pública Municipal de Ensino, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2022-08-03",
+   "published": "2022-08-05",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1382",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03936": {
+   "label": "Lei nº 3.936, de 1 de agosto de 2022",
+   "title": "Autoriza o Poder Executivo Municipal a criar no âmbito Municipal o incentivo à prática do jogo de xadrez no Município de Araucária e dá outras providências.",
+   "kind": "law",
+   "enacted": "2022-08-01",
+   "published": "2022-08-04",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1379",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03933": {
+   "label": "Lei nº 3.933, de 21 de julho de 2022",
+   "title": "Declara de Utilidade Pública a Associação de Pais, Mestres e Funcionários (APMF) do Colégio Estadual Guajuvira, conforme especifica.",
+   "kind": "law",
+   "enacted": "2022-07-21",
+   "published": "2022-07-27",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1376",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03932": {
+   "label": "Lei nº 3.932, de 21 de julho de 2022",
+   "title": "Sugere ao Poder Executivo a construção de um Batistério Público Municipal.",
+   "kind": "law",
+   "enacted": "2022-07-21",
+   "published": "2022-07-27",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1375",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03931": {
+   "label": "Lei nº 3.931, de 21 de julho de 2022",
+   "title": "Dispõe sobre a criação do Dia Municipal da Atividade Física no Município de Araucária.",
+   "kind": "law",
+   "enacted": "2022-07-21",
+   "published": "2022-07-27",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1374",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03930": {
+   "label": "Lei nº 3.930, de 20 de julho de 2022",
+   "title": "Regula a venda de carne moída no município de Araucária, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2022-07-20",
+   "published": "2022-07-27",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1373",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03927": {
+   "label": "Lei nº 3.927, de 20 de julho de 2022",
+   "title": "Altera a redação da Lei nº 3.110, de 01 de junho de 2017, visando estender a isenção integral da Tarifa do Transporte Coletivo de Araucária - TRIAR aos Estudantes do Ensino Superior que estudam em Instituições Públicas ou que sejam beneficiários de bolsas de estudo, do PROUNI, do FIES e do SISU, conforme específica.",
+   "kind": "law",
+   "enacted": "2022-07-20",
+   "published": "2022-07-26",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1369",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03926": {
+   "label": "Lei nº 3.926, de 19 de julho de 2022",
+   "title": "Concede isenção do pagamento da tarifa de passageiros do Transporte Público Coletivo Integrado de Araucária / TRIAR - Araucária aos Agentes Censitários e os Recenseadores contratados pelo Instituto Brasileiro de Geografia e Estatística - IBGE para atuarem no Município de Araucária.",
+   "kind": "law",
+   "enacted": "2022-07-19",
+   "published": "2022-07-25",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1368",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03925": {
+   "label": "Lei nº 3.925, de 19 de julho de 2022",
+   "title": "Dispõe sobre a criação do Programa de Saúde Bucal do Idoso e da outras providências",
+   "kind": "law",
+   "enacted": "2022-07-19",
+   "published": "2022-07-27",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1371",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03924": {
+   "label": "Lei nº 3.924, de 11 de julho de 2022",
+   "title": "Autoriza o Poder Executivo a abrir crédito adicional especial no orçamento do Município, com base em anulação parcial de dotação orçamentária, no valor de R$ 30.000,00 (trinta mil reais), na forma em que especifica abaixo.",
+   "kind": "law",
+   "enacted": "2022-07-11",
+   "published": "2022-07-15",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1366",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03922": {
+   "label": "Lei nº 3.922, de 11 de julho de 2022",
+   "title": "Autoriza o Poder Executivo a abrir crédito adicional especial no orçamento do Município, com base em anulação parcial de dotação orçamentária, no valor de R$ 59.227,59 (cinquenta e nove mil, duzentos e vinte e sete reais e cinquenta e nove centavos), na forma em que especifica abaixo.",
+   "kind": "law",
+   "enacted": "2022-07-11",
+   "published": "2022-07-13",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1361",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03921": {
+   "label": "Lei nº 3.921, de 11 de julho de 2022",
+   "title": "Transfere imóveis, por doação, de propriedade do Município de Araucária para a Companhia Municipal de Habitação de Araucária - COHAB - Araucária, conforme especifica.",
+   "kind": "law",
+   "enacted": "2022-07-11",
+   "published": "2022-07-15",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1364",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03920": {
+   "label": "Lei nº 3.920, de 11 de julho de 2022",
+   "title": "Dispõe sobre as Zonas Especiais de Interesse Social - ZEIS, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2022-07-11",
+   "published": "2022-07-14",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1363",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03919": {
+   "label": "Lei nº 3.919, de 7 de julho de 2022",
+   "title": "Estabelece diretrizes para a implantação do Programa Municipal de Prevenção e Controle de Hipertensão Arterial Infantil Escolar - \"Melhor Pressão\", no âmbito da Rede Pública Municipal de Educação Básica do Município de Araucária, na forma que indica.",
+   "kind": "law",
+   "enacted": "2022-07-07",
+   "published": "2022-07-12",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1362",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03918": {
+   "label": "Lei nº 3.918, de 6 de julho de 2022",
+   "title": "Autoriza o Poder Executivo Municipal a contratar operação de crédito com a Caixa Econômica Federal, com a garantia da União e/ou do Fundo de Participação dos Municípios e dá outras providências.",
+   "kind": "law",
+   "enacted": "2022-07-06",
+   "published": "2022-07-06",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1354",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03917": {
+   "label": "Lei nº 3.917, de 5 de julho de 2022",
+   "title": "Dispõe sobre a obrigatoriedade da divulgação da Central de Atendimento à Mulher (Disque 180) e do Serviço de Denúncia de Violações aos Direitos Humanos (Disque 100) nos estabelecimentos de acesso ao público no Município de Araucária.",
+   "kind": "law",
+   "enacted": "2022-07-05",
+   "published": "2022-07-08",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1356",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03916": {
+   "label": "Lei nº 3.916, de 5 de julho de 2022",
+   "title": "Dispõe sobre a obrigatoriedade do hasteamento de Bandeiras e da execução do Hino Municipal de Araucária nas escolas de todos os níveis de ensino deste Município.",
+   "kind": "law",
+   "enacted": "2022-07-05",
+   "published": "2022-07-08",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1355",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03914": {
+   "label": "Lei nº 3.914, de 24 de junho de 2022",
+   "title": "Dispõe sobre a criação do Programa \"IDADE NOVA\" e dá outras providências.",
+   "kind": "law",
+   "enacted": "2022-06-24",
+   "published": "2022-06-28",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1351",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03913": {
+   "label": "Lei nº 3.913, de 23 de junho de 2022",
+   "title": "Dispõe sobre a implementação do \"Programa Educacional para a Prática de Educação Física Adaptada para Estudantes com Deficiência\".",
+   "kind": "law",
+   "enacted": "2022-06-23",
+   "published": "2022-06-28",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1350",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03912": {
+   "label": "Lei nº 3.912, de 23 de junho de 2022",
+   "title": "Autoriza o Poder Executivo a criar o \"Programa Brigadas\" nas escolas e prédios públicos do município, visando ações ordenadas de enfrentamentos de situações emergências para garantir a segurança da população nos estabelecimentos.",
+   "kind": "law",
+   "enacted": "2022-06-23",
+   "published": "2022-06-28",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1349",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03908": {
+   "label": "Lei nº 3.908, de 20 de junho de 2022",
+   "title": "Denomina \"Tião Calado\" o campo localizado no Jardim Tropical.",
+   "kind": "law",
+   "enacted": "2022-06-20",
+   "published": "2022-06-23",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1348",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03907": {
+   "label": "Lei nº 3.907, de 15 de junho de 2022",
+   "title": "Declara de Utilidade Pública a Organização Nacional Pró-Comunidade - ONPC, conforme especifica.",
+   "kind": "law",
+   "enacted": "2022-06-15",
+   "published": "2022-06-22",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1347",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03906": {
+   "label": "Lei nº 3.906, de 13 de junho de 2022",
+   "title": "Autoriza o Poder Executivo construir uma pista de corrida para carrinho de rolimã no município de Araucária, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2022-06-13",
+   "published": "2022-06-23",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1346",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03905": {
+   "label": "Lei nº 3.905, de 13 de junho de 2022",
+   "title": "Dispõe sobre a instituição da Semana de Conscientização sobre Mudanças Climáticas.",
+   "kind": "law",
+   "enacted": "2022-06-13",
+   "published": "2022-06-21",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1345",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03903": {
+   "label": "Lei nº 3.903, de 13 de junho de 2022",
+   "title": "Denomina de Leonarda Furman Olbre, logradouro público do Município de Araucária, conforme especifica.",
+   "kind": "law",
+   "enacted": "2022-06-13",
+   "published": "2022-06-20",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1341",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03902": {
+   "label": "Lei nº 3.902, de 13 de junho de 2022",
+   "title": "Autoriza o Poder Executivo a abrir crédito adicional especial no orçamento do Município, com base em anulação parcial de dotação orçamentária, no valor de R$ 20.000,00 (vinte mil reais), na forma em que especifica abaixo.",
+   "kind": "law",
+   "enacted": "2022-06-13",
+   "published": "2022-06-20",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1340",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03901": {
+   "label": "Lei nº 3.901, de 13 de junho de 2022",
+   "title": "Autoriza o Poder Executivo a abrir crédito adicional especial no orçamento do Município, com base em anulação parcial de dotação orçamentária, no valor de R$ 3.000,00 (três mil reais), na forma em que especifica abaixo.",
+   "kind": "law",
+   "enacted": "2022-06-13",
+   "published": "2022-06-20",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1344",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03899": {
+   "label": "Lei nº 3.899, de 10 de junho de 2022",
+   "title": "Ratifica a 4ª Alteração e Consolidação do Contrato do Consórcio Metropolitano de Saúde e Assistência Social do Paraná - COMESP e autoriza a permanência do Município de Araucária no agora denominado CONSÓRCIO METROPOLITANO DE SERVIÇOS DO PARANÁ - COMESP e dá outras providências.",
+   "kind": "law",
+   "enacted": "2022-06-10",
+   "published": "2022-06-20",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1338",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03898": {
+   "label": "Lei nº 3.898, de 9 de junho de 2022",
+   "title": "Autoriza o Poder Executivo Municipal a conceder reposição salarial de 16% (dezesseis por cento) aos servidores do Poder Executivo, da Administração direta e indireta, e do Poder Legislativo, conforme especifica.",
+   "kind": "law",
+   "enacted": "2022-06-09",
+   "published": "2022-06-09",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1336",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03893": {
+   "label": "Lei nº 3.893, de 1 de junho de 2022",
+   "title": "Autoriza o Poder Executivo a criar o Parque Municipal de Eventos e dá outras providências.",
+   "kind": "law",
+   "enacted": "2022-06-01",
+   "published": "2022-06-06",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1333",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03891": {
+   "label": "Lei nº 3.891, de 1 de junho de 2022",
+   "title": "Concede o título de Cidadão Honorário do Município de Araucária ao Senhor João Bosco da Silva, conforme específica.",
+   "kind": "law",
+   "enacted": "2022-06-01",
+   "published": "2022-06-06",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1331",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03890": {
+   "label": "Lei nº 3.890, de 1 de junho de 2022",
+   "title": "Autoriza o Poder Executivo Municipal a criar o Programa Guarda Mirim no Município de Araucária e dá outras providências.",
+   "kind": "law",
+   "enacted": "2022-06-01",
+   "published": "2022-06-03",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1330",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2022-03938",
+   "short": "Lei 3938/2022",
+   "title": "Lei nº 3.938, de 3 de agosto de 2022",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1382",
+   "first_law": "lei-2022-03938",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-08-05",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2022/1382/lei_3.938-2022.pdf",
+     "sha256": "79b310761eb0c0eb25d6740cb6c909625491de7f3cf0bcdb001ef4e52ecb5fe3",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.938, DE 03 DE AGOSTO DE 2022 Dispõe sobre a adoção obrigatória de giz antia-lérgico, no âmbito da Rede Pública Municipal de Ensino, e dá outras providências.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica estabelecida a adoção obrigatória de giz antialérgico nas salas de aula das escolas integrantes da Rede Pública Municipal de Ensino.\nParágrafo único. Fica estabelecido prazo de 60 (sessenta) dias para a adoção do disposto nesta Lei, sendo que a partir de então passa a ser proibido o emprego de giz de gesso nas escolas de que trata o \"caput\" desta lei.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Poder Executivo regulamentará a presente lei, no que couber, no prazo máximo de 30 (trinta) dias, contados da data de sua publicação.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 03 de agosto de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.938, de 3 de agosto de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03936",
+   "short": "Lei 3936/2022",
+   "title": "Lei nº 3.936, de 1 de agosto de 2022",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1379",
+   "first_law": "lei-2022-03936",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-08-04",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2022/1379/lei_3.936-2022.pdf",
+     "sha256": "5f9d93e98969710a694af7ebe8eb82fc6a9427192b3489a3f34a949680aba19c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.936, DE 01 DE AGOSTO DE 2022 Autoriza o Poder Executivo Municipal a in-centivar a prática do jogo de xadrez no Municí-pio de Araucária e dá outras providências.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° Fica autorizado o Poder Executivo Municipal a criar, no âmbito do Município de Araucária, o Incentivo à Aprendizagem do Jogo de Xadrez, na rede pública municipal de ensino.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Incentivo à Aprendizagem do Jogo de Xadrez consistirá em um conjunto de ações do Poder Executivo Municipal junto à escola pública visando:\nI - promover o ensino e estimular a prática do jogo de xadrez na escola pública do Município de Araucária;\nII - promover ampla divulgação, junto às escolas públicas municipais, dos benefícios e vantagens da prática do jogo de xadrez no desenvolvimento do raciocínio por parte de seus praticantes.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Para a consecução dos objetivos do Incentivo à Aprendizagem do Jogo de Xadrez, o Poder Executivo Municipal poderá:\nI - firmar convênios com clubes, associações e federações que pratiquem a atividade do jogo de xadrez, para a promoção do ensino e difusão da prática do jogo de xadrez na escola pública municipal;\nII - buscar apoio junto à iniciativa privada para patrocínio de campeonatos entre os alunos da rede pública municipal;\nIII - firmar convênios com organizações não governamentais legalmente instituídas, visando à implementação de projetos para a promoção, ensino e difusão do jogo de xadrez voltado para as comunidades do Município;\nIV - realizar campanha de divulgação dos benefícios da prática do jogo de xadrez como ferramenta pedagógica junto aos pais dos alunos da rede pública municipal de ensino.\nLei nº 3.936/2022 - pág. 2/2\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O Poder Executivo Municipal poderá promover eventos, cursos e torneios de xadrez anualmente, convidando a participar, sempre que possível, alunos e professores da rede pública municipal de ensino, de municípios vizinhos.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 01 de agosto de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.936, de 1 de agosto de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03933",
+   "short": "Lei 3933/2022",
+   "title": "Lei nº 3.933, de 21 de julho de 2022",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1376",
+   "first_law": "lei-2022-03933",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-07-27",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2022/1376/lei_3.933-2022.pdf",
+     "sha256": "9fd0cb2939642a693bf78c6cb54869d68f54bc38e075db2316844537ae2a3c4f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.933, DE 21 DE JULHO DE 2022 Declara de Utilidade Pública a Associação de Pais, Mestres e Funcionários (APMF) do Colégio Estadual Guajuvira, conforme especifica.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° Declara de Utilidade Pública a Associação de Pais, Mestres e Funcionários (APMF) do Colégio Estadual Guajuvira, entidade sem fins lucrativos, inscrita no CNPJ sob o nº 04.577.587/0001-57 com sede na Rua DT - 203, nº 251, Bairro Guajuvira, no Município de Araucária, Estado do Paraná, registrada em 28 de junho de 2001.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A entidade a que se refere esta Lei, salvo por motivo justo, a critério do Chefe do Poder Executivo, deverá apresentar em cada exercício, ao Prefeito, relatório circunstanciado dos serviços prestados à coletividade araucariense, no ano precedente, no setor definido pelo seu Estatuto Social.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Cessarão os efeitos da declaração de utilidade pública se a entidade:\na) deixar de apresentar o relatório dos serviços prestados à coletividade por mais de 12 (doze) meses;\nb) substituir os fins previstos nos seus estatutos sem prévio conhecimento do Executivo Municipal, cuja alteração, todavia, não poderá modificar os objetivos do Estatuto originário;\nc) alterar sua denominação dentro de 1 (um) ano e, após ocorrido o prazo, se pretender fazê-lo, deverá providenciar a averbação junto ao Cartório competente, bem como comunicar à Secretaria Municipal à qual deve prestação de contas;\nd) passar a remunerar membros de sua Diretoria pelo exercício específico de suas funções;\ne) distribuir lucros, vantagens ou bonificações a dirigentes, associados ou mantenedores, sob qualquer forma;\nf) deixar de destinar a totalidade das rendas apuradas ao atendimento de finalidades previstas nos seus estatutos.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 21 de julho de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.933, de 21 de julho de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03932",
+   "short": "Lei 3932/2022",
+   "title": "Lei nº 3.932, de 21 de julho de 2022",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1375",
+   "first_law": "lei-2022-03932",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-07-27",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2022/1375/lei_3.932-2022.pdf",
+     "sha256": "b25029e280c10505dbcec23cc450b1793fef168787bdd777ca06203ac8683075",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.932, DE 21 DE JULHO DE 2022 Autoriza o Poder Executivo a construir um Batistério Público Municipal.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° Este projeto de Lei autoriza que o Poder Executivo construa um tanque batismal (batistério) em um espaço público a ser definido pelo Poder Executivo Municipal.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º No espaço destinado à construção do batistério deverá ter benfeitorias como:\nI - Vestiários e sanitários femininos e masculinos que serão utilizados para troca de vestimenta;\nII - Iluminação;\nIII- Estacionamento.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O Batistério Público Municipal destinar-se-á de forma gratuita aos cerimoniais de batismo das diversas igrejas cristãs, que dele quiserem fazer uso.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º A construção do Batistério Público Municipal poderá ser realizada em parceria público-privada.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Fica o poder executivo autorizado em regulamentar a forma que será organizado o espaço.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Esta Lei entra em vigor na data da sua publicação.\nPrefeitura do Município de Araucária, 21 de julho de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.932, de 21 de julho de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03931",
+   "short": "Lei 3931/2022",
+   "title": "Lei nº 3.931, de 21 de julho de 2022",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1374",
+   "first_law": "lei-2022-03931",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-07-27",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2022/1374/lei_3.931-2022.pdf",
+     "sha256": "7828314d7c981b01eefb33400f3ef397252b324d7877da5a7d16c2cb16e1ca47",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.931, DE 21 DE JULHO DE 2022 Dispõe sobre a criação do dia municipal da ati-vidade física no Município de Araucária-PR.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° Fica instituído o Dia Municipal da Atividade Física no âmbito do Município de Araucária, que será comemorado anualmente de maneira simbólica, no dia seis de maio.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Dia Municipal da Atividade Física tem como objetivo:\nI - Conscientizar a importância da prática de atividades físicas regularmente de forma orientada e sistematizada;\nII - Promover a melhora dos quadros de ansiedade, depressão dentre outros transtornos psicossociais;\nIII - Promover a redução dos riscos de desenvolvimento de enfermidades cardiovasculares, como infarto, acidente vascular cerebral (AVC) e hipertensão.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O Dia Municipal da Atividade Física será organizado pela Secretaria Municipal de Esporte e Lazer, podendo realizar parcerias com entidades e profissionais atuantes na prática desportiva, como sindicatos, academias, estúdios, personal trainers, universidades, entre outros.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta lei entra em vigor na data da sua publicação.\nPrefeitura do Município de Araucária, 21 de julho de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.931, de 21 de julho de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03930",
+   "short": "Lei 3930/2022",
+   "title": "Lei nº 3.930, de 20 de julho de 2022",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1373",
+   "first_law": "lei-2022-03930",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-07-27",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2022/1373/lei_3.930-2022.pdf",
+     "sha256": "a6f59431d74e2eecaf95a25c5c5036a166d6e80631ea61e977ce4e6a2775baaf",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.930, DE 20 DE JULHO DE 2022 Regula a venda de carne moída no município de Araucária, e dá outras providências.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° É dever dos estabelecimentos comerciais que realizem a comercialização direta de carne moída ao consumidor, quando solicitado, promover a moagem de qualquer tipo de carne na presença do consumidor.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O descumprimento do disposto nesta Lei sujeita os infratores às sanções previstas nas Leis Federais n° 6.437/1977 e n° 8.078/1990.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Essa Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 20 de julho de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.930, de 20 de julho de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03927",
+   "short": "Lei 3927/2022",
+   "title": "Lei nº 3.927, de 20 de julho de 2022",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1369",
+   "first_law": "lei-2022-03927",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-07-26",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2022/1369/lei_3.927-2022.pdf",
+     "sha256": "7142bc9e0cf29c3a17eba5943927dcfd0eac2fc7c635d4fb0c8e17a77cd26514",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.927, DE 20 DE JULHO DE 2022 Altera a redação da Lei nº 3.110, de 01 de ju-nho de 2017, visando estender a isenção inte-gral da Tarifa do Transporte Coletivo de Arau-cária - TRIAR aos Estudantes do Ensino Supe-rior que estudam em Instituições Públicas ou que sejam beneficiários de bolsas de estudo, do PROUNI, do FIES e do SISU, conforme es-pecífica.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° Altera a redação da ementa da Lei nº 3.110, de 01 de junho de 2017, que passa a viger com a seguinte redação:\n\"Concede isenção integral do pagamento da tarifa do Transporte Público Coletivo de Araucária - TRIAR aos estudantes da educação infantil, do ensino fundamental, do ensino médio e do ensino superior, e dá outras providências.\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Altera o caput do art. 1º da Lei nº 3.110, de 01 de junho de 2017, e acresce os incisos I, II e III, com a seguinte redação:\n\"Art. 1º Fica concedida isenção integral do pagamento da tarifa do Transporte Público Coletivo de Araucária - TRIAR aos seguintes estudantes:\nI - Alunos da educação infantil, do ensino fundamental e do ensino médio, regularmente matriculados nas instituições públicas de ensino no Município de Araucária;\nII - Alunos do Ensino Superior presencial, residentes no Município de Araucária, que estudam em Instituições Públicas ou que sejam beneficiários de bolsas de estudos, do Programa Universidade para Todos - PROUNI, do Financiamento Estudantil - FIES do Governo Federal ou do Sistema de Seleção Unificada - SISU;\nIII - Alunos do Ensino Superior presencial em unidades de ensino situadas no Município de Araucária, que estudam em Instituições Públicas ou que sejam beneficiários de bolsas de estudos, do Programa Projeto de Lei nº 2.480/2022 - pág. 2/2 Universidade para Todos - PROUNI, do Financiamento Estudantil - FIES do Governo Federal ou do Sistema de Seleção Unificada - SISU.\"\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Altera o caput do art. 2º, da Lei nº 3.110, de 01 de junho de 2017, e acresce-lhe os §§ 3º e 4º, com a seguinte redação:\n\"Art. 2º A isenção de que trata esta Lei vigerá para o período de matrícula devidamente comprovada pelo beneficiário, podendo ser renovada semestralmente ou anualmente, conforme o caso.\n..........................\n§ 3º A gratuidade a que se refere o caput deste artigo será concedida mediante a utilização de Bilhete Eletrônico do TRIAR, ficando a Unidade de Gerência do Transporte Coletivo responsável por realizar o credenciamento dos estudantes que comprovarem vínculo e frequência com a instituição de ensino.\n§ 4º Os isentos por esta lei estarão sujeitos ao sistema de biometria facial, implantado nos equipamentos de acesso da rede de transporte coletivo municipal.\"\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º As despesas decorrentes desta Lei serão suportadas no orçamento próprio consignado para o transporte público coletivo urbano do Município, já autorizada a alocação de recursos pelo art. 3º da Lei nº 3.110, de 01 de junho de 2017.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entrará em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 20 de julho de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.927, de 20 de julho de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03926",
+   "short": "Lei 3926/2022",
+   "title": "Lei nº 3.926, de 19 de julho de 2022",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1368",
+   "first_law": "lei-2022-03926",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-07-25",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2022/1368/lei_3.926-2022.pdf",
+     "sha256": "5e3f79c0f0228a67956a1214dab04f53ed45f7db99e1a22c08d2c34d7f4c3e3a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.926, DE 19 DE JULHO DE 2022 Concede isenção do pagamento da tarifa de passageiros do Transporte Público Coletivo In-tegrado de Araucária / TRIAR - Araucária aos Agentes Censitários e os Recenseadores con-tratados pelo Instituto Brasileiro de Geografia e Estatística - IBGE para atuarem no Município de Araucária.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° Ficam isentados do pagamento da tarifa de passageiros do Transporte Público Coletivo Integrado de Araucária / TRIAR - Araucária os Agentes Censitários e os Recenseadores contratados pelo Instituto Brasileiro de Geografia e Estatística - IBGE para atuarem no Município de Araucária, pelo seguinte período:\nI - Agentes Censitários: entre 01/07/2022 a 30/11/2022; e\nII - Recenseadores: entre 01/07/2022 a 31/10/2022.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Para a obtenção da isenção, o interessado deverá requerer à Gerência do Transporte Coletivo de Araucária a emissão do Cartão TRIAR, comprovando a sua contratação pelo IBGE.\nParágrafo único. A Prefeitura de Araucária deverá disponibilizar meios eletrônicos para o interessado requerer a isenção de que trata esta Lei, podendo exigir, ainda, a identificação biométrica para controle de passagens.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Para cobrir a isenção de que trata esta Lei, serão utilizados recursos próprios da Gerência de Transporte Coletivo.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 19 de julho de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.926, de 19 de julho de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03925",
+   "short": "Lei 3925/2022",
+   "title": "Lei nº 3.925, de 19 de julho de 2022",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1371",
+   "first_law": "lei-2022-03925",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-07-27",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2022/1371/lei_3.925-2022.pdf",
+     "sha256": "d158e3f28470fe55f4a8d8f230575592fcff497b62d2c3d32cb8eaea2b0ddf36",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.925, DE 19 DE JULHO DE 2022 Dispõe sobre a criação do Programa de Saúde Bucal do Idoso e dá outras providências.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1°Fica criado o Programa de Saúde Bucal do Idoso no âmbito do Município de Araucária - PR.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Programa de Saúde Bucal do Idoso objetiva o diagnóstico bucal preventivo, tratamento clínico odontológico e prótese.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Caberá ao Poder Executivo estabelecer a estrutura e as diretrizes do Programa de Saúde Bucal tendo como o principal objetivo a prevenção de doenças bucais.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Fica o Poder Executivo autorizado a celebrar convênios com outros municípios e com iniciativa privada, parcerias e contratos, visando a implantação e implementação do Programa objeto desta Lei.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º As despesas decorrentes da implantação e implementação do Programa de Saúde Bucal do Idoso, correrão por conta de despesas orçamentárias próprias, suplementadas se necessárias.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º O Poder Executivo regulamentará a presente Lei no prazo de 60 (sessenta) dias a contar da data de sua publicação.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 19 de julho de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.925, de 19 de julho de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03924",
+   "short": "Lei 3924/2022",
+   "title": "Lei nº 3.924, de 11 de julho de 2022",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1366",
+   "first_law": "lei-2022-03924",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-07-15",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2022/1366/lei_3.924-2022.pdf",
+     "sha256": "02c7fcb5b806a82e9654f26866696e24ca8c6fd322f83f0e49010e7500306c64",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.924, DE 11 DE JULHO DE 2022 Autoriza o Poder Executivo a abrir crédito adici-onal especial no orçamento do Município, com base em anulação parcial de dotação orçamen-tária, no valor de R$ 30.000,00 (trinta mil re-ais), na forma em que especifica abaixo.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° O Poder Executivo Municipal fica autorizado a abrir crédito adicional especial, com base em anulação parcial, no valor de R$ 30.000,00 (trinta mil reais), para criação no exercício financeiro de 2022 da(s) seguinte(s) dotação(ões) orçamentária(s):\nCRÉDITO ADICIONAL ESPECIAL Secretaria Municipal de Agricultura e Abastecimento Unidade Orçamentária:\n13.001 Gabinete do Secretário - Smag Funcional Programática:\n13.001.0020.0605.0007.2131 Atividade:Manter o quadro funcional de servidores Elemento de Despesa Fonte de Recurso Valor 3390140000 - Diárias - civil 01000 - Recursos Ordinários (Livres)- Exercício Corrente R$ 30.000,00 VALOR TOTAL DA SUPLEMENTAÇÃO: R$ 30.000,00\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Para dar cobertura ao(s) crédito(s) indicado(s) no artigo anterior será(ão) anulada(s) parcialmente a(s) seguinte(s) dotação(ões) especificada(s):\nANULAÇÃO DE DOTAÇÃO Secretaria Municipal de Agricultura e Abastecimento Unidade Orçamentária:\n13.001 Gabinete do Secretário - Smag Funcional Programática:\n13.001.0020.0605.0007.2131 Atividade: Manter o quadro funcional de servidores Elemento de Despesa Fonte de Recurso Valor 3190110000 - Vencimentos e vantagens fixas - pessoal civil 01000 - Recursos Ordinários (Livres)- Exercício Corrente R$ 30.000,00 VALOR TOTAL DA ANULAÇÃO: R$ 30.000,00 Projeto de Lei nº 2.464/2022 - pág. 2/2\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O crédito adicional especial, a ser aberto na conformidade desta lei, terá vigência até 31 de Dezembro de 2022.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 11 de julho de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.924, de 11 de julho de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03922",
+   "short": "Lei 3922/2022",
+   "title": "Lei nº 3.922, de 11 de julho de 2022",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1361",
+   "first_law": "lei-2022-03922",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-07-13",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2022/1361/lei_3.922-2022.pdf",
+     "sha256": "e423a1ee1428a5ea47fa1cd6d18dc557282789b36e1a026a70f9794ca9bdb542",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.922, DE 11 DE JULHO DE 2022 Autoriza o Poder Executivo a abrir crédito adici-onal especial no orçamento do Município, com base em anulação parcial de dotação orçamen-tária, no valor de R$ 59.227,59 (cinquenta e nove mil, duzentos e vinte e sete reais e cin-quenta e nove centavos), na forma em que es-pecifica abaixo.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° O Poder Executivo Municipal fica autorizado a abrir crédito adicional especial, com base em anulação parcial, no valor de R$ 59.227,59 (cinquenta e nove mil, duzentos e vinte e sete reais e cinquenta e nove centavos), para criação no exercício financeiro de 2022 da(s) seguinte(s) dotação(ões) orçamentária(s):\nCRÉDITO ADICIONAL ESPECIAL Secretaria Municipal de Esporte e Lazer Unidade Orçamentária:\n19.001 Gabinete do Secretário - Smel Funcional Programática:\n19.001.0027.0812.0004.1184 Projeto:Construir, reformar ou ampliar unidades Poliesporti-vas Elemento de Despesa Fonte de Recurso Valor 4422930000 - Indenizações e restituições 01000 - Recursos Ordinários (Livres)- Exercício Corrente R$ 59.227,59 VALOR TOTAL DA SUPLEMENTAÇÃO: R$ 59.227,59\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Para dar cobertura ao(s) crédito(s) indicado(s) no artigo anterior será(ão) anulada(s) parcialmente a(s) seguinte(s) dotação(ões) especificada(s):\nANULAÇÃO DE DOTAÇÃO Secretaria Municipal de Esporte e Lazer Unidade Orçamentária:\n19.001 Gabinete do Secretário - Smel Funcional Programática:\n19.001.0027.0812.0004.1184 Projeto: Construir, reformar ou ampliar unidades Poliesporti-vas Elemento de Despesa Fonte de Recurso Valor 4490510000 - Obras e insta-lações 01000 - Recursos Ordinários (Livres)- Exercício Corrente R$ 59.227,59 VALOR TOTAL DA ANULAÇÃO: R$ 59.227,59 Projeto de Lei nº 2.460/2022 - pág. 2/2\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O crédito adicional especial, a ser aberto na conformidade desta lei, terá vigência até 31 de Dezembro de 2022.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 11 de julho de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.922, de 11 de julho de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03921",
+   "short": "Lei 3921/2022",
+   "title": "Lei nº 3.921, de 11 de julho de 2022",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1364",
+   "first_law": "lei-2022-03921",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-07-15",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2022/1364/lei_3.921-2022.pdf",
+     "sha256": "e4bdbf7a15c2111bada4f71c23ce3068abd2109b2acf76ffa95ef7a8a97a85f6",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.921, DE 11 DE JULHO DE 2022 Transfere imóveis, por doação, de propriedade do Município de Araucária para a Companhia Municipal de Habitação de Araucária - COHAB - Araucária, conforme especifica.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° Fica o Executivo Municipal autorizado a transferir, por doação, para fins de integrar recursos para a Companhia Municipal de Habitação de Araucária - COHAB - Araucária, criada pela Lei nº 1.559, de 19 de abril de 2005, alterada pelas Leis Municipais n°s 1.575, de 04 de julho de 2005; 1.640, de 18 de maio de 2006; e 2.008, de 10 de julho de 2009, os lotes de terreno urbano de patrimônio do Município, abaixo especificados:\nI - O lote de terreno urbano sob nº 8 (oito) da quadra nº 8 (oito) da Planta JARDIM PETRÓPOLIS, com a área de 352,00 m² (trezentos e cinquenta e dois metros quadrados), confrontando-se: pela frente, com a Rua Irmã Elizabeth Werka e córrego de divisa; pelo lado direito, em 30,00 metros, com o lote nº 7; aos fundos, em 12,00 metros, com o lote nº 16; e, pelo lado esquerdo, em 28,00 metros, com terras de Arnaldo Pereira de Souza, conforme matrícula nº 3.499 do Cartório de Registro de Imóveis de Araucária.\nII - O lote de terreno urbano sob nº 7 (sete) da quadra nº 8 (oito) da Planta JARDIM PETRÓPOLIS, com a área de 360,00 m² (trezentos e sessenta metros quadrados), confrontando-se: pela frente, em 12,00 metros, com a Rua Irmã Elizabeth Werka; pelo lado direito, em 30,00 metros, com o lote nº 6; aos fundos, em 12,00 metros, com o lote nº 15; e, pelo lado esquerdo, em 30,00 metros, com o lote nº 8, conforme matrícula nº 3.500 do Cartório de Registro de Imóveis de Araucária.\nIII - O lote de terreno urbano sob nº 6 (seis) da quadra nº 8 (oito) da Planta JARDIM PETRÓPOLIS, com a área de 360,00 m² (trezentos e sessenta metros quadrados), confrontando-se: pela frente, em 12,00 metros, com a Rua Irmã Elizabeth Werka; pelo lado direito, em 30,00 metros, com o lote nº 5; aos fundos, em 12,00 metros, com o lote nº 14; e, pelo lado esquerdo, em 30,00 metros, com o lote nº 7, conforme matrícula nº 3.501 do Cartório de Registro de Imóveis de Araucária.\nIV - O lote de terreno urbano sob denominação \"A4-K\" com a área de 525,00 m² (quinhentos e vinte e cinco metros quadrados) da Planta de Subdivisão de João Bruno Schaikoski, aprovada pela Prefeitura Municipal de Araucária em 01/08/91, confrontando-se: pela frente em 12,50 metros com a Rua Rosália Kaminski, pelo lado direito em 42,00 metros com os lotes A4-J e A4-G, pelos fundos em 12,50 metros com o Projeto de Lei nº 2.455/2022 - pág. 2/2 lote A4-F e finalmente pelo lado esquerdo em 42,00 metros com o lote A7, conforme matrícula nº 20.183 do Cartório de Registro de Imóveis de Araucária.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2°",
+       "kind": "article",
+       "text": "Art. 2° O Chefe do Poder Executivo fica autorizado a desafetar os lotes de terrenos urbanos transferidos, na eventualidade de estarem sujeitos à destinação específica.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° Os imóveis aludidos nesta Lei serão utilizados pela Companhia Municipal de Habitação Araucária para os fins previstos na referida Lei n° 1.559, de 19 de abril de 2005 e alterações.\nParágrafo único. Os lotes doados reverterão automaticamente ao domínio do Município se, a qualquer tempo, for modificada a sua destinação.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4°",
+       "kind": "article",
+       "text": "Art. 4° Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 11 de julho de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.921, de 11 de julho de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03920",
+   "short": "Lei 3920/2022",
+   "title": "Lei nº 3.920, de 11 de julho de 2022",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1363",
+   "first_law": "lei-2022-03920",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-07-14",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2022/1363/lei_3.920-2022.pdf",
+     "sha256": "c12dc0ed09a7aa71ebeca9bc5b14d49b46bb478532f82db5e3d597b7cd25613a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.920, DE 11 DE JULHO DE 2022 Dispõe sobre as Zonas Especiais de Interesse Social - ZEIS, e dá outras providências.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "## CAPÍTULO I DAS DISPOSIÇÕES INICIAIS\n## Seção I - DAS ZONAS ESPECIAIS DE INTERESSE SOCIAL\nArt. 1°A presente Lei regulamenta o instrumento de Zonas Especiais de Interesse Social (ZEIS), em atendimento ao disposto nos artigos 88 a 90 da Lei Complementar nº 19/2019, que dispõe sobre o Plano Diretor de Araucária, nos artigos 131 e 132 da Lei Complementar nº 25/2020, que dispõe sobre o Zoneamento de Uso e Ocupação do Solo e na Lei Federal nº 10.257/2001, que trata do Estatuto da Cidade.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º As ZEIS são parcelas urbanas destinadas à regularização fundiária e à produção de habitação de interesse social, sujeitas a regras próprias de parcelamento, uso e ocupação do solo, podendo ser de 2 (dois) tipos distintos:\nI - ZEIS Tipo I - Regularização: área ou imóvel urbano de propriedade pública ou privada, ocupada irregularmente por uso predominantemente residencial por população de baixa renda, passível de regularização, parcelamento, uso e ocupação do solo de acordo com parâmetros estabelecidos por plano urbanístico específico de cada área;\nII - ZEIS Tipo II - Produção de Habitação de Interesse Social e Loteamentos Sociais: área urbana de propriedade pública ou privada, não ocupada, passível de parcelamento, uso e ocupação por habitação de interesse social, visando o atendimento da função social da propriedade de acordo com parâmetros estabelecidos por esta Lei.\n§ 1º A definição de parâmetros para ZEIS deverá considerar diretrizes viárias e de desenvolvimento territorial estabelecidas pelo órgão gestor municipal de mobilidade e órgão gestor municipal de planejamento.\n§ 2º Poderão ser incorporados ao limite das ZEIS Tipo I, imóveis com solo urbano não edificado, subutilizado ou não utilizado situados em áreas contíguas ou próximas à área ocupada irregularmente, com o objetivo de promover habitação de interesse social destinada exclusivamente ao reassentamento de famílias, preferencialmente da própria ZEIS, que estejam em área de risco, em área não edificante ou sob intervenção urbanística.\n§ 3º Os empreendimentos desenvolvidos nas áreas de que trata o § 2º deste artigo deverão ser aprovados de acordo com os parâmetros urbanísticos estabelecidos para a classificação aplicável de ZEIS Tipo II mais próxima à área.\n§ 4º Em áreas com declividade acima de 30% (trinta por cento) ou com limitações ambientais, poderão ser estabelecidos quadras, lotes ou sublotes com área superior à máxima, ficando a área útil da quadra limitada às dimensões estabelecidas pela Lei do Parcelamento Municipal e a área útil do lote ou sublote limitada às dimensões estabelecidas no Anexo I desta Lei.\n§ 5º Nas ZEIS Tipo I, os lotes destinados ou ocupados por atividades comunitárias do interesse da comunidade poderão ser regularizados com as dimensões consolidadas.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Para efeitos desta Lei entende-se por:\nI - Habitação Unifamiliar: edificação isolada destinada à moradia, com apenas 01 (uma) unidade habitacional por lote;\nII - Habitação Multifamiliar: destinada à moradia coletiva, subdividida em:\na) Condomínio Habitacional Horizontal: corresponde aos conjuntos de unidades habitacionais autônomas dispostas em série, paralelas ou transversais ao alinhamento predial, que determinam o surgimento de matrículas individualizadas, vinculadas à matrícula original do imóvel, com ou sem áreas internas comuns;\nb) Condomínio Habitacional Vertical: edificações que comportam 02 (duas) ou mais unidades residenciais autônomas, dispostas verticalmente, com áreas de acesso e de circulação interna comuns, instaladas em uma ou mais torres, dentro de um único imóvel;\nIII - Habitação de Interesse Social (HIS): aquela com condições adequadas de habitabilidade, destinada à população de baixa renda, que atenda aos padrões técnicos definidos pelo Plano Local de Habitação de Interesse Social - PLHIS e aos requisitos estabelecidos na Política Nacional de Habitação;\nIV - Loteamento Social: subdivisão da gleba em lotes destinados a edificação para população de baixa renda, com abertura de novas vias de circulação, de logradouros públicos ou prolongamento, modificação ou ampliação das vias existentes.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Não será permitida a implantação de ZEIS em:\nI - terrenos alagadiços e sujeitos a inundações, antes de tomadas as medidas saneadoras e assegurado o escoamento das águas, através do sistema de drenagem;\nII - terrenos que tenham sido aterrados com material nocivo à saúde pública, sem que tenham sido previamente saneados;\nIII - terrenos cujas condições sanitárias constituam prejuízo para a saúde humana, até a sua correção;\nIV - terrenos onde as condições geológicas não aconselhem a edificação, podendo o Município exigir laudo geotécnico e sondagem, sempre que achar necessário;\nV - terrenos com declividade igual ou superior a 30% (trinta por cento), salvo se atendidas exigências específicas das autoridades competentes;\nVI - áreas marginais a lagoas, lagos ou reservatórios d'água, naturais ou artificiais;\nVII - áreas de Preservação Permanente (APPs) e Remanescentes Florestais Nativos;\nVIII - áreas que possam desfigurar ou prejudicar locais de interesse paisagístico, histórico e/ou patrimonial;\nIX - áreas e terrenos situados fora do alcance dos equipamentos urbanos, ou seja, da infraestrutura urbana, especialmente das redes públicas de abastecimento de água potável e de energia elétrica, salvo se atendidas as exigências específicas dos órgãos competentes;\nX - situações que para a sua implantação seja necessário interromper alguma via existente ou prevista dentre as diretrizes viárias regionais ou na Lei de Diretrizes e Hierarquias do Sistema Viário Municipal, salvo se atendidas as exigências específicas dos órgãos competentes.\nParágrafo único. As áreas previstas nos incisos V, VI, VII e VIII, deste artigo poderão constituir parte da ZEIS, desde que não sejam consideradas como área útil do lote.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Integram esta Lei os seguintes anexos:\nI - ANEXO I - Parâmetros de ocupação e parcelamento do solo;\nII - ANEXO II - Parâmetros de uso do solo em ZEIS Tipo I e II;\nIII - ANEXO III - Quadro de Áreas Mínimas por Compartimentos das unidades habitacionais unifamiliares para ZEIS Tipo II;\nIV - ANEXO IV - Quadro de Vagas de Estacionamentos em ZEIS Tipo II;\nV - ANEXO V - Glossário de Definições e Termos Técnicos.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "## Seção II - DAS ZEIS TIPO I\nArt. 6º A criação das ZEIS Tipo I tem por objetivo:\nI - regularizar jurídica e urbanisticamente áreas já ocupadas por população de baixa renda familiar, que exijam tratamento específico na definição de parâmetros de uso e ocupação do solo, outorgando títulos de propriedade às famílias ocupantes de áreas públicas ou orientando famílias ocupantes de áreas particulares na aquisição dessas terras;\nII - fixar a população residente nas ZEIS Tipo I, criando mecanismos que impeçam processos de expulsão indireta decorrentes da valorização jurídica e urbanística;\nIII - corrigir situações de risco decorrentes da ocupação de áreas impróprias à construção, com o reassentamento e/ou execução de obras necessárias;\nIV - garantir a qualidade de vida e equidade social entre as ocupações urbanas;\nV - melhorar as condições de habitabilidade, através da universalização ao acesso a equipamentos urbanos e comunitários.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º A ZEIS Tipo I poderá promover a regularização fundiária mediante a aplicação de parâmetros de uso, ocupação e parcelamento do solo, próprios e específicos, distintos daqueles mencionados na Lei do Zoneamento de Uso e Ocupação do Solo, Lei do Parcelamento do Solo Urbano e demais leis urbanísticas vigentes, desde que atendidas as normas da legislação ambiental pertinente e aprovados pelos órgãos competentes.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º Poderão solicitar a criação de ZEIS Tipo I:\nI - a União, o Estado do Paraná e o Município de Araucária, diretamente ou por meio de entidades da administração pública indireta;\nII - os proprietários de imóveis ou de terrenos, loteadores ou incorporadores;\nIII - os seus beneficiários, individual ou coletivamente, diretamente ou por meio de cooperativas habitacionais, associações de moradores, fundações, organizações sociais, organizações da sociedade civil de interesse público ou outras associações civis que tenham por finalidade atividades nas áreas de desenvolvimento urbano ou regularização fundiária urbana;\nIV - a Defensoria Pública, em nome dos beneficiários hipossuficientes; e\nV - o Ministério Público.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º A solicitação de criação de ZEIS Tipo I deverá indicar por meio de documentos e estudos:\nI - a área em que se pretende criar ZEIS e sua localização;\nII - certidão de propriedade atualizada emitida com no máximo 90 (noventa) dias;\nIII - estudo preliminar e análise das desconformidades e da situação jurídica, urbanística e ambiental da área e seu entorno.\nParágrafo único. Outros documentos ou informações poderão ser solicitados para maiores esclarecimentos no caso de condições específicas documentais ou físicas da área.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10. As ZEIS Tipo I serão criadas através de Decreto Municipal, sendo condicionada sua criação a parecer favorável do órgão gestor municipal de urbanismo e do órgão gestor municipal de planejamento, e aprovação do Conselho Municipal do Plano Diretor (CMPD), após análise dos documentos e estudos mencionados no art. 9° desta Lei.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11. Os proprietários dos imóveis onde tenha sido decretada ZEIS Tipo I serão notificados:\nI - pessoalmente, mediante entrega de cópia da Notificação Preliminar; ou\nII - por via postal, mediante Aviso de Recebimento (AR); ou\nIII - por publicação em Diário Oficial do Município.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12. Após a criação da ZEIS Tipo I, para sua implantação é necessária a elaboração de Plano Urbanístico específico para intervenção em cada área.\n§ 1º O Plano Urbanístico será aprovado pelo órgão gestor municipal de urbanismo, podendo ser consultados os demais órgãos competentes.\n§ 2º O processo de elaboração do Plano Urbanístico deverá ser participativo, de acordo com o estabelecido no Título IV - Da Gestão do Sistema Municipal de Planejamento Urbano, do Plano Diretor, e o Plano Urbanístico deverá ser apresentado pelo requerente:\nI - ao Conselho Municipal do Plano Diretor (CMPD), para ZEIS Tipo I com até 50 (cinquenta) unidades habitacionais;\nII - em audiência pública para ZEIS Tipo I a partir de 51 (cinquenta e uma) unidades habitacionais.\n§ 3º A audiência pública deverá ser organizada e realizada pelo requerente, garantindo:\nI - participação da população e de associações representativas dos vários segmentos da comunidade;\nII - realização em horários adequados;\nIII - publicidade do evento com ampla divulgação prévia das datas, horários e locais, por meio da imprensa e internet; e\nIV - publicidade em tempo hábil dos documentos e informações produzidos a qualquer interessado, por meio do portal oficial da Prefeitura Municipal de Araucária.\n§ 4º Caberá ao órgão gestor municipal de urbanismo o acompanhamento das ações relativas à realização da audiência pública.\n"
+      },
+      "art-0013": {
+       "label": "Art. 13",
+       "kind": "article",
+       "text": "Art. 13. A implantação de ZEIS Tipo I nas zonas que não estão previstas no art.\n132 da Lei Complementar n° 25/2020 somente será permitida para ocupações identificadas até a data de publicação da presente Lei.\nParágrafo único. Excetuam-se da aplicação do caput deste artigo as ZEIS Tipo I na ZR 1, cujo prazo de implantação deverá atender ao disposto no art. 31 da Lei Complementar nº 25/2020.\n"
+      },
+      "art-0014": {
+       "label": "Art. 14",
+       "kind": "article",
+       "text": "## Subseção I - Do Plano Urbanístico\nArt. 14. O Plano Urbanístico para ZEIS Tipo I deverá conter o diagnóstico da ZEIS com no mínimo:\nI - cadastro dos beneficiários, identificando-os e indicando renda, demonstrativos da posse e período em que exerce a posse do imóvel;\nII - análise físico-ambiental da área, contendo:\na) Parecer geológico geotécnico;\nb) mapa de caracterização ambiental, de acordo com orientações do órgão municipal de meio ambiente, e respectiva Anotação de Responsabilidade Técnica (ART) do responsável técnico;\nc) levantamento planialtimétrico e cadastral, com georreferenciamento e respectiva Anotação de Responsabilidade Técnica (ART) ou Registro de Responsabilidade Técnica (RRT) do responsável técnico;\nIII - levantamento de equipamentos urbanos existentes na área e no entorno imediato;\nIV - levantamento de equipamentos comunitários existentes na região;\nV - estudo das desconformidades e da situação jurídica, urbanística e ambiental.\n"
+      },
+      "art-0015": {
+       "label": "Art. 15",
+       "kind": "article",
+       "text": "Art. 15. O Plano Urbanístico poderá promover a regularização fundiária mediante a adequação das diretrizes viárias estabelecidas na Lei de Diretrizes e Hierarquia do Sistema Viário Municipal, a partir das definições desta Lei e do órgão gestor municipal de mobilidade, consultado o órgão gestor do sistema viário metropolitano, quando couber.\n"
+      },
+      "art-0016": {
+       "label": "Art. 16",
+       "kind": "article",
+       "text": "Art. 16. Para os casos de famílias em habitações em situação de risco, deverá ser previsto o reassentamento em áreas próximas à comunidade, preferencialmente perto do convívio do grupo de origem, de acordo com o art. 2º, §2º.\n"
+      },
+      "art-0017": {
+       "label": "Art. 17",
+       "kind": "article",
+       "text": "Art. 17. Excetuam-se da aplicação do disposto no Art. 14 as áreas de ZEIS Tipo I que possuam até 50 (cinquenta) unidades habitacionais, cujo Plano Urbanístico será simplificado, de acordo com modelo e conteúdo a ser regulamentado por Decreto.\n"
+      },
+      "art-0018": {
+       "label": "Art. 18",
+       "kind": "article",
+       "text": "## Subseção II - Do Projeto de Regularização Fundiária\nArt. 18. O projeto de regularização fundiária para ZEIS Tipo I deverá conter, no mínimo:\nI - projeto urbanístico, atendendo ao Art. 19 desta Lei;\nII - memoriais descritivos;\nIII - proposta de soluções para questões ambientais, urbanísticas e de reassentamento dos ocupantes, quando for o caso;\nIV - estudo técnico para situação de risco, quando for o caso;\nV - estudo técnico ambiental, quando for o caso;\nVI - cronograma físico de serviços e implantação de obras de infraestrutura essencial, compensações urbanísticas, ambientais e outras, quando houver, definidas por ocasião da aprovação do projeto de regularização fundiária; e\nVII - termo de compromisso a ser assinado pelos responsáveis, públicos ou privados, pelo cumprimento do cronograma físico definido no inciso VI deste artigo.\n"
+      },
+      "art-0019": {
+       "label": "Art. 19",
+       "kind": "article",
+       "text": "Art. 19. O projeto urbanístico deverá conter, no mínimo, indicação:\nI - das áreas ocupadas, do sistema viário e das unidades imobiliárias, existentes ou projetadas;\nII - das unidades imobiliárias a serem regularizadas, suas características, área, confrontações, localização, nome do logradouro e número de sua designação cadastral, se houver;\nIII - quando for o caso, das quadras e suas subdivisões em lotes ou as frações ideais vinculadas à unidade regularizada;\nIV - dos logradouros, espaços livres, áreas destinadas a equipamentos comunitários e equipamentos urbanos, quando houver;\nV - das medidas de adequação para correção das desconformidades, quando necessárias;\nVI - das medidas de adequação da mobilidade, acessibilidade, infraestrutura e retirada de edificações, quando necessárias;\nVII - das obras de infraestrutura essencial, quando necessárias;\nVIII - de outros requisitos que sejam solicitados pelo Município.\n"
+      },
+      "art-0020": {
+       "label": "Art. 20",
+       "kind": "article",
+       "text": "Art. 20. Para fins desta Lei, entende-se por infraestruturas essenciais aquelas estabelecidas:\nI - na Seção II - Da Infraestrutura Mínima do Loteamento, do Capítulo II, da Lei do Parcelamento do Solo Urbano Municipal, quando se tratar de loteamento; e\nII - na Seção II - Das Habitações Multifamiliares, do Capítulo IX, do Código de Obras e Edificações Municipal (COE), quando se tratar de condomínios habitacionais.\nIII - outros equipamentos a serem definidos pelo Município em função das necessidades locais e características regionais.\n"
+      },
+      "art-0021": {
+       "label": "Art. 21",
+       "kind": "article",
+       "text": "Art. 21. Compete ao proprietário ou empreendedor solicitar a concessão de Alvará de Loteamento ou Alvará de Construção ou Alvará de Regularização, através de processo administrativo em meio físico e/ou digital, ao órgão gestor municipal de urbanismo.\nParágrafo único. A análise do processo e a concessão de alvará de que trata o caput deste artigo observará a Lei do Parcelamento do Solo Urbano Municipal, Código de Obras e Edificações Municipal, esta Lei e demais legislações pertinentes.\n"
+      },
+      "art-0022": {
+       "label": "Art. 22",
+       "kind": "article",
+       "text": "## Subseção III - Das Áreas de Domínio Público\nArt. 22. As áreas a serem parceladas e/ou ocupadas por condomínios habitacionais com a finalidade de regularização fundiária poderão ser dispensadas da obrigatoriedade de doação de áreas institucionais e/ou áreas livres ou ter o percentual de doação flexibilizado.\nParágrafo único. A dispensa de doação de área institucional e/ou área livre ou flexibilização do percentual de doação de área institucional e/ou área livre deverá ser aprovada pelo Conselho Municipal do Plano Diretor (CMPD), mediante parecer do órgão gestor municipal de planejamento.\n"
+      },
+      "art-0023": {
+       "label": "Art. 23",
+       "kind": "article",
+       "text": "## Subseção IV - Dos Parâmetros Urbanísticos\nArt. 23. Para cada ZEIS Tipo I poderão ser definidos parâmetros urbanísticos específicos, que deverão preservar as características locais do assentamento e as edificações existentes, no que couber.\nI - Os parâmetros de usos permitidos na ZEIS Tipo I estão definidos no Anexo II desta Lei, sendo proibidos os demais.\nII - Os parâmetros de ocupação definidos no Plano Urbanístico deverão ser submetidos e aprovados pelo Comitê Municipal de Urbanismo (CMU).\nParágrafo único. Para novas edificações em ZEIS Tipo I, serão adotados os parâmetros de ocupação estabelecidos para a classificação aplicável de ZEIS Tipo II mais próxima à área.\n"
+      },
+      "art-0024": {
+       "label": "Art. 24",
+       "kind": "article",
+       "text": "Art. 24. Para aprovação de projeto de reforma e ampliação em ZEIS Tipo I, serão considerados os seguintes parâmetros de ocupação:\nI - Coeficiente de Aproveitamento Básico (CA Básico): 1,5 (um inteiro e cinco décimos);\nII - Altura Máxima: 2 (dois) pavimentos.\n"
+      },
+      "art-0025": {
+       "label": "Art. 25",
+       "kind": "article",
+       "text": "Art. 25. As vagas de garagem não são obrigatórias nas ZEIS Tipo I.\n"
+      },
+      "art-0026": {
+       "label": "Art. 26",
+       "kind": "article",
+       "text": "Art. 26. Para fins de parcelamento do solo, o proprietário ou empreendedor deverá solicitar ao órgão gestor de mobilidade as diretrizes viárias municipais para a área.\n"
+      },
+      "art-0027": {
+       "label": "Art. 27",
+       "kind": "article",
+       "text": "Art. 27. Para fins de parcelamento, desmembramento ou remembramento em ZEIS Tipo I, deverão ser observados os parâmetros urbanísticos estabelecidos para a classificação aplicável de ZEIS Tipo II mais próxima à área.\n"
+      },
+      "art-0028": {
+       "label": "Art. 28",
+       "kind": "article",
+       "text": "Art. 28. O sistema viário na ZEIS Tipo I terá classificação hierárquica de acordo com a Lei Complementar nº 20/2020, devendo, caso não atenda às larguras de caixas dispostas na mencionada Lei, atender aos seguintes parâmetros mínimos:\nI - vias de pedestres: caixa com largura mínima de 3,00m (três metros) e comprimento máximo de 60,00m (sessenta metros), com circulação exclusiva de pedestres e garantia de acesso de veículos de socorro e de moradores;\nII - vias locais:\na) com sentido duplo: caixa com largura mínima de 9,00m (nove metros), sendo no mínimo 6,00m (seis metros) de largura da pista de rolamento e no mínimo 2,00m (dois metros) de largura de calçada para um lado, incluindo a largura de 0,80m (oitenta centímetros) destinada à faixa de serviço, e no mínimo 1,00m (um metro) de largura de calçada para outro lado;\nb) com sentido único: caixa com largura mínima de 7,00m (sete metros), sendo no mínimo 4,00m (quatro metros) de largura da pista de rolamento e no mínimo 2,00m (dois metros) de largura de calçada para um lado, incluindo a largura de 0,80cm (oitenta centímetros) destinada à faixa de serviço, e no mínimo 1,00m (um metro) de largura de calçada para outro lado;\nIII - vias coletoras 1 e 2: caixa com largura mínima de 11,00m (onze metros), sendo no mínimo 7,00m (sete metros) de largura da pista de rolamento, com duas faixas de rolamento de no mínimo 3,50m (três metros e cinquenta centímetros), e no mínimo 2,00m (dois metros) de largura de calçada para cada lado, incluindo a largura de 0,80m (oitenta centímetros) destinada à faixa de serviço em um dos lados;\nIV - vias arteriais: caixa com largura mínima de 16,00m (dezesseis metros), sendo no mínimo 9,00m (nove metros) de largura da pista de rolamento, com duas faixas de rolamento de no mínimo 3,50m (três metros e cinquenta centímetros) e uma faixa de estacionamento de no mínimo 2,00m (dois metros), e no mínimo 2,00m (dois metros) de largura de calçada para cada lado, incluindo a largura de 0,80m (oitenta centímetros) destinada à faixa de serviço em cada lado.\n§ 1º As vias poderão sofrer adequações pontuais nas larguras das calçadas, desde que respeitadas as características de sua classificação e a fluidez no tráfego, mediante apresentação de desenho urbano em escala compatível e parecer favorável da Comissão do Plano de Mobilidade.\n§ 2º O sistema viário na ZEIS Tipo I deverá prolongar, sempre que possível, as vias existentes no entorno, sendo obrigatório bolsão de retorno para as vias sem continuidade que excedam 45,00m (quarenta e cinco metros) de comprimento.\n"
+      },
+      "art-0029": {
+       "label": "Art. 29",
+       "kind": "article",
+       "text": "## Seção III - DAS ZEIS TIPO II\nArt. 29. A criação das ZEIS Tipo II tem por objetivo:\nI - induzir a ocupação de vazios urbanos através de parâmetros especiais de uso e ocupação do solo, de modo a ampliar a oferta de moradias e/ou lotes para população de baixa renda familiar;\nII - estimular o investimento em empreendimentos habitacionais de interesse social;\nIII - estabelecer condições de habitabilidade, através de investimentos em equipamentos urbanos e comunitários;\nIV - garantir a qualidade de vida e a equidade social entre as ocupações urbanas;\nV - permitir a inclusão urbana de parcelas da população que se encontram à margem do mercado legal de terras.\n"
+      },
+      "art-0030": {
+       "label": "Art. 30",
+       "kind": "article",
+       "text": "Art. 30. Poderão solicitar a criação de ZEIS Tipo II, a União, o Estado do Paraná e o Município de Araucária, diretamente ou por meio de entidades da administração pública indireta.\n"
+      },
+      "art-0031": {
+       "label": "Art. 31",
+       "kind": "article",
+       "text": "Art. 31. A solicitação de criação de ZEIS Tipo II ocorrerá por meio de apresentação e aprovação de Plano Urbanístico, que deverá indicar por meio de documentos e estudos:\nI - a área em que se pretende criar ZEIS e sua localização;\nII - certidão de propriedade atualizada emitida com no máximo 90 (noventa) dias;\nIII - finalidade da ZEIS;\nIV - análise urbanística da área e seu entorno.\n§ 1º Outros documentos ou informações poderão ser solicitados para maiores esclarecimentos no caso de condições específicas documentais ou físicas da área.\n§ 2º O processo de elaboração do Plano Urbanístico deverá ser participativo, de acordo com o estabelecido no Título IV - Da Gestão do Sistema Municipal de Planejamento Urbano, do Plano Diretor, e o Plano Urbanístico deverá ser apresentado pelo requerente em audiência pública.\nI - ao Conselho Municipal do Plano Diretor (CMPD), para ZEIS Tipo II com até 50 (cinquenta) unidades habitacionais;\nII - em audiência pública para ZEIS Tipo II a partir de 51 (cinquenta e uma) unidades habitacionais.\n§ 3º A audiência pública deverá ser organizada e realizada pelo requerente, garantindo:\nI - participação da população e de associações representativas dos vários segmentos da comunidade;\nII - realização em horários adequados;\nIII - publicidade do evento com ampla divulgação prévia das datas, horários e locais, por meio da imprensa e internet; e\nIV - publicidade em tempo hábil dos documentos e informações produzidos a qualquer interessado, por meio do portal oficial da Prefeitura Municipal de Araucária.\n§ 4º Caberá ao órgão gestor municipal de urbanismo o acompanhamento das ações relativas à realização da audiência pública.\n§ 5º Para as áreas de ZEIS Tipo II que possuam até 50 (cinquenta) unidades habitacionais, o Plano Urbanístico será simplificado, de acordo com modelo e conteúdo a ser regulamentado por Decreto.\n"
+      },
+      "art-0032": {
+       "label": "Art. 32",
+       "kind": "article",
+       "text": "Art. 32. As ZEIS Tipo II serão criadas através de Decreto Municipal, sendo condicionada sua criação a parecer favorável do órgão gestor municipal de urbanismo e do órgão gestor municipal de planejamento, e aprovação do Conselho Municipal do Plano Diretor (CMPD), após análise dos documentos e estudos mencionados no art. 31 desta Lei.\n"
+      },
+      "art-0033": {
+       "label": "Art. 33",
+       "kind": "article",
+       "text": "Art. 33. As ZEIS Tipo II poderão ser instituídas nas seguintes zonas:\nI - Zona Central (ZC);\nII - Zona Mista do Capela Velha (ZMCV);\nIII - Zona Mista do Campina da Barra (ZMCB);\nIV - Zona de Consolidação Central (ZCC);\nV - Zona de Consolidação do Vila Nova (ZCVN);\nVI - Zona de Consolidação do Costeira (ZCCO);\nVII - Zona Residencial 2 (ZR 2);\nVIII - Zona Residencial 3 (ZR 3).\nParágrafo único. Não poderão ser instituídas ZEIS tipo II nas áreas urbanas isoladas.\n"
+      },
+      "art-0034": {
+       "label": "Art. 34",
+       "kind": "article",
+       "text": "Art. 34. Conforme a Lei do Zoneamento de Uso e Ocupação do Solo, os Eixos e Setores são preponderantes em relação às Zonas, ou seja, os parâmetros de uso e de ocupação dos Eixos e Setores se sobrepõem aos das Zonas, não sendo permitida a instituição de ZEIS Tipo II nestas áreas.\n"
+      },
+      "art-0035": {
+       "label": "Art. 35",
+       "kind": "article",
+       "text": "Art. 35. Nas ZEIS Tipo II elencadas no Capitulo IV da presente Lei, o proprietário de área ou o empreendedor que tenha interesse em implantar empreendimento habitacional de interesse social deverá destinar, no mínimo:\nI - 30% (trinta por cento) dos lotes ou unidades habitacionais para utilização dos cadastros do órgão gestor municipal de habitação;\nII - 2% (dois por cento) das unidades habitacionais, em empreendimentos que possuam a partir de 50 (cinquenta) unidades habitacionais para doação ao FMHIS - Fundo Municipal de Habitação de Interesse Social ou outro que venha a substituí-lo.\n§ 1º A utilização dos cadastros do órgão gestor municipal de habitação poderá ser dispensada caso não haja interesse ou demanda, mediante justificativa do órgão gestor municipal de habitação.\n§ 2º A critério do órgão gestor municipal de habitação, os empreendimentos habitacionais públicos de interesse social poderão ser dispensados do cumprimento deste artigo.\n"
+      },
+      "art-0036": {
+       "label": "Art. 36",
+       "kind": "article",
+       "text": "Art. 36. Os projetos de loteamento e/ou de condomínio habitacional edilício para ZEIS Tipo II deverão atender ao disposto nas seções I à III, deste Capítulo.\n"
+      },
+      "art-0037": {
+       "label": "Art. 37",
+       "kind": "article",
+       "text": "Art. 37. Nos projetos de uso habitacional as unidades deverão ter, no mínimo, quarto, sala, cozinha e banheiro e poderão ter dois compartimentos conjugados, desde que o compartimento resultante tenha, no mínimo, a soma das dimensões mínima exigidas para cada um deles, de acordo com os requisitos contidos no Anexo III desta Lei.\n"
+      },
+      "art-0038": {
+       "label": "Art. 38",
+       "kind": "article",
+       "text": "## Subseção I - Dos Lotes e Sublotes\nArt. 38. Para a implantação de Loteamentos Sociais na forma do instrumento ZEIS Tipo II, o projeto de parcelamento deverá observar a Lei de Parcelamento do Solo Urbano Municipal e demais legislações pertinentes.\nParágrafo único. Os projetos de parcelamento em ZEIS Tipo II deverão adotar os parâmetros definidos no Anexo I desta Lei.\n"
+      },
+      "art-0039": {
+       "label": "Art. 39",
+       "kind": "article",
+       "text": "Art. 39. Para a implantação de condomínios habitacionais edilícios na forma do instrumento ZEIS Tipo II, o projeto deverá observar o Código de Obras e Edificações Municipal (COE) e demais legislações pertinentes.\n"
+      },
+      "art-0040": {
+       "label": "Art. 40",
+       "kind": "article",
+       "text": "Art. 40. Para projetos de condomínios habitacionais edilícios em ZEIS Tipo II, poderão ser adotados os parâmetros definidos no Anexo I desta Lei, devendo ser aplicadas as fórmulas para Dimensionamento de Parâmetros de Ocupação em Sublotes, constantes no Anexo IX do Código de Obras e Edificações Municipal.\n"
+      },
+      "art-0041": {
+       "label": "Art. 41",
+       "kind": "article",
+       "text": "Art. 41. Os sublotes nos condomínios habitacionais horizontais deverão possuir:\nI - área mínima de sublote de 100,00m² (cem metros quadrados);\nII - testada mínima de sublote de 5,00m (cinco metros); e\nIII - testada mínima da edificação de 3,50m (três metros e cinquenta centímetros).\n"
+      },
+      "art-0042": {
+       "label": "Art. 42",
+       "kind": "article",
+       "text": "## Subseção II - Das Áreas de Domínio Público\nArt. 42. Para a implantação de loteamento, deverá ser doada ao Município de Araucária área destinada ao sistema de circulação de veículos e pedestres, à implantação de equipamentos comunitários e áreas livres, conforme estabelecido na Seção III - Das Áreas de Domínio Público, do Capítulo II, da Lei Complementar nº 22/2020.\n"
+      },
+      "art-0043": {
+       "label": "Art. 43",
+       "kind": "article",
+       "text": "Art. 43. Para a implantação de condomínio habitacional, deverá ser doada ao Município de Araucária área para fins institucionais, conforme estabelecido nos artigos 251 ao 253 da Lei Complementar nº 26/2020.\n"
+      },
+      "art-0044": {
+       "label": "Art. 44",
+       "kind": "article",
+       "text": "Art. 44. A obrigatoriedade de doação de área institucional em áreas a serem parceladas e/ou ocupadas por condomínios habitacionais poderá ser dispensada ou ter o percentual de doação flexibilizado.\nParágrafo único. A dispensa de doação de área institucional ou flexibilização do percentual de doação de área institucional deverá ser aprovada pelo Conselho Municipal do Plano Diretor (CMPD), mediante parecer do órgão gestor municipal de planejamento.\n"
+      },
+      "art-0045": {
+       "label": "Art. 45",
+       "kind": "article",
+       "text": "Art. 45. A obrigatoriedade de doação de área livre em áreas a serem parceladas poderá ser dispensada ou ter o percentual de doação flexibilizado.\nParágrafo único. A dispensa de doação de área livre ou flexibilização do percentual de doação de área livre deverá ser aprovada pelo Conselho Municipal do Plano Diretor (CMPD), mediante parecer do órgão gestor municipal de planejamento.\n"
+      },
+      "art-0046": {
+       "label": "Art. 46",
+       "kind": "article",
+       "text": "Art. 46. Não será permitida a implantação de condomínios habitacionais de lotes em ZEIS.\n"
+      },
+      "art-0047": {
+       "label": "Art. 47",
+       "kind": "article",
+       "text": "## Subseção III - Dos Parâmetros Urbanísticos\nArt. 47. Os parâmetros de ocupação do solo estabelecidos para as ZEIS Tipo II estão definidos no Anexo I desta Lei.\n"
+      },
+      "art-0048": {
+       "label": "Art. 48",
+       "kind": "article",
+       "text": "Art. 48. Os parâmetros de usos estabelecidos para as ZEIS Tipo II estão definidos no Anexo II desta Lei, sendo proibidos os demais.\n"
+      },
+      "art-0049": {
+       "label": "Art. 49",
+       "kind": "article",
+       "text": "Art. 49. É obrigatória a reserva de espaços destinados a estacionamento ou garagem de veículos, vinculados às atividades das edificações, com área e respectivo número de vagas calculadas de acordo com o tipo de ocupação do imóvel, conforme o disposto no Anexo IV desta Lei, para uso habitacional, e de acordo com o Anexo VII do Código de Obras e Edificações Municipal para os demais usos.\n§ 1º As vagas de estacionamento internas à edificação deverão estar em ambiente isolado por parede dos demais usos e compartimentos.\n§ 2º Em edificações comerciais é obrigatória a reserva de vagas para funcionários e clientes, de acordo com o Anexo VII do Código de Obras e Edificações Municipal, e em hipótese alguma pode ser fechado para uso exclusivamente privativo.\n§ 3º As vagas de garagem deverão ter acesso livre à área de circulação, salvo quando as vagas pertencerem ao mesmo proprietário.\n§ 4º Para atividades de comércio, serviços e indústrias que necessitem da utilização de veículos de médio e/ou grande porte, deverá ser prevista área de estacionamento e manobra dentro do imóvel, que deve ser analisada pelo órgão gestor municipal de urbanismo, ficando terminantemente proibida a permanência destes veículos nas vias públicas.\n§ 5º O recuo frontal obrigatório poderá ser utilizado como estacionamento desde que a guia rebaixada atenda ao disposto no Art. 204 da Lei Complementar nº 26/2020, Código de Obras e Edificações Municipal.\n"
+      },
+      "art-0050": {
+       "label": "Art. 50",
+       "kind": "article",
+       "text": "Art. 50. O sistema viário na ZEIS Tipo II deverá atender aos seguintes parâmetros mínimos:\nI - vias locais localizadas na ZEIS Tipo II de Média Densidade: caixa com largura mínima de 12,00m (doze metros), sendo no mínimo 7,00m (sete metros) de largura da pista de rolamento e no mínimo 2,50m (dois metros e cinquenta centímetros) de largura de calçada para cada lado, incluindo a largura de 1,00m (um metro) destinada à faixa de serviço de cada lado;\nII - vias coletoras 1 e 2, e vias arteriais localizadas na ZEIS Tipo II de Média Densidade: atender à Lei de Diretrizes e Hierarquia do Sistema Viário Municipal;\nIII - vias localizadas na ZEIS Tipo II de Alta Densidade: atender à Lei de Diretrizes e Hierarquia do Sistema Viário Municipal.\n§ 1º O sistema viário na ZEIS deverá prolongar, sempre que possível, as vias existentes no entorno.\n§ 2º Para efeitos do § 1º, considera-se interrompida uma via quando não há previsão de prolongamento ou conexão da mesma com a malha viária existente ou projetada.\n§ 3º As vias que forem interrompidas deverão possuir extensão máxima de 125m (cento e vinte e cinco metros) e bolsão de retorno conforme Lei de Diretrizes e Hierarquia do Sistema Viário.\n§ 4º As vias locais que se enquadrem ao disposto no inciso I e § 1º deste artigo, configurando o prolongamento de vias locais existentes, deverão manter a largura da caixa das vias existentes.\n"
+      },
+      "art-0051": {
+       "label": "Art. 51",
+       "kind": "article",
+       "text": "Art. 51. O proprietário ou empreendedor poderá requerer ao órgão gestor municipal de urbanismo a concessão de aumento no potencial construtivo, mediante a aplicação dos instrumentos da Outorga Onerosa do Direito de Construir (OODC) e/ou Transferência do Direito de Construir (TDC).\nParágrafo único. Os parâmetros máximos de coeficiente de aproveitamento para os lotes que receberão o incentivo de que trata o caput deste artigo, de acordo com as áreas onde se situarem, são os estabelecidos no Anexo I.\n"
+      },
+      "art-0052": {
+       "label": "Art. 52",
+       "kind": "article",
+       "text": "Art. 52. A aplicação dos instrumentos de que trata o art. 51 deverá atender o estabelecido no Anexo I desta Lei, assim como nas leis específicas de cada um dos instrumentos.\n"
+      },
+      "art-0053": {
+       "label": "Art. 53",
+       "kind": "article",
+       "text": "Art. 53. No caso de o requerente não usufruir dos incentivos concedidos por meio dos instrumentos urbanísticos, não haverá devolução da contrapartida paga ao Município.\n"
+      },
+      "art-0054": {
+       "label": "Art. 54",
+       "kind": "article",
+       "text": "Art. 54. Os recursos provenientes da contrapartida da Outorga Onerosa do Direito de Construir (OODC) provenientes de ZEIS serão depositados no FMDU - Fundo Municipal de Desenvolvimento Urbano ou outro que venha a substituí-lo.\n§ 1º Os recursos de que trata o caput deste artigo serão aplicados no entorno do empreendimento ou, no caso de loteamento, no próprio empreendimento, quando couber, para as seguintes finalidades:\nI - melhoria dos equipamentos urbanos e comunitários;\nII - criação de espaços públicos de lazer e áreas verdes;\nIII - criação de unidades de conservação ou proteção de outras áreas de interesse ambiental;\nIV - proteção de áreas de interesse histórico, cultural ou paisagístico.\n§ 2º Não havendo necessidade de realização das obras indicadas no §1º ou havendo remanescente de recurso após execução da obra, o valor deverá ser destinado à regularização fundiária em ZEIS Tipo I, em áreas de propriedade pública, conforme indicação do órgão gestor municipal de habitação.\n"
+      },
+      "art-0055": {
+       "label": "Art. 55",
+       "kind": "article",
+       "text": "## Subseção IV - DA VIGÊNCIA DA ZEIS\nArt. 55. Ficam revogadas as Áreas de Interesse Social (AIS) instituídas pelo Decreto Municipal nº 23.962/2010, sob matrícula nº 28.930, nº 28.931, nº 30.069 e nº 39.178, do Cartório de Registro de Imóveis de Araucária.\nnº 31.553, pelo Decreto Municipal nº 24.038/2010 sob matrícula nº 31.629 (parte correspondente à Matrícula sob nº 52.740) e pelo Decreto Municipal nº 23.850/2010 sob matrícula nº 12.442 ficam declaradas ZEIS - Tipo I, a partir da publicação desta Lei, devendo atender ao disposto nesta Lei.\nnº 31.871, nº 33.799, pelo Decreto Municipal nº 24.038/2010 sob matrícula nº 31.629 (parte correspondente ao Loteamento Jardim dos Pássaros) ficam declaradas ZEIS - Tipo II, a partir da publicação desta Lei, devendo atender ao disposto nesta Lei.\n§ 1º Para as matrículas nº 31.871 e nº 31.629, serão declaradas ZEIS apenas a parte correspondente ao Loteamento Jardim dos Pássaros e ao Loteamento Marvi.\n§ 2º A vigência da AIS das matrículas de que trata o caput deste artigo será mantida até a aprovação dos respectivos projetos de loteamento.\n"
+      },
+      "art-0058": {
+       "label": "Art. 58",
+       "kind": "article",
+       "text": "Art. 58. Ficam revogadas as ZEIS instituídas pelo Decreto Municipal nº 25.896/2012 sob matrículas nº 28.961 e nº 28.964, pelo Decreto Municipal nº 32.134/2018 sob matrículas nº 32.317, nº 32.318, nº 32.319, nº 32.320, nº 32.321, nº 32.322, nº 32.323, nº 32.324, nº 32.325, nº 32.326, nº 32.327, nº 32.328, nº 32.329, nº 32.330, nº 32.331, nº 40.533 e nº 40.534, pelo Decreto Municipal nº 28.477/2015 sob matrícula nº 6.045 e pelo Decreto Municipal nº 28.493/2015 sob matrícula nº 27.176 do Cartório de Registro de Imóveis de Araucária.\n"
+      },
+      "art-0059": {
+       "label": "Art. 59",
+       "kind": "article",
+       "text": "Art. 59. As ZEIS instituídas pelo Decreto Municipal nº 29.361/2016 sob matrículas nº 21.492 e nº 21.493, pelo Decreto Municipal nº 28.493/2015 sob matrícula nº 33.650 ficam declaradas ZEIS - Tipo I, a partir da publicação desta Lei, devendo atender ao disposto nesta Lei.\n"
+      },
+      "art-0060": {
+       "label": "Art. 60",
+       "kind": "article",
+       "text": "Art. 60. ZEIS instituídas pelo Decreto Municipal nº 33.807/2019 sob matrícula nº 30.069, Decreto Municipal nº 35.394/2020 sob matrícula nº 44.637 e pelo Decreto Municipal nº 35.951/2021 sob matrícula nº 32.052 ficam declaradas ZEIS - Tipo II, a partir da publicação desta Lei, devendo atender ao disposto nesta Lei.\nParágrafo único. A vigência da ZEIS das matrículas de que trata o caput deste artigo será mantida até a aprovação dos respectivos projetos de loteamento.\n"
+      },
+      "art-0061": {
+       "label": "Art. 61",
+       "kind": "article",
+       "text": "Art. 61. Todas as ZEIS estarão vigentes pelo prazo de 5 (cinco) anos contados a partir da publicação do decreto que as instituiu.\n§ 1º O prazo de que trata o caput do artigo poderá ser prorrogado por igual período mediante solicitação e justificativa do interessado através de processo administrativo específico para este fim protocolado, dentro do prazo de vigência da ZEIS.\n§ 2º O provimento do pedido de prorrogação mencionado no §1º dependerá de parecer favorável do órgão gestor municipal de urbanismo e do órgão gestor municipal de planejamento e posterior aprovação do Conselho Municipal do Plano Diretor (CMPD).\n§ 3º Considerar-se-ão revogados os decretos de criação de ZEIS nas quais nenhum processo de aprovação de projeto não tenha sido protocolado dentro prazo estabelecido no caput do artigo, passando a vigorar o zoneamento estabelecido pela Lei do Zoneamento de Uso e Ocupação do Solo Municipal.\n§ 4º Os processos de aprovação de empreendimentos em ZEIS serão arquivados após 180 (cento e oitenta) dias sem tramitação por parte do requerente.\n§ 5º Excetuam-se do prazo definido no §4º, os processos que estejam comprovadamente aguardando documento, licença ou deliberação de órgãos municipais, estaduais ou federais competentes.\n"
+      },
+      "art-0062": {
+       "label": "Art. 62",
+       "kind": "article",
+       "text": "Art. 62. As ZEIS instituídas pelos artigos 55, 56, 58 e 59 estarão vigentes pelo prazo de 10 (dez) anos contados a partir da publicação desta Lei.\nParágrafo único. O prazo estabelecido no caput deste artigo poderá ser prorrogado por períodos adicionais de 5 (cinco ) anos, observando-se o disposto no §2º do Art. 61 desta Lei.\n"
+      },
+      "art-0063": {
+       "label": "Art. 63",
+       "kind": "article",
+       "text": "## CAPÍTULO II DAS DISPOSIÇÕES FINAIS\nArt. 63. As edificações de uso misto serão permitidas na ZEIS.\nParágrafo único. Para efeito da presente Lei, as edificações de uso misto são aquelas que envolvem simultaneamente, em um mesmo empreendimento ou lote, mais de um uso e/ou atividade, desde que ambos sejam adequados ou condicionados com provimento pelo CMU para a ZEIS, conforme disposto no Anexo II desta Lei.\n"
+      },
+      "art-0064": {
+       "label": "Art. 64",
+       "kind": "article",
+       "text": "Art. 64. Consideram-se proibidos os usos não especificados no Anexo II desta Lei.\n"
+      },
+      "art-0065": {
+       "label": "Art. 65",
+       "kind": "article",
+       "text": "Art. 65. Para a aprovação de empreendimentos em ZEIS, esta deverá ser averbada na matrícula do imóvel para o qual tenha sido instituída, assim como nas matrículas de imóveis decorrentes da matrícula originária.\nParágrafo único. A averbação deverá conter o tipo de ZEIS e o número do Decreto que instituiu a ZEIS.\n"
+      },
+      "art-0066": {
+       "label": "Art. 66",
+       "kind": "article",
+       "text": "Art. 66. Os remembramentos e desmembramentos de áreas, onde tenham sido instituídas ZEIS, somente serão permitidos mediante autorização do órgão gestor de habitação.\n"
+      },
+      "art-0067": {
+       "label": "Art. 67",
+       "kind": "article",
+       "text": "Art. 67. Nas áreas objeto de programas de regularização fundiária, poderá ser instituída ZEIS, mediante parecer favorável dos órgãos gestores de planejamento e urbanismo, e aprovação pelo CMPD.\nParágrafo único. A instituição de ZEIS de que trata o caput deste artigo visa a definição de parâmetros de uso e ocupação do solo para aprovação de projetos de regularização e/ou ampliação de edificação.\n"
+      },
+      "art-0068": {
+       "label": "Art. 68",
+       "kind": "article",
+       "text": "Art. 68. Na REURB de parcelamentos do solo ou outro programa de regularização fundiária, as edificações já existentes nos lotes poderão ser regularizadas em momento posterior, de forma coletiva ou individual, conforme Lei de Regularização de Edificações.\n"
+      },
+      "art-0069": {
+       "label": "Art. 69",
+       "kind": "article",
+       "text": "Art. 69. As regularizações fundiárias que não sejam de interesse social não poderão ser enquadradas como ZEIS.\n"
+      },
+      "art-0070": {
+       "label": "Art. 70",
+       "kind": "article",
+       "text": "Art. 70. As ZEIS propostas pela União, o Estado do Paraná e o Município de Araucária, diretamente ou por meio de entidades da administração pública indireta, que se enquadrem na obrigatoriedade de elaboração de EIV, conforme definido na Lei de Estudo de Impacto de Vizinhança, poderão ser dispensadas da apresentação do estudo a critério do Conselho Municipal do Plano Diretor (CMPD).\n"
+      },
+      "art-0071": {
+       "label": "Art. 71",
+       "kind": "article",
+       "text": "Art. 71. Caso o empreendedor intencione buscar investimentos junto a um agente financiador estadual e/ou federal ou utilizar-se de programas habitacionais, quando o empreendimento estiver inserido em ZEIS, além da legislação urbanística vigente, o mesmo, antes de executar projeto de habitação de interesse social, deverá considerar legislação, normativas, requisitos e parâmetros específicos da linha de financiamento de interesse.\n"
+      },
+      "art-0072": {
+       "label": "Art. 72",
+       "kind": "article",
+       "text": "Art. 72. Todos os empreendimentos de habitação de interesse social deverão estar de acordo com o Sistema Nacional de Habitação de Interesse Social, a Política Municipal de Habitação, o Plano Local de Habitação de Interesse Social - PLHIS, o Plano Diretor Municipal, a Lei Brasileira de Inclusão da Pessoa com Deficiência (Estatuto da Pessoa com Deficiência), o Estatuto do Idoso e demais legislações pertinentes.\n"
+      },
+      "art-0073": {
+       "label": "Art. 73",
+       "kind": "article",
+       "text": "Art. 73. O Termo de Referência para elaboração do Plano Urbanístico será regulamentado por Decreto.\n"
+      },
+      "art-0074": {
+       "label": "Art. 74",
+       "kind": "article",
+       "text": "Art. 74. Os casos omissos nesta Lei deverão ser encaminhados e deliberados pelo Conselho Municipal do Pano Diretor (CMPD).\n"
+      },
+      "art-0075": {
+       "label": "Art. 75",
+       "kind": "article",
+       "text": "Art. 75. Fica o Chefe do Poder Executivo, autorizado a expedir regulamentação necessária ao fiel cumprimento da presente Lei, através de Decreto.\n"
+      },
+      "art-0076": {
+       "label": "Art. 76",
+       "kind": "article",
+       "text": "Art. 76. A presente Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 11 de julho de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.920, de 11 de julho de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03919",
+   "short": "Lei 3919/2022",
+   "title": "Lei nº 3.919, de 7 de julho de 2022",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1362",
+   "first_law": "lei-2022-03919",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-07-12",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2022/1362/lei_3.919-2022.pdf",
+     "sha256": "6c7cf225a7b94164c04ef75d4c11ae55fb2a7068c75e2befaa07e94a48bd76e4",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.919, DE 07 DE JULHO DE 2022 Estabelece diretrizes para a implantação do Programa Municipal de Prevenção e Controle de Hipertensão Arterial Infantil Escolar - \"Melhor Pressão\", no âmbito da Rede Pública Municipal de Educação Básica do Município de Araucária, na forma que indica.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1°Fica criado o Programa Municipal de Prevenção e controle da Hipertensão Arterial Infantil Escolar - MELHOR PRESSÃO, para implementação de ações de prevenção e controle de hipertensão arterial em crianças e adolescentes matriculados na Rede Pública Municipal de Ensino.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º São diretrizes para a implantação do programa Municipal de Prevenção e Controle da Hipertensão Arterial Infantil Escolar - MELHOR PRESSÃO:\nI - Descoberta antecipada dos fatores de risco que predispõem crianças e adolescentes à hipertensão arterial, bem como seu diagnóstico precoce;\nII - Estímulo a pesquisas que tenham como alvo de estudo as peculiaridades do surgimento da hipertensão arterial na infância e na adolescência, bem como os protocolos de prevenção, controle e tratamento;\nIII - Realização de campanhas educativas sobre prevenção, diagnóstico e tratamento da hipertensão arterial em crianças e adolescentes, e seus impactos físicos e psicossociais no desenvolvimento de crianças e adolescentes;\nIV - Adoção de hábitos alimentares saudáveis e estímulo à prática de atividade física regular, a fim de reduzir os fatores de risco para o aparecimento da hipertensão arterial ou efetivar o seu controle;\nV - Combate à discriminação da criança e do adolescente hipertensos;\nVI - Articulação entre os sistemas municipais e estaduais de ensino e os Conselhos de Educação e de Alimentação Escolar na implementação das ações de que trata esta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º São metas a serem alcançadas pelo Programa Municipal de Prevenção e Controle da Hipertensão Arterial Infantil Escolar - MELHOR PRESSÃO:\nI - Estimular a realização de palestras e debates para divulgar informações a respeito da hipertensão arterial, tais como, principais sintomas, modos de identificação e Projeto de Lei nº 55/2022 - pág. 2/2 consequências, importância do exercício físico e da reeducação alimentar na sua prevenção e na condução clínica de suas complicações;\nII - Fomentar a criação e a atualização de bancos de dados com informações relativas ao número de crianças e adolescentes atendidos pelo serviço de Saúde do Município, bem como a sua condição de saúde e seu rendimento escolar;\nIII - Aumentar as formas de triagem, diagnóstico e acompanhamento de alunos com hipertensão arterial, ou que apresentem fatores de risco potenciais para o desenvolvimento da patologia;\nIV - Promover atuação conjunta dos sistemas municipais e estaduais de ensino para panejamento, monitoramento, execução e avaliação das ações desenvolvidas para prevenção e controle da hipertensão arterial primária em crianças e adolescentes nas respectivas unidades de ensino.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O Poder Executivo regularizará a presente Lei no que couber, no prazo máximo de 90 (noventa) dias, contando da data de sua publicação, podendo firmar parcerias com entidades públicas e privadas objetivando a consecução prevista neste diploma legal.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5°",
+       "kind": "article",
+       "text": "Art. 5° Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 07 de julho de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.919, de 7 de julho de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03918",
+   "short": "Lei 3918/2022",
+   "title": "Lei nº 3.918, de 6 de julho de 2022",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1354",
+   "first_law": "lei-2022-03918",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-07-06",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2022/1354/lei_3.918-2022.pdf",
+     "sha256": "0a87fb5fd950aaf34a1fe5fc57231119e0052ec7a1afc13cd654a3ddf9ca796b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.918, DE 06 DE JULHO DE 2022 Autoriza o Poder Executivo Municipal a contratar operação de crédito com a Caixa Econômica Federal, com a garantia da União e/ou do Fundo de Participação dos Municípios e dá outras providências.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° Fica o Poder Executivo autorizado a contratar operação de crédito junto à Caixa Econômica Federal, até o valor de R$ 80.000.000,00 (oitenta milhões de reais) no âmbito do PROGRAMA FINISA - Financiamento à Infraestrutura e ao Saneamento, destinados à infraestrutura viária, observada a legislação vigente, em especial as disposições da Lei Complementar nº 101, de 04 de maio de 2000.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica o Chefe do Poder Executivo Municipal autorizado a ceder à Caixa Econômica Federal, como garantia da operação de crédito de que trata esta Lei, em caráter irrevogável e irretratável, a modo \"pro solvendo\", as quotas-partes do Fundo a que se referem os artigos 158 e 159, inciso I, alínea \"b\", ou outras que venham a substituir, nos termos do inciso IV do art.167, todos da Constituição Federal, em montantes necessários para o pagamento do principal e demais encargos.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Os recursos provenientes da operação de crédito a que se refere esta Lei deverão ser consignados como receita no Orçamento ou em créditos adicionais, nos termos do inc. II, § 1º, art. 32, da Lei Complementar n° 101/2000.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Os orçamentos ou os créditos adicionais deverão consignar as dotações necessárias às amortizações e aos pagamentos dos encargos anuais, relativos aos contratos de financiamento a que se refere o artigo primeiro.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Fica o Chefe do Poder Executivo autorizado a abrir créditos adicionais e especiais relativos à operação de crédito ora autorizada, nos termos da Lei Federal n° 4.320, de 17 de março de 1964, no montante do valor efetivamente contratado e de seus rendimentos.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 06 de julho de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.918, de 6 de julho de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03917",
+   "short": "Lei 3917/2022",
+   "title": "Lei nº 3.917, de 5 de julho de 2022",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1356",
+   "first_law": "lei-2022-03917",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-07-08",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2022/1356/lei_3.917-2022.pdf",
+     "sha256": "78bc6dca201924526d2c943ea316be63b5d7e61fe20efcf7fceb9a02e83e0817",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.917, DE 05 DE JULHO DE 2022 Dispõe sobre a obrigatoriedade da divulgação da Central de Atendimento à Mulher (Disque 180) e do Serviço de Denúncia de Violações aos Direitos Humanos (Disque 100) nos estabelecimentos de acesso ao público no Município de Araucária.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art.1º",
+       "kind": "article",
+       "text": "Art.1º Torna obrigatória a divulgação da Central de Atendimento à Mulher (Disque 180) e do Serviço de Denúncia de Violações aos Direitos Humanos (Disque 100) nos estabelecimentos de acesso ao público dentro do Município de Araucária.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A divulgação da Central de Atendimento à Mulher (Disque 180) e do Serviço de Denúncia de Violações aos Direitos Humanos (Disque 100) será promovida pelos estabelecimentos comerciais e congêneres que, em caráter permanente, provisório ou eventual, exerçam ao menos uma das atividades a seguir listadas:\nI - eventos e shows;\nII - terminais rodoviários;\nIII - lanchonete, restaurante, bar e similares;\nIV - pousada, hotel, motel e serviços que ofertem hospedagem;\nV - casa de massagem, salão de beleza, academia de ginástica e atividades correlatas;\nVI - mercados, feiras, shoppings de qualquer porte e demais estabelecimentos de venda de produtos ao consumidor final;\nVII - os estabelecimentos comerciais localizados à margem de rodovias.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Os estabelecimentos públicos descritos nesta Lei deverão afixar placas com as seguintes frases:\n\"VIOLÊNCIA, ABUSO E EXPLORAÇÃO SEXUAL CONTRA A MULHER É CRIME. DENUNCIE - DISQUE 180.\"\n\"VIOLAÇÃO AOS DIREITOS HUMANOS. NÃO SE CALE! DISQUE 100.\"\nParágrafo único. As placas deverão ser afixadas em local de maior trânsito de clientes ou usuários, devendo ser confeccionadas no formato de 30cm (trinta centímetros) de largura por 20cm (vinte centímetros) de altura, com texto impresso em letras proporcionais às Projeto de Lei nº 51/2022 - pág. 2/2 dimensões da placa, de fácil compreensão e contraste visual que possibilite nítida visualização.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Os serviços oferecidos pelo Centro de Referência de Atendimento à Mulher em Situação de Violência (CRAM) e a Patrulha Maria da Penha, bem como outros serviços municipais responsáveis pela elaboração de políticas para mulheres, também contribuíram para a divulgação da Central de Atendimento à Mulher (Disque 180) e do Serviço de Denúncia de Violações aos Direitos Humanos (Disque 100).\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º A inobservância ao disposto nesta lei sujeitará o estabelecimento infrator às seguintes sanções:\nI - advertência;\nII - multa de R$500,00 (quinhentos reais) a R$5.000,00 (cinco mil reais), podendo ser agravada em caso de reincidência.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Esta lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 05 de julho de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.917, de 5 de julho de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03916",
+   "short": "Lei 3916/2022",
+   "title": "Lei nº 3.916, de 5 de julho de 2022",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1355",
+   "first_law": "lei-2022-03916",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-07-08",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2022/1355/lei_3.916-2022.pdf",
+     "sha256": "c7f3aee8422d60f487eb94049b5bf735cf4557b01c888fe4d390bbf3dba2fdcd",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.916, DE 05 DE JULHO DE 2022 Dispõe sobre a obrigatoriedade do hasteamento de Bandeiras e da execução do Hino Municipal de Araucária nas escolas de todos os níveis de ensino deste Município.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art.1º",
+       "kind": "article",
+       "text": "Art.1º Torna obrigatório o culto à bandeira e ao Hino Municipal de Araucária, em todas as escolas e em qualquer nível de ensino inseridas no Município.\nParágrafo único. A disposição do caput é facultativa para as instituições de ensino da rede privada.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Uma vez por mês deverá ocorrer o hasteamento do Pavilhão Nacional e das Bandeiras do Estado e do Município realizado por professores ou alunos, acompanhado da execução e cântico do Hino do Município de Araucária.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º São objetivos da presente norma:\nI - valorizar o hino municipal e a bandeira da cidade;\nII - compreender a postura adequada no momento de execução do hino municipal;\nIII - conhecer o hino do município de Araucária, bem como a compreensão do seu significado cultural, histórico, social e político.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º As escolas que não possuírem os pilares para o hasteamento da bandeira poderão convidar três alunos ou professores para segurarem cada uma das bandeiras durante a execução do hino do Município.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Estabelece o prazo de 60 (sessenta) dias, após a sua vigência, para o Chefe do Poder Executivo regulamentar a presente Lei.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Esta Lei entrará em vigor na data da sua publicação.\nPrefeitura do Município de Araucária, 05 de julho de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.916, de 5 de julho de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03914",
+   "short": "Lei 3914/2022",
+   "title": "Lei nº 3.914, de 24 de junho de 2022",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1351",
+   "first_law": "lei-2022-03914",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-06-28",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2022/1351/lei_3.914-2022.pdf",
+     "sha256": "f48568a9545cd94b45b8d08a849165ca3cf7d970a2231612c1e557fd382c04bc",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.914, DE 24 DE JUNHO DE 2022 Dispõe sobre a criação do Programa \"IDADE NOVA\" e dá outras providências.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art.1º",
+       "kind": "article",
+       "text": "Art.1º Fica criado o Programa idade nova para o público com mais de 60 anos no âmbito do Município de Araucária, Estado do Paraná.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Programa idade nova objetiva conectar idosos à qualidade de vida.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Caberá ao Poder Executivo estabelecer a estrutura e as diretrizes do Programa Idade Nova.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Os idosos terão aulas online sobre assuntos que costumam despertar o interesse da terceira idade, como alimentação saudável, jardinagem, atividades físicas, tarefas de consertos e manutenção de eletrodomésticos, artes e moda.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º As despesas decorrentes da implantação e implementação do Programa Idade Nova, correrão por conta de despesas orçamentárias próprias, suplementadas se necessárias.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º O Poder Executivo regulamentará a presente Lei no prazo de 60 (sessenta) dias a contar da data de sua publicação.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 24 de junho de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.914, de 24 de junho de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03913",
+   "short": "Lei 3913/2022",
+   "title": "Lei nº 3.913, de 23 de junho de 2022",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1350",
+   "first_law": "lei-2022-03913",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-06-28",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2022/1350/lei_3.913-2022.pdf",
+     "sha256": "b7d36b1a40dfdb30be9eed36fb3f31ccb6607e3ddb9958f44c3d49f167ce886a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.913, DE 23 DE JUNHO DE 2022 Dispõe sobre a implementação do \"Programa Edu-cacional para a Prática de Educação Física Adapta-da para Estudantes com Deficiência\".\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art.1º",
+       "kind": "article",
+       "text": "Art.1º As escolas municipais, que ministrarem aulas de educação física para estudantes do ensino fundamental, deverão implantar o \"Programa Educacional para a Prática de Educação Física Adaptada para Estudantes com Deficiência\".\n§ 1° O Programa deverá possibilitar a prática da educação física adaptada.\n§ 2° O programa de educação física adaptada será aplicado para o desenvolvimento e inclusão dos estudantes com deficiência.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O programa de educação física adaptada deverá observar as seguintes diretrizes:\nI - garantir a inclusão do estudante com deficiência nas atividades da educação física escolar;\nIl - promover a capacitação de professores da área de educação física para aplicação deste programa de inclusão social;\nIII - garantir a adequação dos espaços físicos das escolas nos termos da legislação vigente no que tange à acessibilidade;\nIV - promover o atendimento educacional no que diz respeito à educação física escolar.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Fica o Poder Executivo autorizado a firmar convênios com instituições e entidade públicas e privadas, para o desenvolvimento da educação física adaptada.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 23 de junho de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.913, de 23 de junho de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03912",
+   "short": "Lei 3912/2022",
+   "title": "Lei nº 3.912, de 23 de junho de 2022",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1349",
+   "first_law": "lei-2022-03912",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-06-28",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2022/1349/lei_3.912-2022.pdf",
+     "sha256": "4a2ae0b039463aee69149da568fd431de5ca4949b7685ed57e5e09c5c356d6b1",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.912, DE 23 DE JUNHO DE 2022 Autoriza o Poder Executivo a criar o \"Programa Brigadas\" nas escolas e prédios públicos do município, visando ações ordenadas de enfren-tamentos de situações emergenciais para ga-rantir a segurança da população nos estabele-cimentos.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art.1º",
+       "kind": "article",
+       "text": "Art.1º Fica autorizado o Poder Executivo Municipal a criar o \"Programa Brigadas\" nas escolas e prédios do município, com o objetivo de assegurar a integridade física e o bem-estar da comunidade.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Programa de que se trata o art. 1° desta Lei consiste no desenvolvimento de ações de Primeiros Socorros e de enfrentamentos a emergências, por meio de capacitação de servidores e alunos, bem como de promover adequações nas edificações das instituições municipais de ensino e prédios públicos, em conformidade com o Código de Segurança Contra Incêndio e Pânico do Corpo de Bombeiros da Polícia Militar do Paraná.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° A execução do \"Programa Brigadas\" poderá se dar por meio da atuação conjunta das Secretarias Municipais, pela Coordenadoria Municipal de Proteção e Defesa Civil e Corpo de Bombeiros.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4°",
+       "kind": "article",
+       "text": "Art. 4° Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 23 de junho de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.912, de 23 de junho de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03908",
+   "short": "Lei 3908/2022",
+   "title": "Lei nº 3.908, de 20 de junho de 2022",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1348",
+   "first_law": "lei-2022-03908",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-06-23",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2022/1348/lei_3.908-2022.pdf",
+     "sha256": "11b497f1029af5635d6f8f733bbacc807a7db9e70104024e1780c93dbaadc960",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.908, DE 20 DE JUNHO DE 2022 Denomina de Tião Calado o campo localiza-do no Jardim Tropical.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art.1º",
+       "kind": "article",
+       "text": "Art.1º Fica denominado de Tião Calado o campo localizado no Jardim Tropical.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 20 de junho de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.908, de 20 de junho de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03907",
+   "short": "Lei 3907/2022",
+   "title": "Lei nº 3.907, de 15 de junho de 2022",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1347",
+   "first_law": "lei-2022-03907",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-06-22",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2022/1347/lei_3.907-2022.pdf",
+     "sha256": "abb38db7a0caa48c312a1a4a82b3a85496abe25d3706c51b23b81b25c8a63d2a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.907, DE 15 DE JUNHO DE 2022 Declara de Utilidade Pública a Organização Nacional Pró-Comunidade - ONPC, conforme especifica.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art.1º",
+       "kind": "article",
+       "text": "Art.1º Declara de Utilidade Pública a Organização Nacional Pró-Comunidade - ONPC, entidade sem fins lucrativos, inscrita no CNPJ sob nº 07.434.212/0001-26, com sede na Rodovia BR 476, nº 200, Centro, Município de Araucária, Estado do Paraná, devidamente registrada em 05 de maio de 2005.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A entidade a que se refere esta lei, salvo por motivo justo, a critério do Chefe do Poder Executivo, deverá apresentar em cada exercício, ao Prefeito, relatório circunstanciado dos serviços prestados à coletividade araucariense, no ano precedente, no setor definido pelo seu Estatuto Social.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Cessarão os efeitos da declaração de utilidade pública, se a entidade:\na) Deixar de apresentar o relatório dos serviços prestados à coletividade por mais de 12 (doze) meses;\nb) Substituir os fins previstos nos seus estatutos sem prévio conhecimento do Executivo Municipal, cuja alteração, todavia, não poderá modificar os objetivos do Estatuto originário;\nc) Alterar sua denominação dentro de 01 (um) ano e, após ocorrido o prazo, se pretender fazê-lo, deverá providenciar a averbação junto ao cartório competente, bem como comunicar à Secretaria Municipal à qual deve prestação de contas;\nd) Passar a remunerar membros de sua diretoria pelo exercício específico de suas funções;\ne) Distribuir lucros, vantagens ou bonificações a dirigentes, associados ou mantenedores, sob qualquer forma;\nf) Deixar de destinar a totalidade das rendas apuradas ao atendimento de finalidade previstas nos seus estatutos.\nProjeto de Lei nº 81/2022 - pág. 2/2\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 15 de junho de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.907, de 15 de junho de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03906",
+   "short": "Lei 3906/2022",
+   "title": "Lei nº 3.906, de 13 de junho de 2022",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1346",
+   "first_law": "lei-2022-03906",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-06-23",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2022/1346/lei_3.906-2022.pdf",
+     "sha256": "08e185cc0c2edcfb3366ec26d6bf062e1d538683b88977b84d0f95227226684b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.906, DE 13 DE JUNHO DE 2022 Autoriza o Poder Executivo construir uma pista de corrida para carrinho de rolimã no município de Araucária, e dá outras providências.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art.1º",
+       "kind": "article",
+       "text": "Art.1º Fica autorizado o Poder Executivo a construir uma pista de corrida para carrinho de rolimã no município de Araucária.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Para a construção da pista de corrida será necessário escolher um local de fácil acesso da população.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Os adeptos deste esporte, para poder utilizar o espaço, deverão comprovar o uso de equipamentos de segurança necessários à prática.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º As despesas decorrentes da execução desta Lei correrão por conta das dotações orçamentárias próprias.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 13 de junho de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.906, de 13 de junho de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03905",
+   "short": "Lei 3905/2022",
+   "title": "Lei nº 3.905, de 13 de junho de 2022",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1345",
+   "first_law": "lei-2022-03905",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-06-21",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2022/1345/lei_3.905-2022.pdf",
+     "sha256": "d86b6e65d8fdc012b8c5bb565563f46d679d25bdabc94e33aa17547fa69d194b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.905, DE 13 DE JUNHO DE 2022 Institui a Semana de Conscientização sobre Mudanças Climáticas.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art.1º",
+       "kind": "article",
+       "text": "Art.1º Fica instituída no Município de Araucária a Semana de Conscientização sobre Mudanças Climáticas, que ocorrerá todos os anos na data de 10 (dez) de março.\nParágrafo único. A Semana de Conscientização sobre Mudanças Climáticas deverá ser incorporada ao Calendário Oficial de Eventos do Município.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A Semana de Conscientização sobre Mudanças Climáticas, tem como objetivo:\nI - promover a conscientização no âmbito educacional e informativo, quanto às mudanças climáticas que ocorrem em todo mundo, principalmente os impactos na cidade de Araucária e Região;\nII - estimular a participação da sociedade em geral para a prática de atos que reduzem o impacto climático;\nIII - fomentar toda e qualquer ação em prol da causa ambiental, principalmente a redução dos danos climáticos.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 13 de junho de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.905, de 13 de junho de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03903",
+   "short": "Lei 3903/2022",
+   "title": "Lei nº 3.903, de 13 de junho de 2022",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1341",
+   "first_law": "lei-2022-03903",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-06-20",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2022/1341/lei_3.903-2022.pdf",
+     "sha256": "46e7ccc3893107827e9f025357d4c550266e56c66d072632cc9beffdb1bf7c2d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.903, DE 13 DE JUNHO DE 2022 Denomina de Leonarda Furman Olbre, logra-douro público do Município de Araucária, con-forme especifica.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica, por esta Lei, denominado de Leonarda Furman Olbre logradouro público do Município de Araucária, ainda não nominado.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 13 de junho de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.903, de 13 de junho de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03902",
+   "short": "Lei 3902/2022",
+   "title": "Lei nº 3.902, de 13 de junho de 2022",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1340",
+   "first_law": "lei-2022-03902",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-06-20",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2022/1340/lei_3.902-2022.pdf",
+     "sha256": "de953636bcc3f9e182bc05f31331520b0483226e36cd99b14c5ed9cd6fa5af83",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.902, DE 13 DE JUNHO DE 2022 Autoriza o Poder Executivo a abrir crédito adici-onal especial no orçamento do Município, com base em anulação parcial de dotação orçamen-tária, no valor de R$ 20.000,00 (vinte mil reais), na forma em que especifica abaixo.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O Poder Executivo Municipal fica autorizado a abrir crédito adicio-nal especial, com base em anulação parcial, no valor de R$ 20.000,00 (vinte mil reais), para criação no exercício financeiro de 2022 da(s) seguinte(s) dotação(ões) orçamentária(s):\nCRÉDITO ADICIONAL ESPECIAL Secretaria Municipal de Urbanismo Unidade Orçamentária:\n25.001 Gabinete do Secretário - Smur Funcional Programática:\n25.001.0015.0452.0006.2212 Atividade: Manter a estrutura operacional e administrativa da SMUR Elemento de Despesa Fonte de Recurso Valor 3390330000 - Passagens e despesas com locomoção 01000 - Recursos Ordinários (Livres)- Exercício Corrente R$ 20.000,00 VALOR TOTAL DA SUPLEMENTAÇÃO: R$ 20.000,00\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Para dar cobertura ao(s) crédito(s) indicado(s) no artigo anterior será(ão) anulada(s) parcialmente a(s) seguinte(s) dotação(ões) especificada(s):\nANULAÇÃO DE DOTAÇÃO Secretaria Municipal de Urbanismo Unidade Orçamentária:\n25.001 Gabinete do Secretário - Smur Funcional Programática:\n25.001.0015.0452.0006.2212 Atividade: Manter a estrutura operacional e administrativa da SMUR Elemento de Despesa Fonte de Recurso Valor 3390390000 - Outros servi-ços de terceiros - pessoa ju-rídica 01000 - Recursos Ordinários (Livres)- Exercício Corrente R$ 20.000,00 VALOR TOTAL DA ANULAÇÃO: R$ 20.000,00 Projeto de Lei nº 2.431/2022 - pág. 2/2\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O crédito adicional especial, a ser aberto na conformidade desta lei, terá vigência até 31 de Dezembro de 2022.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 13 de junho de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.902, de 13 de junho de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03901",
+   "short": "Lei 3901/2022",
+   "title": "Lei nº 3.901, de 13 de junho de 2022",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1344",
+   "first_law": "lei-2022-03901",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-06-20",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2022/1344/lei_3.901-2022.pdf",
+     "sha256": "6957e1a96cb727b24e5c499a3a82f8457a2609fb3da7cb6ffa553974669d0022",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.901, DE 13 DE JUNHO DE 2022 Autoriza o Poder Executivo a abrir crédito adici-onal especial no orçamento do Município, com base em anulação parcial de dotação orçamen-tária, no valor de R$ 3.000,00 (três mil reais), na forma em que especifica abaixo.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O Poder Executivo Municipal fica autorizado a abrir crédito adicional especial, com base em anulação parcial, no valor de R$ 3.000,00 (três mil reais), para criação no exercício financeiro de 2022 da(s) seguinte(s) dotação(ões) orçamentária(s):\nCRÉDITO ADICIONAL ESPECIAL Secretaria Municipal de Urbanismo Unidade Orçamentária:\n25.001 Gabinete do Secretário - Smur Funcional Programática:\n25.001.0015.0452.0006.2212 Atividade: Manter a estrutura operacional e administrativa da SMUR Elemento de Despesa Fonte de Recurso Valor 3390930000 - Indenizações e restituições 01710 - Aplicação Convênio Detran R$ 3.000,00 VALOR TOTAL DA SUPLEMENTAÇÃO: R$ 3.000,00\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Para dar cobertura ao(s) crédito(s) indicado(s) no artigo anterior será(ão) anulada(s) parcialmente a(s) seguinte(s) dotação(ões) especificada(s):\nANULAÇÃO DE DOTAÇÃO Secretaria Municipal de Urbanismo Unidade Orçamentária:\n25.001 Gabinete do Secretário - Smur Funcional Programática:\n25.001.0015.0452.0006.2212 Atividade: Manter a estrutura operacional e administrativa da SMUR Elemento de Despesa Fonte de Recurso Valor 3390390000 - Outros servi-ços de terceiros - pessoa ju-rídica 01710 - Aplicação Convênio Detran R$ 3.000,00 VALOR TOTAL DA ANULAÇÃO: R$ 3.000,00 Projeto de Lei nº 2.432/2022 - pág. 2/2\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O crédito adicional especial, a ser aberto na conformidade desta lei, terá vigência até 31 de Dezembro de 2022.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 13 de junho de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.901, de 13 de junho de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03899",
+   "short": "Lei 3899/2022",
+   "title": "Lei nº 3.899, de 10 de junho de 2022",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1338",
+   "first_law": "lei-2022-03899",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-06-20",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2022/1338/lei_3.899-2022.pdf",
+     "sha256": "b10a89ce8d9dbf8d1c350c3af6a1a0069b3fc8a2a7fc2ad9e3570095268ac538",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.899, DE 10 DE JUNHO DE 2022 Ratifica a 4ª Alteração e Consolidação do Contrato do Consórcio Metropolitano de Saúde e Assistência Social do Paraná - COMESP e autoriza a permanência do Município de Araucária no agora denominado CONSÓRCIO METROPOLITANO DE SERVIÇOS DO PARANÁ - COMESP e dá outras providências.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica ratificado na íntegra a 4ª Alteração e Consolidação do Contrato do Consórcio Metropolitano de Serviços do Paraná - COMESP (ANEXO ÚNICO), celebrado com os Municípios Adrianópolis, Agudos do Sul, Almirante Tamandaré, Araucária, Balsa Nova, Bocaiúva do Sul, Campina Grande do Sul, Campo do Tenente, Campo Largo, Campo Magro, Cerro Azul, Colombo, Contenda, Curitiba, Doutor Ulysses, Guaratuba, Fazenda Rio Grande, Itaperuçu, Lapa, Mandirituba, Piên, Pinhais, Piraquara, Pontal do Paraná, Quatro Barras, Quitandinha, Rio Branco do Sul, Rio Negro, São José dos Pinhais, Tijucas do Sul e Tunas do Paraná.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Consórcio Metropolitano de Serviços do Paraná - COMESP se organiza com aspecto multifinalitário, com a finalidade de desempenhar as mais diversas atividades para o alcance de seus objetivos nas áreas de políticas públicas de saúde e de assistência social, saneamento, agricultura familiar, segurança, tecnologia, inovação, meio ambiente, gestão territorial, esportes, patrimônio cultural, turismo, vigilância em saúde, recursos minerais, energia elétrica, iluminação pública, produtos de origem animal e vegetal, manutenção de vias públicas, entre outras atividades, conforme define a 4ª Alteração e Consolidação do Contrato do Consórcio Metropolitano de Serviços do Paraná, que segue em anexo e é parte integrante da presente lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Fica autorizado a permanência e participação do Município de Araucária no Consórcio Metropolitano de Serviços do Paraná, nos termos da 4ª Alteração e Consolidação do Contrato do Consórcio Público.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O Município de Araucária continuará a contribuir, pelo sistema de rateio, para a manutenção e prestação dos serviços pelo COMESP, nos termos previstos no Contrato de Consórcio Público, bem como em Estatuto da Entidade, atendendo as previsões orçamentárias previstas em lei anual.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 10 de junho de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.899, de 10 de junho de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03898",
+   "short": "Lei 3898/2022",
+   "title": "Lei nº 3.898, de 9 de junho de 2022",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1336",
+   "first_law": "lei-2022-03898",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-06-09",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2022/1336/lei_3.898-2022.pdf",
+     "sha256": "bcd7fe94daab4654e3832d0a6c89316b014de3f6d509f84149f34a19dcfebea9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.898 DE 09 DE JUNHO DE 2022.\nAutoriza o Poder Executivo Municipal a conceder reposição salarial de 16% (dezesseis por cento) aos servidores do Poder Executivo, da Administração direta e indireta, e do Poder Legislativo, conforme especifica.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art.1°",
+       "kind": "article",
+       "text": "Art.1° Fica autorizada a concessão de reposição salarial de 16% (dezesseis por cento) nos vencimentos, salários, subsídios, proventos de aposentadoria e pensões aos servidores do Poder Executivo, da Administração direta e indireta, e do Poder Legislativo, a partir de 01 de junho de 2022.\nParágrafo único. O previsto no \"caput\" deste artigo não se aplica aos subsídios pagos ao Prefeito e Vice-Prefeito do Município de Araucária.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º As despesas decorrentes da presente Lei correrão por conta da dotação própria do orçamento do Município.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° Esta Lei entra em vigor na data da sua publicação, ressalvada sua eficácia na forma disposta no artigo 1º.\nPrefeitura do Município de Araucária, 09 de junho de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.898, de 9 de junho de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03893",
+   "short": "Lei 3893/2022",
+   "title": "Lei nº 3.893, de 1 de junho de 2022",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1333",
+   "first_law": "lei-2022-03893",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-06-06",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2022/1333/lei_3.893-2022.pdf",
+     "sha256": "82808b599a64534e6a4e43eed7849f93c3da3ed425c0b938c6bf05300bbf5d4d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.893 DE 01 DE JUNHO DE 2022.\nAutoriza o Poder Executivo a criar o Parque Municipal de Eventos e dá outras providências.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica autorizado o Poder Executivo a criar o Parque Municipal de Eventos, órgão da administração municipal destinado a promover a preservação do meio ambiente, incentivo ao turismo no Município e a sediar eventos educacionais, culturais, equestres, esportivos, de lazer, exposições, feiras e outros eventos congêneres.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Parque Municipal de Eventos poderá promover eventos em parceria com entidades sociais sediadas no Município, que não tenham fins lucrativos, nas quais não se exigirá contrapartida financeira.\nParágrafo único. As entidades sociais referidas, devem previamente apresentar projetos dos eventos que almejam promover, cujo exame e aprovação fica a cargo da Prefeitura Municipal.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O Parque Municipal de Eventos poderá ser utilizado por particulares e entidades empresariais, mediante a prévia apresentação de projeto de eventos, autorização pelo Município e, pagamento de aluguel, taxa de limpeza, locação de utensílios.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Na realização de eventos por entidades privadas, poderá ser autorizado exercício de atividades comerciais congêneres por entidades diversas das promotoras, destinadas à comercialização de produtos alimentícios e bebidas, para serem consumidas no local, no decorrer de cada evento.\n§ 1° O alvará expedido somente contemplará o exercício da finalidade principal da interessada, excluídas quaisquer outras que não se relacionem diretamente com a finalidade principal da interessada de cada evento.\n§ 2° Cada atividade comercial exercida por entidade diversa da promotora de cada evento dependerá da obtenção de alvará específico.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º O Poder Executivo, por decreto, regulamentará o uso e o funcionamento do Parque Municipal de Eventos.\nLei nº 3.893/2022 - Pág. 2/2\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Esta Lei entrará em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 01 de junho de 2022\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.893, de 1 de junho de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03891",
+   "short": "Lei 3891/2022",
+   "title": "Lei nº 3.891, de 1 de junho de 2022",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1331",
+   "first_law": "lei-2022-03891",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-06-06",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2022/1331/lei_3.891-2022.pdf",
+     "sha256": "38e8763a4368a3fa40e3e7859f1cb3393b70c5bd296aaafedefebf5cc48125e0",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.891 DE 01 DE JUNHO DE 2022.\nConcede o título de Cidadão Honorário do Município de Araucária ao Senhor João Bosco da Silva, conforme específica.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica concedido o título de Cidadão Honorário do Município de Araucária ao Senhor João Bosco da Silva, em reconhecimento pelos relevantes serviços prestados à comunidade araucariense.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O título ora outorgado será entregue em Sessão Solene desta Casa de Leis em data especialmente designada para tal pela Mesa Diretora da Câmara Municipal de Araucária/PR.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 01 de junho de 2022\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.891, de 1 de junho de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03890",
+   "short": "Lei 3890/2022",
+   "title": "Lei nº 3.890, de 1 de junho de 2022",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1330",
+   "first_law": "lei-2022-03890",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-06-03",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2022/1330/lei_3.890-2022.pdf",
+     "sha256": "dd6a30188a8f1c3d3ed8c21e0bd4557fc7a1ea5d15d5d71a612e8184c26f876c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.890 DE 01 DE JUNHO DE 2022.\nAutoriza o Poder Executivo Municipal a criar o Programa Guarda Mirim no Município de Araucária e dá outras providências.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído, no âmbito deste município, o Programa Guarda Mirim, embasado na Constituição Federal, art. 7°, XXXIII, e no art. 68 do Estatuto da Criança e do Adolescente (ECA), Lei Federal n° 8.069 de 13 de julho de 1990, e na Lei n° 10.097 de 19 de dezembro de 2000.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2°",
+       "kind": "article",
+       "text": "Art. 2° São benefícios do Programa instituído por lei os adolescentes, de ambos os sexos, em idade compreendida entre 12 e 17 anos, matriculados em estabelecimentos de ensino público, residentes e domiciliados no município de Araucária.\nParágrafo único. Os menores beneficiários do programa serão denominados \"Guarda Mirim\".\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O Programa será desenvolvido em parceria com organizações não governamentais e empresas, e deverá ser operacionalizado pelo Poder Executivo através da Secretaria Municipal de Assistência Social, Secretaria Municipal de Educação, Secretaria Municipal de Cultura, Secretaria Municipal de Esportes e Lazer e Secretaria Municipal de Segurança Pública.\nParágrafo único. A coordenação da Guarda Mirim será exercida pela Secretaria Municipal de Segurança Pública, havendo parceria com a Secretaria Municipal de Assistência Social e Secretaria Municipal de Educação.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º São Objetivos do Programa:\nI - zelar pelo bem-estar e pela moral dos menores de ambos os sexos, entre 12 e 17 anos, residentes no município de Araucária;\nII - proporcionar a integração entre o Programa, a família e a comunidade, com a criação de circuitos alternativos de vivência e convivência de menores entre 12 e 17 anos de idade;\nIII - orientar e despertar nos menores sob sua responsabilidade e o sentimento de cumprimento do dever e a necessidade de sua formação integral, proporcionando- lhes a frequência às atividades escolares, cívicas, socioculturais, esportivas, recreativas e de disciplina e respeito às autoridades;\nIV - orientar e despertar no adolescente assistido o sentido de pertencimento, da cidadania, de solidariedade, de paz e justiça, no cumprimento de suas obrigações diárias;\nV - promover o desenvolvimento dos beneficiários, ajudando-os na formação de seu caráter, na sua integração à sociedade, através de ações nas áreas de saúde, educação, assistência e profissional;\nVI - acompanhar as frequências e o desenvolvimento escolar do adolescente beneficiário, proporcionando o reforço escolar, bem como ações cívicas, socioculturais, esportivas, recreativas com visitas a sua formação integral.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Os adolescentes beneficiários do Programa, após cursos preparatórios, poderão ser encaminhados à prestação de estágios, observando a compatibilidade entre a ocupação e suas possibilidades físicas e intelectuais, bem como a compatibilidade de horários entre a atividade e a sua vida escolar.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º São funções da Guarda Mirim:\nI - Participar, juntamente à sociedade, com intuito educativo, na prevenção de delitos;\nII - Prevenir a população, com intuito educativo, quanto a crimes, infrações e acidentes de trânsito nas vias urbanas e estradas, mediante supervisão de autoridade competentes;\nIII - Orientar as pessoas em campanhas educativas e informativas sobre o meio ambiente, ética e cidadania, proteção do patrimônio público, segurança e a conservação das vias públicas e monumentos;\nIV - participar, conjuntamente à comunidade, com o intuito educativo sobre Defesa Civil.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º O Programa \"Guarda Mirim\" terá um Conselho formado por:\nI - Comandante da Guarda Municipal de Araucária;\nII - Representante da Secretaria Municipal de Assistência Social;\nIII - Representante da Secretaria Municipal de Educação;\nIV - Representante da Secretaria Municipal de Cultura;\nV - Representante da Secretaria Municipal de Esportes e Lazer;\nVI - Representante do Conselho Tutelar;\n§ 1° A Presidência do Conselho da Guarda Mirim será exercida pelo Comandante da Guarda Municipal.\n§ 2° Os órgãos ou entidades mencionadas neste artigo deverão indicar oficialmente aqueles que lhe exercerão a representação.\n§ 3° As decisões do Conselho serão tomadas pela sua maioria simples, exercendo a sua presidência o voto de qualidade.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º Compete ao Conselho:\nI - traçar diretrizes fundamentais do Programa;\nII - elaborar e aprovar o regimento interno do programa;\nIII - aprovar a programação e propostas dos setores de iniciação de profissionalização dos assistidos;\nIV - elaborar projetos de sensibilização e mobilização dos setores comunitários para propostas de trabalho;\nV - adotar medidas para o aperfeiçoamento do Programa;\nVI - adotar as medidas que visem à concretização dos objetivos do programa e a minimização dos problemas sociais atinentes aos grupos de riscos;\nVII - solucionar casos omissos ou propor a solução deles a quem de direito.\n§ 1° Os representantes do Conselho não serão remunerados, e o trabalho prestado ao programa será considerado de alta relevância pública e social.\n§ 2° Os recursos humanos de apoio administrativo ao desenvolvimento do Programa poderão ser designados, segundo as necessidades do Programa, dentre o quadro de servidores municipais, por ato do Comandante da Guarda Municipal de do(a) Secretário(a) de Assistência Social.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º A dotação orçamentária para o desenvolvimento do Programa, incluindo-se o fornecimento de uniforme, alimentação e demais materiais necessários, terá rubrica própria no âmbito da Secretaria Municipal de Segurança Pública, estar consignada na lei orçamentária municipal, podendo o Poder Executivo abrir créditos adicionais suplementares, bem como poderá o Programa receber recursos de outros órgãos públicos ou privados.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10. O Poder Executivo Municipal fornecerá aos alunos da Guarda Mirim do âmbito da Guarda Municipal, desde que comprovadamente matriculados, o auxílio-transporte necessário para a assiduidade e permanência no Programa.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11. O Poder Executivo regulamentará esta Lei, no que couber.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12. Esta lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 01 de junho de 2022\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.890, de 1 de junho de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}
