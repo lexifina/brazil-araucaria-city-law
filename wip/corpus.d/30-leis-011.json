@@ -1,0 +1,1434 @@
+{
+ "country": {
+  "code": "BR-PR-ARAUCARIA",
+  "name": "Araucária",
+  "slug": "brazil-araucaria-city",
+  "lang": "pt",
+  "tz": "America/Sao_Paulo",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Araucária (SAPL)",
+   "email": "sapl@araucaria.pr.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Araucária, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.araucaria.pr.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Araucária, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-06",
+   "licence": "Texts: Câmara Municipal de Araucária, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.araucaria.pr.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "22 acts in this part."
+  }
+ ],
+ "laws": {
+  "lei-2023-04294": {
+   "label": "Lei nº 4.294, de 7 de novembro de 2023",
+   "title": "Altera a redação do art. 3º da lei municipal nº 2360/2011, que dispõe sobre \"estabelecer normas gerais para o transporte individualizado de passageiros em veículos de aluguel providos de taxímetro - táxis no município de araucária, e dá outras providências.\"",
+   "kind": "law",
+   "enacted": "2023-11-07",
+   "published": "2023-11-13",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1741",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-04293": {
+   "label": "Lei nº 4.293, de 7 de novembro de 2023",
+   "title": "Institui a Semana da Alimentação Consciente, dos dias 14 a 20 de outubro, no Município de Araucária e dá outras providências.",
+   "kind": "law",
+   "enacted": "2023-11-07",
+   "published": "2023-11-10",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1740",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-04291": {
+   "label": "Lei nº 4.291, de 7 de novembro de 2023",
+   "title": "Autoriza o Poder Executivo a abrir crédito adicional especial no orçamento do Município, corn base em anulação parcial de dotação orçamentaria, no valor de R$ 6.516,63 (seis mil, quinhentos e dezesseis reais e sessenta e três centavos), na forma em que especifica abaixo.",
+   "kind": "law",
+   "enacted": "2023-11-07",
+   "published": "2023-11-07",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1738",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-04288": {
+   "label": "Lei nº 4.288, de 27 de outubro de 2023",
+   "title": "Denomina de ARLINDO CETNAROWSKI, logradouro público do Município, conforme especifica.",
+   "kind": "law",
+   "enacted": "2023-10-27",
+   "published": "2023-11-01",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1735",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-04286": {
+   "label": "Lei nº 4.286, de 27 de outubro de 2023",
+   "title": "Autoriza o Poder Executivo Instituir a Feira Comunitária do Material Escolar no Município de Araucária.",
+   "kind": "law",
+   "enacted": "2023-10-27",
+   "published": "2023-11-01",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1733",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-04285": {
+   "label": "Lei nº 4.285, de 27 de outubro de 2023",
+   "title": "Dispõe sobre o dever da inserção, nas placas de obras públicas, de código bidimensional QR (quick response), executadas por sua Administração Direta e Administração Indireta ou por empresas terceirizadas no âmbito do Município de Araucária.",
+   "kind": "law",
+   "enacted": "2023-10-27",
+   "published": "2023-11-01",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1732",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-04283": {
+   "label": "Lei nº 4.283, de 27 de outubro de 2023",
+   "title": "Transfere imóveis matricula n° 21 .811 e matricula n° 21.812 para a Companhia Municipal de Habitação de Araucária por doação, conforme especifica.",
+   "kind": "law",
+   "enacted": "2023-10-27",
+   "published": "2023-11-01",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1730",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-04275": {
+   "label": "Lei nº 4.275, de 18 de outubro de 2023",
+   "title": "Institui a Semana de Conscientização e Prevenção sobre os males causados pelo uso intenso de celulares, tablets e computadores, por bebês e crianças.",
+   "kind": "law",
+   "enacted": "2023-10-18",
+   "published": "2023-10-20",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1723",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-04274": {
+   "label": "Lei nº 4.274, de 18 de outubro de 2023",
+   "title": "Dispõe sobre a prioridade de atendimento para pessoas que realizam tratamento de quimioterapia, radioterapia, hemodiálise ou utilizem bolsa de colostomia no município de Araucária.",
+   "kind": "law",
+   "enacted": "2023-10-18",
+   "published": "2023-10-20",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1722",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-04273": {
+   "label": "Lei nº 4.273, de 18 de outubro de 2023",
+   "title": "Denomina \"Padre Leocádio José Zytkowski\", logradouro público do Município de Araucária, conforme especifica.",
+   "kind": "law",
+   "enacted": "2023-10-18",
+   "published": "2023-10-20",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1721",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-04272": {
+   "label": "Lei nº 4.272, de 18 de outubro de 2023",
+   "title": "Institui a Semana Municipal de Conscientização e Prevenção à Compulsão Alimentar.",
+   "kind": "law",
+   "enacted": "2023-10-18",
+   "published": "2023-10-20",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1720",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-04271": {
+   "label": "Lei nº 4.271, de 18 de outubro de 2023",
+   "title": "INSTITUI A SEMANA DA CONSCIENTIZAÇÃO SOBRE A MENOPAUSA.",
+   "kind": "law",
+   "enacted": "2023-10-18",
+   "published": "2023-10-19",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1719",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-04267": {
+   "label": "Lei nº 4.267, de 9 de outubro de 2023",
+   "title": "institui o \"Programa Agroindústria Queijeira Legal\" com a finalidade de estimular a produção e a regularização de queijos, derivados lácteos e demais produtos de origem animal artesanais no Município de Araucária e dá outras providências.",
+   "kind": "law",
+   "enacted": "2023-10-09",
+   "published": "2023-10-10",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1715",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-04266": {
+   "label": "Lei nº 4.266, de 6 de outubro de 2023",
+   "title": "institui o Programa Moradia Primeiro no Município de Araucária.",
+   "kind": "law",
+   "enacted": "2023-10-06",
+   "published": "2023-10-10",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1714",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-04264": {
+   "label": "Lei nº 4.264, de 3 de outubro de 2023",
+   "title": "Denomina de ESTHER MARTINS, o prédio de referência em capacitação localizado na Rua João Besciak, Tindiquera, Município de Araucária.",
+   "kind": "law",
+   "enacted": "2023-10-03",
+   "published": "2023-10-06",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1712",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-04263": {
+   "label": "Lei nº 4.263, de 3 de outubro de 2023",
+   "title": "Dispõe sobre o atendimento psicológico e/ou psiquiátrico para as gestantes e puérperas nas unidades de saúde.",
+   "kind": "law",
+   "enacted": "2023-10-03",
+   "published": "2023-10-06",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1711",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-04262": {
+   "label": "Lei nº 4.262, de 3 de outubro de 2023",
+   "title": "\"Concede o título de Cidadão Honorário do Município de Araucária ao Delegado Doutor Tiago José Wladyka, conforme especifica\".",
+   "kind": "law",
+   "enacted": "2023-10-03",
+   "published": "2023-10-06",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1710",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-04261": {
+   "label": "Lei nº 4.261, de 2 de outubro de 2023",
+   "title": "Transfere imóveis, matrículas 18.772 e 24.356 para a Companhia Municipal de Habitação de Araucária, mediante doação.",
+   "kind": "law",
+   "enacted": "2023-10-02",
+   "published": "2023-10-04",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1709",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-04260": {
+   "label": "Lei nº 4.260, de 2 de outubro de 2023",
+   "title": "Transfere imóvel matricula n° 32.840 para a Companhia Municipal de Habitação de Araucária por doação, conforme especifica.",
+   "kind": "law",
+   "enacted": "2023-10-02",
+   "published": "2023-10-04",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1708",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-04259": {
+   "label": "Lei nº 4.259, de 2 de outubro de 2023",
+   "title": "Institui utilização vagas de estacionamento referenciais aos portadores de obesidades e atendimento preferencial.",
+   "kind": "law",
+   "enacted": "2023-10-02",
+   "published": "2023-10-04",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1707",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-04258": {
+   "label": "Lei nº 4.258, de 2 de outubro de 2023",
+   "title": "Institui a campanha de conscientização sobre a FIV (Imunodeficiência Viral Felina)",
+   "kind": "law",
+   "enacted": "2023-10-02",
+   "published": "2023-10-04",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1706",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-04257": {
+   "label": "Lei nº 4.257, de 2 de outubro de 2023",
+   "title": "Dispõe sobre a não obrigatoriedade do motoboy entregador de alimentos ou entregas de serviços em geral, não adentrar no condomínio (espaço e áreas comuns), para a realização das entregas no Município de Araucária, como específica e dá outras providências.",
+   "kind": "law",
+   "enacted": "2023-10-02",
+   "published": "2023-10-04",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1705",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2023-04294",
+   "short": "Lei 4294/2023",
+   "title": "Lei nº 4.294, de 7 de novembro de 2023",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1741",
+   "first_law": "lei-2023-04294",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-11-13",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2023/1741/4.294-2023_-_materia_publicada_no_dia_13_11_2023._edicao_1447_2023.pdf",
+     "sha256": "ea02de7b60431954797b72a96d55f744a1a45ee0ce4a74f979be5c5f41893e5f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.294, DE 07 DE NOVEMBRO DE 2023.\nAltera a redação do art. 3º da Lei Municipal nº 2360/2011, que dispõe sobre \"estabelecer normas gerais para o transporte individualizado de passageiros em veículos de aluguel providos de taxímetro - táxis no município de Araucária, e dá outras providências\".\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° Altera-se o art. 3° da Lei Municipal nº 2360/2011 para que passe a vigorar com a seguinte redação:\n\"Art. 3° Para os efeitos desta Lei considera-se táxi o veículo automotor, automóvel de aluguel destinado ao transporte de passageiros, cujo ano de fabricação seja igual ou inferior à 12(doze) anos, contados da data da sua fabricação.\nParágrafo único. Para o automóvel de aluguel adaptado para pessoa com deficiência - PCD, deverá o ano de fabricação ser igual ou inferior à 15(quinze) anos, contados da data da sua fabricação.\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 07 de novembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.294, de 7 de novembro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-04293",
+   "short": "Lei 4293/2023",
+   "title": "Lei nº 4.293, de 7 de novembro de 2023",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1740",
+   "first_law": "lei-2023-04293",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-11-10",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2023/1740/4.293-2023_-_materia_publicada_no_dia_10_11_2023._edicao_1446_2023.pdf",
+     "sha256": "78af3ffe5149e4ed965fe052e05372acea1650e49ad85bf3b1cd1d617da02521",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.293, DE 07 DE NOVEMBRO DE 2023.\nInstitui a Semana da Alimentação Consciente, dos dias 14 a 20 de outubro, no Município de Araucária e dá outras providências.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° Fica instituída, no âmbito do Município de Araucária, a \"Semana da Alimentação Consciente\", a ser realizada anualmente, dos dias 14 a 20 de outubro, abarcando o dia 16 de outubro que é o \"Dia Mundial da Alimentação\".\nParágrafo único. O evento instituído no caput deste artigo constará no Calendário Oficial do Município.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A Semana da Alimentação Consciente poderá contar com várias ações educativas, como programas de orientação sobre práticas alimentares saudáveis e promoção da saúde através da alimentação, também divulgação sobre o tema à sociedade, bem como outras medidas que forem cabíveis para a implementação desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° O Poder Executivo regulamentará a presente Lei, no que couber.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entrará em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 07 de novembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.293, de 7 de novembro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-04291",
+   "short": "Lei 4291/2023",
+   "title": "Lei nº 4.291, de 7 de novembro de 2023",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1738",
+   "first_law": "lei-2023-04291",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-11-07",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2023/1738/4.291-2023_-_materia_publicada_no_dia_07_11_2023._edicao_1443_2023.pdf",
+     "sha256": "5a0aa30f09e0824a42dfc07da802fbc4c42806d26df62c90424edc204f23ed57",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.291, DE 07 DE NOVEMBRO DE 2023.\nAutoriza o Poder Executivo a abrir crédito adi-cional especial no orçamento do Município, com base em anulação parcial de dotação or-çamentária, no valor de R$ 6.516,63 (seis mil, quinhentos e dezesseis reais e sessenta e três centavos), na forma em que especifica abaixo.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° O Poder Executivo Municipal fica autorizado a abrir crédito adicio-nal especial, com base em anulação parcial, no valor de R$ 6.516,63 (seis mil, quinhen-tos e dezesseis reais e sessenta e três centavos), para criação no exercício financeiro de 2023 da(s) seguinte(s) dotação(ões) orçamentária(s):\nCRÉDITO ADICIONAL ESPECIAL Secretaria Municipal de Agricultura e Abastecimento Unidade Orçamentária: 13.001 Gabinete do Secretário - Smag Funcional Programática:\n13.001.0020.0605.0007.2139 Atividade: Adquirir equipamentos para departamentos da SMAG Elemento de Despesa Fonte de Recurso Valor 4422930000 - Indenizações e restituições 01511 - Taxa pela Prestação de Serviços R$ 6.516,63 VALOR TOTAL DA SUPLEMENTAÇÃO: R$ 6.516,63\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Para dar cobertura ao(s) crédito(s) indicado(s) no artigo anterior será(ão) anulada(s) parcialmente a(s) seguinte(s) dotação(ões) especificada(s):\nANULAÇÃO DE DOTAÇÃO Secretaria Municipal de Agricultura e Abastecimento Unidade Orçamentária: 13.001 Gabinete do Secretário - Smag Funcional Programática:\n13.001.0020.0605.0007.2139 Atividade: Adquirir equipamentos para departamentos da SMAG Elemento de Despesa Fonte de Recurso Valor 4490520000 - Equipamentos e material permanente 01511 - Taxa pela Prestação de Serviços R$ 6.516,63 VALOR TOTAL DA ANULAÇÃO: R$ 6.516,63 Lei nº 4.291/2023 - pág. 2/2\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O crédito adicional especial, a ser aberto na conformidade desta lei, terá vigência até 31 de Dezembro de 2023.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 07 de novembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.291, de 7 de novembro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-04288",
+   "short": "Lei 4288/2023",
+   "title": "Lei nº 4.288, de 27 de outubro de 2023",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1735",
+   "first_law": "lei-2023-04288",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-11-01",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2023/1735/4.288-2023_-_materia_publicada_no_dia_01_11_2023._edicao_1440_2023.pdf",
+     "sha256": "0e0268a854ce3c85fa8a5256d0269550f01b1e6878639f8c66d800af023a12fb",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.288, DE 27 DE OUTUBRO DE 2023.\nDenomina de Arlindo Cetnarowski, logradouro público do Município, conforme especifica.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° Denomina de Arlindo Cetnarowski, logradouro público do Municí-pio de Araucária.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 27 de outubro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.288, de 27 de outubro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-04286",
+   "short": "Lei 4286/2023",
+   "title": "Lei nº 4.286, de 27 de outubro de 2023",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1733",
+   "first_law": "lei-2023-04286",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-11-01",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2023/1733/4.286-2023_-_materia_publicada_no_dia_01_11_2023._edicao_1440_2023.pdf",
+     "sha256": "e551798b350c776b779189d507bb2ec3ced537638ac90a10de25d8fd81d1d48c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.286, DE 27 DE OUTUBRO DE 2023.\nAutoriza o Poder Executivo Instituir a Feira Comunitária do Material Escolar no Município de Araucária.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° Fica o Poder Executivo autorizado a promover, anualmente, no mês de janeiro a Feira Comunitária do Material Escolar, com possibilidade de ampliar o prazo, conforme necessidade.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Constitui objetivo primordial da realização da Feira Comunitária Material Escolar proporcionar à população, e em especial aos pais de alunos mais carentes, do Ensino Fundamental e Médio, no período que antecede o início do ano letivo, a possibilidade de adquirir produtos escolares com preços e condições promocionais.\nParágrafo único. Cabe ao Poder Executivo, unicamente, por meio dos Órgãos Municipais competentes como, Secretaria Municipal de Educação (SMED) ser responsável pela inscrição dos fabricantes e fornecedores de material escolar, a cessão do local, bem como a promoção institucional do evento.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Durante a feira será possível adquirir, vender e trocar material escolar por parte das escolas, entidades assistenciais e comunitárias, entre outras, bem como realizar campanhas de doações materiais novos ou usados (mochilas em bom estado) para serem compartilhadas com os alunos que apresentam situação de vulnerabilidade social.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º A participação dos fabricantes e fornecedores de material escolar na Feira Comunitária do Material Escolar dar-se-á mediante as seguintes condições:\nI - Prévia inscrição junto à Secretaria Municipal de Educação, designada pelo Poder Executivo para tal finalidade.\nII - Apresentação da lista de preços e demais condições que serão praticadas durante a realização da Feira Comunitária do Material Escolar, onde fiquem evidenciados os descontos especiais que serão oferecidos em relação aos preços vigentes no mercado.\nLei nº 4.286/2023 - pág. 2/2\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º A participação dos fabricantes e fornecedores na Feira Comunitária do Material Escolar não implicará ônus de qualquer natureza ao Poder Público Municipal.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Esta Lei entrará em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 27 de outubro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.286, de 27 de outubro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-04285",
+   "short": "Lei 4285/2023",
+   "title": "Lei nº 4.285, de 27 de outubro de 2023",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1732",
+   "first_law": "lei-2023-04285",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-11-01",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2023/1732/4.285-2023_-_materia_publicada_no_dia_01_11_2023._edicao_1440_2023.pdf",
+     "sha256": "da27da2de6c2820221f4a9aad7228615d978f5a779787aa832b192d55022db69",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.285, DE 27 DE OUTUBRO DE 2023.\nDispõe sobre o dever da inserção, nas placas de obras públicas, de código bidimensional QR (quick response), executadas por sua Administração Direta e Administração Indireta ou por empresas terceirizadas no âmbito do Município de Araucária.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° Os órgãos públicos integrantes da administração direta, inclusive entida-des controladas direta ou indiretamente pelo município, devem inserir em placas de obras o códi-go bidimensional QR Code (quick response) vinculado à página do portal da transparência, com as informações sobre a sua execução.\nParágrafo único. O QR Code deverá ser disponibilizado nas placas indicativas de obras públicas em tamanho e localização visíveis e de fácil acesso à população, permitindo leitura por smartphone e outros tipos de dispositivos móveis mediante acesso à página da Web, com informações completas e atualizadas sobre a obra, a serem disponibilizadas eletronicamente pelo Poder Executivo municipal.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º As despesas a serem realizadas com a inserção do QR Code na placa serão suportadas, exclusivamente, pelo responsável pela execução da obra pública.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º No acesso à base de dados oficial na Web, a partir do domínio do Website oficial da Prefeitura Municipal de Araucária, deverão estar disponibilizados para fiscalização pública dados relativos às notas de empenho, às notas fiscais e ao contrato administrativo e eventuais aditivos contratuais celebrados, além das seguintes informações sobre a obra.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º A página do portal da transparência, a qual a obra é vinculada, disponibilizará, para efeitos de fiscalização pública, as seguintes informações:\nI - Objeto contrato;\nII - População atendida;\nIII - Valor total, executado e a executar;\nIV - Cronograma físico e financeiro;\nV - Prazo da obra, com a data de início e previsão de término;\nVI - Informações da (s) empresa (s) executante (s), com dados completos;\nLei nº 4.285/2023 - pág. 2/2\nVII - Informações e documentos de todo o processo licitatório e da execução contratual, inclusive de eventuais aditivos contratuais, com a descrição clara e precisa da necessidade de aditamento;\nVIII - Dados da execução financeira, como empenhos e notas fiscais;\nIX - Relatório mensal sobre a execução e avanço da obra;\nX - Contato telefônico ou endereço eletrônico (e-mail) para apresentação de reclamação pelos cidadãos.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º A inserção do QR Code em placas de obras públicas em andamento realizar-se-á à medida que forem atualizadas, conforme previsão contratual.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º O poder público observará a atualização das informações sempre na mesma página, de forma a manter o link do QR code sempre atualizado, independente do trâmite processual respectivo a obra vinculada.\n§ 1º No caso de a obra não ser concluída na data prevista, a informação do inciso V do art. 4º desta Lei deverá ser atualizada com a nova data, contendo a justificativa e os documentos que atestem as causas que acarretaram a alteração da previsão anterior.\n§ 2º A página disponibilizada possibilitará ao cidadão a consulta das informações elencadas no art. 4º, e o registro de denúncias e críticas relacionadas à execução da obra pública.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º O cidadão que registrar denúncias ou críticas por meio da página de que trata o art. 3º desta Lei, terá assegurado o direito ao sigilo de sua identidade.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º Esta Lei entra em vigor na data da sua publicação.\nPrefeitura do Município de Araucária, 27 de outubro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.285, de 27 de outubro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-04283",
+   "short": "Lei 4283/2023",
+   "title": "Lei nº 4.283, de 27 de outubro de 2023",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1730",
+   "first_law": "lei-2023-04283",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-11-01",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2023/1730/4.283-2023_-_materia_publicada_no_dia_01_11_2023._edicao_1440_2023.pdf",
+     "sha256": "fb0d3350d79e97705539cabb708256bf600b1f9eba6eb5a376609469fd4fe1de",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.283, DE 27 DE OUTUBRO DE 2023.\nTransfere imóveis para a Companhia Municipal de Habitação de Araucária por doação, conforme especifica.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° Fica o Poder Executivo autorizado a transferir, por doação, com a finalidade de integrar recursos para a Companhia Municipal de Habitação de Araucária, criada pela Lei Municipal n° 1.559 de 19 de abril de 2005, alterada pelas Leis Municipais n°s 1.575 de 04 de julho de 2005, 1.640 de 18 de maio de 2006 e 2.008 de 03 de julho de 2009, os lotes de terrenos urbanos, pertencentes ao patrimônio do Município de Arau-cária, que abaixo se especificam:\nI - o lote de terreno urbano sob o n° 09 (nove) da quadra \"P\" da Planta JARDIM TUPY I, desta Cidade com a área de 188,55 m2 (cento e oitenta e oito metros e cinquenta e cinco decímetros quadrados) de forma irregular, sem benfeitorias, confrontando-se: pela frente em 9,00 metros com a Rua Crisântemo; pelo lado direito em 19,20 metros com o lote 10; pelo lado esquerdo em 22,70 metros com o lote 08; e pelos fundos em 9,65 metros com a área de P.F.V., conforme matrícula n° 21.811 do Cartório de Registro de Imóveis de Araucária.\nII - o lote de terreno urbano sob o n° 10 (dez) da quadra \"P\" da Planta JARDIM TUPY I, desta Cidade com a área de 247,85 m2 (duzentos e quarenta e sete metros e oitenta e cinco decímetros quadrados) sem benfeitorias, confrontando-se: pela frente em 23,00 metros com a Rua Crisântemo; pelo lado esquerdo em 19,20 metros com o lote 09 e pelos fundos em 32,56 metros com a área de P.F.V.; de forma triangular, conforme matrícula n° 21.812 do Cartório de Registro de Imóveis de Araucária.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Chefe do Poder Executivo fica autorizado a desafetar os lotes de terrenos urbanos transferidos, na eventualidade de estarem sujeitos a destinação específica.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Os imóveis aludidos nesta Lei serão utilizados pela Companhia Municipal de Habitação de Araucária para os fins previstos na Lei nº 1.559 de 19 de abril de 2005, alterada pelas Leis nºs 1.575 de 04 de julho de 2005, 1.640 de 18 de maio de 2006 e 2.008 de 03 de julho de 2009.\nLei nº 4.283/2023 - pág. 2/2\nParágrafo único. Os lotes doados reverterão automaticamente ao domínio do Município se, a qualquer tempo, for modificada a sua destinação.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 27 de outubro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.283, de 27 de outubro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-04275",
+   "short": "Lei 4275/2023",
+   "title": "Lei nº 4.275, de 18 de outubro de 2023",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1723",
+   "first_law": "lei-2023-04275",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-10-20",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2023/1723/4.275-2023_-_materia_publicada_no_dia_20_10_2023._edicao_1433_2023.pdf",
+     "sha256": "c794e14774456f14f50e038ac9729161a9a7c712d47f7216781906703796fd8f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.275, DE 18 DE OUTUBRO DE 2023.\nInstitui a Semana de conscientização e prevenção sobre os males causados pelo uso intenso de celulares, tablets e computadores por bebês e crianças.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° Fica instituída a Semana de conscientização e prevenção sobre os males causados pelo uso intenso de celulares, tablets e computadores por bebês e crianças, a ser realizada anualmente na semana do dia das crianças.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A data a que se refere o art. 1º poderá ser celebrada com palestras e reuniões elucidativas e preventivas para a população na rede pública de ensino e saúde; propaganda em emissoras de rádio e TV; distribuição de informativos, entre outras formas.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Na execução da referida proposta, o Poder Público poderá efetuar convênios e parcerias com entidades afins.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º As despesas decorrentes da execução desta Lei correrão à conta de dotações próprias.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 18 de outubro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.275, de 18 de outubro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-04274",
+   "short": "Lei 4274/2023",
+   "title": "Lei nº 4.274, de 18 de outubro de 2023",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1722",
+   "first_law": "lei-2023-04274",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-10-20",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2023/1722/4.274-2023_-_materia_publicada_no_dia_20_10_2023._edicao_1433_2023.pdf",
+     "sha256": "aad2ca0005d70b65f40ae72f6116bdfee161ad31dd2eb3e9c8a1ae15ec6aeca2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.274, DE 18 DE OUTUBRO DE 2023.\nDispõe sobre a prioridade de atendimento para pessoas que realizam tratamento de quimioterapia, radioterapia, hemodiálise ou utilizem bolsa de colostomia no município de Araucária.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° Fica determinado a prioridade de atendimento, para pessoas que reali-zam tratamento de quimioterapia, radioterapia, hemodiálise ou utilizem bolsa de colostomia no município de Araucária.\nParágrafo único. A determinação a que se refere o art. 1º garante direito a atendimento prioritário nas filas de bancos, casas lotéricas, supermercados e/ou congêneres, e em órgãos públicos municipais em que houver atendimento ao público.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º As empresas públicas de transporte e as concessionárias de transporte coletivo deverão disponibilizar às pessoas às quais se refere o art. 1º desta Lei, acesso aos assentos de prioridade por estarem equiparadas à condição de deficiência e mobilidade reduzida, devido às condições e às consequências da doença/tratamento.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Fica garantido em estacionamentos de estabelecimentos privados ou de uso coletivo o direito à utilização das vagas de estacionamento destinadas para pessoas com deficiência, com dificuldade de locomoção e idosos.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O benefício objeto desta Lei somente será válido no período em que estiver sendo realizado quaisquer dos tratamentos elencados no artigo 1º.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º O Poder Executivo deverá regulamentar esta Lei estabelecendo normas e critérios para concessão de documento hábil, a fim de comprovação das condições elencadas no artigo 1º.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Esta lei entra em vigor na data da sua publicação.\nPrefeitura do Município de Araucária, 18 de outubro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.274, de 18 de outubro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-04273",
+   "short": "Lei 4273/2023",
+   "title": "Lei nº 4.273, de 18 de outubro de 2023",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1721",
+   "first_law": "lei-2023-04273",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-10-20",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2023/1721/4.273-2023_-_materia_publicada_no_dia_20_10_2023._edicao_1433_2023.pdf",
+     "sha256": "384b1efb2171eeb80a86720781e6dd8da98e67f9a62e78b24c6f0befa6899bb6",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.273, DE 18 DE OUTUBRO DE 2023.\nDenomina \"Padre Leocádio José Zytkowski\", logradouro público do Município de Araucária, conforme especifica.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° Fica, por esta Lei, denominado de \"Padre Leocádio José Zytkowski\" logradouro público do Município de Araucária, ainda não nominado.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 18 de outubro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.273, de 18 de outubro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-04272",
+   "short": "Lei 4272/2023",
+   "title": "Lei nº 4.272, de 18 de outubro de 2023",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1720",
+   "first_law": "lei-2023-04272",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-10-20",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2023/1720/4.272-2023_-_materia_publicada_no_dia_20_10_2023._edicao_1433_2023.pdf",
+     "sha256": "9f25a37a166538592400ab6e0581e8791f8662982985480b8563934ec3d447a2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.272, DE 18 DE OUTUBRO DE 2023.\nInstitui a Semana Municipal de Conscientização e Prevenção à Compulsão Alimentar.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° Fica instituída a Semana de Conscientização e Prevenção à Com-pulsão Alimentar.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A Semana Municipal de Conscientização e Prevenção à Compulsão Alimentar promoverá atividades para conscientizar adultos, jovens, crianças, pais e responsáveis, sobre as características essenciais dos transtornos alimentares.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 18 de outubro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.272, de 18 de outubro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-04271",
+   "short": "Lei 4271/2023",
+   "title": "Lei nº 4.271, de 18 de outubro de 2023",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1719",
+   "first_law": "lei-2023-04271",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-10-19",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2023/1719/4.271-2023_-_materia_publicada_no_dia_19_10_2023._edicao_1432_2023.pdf",
+     "sha256": "463cdbade679d3078ca28c216007cd90fc89e17a3a32414f4c0a732b3f24e9fc",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.271, DE 18 DE OUTUBRO DE 2023.\nInstitui a semana da conscientização sobre a menarca e a menopausa no Município de Araucária.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° Fica incluída no Calendário Oficial do Município de Araucária, a \"Semana da conscientização sobre a menarca e a menopausa\", que deve ser comemo-rada, anualmente, na semana do dia 1º de outubro.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 18 de outubro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.271, de 18 de outubro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-04267",
+   "short": "Lei 4267/2023",
+   "title": "Lei nº 4.267, de 9 de outubro de 2023",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1715",
+   "first_law": "lei-2023-04267",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-10-10",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2023/1715/4.267-2023_-_materia_publicada_no_dia_10_10_2023._edicao_1426_2023.pdf",
+     "sha256": "507160abd9f8551dd04d0945ec76452e616195178a63552b7917312cf9e21479",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.267, DE 09 DE OUTUBRO DE 2023.\nInstitui o \"Programa Agroindustria Queijeira Legal\" com a finalidade de estimular a produção e a regularização de queijos, derivados lácteos e demais produtos de origem animal artesanais no Município de Araucária e dá outras providências.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° Institui no Município de Araucária o \"Programa Agroindústria Queijeira Legal\" com a finalidade de estimular a produção e a regularização de queijos, derivados lácteos e demais produtos de origem animal artesanais no Município de Araucária, sob coordenação da Secretaria Municipal de Agricultura - SMAG.\nParágrafo único. O Poder Executivo Municipal poderá realizar Audiências Públicas para esclarecer os termos e andamento do Programa.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica autorizada, quando atendidos os requisitos previstos nesta Lei e houver disponibilidade orçamentária, a concessão dos seguintes incentivos:\nI - cessão de equipamento tanque pasteurizador;\nII - subsidiar a realização de exames laboratoriais e a assistência técnica necessária, para agroindústrias de pequeno porte de agricultores familiares ou de produtores rurais que produzam queijos artesanais.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Os beneficiários do \"Programa Agroindustria Queijeira Legal\" serão selecionados e mantidos com base nos seguintes critérios:\nI - residir e produzir no Município de Araucária;\nII - ser pequeno produtor da agroindústria familiar conforme determina legislação que o define, podendo ser definido por Decreto que regulamentará a presente Lei;\nIII - possuir CAD/PRO ou MEI e requerimento de registro no Serviço de Inspeção Municipal de Produtos de Origem Animal - SIM/POA, tendo Registro provisório ou definitivo para produção e comercialização de seus produtos;\nIV - dominar as técnicas de produção em suas receitas tradicionais e inovadoras em suas diversas formas de apresentação;\nV - possuir o certificado da propriedade como livre de tuberculose e brucelose ou controlado atualizado quando produtores de leite e derivados;\nVI - ter o rebanho cadastrado junto à ADAPAR e em caso de leiteria realizar rotineiramente o controle de mastite clínica e subclínica dos animais, inclusive realizar a análise periódica do leite e da água da propriedade;\nVII - firmar termo de compromisso com as determinações e orientações dos técnicos da SMAG e do IDR nas boas práticas agropecuárias e de fabricação;\nVIII - ter água tratada pela rede pública ou que realize o tratamento e as análises de rotina da água utilizada, quando esta for de fonte local para uso da agroindústria e para ordenha;\nIX - realizar mensalmente a emissão de nota de produtor dos produtos comercializados ou justificar a não emissão à SMAG;\nX - ter instalação exclusiva para uso da agroindústria cadastrada, podendo ser adaptada e compatível para produção, atendendo as exigências necessárias para segurança do alimento, podendo ser anexa a residência, conforme orientação técnica;\nXI - obter o leite de produção própria ou de produtor próximo desde que o mesmo atenda os incisos V, VI e VIII deste artigo;\nXII - tratar os resíduos sólidos e líquidos da agroindústria bem como estabelecer rotinas de bem-estar animal, se comprometendo a cumprir e sanar qualquer problema que venha a ser observado, durante o funcionamento da agroindústria, conforme determinação dos técnicos;\nXIII - atender as orientações dos fiscais do SIM/POA, quanto aos controles de produção, segurança sanitária e rastreabilidade, com o preenchimento de planilhas simplificadas ou anotações de controle;\nXIV - realizar a fabricação de produtos cárneos somente com matéria prima inspecionada e abatida em local autorizado pelo serviço de inspeção com estrutura adequada para a finalidade;\n§ 1º Outras especificações ou critérios acessórios poderão ser definidos por Decreto que regulamentará a presente Lei.\n§ 2º Os beneficiários deste programa poderão ser assistidos por técnicos da SMAG, IDR ou ainda por técnicos credenciados junto ao SIM, dentro de suas competências, desde que não vinculados a fiscalização, para fins de orientação técnica, ficando dispensados da apresentação de contrato de ART privado, enquanto mantiverem a condição de agroindústria familiar com pequena ou média produção e este Programa estar vigente.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º São obrigações do beneficiário do Programa:\nI - atender as normas deste programa e demais pertinentes;\nII - atender as orientações dos técnicos orientadores;\nIII - comunicar qualquer irregularidade ao SIM e recolher o produto dos pontos de vendas conforme controle de rastreabilidade e recall;\nIV - assegurar a qualidade dos produtos fabricados mantendo a qualidade e segurança;\nV - em caso de fornecimento de maquinário em comodato se responsabilizar pela correta utilização e manutenção após término da garantia do fornecedor, e sua devolução em boas condições de uso.\nParágrafo único. Obrigações e responsabilidades acessórias poderão ser definidas por Decreto que regulamentará a presente Lei.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º São obrigações/responsabilidades da Secretaria Municipal de Agricultura - SMAG:\nI - inspecionar e fiscalizar os estabelecimentos e os produtos;\nII - verificar o preenchimento e a execução dos autocontroles de produção;\nIII - registrar os estabelecimentos e produtos fornecendo parecer de funcionamento sanitário e ambiental firmando termo de compromisso de adaptações quando necessárias e encaminhando aos demais órgãos para conhecimento;\nIV - auxiliar na elaboração de programa de controle e gerenciamento de resíduos, programas de autocontroles e demais documentações para registro e funcionamento;\nV - coibir a comercialização de produtos clandestinos, irregulares ou inaptos para o consumo em todo o município.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º A fiscalização do SIM tem caráter preferencialmente orientativo, não isentando das sanções legais em caso de risco e perigo à saúde, ao meio ambiente e de bem-estar animal.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º O produtor beneficiado será o responsável pela qualidade e segurança do produto, conforme legislação vigente.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º Fica o Poder Executivo autorizado a firmar Convênio e/ou Termo de Cooperação, ou ainda a contratação de serviços de Laboratórios e demais órgãos de assistências técnicas, bem como utilizar seu corpo técnico, com exceção daqueles ligados à fiscalização, para a consecução do Programa objeto desta Lei.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º Fica o Poder Executivo autorizado a outorgar Cessão de Uso, conforme minuta constante no Anexo Único desta Lei, das máquinas de pasteurizar leite, pertencentes ao patrimônio do Município, às famílias beneficiárias do \"Programa Agroindustria Queijeira Legal\".\n§ 1º A outorga dos equipamentos será concedida aos beneficiários do \"Programa Agroindustria Queijeira Legal\", sendo estimada a quantidade inicial de 10 (dez) pasteurizadores para o Programa, conforme disponibilidade orçamentária.\n§ 2º A lista dos beneficiados, o período da cessão de uso dos equipamentos e outras informações pertinentes ao programa serão publicadas na página oficial da Prefeitura Municipal de Araucária.\n§ 3º O Chefe do Poder Executivo fica autorizado a desafetar as máquinas de pasteurizar leite, na eventualidade de estarem sujeitas à destinação específica.\n§ 4º A minuta de Termo de Cessão constante do Anexo Único desta Lei poderá ser alterada ou complementada pelo Poder Executivo, diante da necessidade de novas cláusulas, desde que respeitadas as condições previstas nesta Lei.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10. O prazo da cessão será de até 2 (dois) anos, podendo ser renovado.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11. O beneficiário deste programa que descumprir a presente Lei, ou vencer o período de cessão, sem a sua renovação, deverá devolver o equipamento cedido à SMAG, para que o próximo beneficiário seja selecionado e receba a cessão da máquina de pasteurizar leite, sem direito à indenização de eventuais gastos realizados na manutenção do equipamento, devendo esta cláusula obrigatoriamente constar no Termo de Cessão de bem móvel.\nParágrafo único. Nos casos de descumprimento, o beneficiário também sofrerá a suspensão do registro no SIM/POA, proibindo-se o uso da chancela concedida, sob pena de sanções legais pertinentes.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12. O Poder Executivo nomeará por Decreto Comissão para Seleção dos beneficiários do presente Programa.\n"
+      },
+      "art-0013": {
+       "label": "Art. 13",
+       "kind": "article",
+       "text": "Art. 13. As despesas decorrentes da presente Lei serão suportadas pelo orçamento destinado à Secretaria Municipal de Agricultura, ou por Secretaria que vier a substituí-la.\n"
+      },
+      "art-0014": {
+       "label": "Art. 14",
+       "kind": "article",
+       "text": "Art. 14. Os subsídios para exames laboratoriais, previstos no art. 2º desta Lei, serão concedidos enquanto o beneficiário participar do Programa da seguinte forma:\nI - subsídio de 100% para exames microbiológicos e físico-químicos, para produtos e de água, exigidos pela legislação vigente, para fins de registro de estabelecimento e de produtos;\nII - para manutenção do registro e controle de qualidade a ser realizada anualmente.\n§ 1° O município poderá efetuar a concessão do subsídio através de licitação ou convênio para bens e serviços.\n§ 2° O subsídio fornecido tem validade enquanto o beneficiário selecionado cumprir as determinações e estiver participando do Programa.\n"
+      },
+      "art-0015": {
+       "label": "Art. 15",
+       "kind": "article",
+       "text": "Art. 15. Esta Lei entrará em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 09 de outubro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.267, de 9 de outubro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-04266",
+   "short": "Lei 4266/2023",
+   "title": "Lei nº 4.266, de 6 de outubro de 2023",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1714",
+   "first_law": "lei-2023-04266",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-10-10",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2023/1714/4.266-2023_-_materia_publicada_no_dia_10_10_2023._edicao_1426_2023.pdf",
+     "sha256": "12c818faf059fb96ff9f3b897c46c5a18001c5dc667fd0d6fe0bc5e02c004048",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.266, DE 06 DE OUTUBRO DE 2023.\nInstitui o Programa Moradia Primeiro no Município de Araucária.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "## CAPÍTULO I DO PROGRAMA\nArt. 1° Institui o Programa Moradia Primeiro no Município de Araucária, basea-do no modelo de atendimento de pessoas em situação de rua denominado internacionalmente de Housing First.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Programa Moradia Primeiro oferece o acesso ao direito de moradia para pessoas e/ou famílias que estejam em processo de saída das ruas para a construção de uma vida autônoma.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O Programa Moradia Primeiro será coordenado pela Secretaria Municipal de Assistência Social e deverá ser promovido de forma articulada com as demais políticas públicas desenvolvidas por outros órgãos e entes da administração municipal, visando garantir proteção integral às pessoas em situação de rua.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º As despesas do Programa Moradia Primeiro ocorrerão a cargo da Secretaria Municipal de Assistência Social, oriundos de fonte orçamentária própria ou de outras fontes, observadas as normas que regem a execução orçamentária e a existência de previsão orçamentária e disponibilidade de recursos.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º A execução do Programa Moradia Primeiro poderá se dar de forma direta ou indireta, por meio de parcerias com os demais entes federativos ou com organizações da sociedade civil.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "## CAPÍTULO II DOS PRINCÍPIOS\nArt. 6º São princípios do Programa Moradia Primeiro, além dos apresentados na Política Nacional para a População em Situação de Rua, aprovada pelo Decreto Federal n° 7.053, de 23 de dezembro de 2009:\nI - acesso imediato a moradia, reconhecendo a moradia como direito humano;\nII - respeito à liberdade de escolha, opinião e autodeterminação das pessoas atendidas pelo Programa;\nIII - serviço orientado para a recuperação e redução de danos;\nIV - suporte individualizado e guiado pelo beneficiário, tendo o planejamento centrado na pessoa;\nV - integração Social e Comunitária.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7°",
+       "kind": "article",
+       "text": "## CAPÍTULO III DOS OBJETIVOS\nArt. 7° O Programa Moradia Primeiro objetiva promover o acesso imediato de indivíduos e famílias:\nI - à moradia temporária, em ambiente seguro e acessível;\nII - à políticas públicas de promoção da vida autônoma;\nIII - à infraestrutura urbana integrada à comunidade; e\nIV - ao acompanhamento especializado de suporte à vida domiciliada.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º São objetivos específicos do Programa Moradia Primeiro:\nI - atender famílias e indivíduos com os serviços de moradia e apoio técnico social, como forma de superação da situação de rua;\nII - estimular a participação ações de convivência social e comunitária para as pessoas e/ou famílias atendidas no Programa;\nIII - promover acesso à integração das políticas públicas de assistência social, educação, trabalho e emprego, saúde, habitação, esporte e lazer, cultura;\nIV - melhorar as condições de saúde física e mental da população em situação de rua;\nV - apoiar as pessoas atendidas no Programa a conquistarem o exercício pleno da cidadania;\nVI - articular os objetivos deste Programa com a política de habitação no Município conforme previsto no art. 86 da Lei Complementar n° 19, de 26 de dezembro de 2019 e respectivos incisos.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "## CAPÍTULO IV PÚBLICO ALVO\nArt. 9º O público-alvo do programa é a população em situação de rua, definida nos termos do Decreto Federal nº 7.053, de 2009 como \"o grupo populacional heterogêneo que possui em comum a pobreza extrema, os vínculos familiares interrompidos ou fragilizados e a inexistência de moradia convencional regular, e que utiliza os logradouros públicos e as áreas degradadas como espaço de moradia e de sustento, de forma temporária ou permanente, bem como as unidades de acolhimento para pernoite temporário ou como moradia provisória\".\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10. Dentro do público mencionado no art. 9º desta Lei, podem ser considerados: famílias e indivíduos em situação de rua, prioritariamente para as pessoas em situação crônica de rua, ou seja, crianças, adolescentes, jovens, mulheres, pessoas com deficiência, pessoas idosas, adultos e população LGBT, com mais de cinco anos em situação de rua, uso abusivo de álcool e outras drogas e com transtorno mental.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "## CAPÍTULO V DO FUNCIONAMENTO\nArt. 11. Os usuários encaminhados para o Programa Moradia Primeiro serão preferencialmente aqueles em acompanhamento pelo Centro Pop do município e/ou que estejam frequentando a Casa de Passagem.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12. Desde o encaminhamento da rede socioassistencial a equipe técnica iniciará o Plano de Acompanhamento Individual ou Familiar.\n§ 1º O Plano de Acompanhamento Individual ou Familiar deverá iniciar com as etapas de seleção da residência alugada, mudança e adaptação a nova moradia.\n§ 2º Após atendido o § 1º deste artigo constarão no Plano de Acompanhamento Individual ou Familiar os encaminhamentos e acompanhamentos necessários a todos os integrantes da residência.\n"
+      },
+      "art-0013": {
+       "label": "Art. 13",
+       "kind": "article",
+       "text": "Art. 13. O Programa Moradia Primeiro atenderá a quantidade de 20 usuários/famílias em acompanhamento, podendo este número ser majorado por Decreto, desde que exista disponibilidade orçamentária.\n"
+      },
+      "art-0014": {
+       "label": "Art. 14",
+       "kind": "article",
+       "text": "Art. 14. O prazo de acompanhamento dentro do Programa Moradia Primeiro poderá variar de no mínimo 6 (seis) meses a no máximo 2 (dois) anos.\nParágrafo único. O desligamento do programa deverá ocorrer de forma programada e com antecipação ao usuário, com exceção aos desligamentos previstos nos itens II, III e IV do art. 33 desta Lei.\n"
+      },
+      "art-0015": {
+       "label": "Art. 15",
+       "kind": "article",
+       "text": "## CAPÍTULO VI DO PAGAMENTO\nArt. 15. O valor máximo a ser utilizado no aluguel de cada usuário/família será de até 1 (um) salário-mínimo nacional, a depender do valor do imóvel.\nParágrafo único. O pagamento do Programa Moradia Primeiro não poderá ser realizado em pecúnia ao usuário.\n"
+      },
+      "art-0016": {
+       "label": "Art. 16",
+       "kind": "article",
+       "text": "Art. 16. O beneficiário poderá despender até 30% de sua renda com o custeio das despesas com a moradia, conforme avaliação da equipe técnica.\nParágrafo único. Os gastos mencionados no caput deste artigo deverão constar no Plano de Acompanhamento Individual ou Familiar com apresentação de comprovação mensal.\n"
+      },
+      "art-0017": {
+       "label": "Art. 17",
+       "kind": "article",
+       "text": "Art. 17. Os valores arrecadados, na forma do art. 16, deverão ser reinjetados no Programa, que não se pautará pela ideia de autofinanciamento/sustentabilidade econômica, mas por princípios de capacidade contributiva.\n"
+      },
+      "art-0018": {
+       "label": "Art. 18",
+       "kind": "article",
+       "text": "Art. 18. Para a plena realização e efetivação da vida domiciliada, os beneficiários do Programa receberão auxílio em educação financeira e na articulação com políticas e serviços de acesso a bens e serviços tais como: documentação básica, alimentação, vestuário, artigos de higiene, entre outros.\n"
+      },
+      "art-0019": {
+       "label": "Art. 19",
+       "kind": "article",
+       "text": "Art. 19. Caso o Programa seja executado pela Prefeitura de Araucária, será aberto edital de credenciamento para cadastro das imobiliárias e o pagamento será feito diretamente à imobiliária credenciada.\nParágrafo único. As imobiliárias credenciadas deverão apresentar documento formalizado de recebimento do aluguel para fins de prestação de contas.\n"
+      },
+      "art-0020": {
+       "label": "Art. 20",
+       "kind": "article",
+       "text": "Art. 20. Caso o Programa seja executado através de Organização da Sociedade Civil, o repasse será feito à entidade que poderá verificar o melhor meio de efetuar o pagamento, desde que não seja em pecúnia ao usuário.\nParágrafo único. A entidade credenciada deverá prestar informações comprovadas do pagamento mensal dos aluguéis para a Secretaria Municipal de Assistência Social.\n"
+      },
+      "art-0021": {
+       "label": "Art. 21",
+       "kind": "article",
+       "text": "## CAPÍTULO VII DA MORADIA\nArt. 21. O imóvel deverá conter as seguintes características para ser locado pelo usuário do Programa Moradia Primeiro:\nI - possuir condições mínimas de habitabilidade contendo água, energia elétrica e saneamento;\nII - não estar em área de ocupação irregular.\n"
+      },
+      "art-0022": {
+       "label": "Art. 22",
+       "kind": "article",
+       "text": "Art. 22. A moradia pode apresentar as seguintes configurações: apartamento, casa, sobrado, pensão e kitinet.\n"
+      },
+      "art-0023": {
+       "label": "Art. 23",
+       "kind": "article",
+       "text": "Art. 23. O cidadão que disponibilizar residência para locação do Programa poderá ser isento do IPTU, pelo período que perdurar a locação, desde que esta seja devidamente comprovada, condicionando tal isenção à aprovação pela Secretaria Municipal de Finanças.\n"
+      },
+      "art-0024": {
+       "label": "Art. 24",
+       "kind": "article",
+       "text": "Art. 24. As despesas vinculadas ao imóvel, tais como: água, energia elétrica, condomínio, etc., ficam sob a responsabilidade do usuário beneficiário do programa objeto desta Lei.\nParágrafo único. Para tais situações o seguro de moradia já deve estar incluído no valor do aluguel.\n"
+      },
+      "art-0025": {
+       "label": "Art. 25",
+       "kind": "article",
+       "text": "Art. 25. Todos os imóveis locados deverão conter contrato com o usuário e nele deverão constar as responsabilidades do locatário e do locador.\n"
+      },
+      "art-0026": {
+       "label": "Art. 26",
+       "kind": "article",
+       "text": "Art. 26. Quaisquer avarias cometidas no imóvel locado deverão ser informadas a equipe do Programa Moradia Primeiro para que seja trabalhado junto ao usuário/família a responsabilidade pela manutenção ou ressarcimento do dano, sem ônus a Prefeitura.\n"
+      },
+      "art-0027": {
+       "label": "Art. 27",
+       "kind": "article",
+       "text": "## CAPÍTULO VIII DO ACOMPANHAMENTO\nArt. 27. As pessoas atendidas pelo Programa receberão apoio individualizado e domiciliar, auxílio nas necessidades cotidianas, de adaptação à moradia, em situações emergenciais, suporte para acesso à políticas públicas, a serviços e atividades comunitárias, com vistas a incentivar a convivência comunitária e a construção de novos projetos de vida.\n§ 1º A intervenção e o apoio ofertados deverão ser planejados e construídos com as pessoas atendidas pelo Programa, respeitando a liberdade de escolha delas.\n§ 2º Apesar da Prefeitura de Araucária custear na integralidade o aluguel do usuário beneficiado pelo Programa Moradia Primeiro, isso não impede o mesmo de acessar os Serviços, Programas, Projeto e Benefícios Socioassistenciais desde que esteja dentro dos critérios estabelecidos.\n"
+      },
+      "art-0028": {
+       "label": "Art. 28",
+       "kind": "article",
+       "text": "Art. 28. Todas as intervenções junto aos usuários deve estar registrada em prontuário próprio, bem como, o acompanhamento deve ser construído baseado no Plano de Acompanhamento Individual ou Familiar.\n"
+      },
+      "art-0029": {
+       "label": "Art. 29",
+       "kind": "article",
+       "text": "## CAPÍTULO IX DAS RESPONSABILIDADES\nArt. 29. São responsabilidades da Secretaria Municipal de Assistência Social de Araucária:\nI - a execução, seja por equipe própria ou entidade contratada, do Programa Moradia Primeiro, pautada nas legislações vigentes;\nII - a destinação de recursos para a execução do Programa Moradia Primeiro;\nIII - o acompanhamento e a avaliação da execução do Programa Moradia Primeiro;\nIV - o lançamento de edital de credenciamento de organização da sociedade civil, caso essa seja a modalidade de execução escolhida;\nV - apurar quaisquer irregularidades na execução do Programa Moradia Primeiro.\n"
+      },
+      "art-0030": {
+       "label": "Art. 30",
+       "kind": "article",
+       "text": "Art. 30. São responsabilidades do Conselho Municipal de Assistência Social:\nI - fiscalizar a execução do Programa Moradia Primeiro;\nII - fiscalizar o uso dos recursos oriundos do Fundo Municipal de Assistência Social que venham a ser utilizados para a finalidade deste Programa.\n"
+      },
+      "art-0031": {
+       "label": "Art. 31",
+       "kind": "article",
+       "text": "Art. 31. São responsabilidades da equipe técnica do Programa Moradia Primeiro:\nI - realizar o atendimento, acompanhamento, encaminhamento e desligamento dos usuários/famílias atendidos pelo Programa Moradia Primeiro;\nII - informar à SMAS quaisquer irregularidades apresentadas na execução do Programa para a tomada de providências;\nIII - participar de formações continuadas sobre o tema relacionado a este Programa;\nIV - ter compromisso com a solução de problemas, mantendo uma abordagem orientada para devolutivas eficientes;\nV - articular a Rede Socioassistencial e de Serviços para atendimento ao usuário beneficiado;\nVI - elaborar relatórios, pareceres e informativos sempre que necessário ou solicitado;\nVII - manter registro individualizado dos usuários atendidos pelo Programa em prontuário;\nVIII - manter sigilo das informações;\nIX - realizar o levantamento de informações e dados sobre o público atendido, sempre que solicitado.\n"
+      },
+      "art-0032": {
+       "label": "Art. 32",
+       "kind": "article",
+       "text": "Art. 32. Compete aos usuários beneficiários do Programa Moradia Primeiro:\nI - prestar informações sempre que solicitadas pela equipe do Programa;\nII - cumprir com os acordos realizados e constantes no Plano de Acompanhamento Individual ou Familiar;\nIII - acessar a rede de serviços da Prefeitura sempre que for encaminhado e quando houver necessidade;\nIV - ser zeloso com o imóvel locado;\nV - ficar responsável pelo pagamento das despesas vinculadas ao imóvel locado, tais como: água, energia elétrica, condomínio, etc., quando houverem tais despesas;\nVI - ficar responsável pela manutenção do imóvel em situações que o imóvel sofra danos por má utilização, devendo responder judicialmente caso não cumpra com a responsabilidade.\n"
+      },
+      "art-0033": {
+       "label": "Art. 33",
+       "kind": "article",
+       "text": "## CAPÍTULO X DO DESLIGAMENTO\nArt. 33 Serão consideradas as seguintes situações que ocasionarão o desligamento do usuário do Programa Moradia Primeiro:\nI - o tempo de permanência no Programa já ter chegado ao prazo máximo de 2 (dois) anos, sendo o desligamento automático;\nII - descumprimento dos acordos estabelecidos em Plano de Acompanhamento Individualizado ou Familiar, observando a incapacidade do usuário de manutenção de vida autônoma;\nIII - a mudança domiciliar de município, seja por qualquer motivo;\nIV - o desejo do usuário, desde que justificado;\nV - a superação da condição de rua, apresentando possibilidades de manutenção de vida autônoma.\n"
+      },
+      "art-0034": {
+       "label": "Art. 34",
+       "kind": "article",
+       "text": "## CAPÍTULO XI DA EQUIPE TÉCNICA\nArt. 34. Estima-se que a equipe técnica mínima necessária para o acompanhamento de 20 (vinte) usuários, conforme consta no art. 13, contará com:\nI - 1 (um) coordenador de nível superior;\nII - 1 (um) assistente social;\nIII - 1 (um) psicólogo;\nIV - 1 (um) educador social.\n"
+      },
+      "art-0035": {
+       "label": "Art. 35",
+       "kind": "article",
+       "text": "## CAPÍTULO XII DAS DISPOSIÇÕES FINAIS\nArt. 35. A Secretaria Municipal de Assistência Social ficará responsável por quaisquer situações que não estejam mencionadas nesta Lei.\n"
+      },
+      "art-0036": {
+       "label": "Art. 36",
+       "kind": "article",
+       "text": "Art. 36. Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 06 de outubro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.266, de 6 de outubro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-04264",
+   "short": "Lei 4264/2023",
+   "title": "Lei nº 4.264, de 3 de outubro de 2023",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1712",
+   "first_law": "lei-2023-04264",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-10-06",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2023/1712/4.264-2023_-_materia_publicada_no_dia_06_10_2023._edicao_1424_2023.pdf",
+     "sha256": "efaf6242b2b3e0ee60a1b87b19124ba14d54c42b9e20a1f1fe7ff25828b419ac",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.264, DE 03 DE OUTUBRO DE 2023.\nDenomina de Esther Martins, o prédio de referência em capacitação localizado na Rua João Besciak, Tindiquera, Município de Araucária.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° Denomina de Esther Martins, o prédio de referência em capacita-ção localizado na Rua João Besciak, Tindiquera, Município de Araucária.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 03 de outubro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.264, de 3 de outubro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-04263",
+   "short": "Lei 4263/2023",
+   "title": "Lei nº 4.263, de 3 de outubro de 2023",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1711",
+   "first_law": "lei-2023-04263",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-10-06",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2023/1711/4.263-2023_-_materia_publicada_no_dia_06_10_2023._edicao_1424_2023.pdf",
+     "sha256": "b825df8c512e901b30e22e9fd6974f0fa2c0c40fd5b189a01d9d922dcc955bfc",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.263, DE 03 DE OUTUBRO DE 2023.\nDispõe sobre o atendimento psicológico e/ou psiquiátrico para as gestantes e puérperas nas Unidades de Saúde.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° Esta Lei institui o atendimento psicológico para as gestantes e pu-érperas no âmbito do Município de Araucária.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Todas as Unidades de Saúde que realizam serviços de acompanhamento gestacional ficam autorizadas a oferecer atendimento psicológico e/ou psiquiátrico para as gestantes e puérperas durante todo o período pré-natal e pós-parto.\nParágrafo único. O atendimento poderá ser prolongado por até 90 (noventa) dias após o parto, e havendo necessidade, por prazo maior, desde que devidamente atestada em laudo elaborado pelo psicólogo responsável.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 03 de outubro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.263, de 3 de outubro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-04262",
+   "short": "Lei 4262/2023",
+   "title": "Lei nº 4.262, de 3 de outubro de 2023",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1710",
+   "first_law": "lei-2023-04262",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-10-06",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2023/1710/4.262-2023_-_materia_publicada_no_dia_06_10_2023._edicao_1424_2023.pdf",
+     "sha256": "695d13b4be1cfe9a51aa7f3056f034b02c33b4aa3139d165aa23f822eaf41dce",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.262, DE 03 DE OUTUBRO DE 2023.\nConcede o título de Cidadão Honorário do Município de Araucária ao Delegado Doutor Tiago José Wladyka, conforme especifica.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° Fica concedido o título de Cidadão Honorário do Município de Araucária ao senhor Tiago José Wladyka, em reconhecimento pelos relevantes serviços prestados à comunidade araucariense.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O título ora outorgado será entregue em Sessão Solene desta Casa de Leis em data especialmente designada para tal pela Mesa Diretora da Câmara Municipal de Araucária.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entrará em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 03 de outubro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.262, de 3 de outubro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-04261",
+   "short": "Lei 4261/2023",
+   "title": "Lei nº 4.261, de 2 de outubro de 2023",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1709",
+   "first_law": "lei-2023-04261",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-10-04",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2023/1709/4.261-2023_-_materia_publicada_no_dia_04_10_2023._edicao_1422_2023.pdf",
+     "sha256": "1f5fd6e702b7a828f109990f8644fd9e4de65eedc2eb5d57aa033fe3453ed81a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.261, DE 02 DE OUTUBRO DE 2023.\nTransfere imóvel para a Companhia Municipal de Habitação de Araucária por doação, conforme especifica.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° Fica o Poder Executivo autorizado a transferir, por doação, com a finalidade de integrar recursos para a Companhia Municipal de Habitação de Araucária, criada pela Lei Municipal n° 1.559 de 19 de abril de 2005, alterada pelas Leis Municipais n°s 1.575 de 04 de julho de 2005, 1.640 de 18 de maio de 2006 e 2.008 de 03 de julho de 2009, os lotes de terrenos urbanos, pertencentes ao patrimônio do Município de Araucá-ria, que abaixo se especifica:\nI - lote de terreno urbano com a área de 1.423,55m2 (hum mil quatrocentos e vinte e três metros e cinquenta e cinco decímetros quadrados), da quadra \"J\", da Planta JARDIM REBECCA, desta Cidade, confrontando-se: pela frente em 36,30 metros com a Rua Dálias, pelo lado direito em 31,00 metros com o lote 01, pelo lado esquerdo em 8,50 metros com o lote 14, e finalmente pelos fundos em 52,00 metros com os lotes 10, 11, 12 e 13, contendo uma faixa não edificável a 15,00 metros de margem do córrego, conforme matrícula n° 18.772 do Cartório de Registro de Imóveis de Araucária.\nII - lote de terreno urbano de forma triangular sob o m° 01 (hum) da Quadra 11 (onze) da Planta JARDIM DO BOSQUE II, com a área de 997,95m2 (novecentos e noventa e sete metros e noventa e cinco decímetros quadrados), sem benfeitorias, confrontando-se: pela frente em 27,00 metros para a Rua Narcisos; pelo lado esquerdo em 59,70 metros para a Rua das Dálias; e finalmente pelos fundos em 66,00 metros para um córrego e loteamento Jardim Rebeca, conforme matrícula n° 24.356 do Cartório de Registro de Imóveis de Araucária.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Chefe do Poder Executivo fica autorizado a desafetar os lotes de terrenos urbanos transferidos, na eventualidade de estarem sujeitos a destinação específica.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Os imóveis aludidos nesta Lei serão utilizados pela Companhia Municipal de Habitação de Araucária para os fins previstos na Lei nº 1.559 de 19 de abril de 2005, alterada pelas Leis nºs 1.575 de 04 de julho de 2005, 1.640 de 18 de maio de 2006 e 2.008 de 03 de julho de 2009.\nLei nº 4.261/2023 - pág. 2/2\nParágrafo único. Os lotes doados reverterão automaticamente ao domínio do Município se, a qualquer tempo, for modificada a sua destinação.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 02 de outubro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.261, de 2 de outubro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-04260",
+   "short": "Lei 4260/2023",
+   "title": "Lei nº 4.260, de 2 de outubro de 2023",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1708",
+   "first_law": "lei-2023-04260",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-10-04",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2023/1708/4.260-2023_-_materia_publicada_no_dia_04_10_2023._edicao_1422_2023.pdf",
+     "sha256": "bcfc19056316956a241dc55ec672350aa06da0876ff3b57e5cef22000c724ebd",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.260, DE 02 DE OUTUBRO DE 2023.\nTransfere imóvel para a Companhia Municipal de Habitação de Araucária por doação, conforme especifica.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° Fica o Poder Executivo autorizado a transferir, por doação, com a finalida-de de integrar recursos para a Companhia Municipal de Habitação de Araucária, criada pela Lei Municipal n° 1.559 de 19 de abril de 2005, alterada pelas Leis Municipais n°s 1.575 de 04 de julho de 2005, 1.640 de 18 de maio de 2006 e 2.008 de 03 de julho de 2009, o lote de terreno urbano, pertencente ao patrimônio do Município de Araucária, que abaixo se especifica:\nI - lote de terreno urbano, de forma irregular, sob n° 10 (dez) da Quadra 27 (vinte e sete) da Planta JARDIM BELA VISTA, desta Cidade, com a área de 2.084,85 m2 (dois mil, oitenta e quatro metros e oitenta e cinco decímetros quadrados), sendo 1.978,57 m2 (hum mil, novecentos e setenta e oito metros e cinquenta e sete decímetros quadrados) da APFV, sem benfeitorias, confrontando-se: pela frente em 10,00 metros com a Rua Paraíba; pelo lado direito em 86,23 metros com APFV; pelo lado esquerdo em 47,75 metros com a Rua Xingu e pelos fundos em três linhas quebradas de 18,40 metros com o lote \"02\", 5,00 metros com o lote \"03\" e 61,08 metros com os lotes \"03,04, 05, 06, 07 e 08\", conforme matrícula n° 32.840 do Cartório de Registro de Imóveis de Araucária.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Chefe do Poder Executivo fica autorizado a desafetar o lote de terreno urbano transferido, na eventualidade de estar sujeito a destinação específica.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O imóvel aludido nesta Lei será utilizado pela Companhia Municipal de Habitação de Araucária para os fins previstos na Lei nº 1.559 de 19 de abril de 2005, alterada pelas Leis nºs 1.575 de 04 de julho de 2005, 1.640 de 18 de maio de 2006 e 2.008 de 03 de julho de 2009.\nParágrafo único. O lote doado reverterá automaticamente ao domínio do Município se, a qualquer tempo, for modificada a sua destinação.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 02 de outubro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.260, de 2 de outubro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-04259",
+   "short": "Lei 4259/2023",
+   "title": "Lei nº 4.259, de 2 de outubro de 2023",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1707",
+   "first_law": "lei-2023-04259",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-10-04",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2023/1707/4.259-2023_-_materia_publicada_no_dia_04_10_2023._edicao_1422_2023.pdf",
+     "sha256": "c2564599fa58464f475899643248bf75d00c768fd52b63fec68d4112166be77d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.259, DE 02 DE OUTUBRO DE 2023.\nInstitui o atendimento preferencial e utilização de vagas de estacionamento preferenciais aos portadores de obesidade.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° Ficam as empresas concessionárias de serviços públicos e os órgãos pú-blicos, empresas públicas e empresas privadas obrigadas a dispensar, durante todo o horário de expediente, atendimento preferencial aos portadores de obesidade.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Empresas comerciais e bancos que recebam pagamentos de contas deverão incluir os portadores de obesidade nas filas já destinadas aos idosos, gestantes e deficientes.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º É permitido aos portadores de obesidade estacionar nas vagas reservadas às pessoas com deficiência, inclusive em estabelecimento dos beneficiários, nos termos da legislação específica.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Ficam os estabelecimentos privados e públicos do Município, com estacionamento, obrigados a demarcar a especificação dos portadores de obesidade em placas de atendimento prioritário.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5°",
+       "kind": "article",
+       "text": "Art. 5° Cabe responsabilidade do Órgão de trânsito pela identificação e credenciamento dos beneficiários, nos termos da legislação específica.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 02 de outubro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.259, de 2 de outubro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-04258",
+   "short": "Lei 4258/2023",
+   "title": "Lei nº 4.258, de 2 de outubro de 2023",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1706",
+   "first_law": "lei-2023-04258",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-10-04",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2023/1706/4.258-2023_-_materia_publicada_no_dia_04_10_2023._edicao_1422_2023.pdf",
+     "sha256": "7ccb89085a46a6f0a94fc0f324da395d250daf1bc7fff1308d7ccac8e2a4920f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.258, DE 02 DE OUTUBRO DE 2023.\nInstitui a campanha de conscientização sobre a FIV (Imunodeficiência Viral Felina).\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° Fica instituída, no município de Araucária, a Campanha de Conscientiza-ção sobre FIV (Imunodeficiência Viral Felina), com o objetivo de promover ações educativas para informar a população sobre a transmissão, sintomas e formas de prevenção.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º São diretrizes da Campanha a que se refere o artigo 1º:\nI - Divulgação das formas de transmissão da FIV, que pode se dar por cruzamento, pelo contato de um gato saudável com a saliva de um gato infectado, ou ainda, para filhotes por via transplacentária ou amamentação;\nII - Publicidade dos sintomas mais comuns da doença, como falta de apetite, febre e aumento dos linfonodos;\nIII - Incentivo à adoção de medidas de prevenção, como a castração, que inibe o comportamento agressivo dos gatos e reduz problemas com possíveis fugas;\nIV - Estímulo ao acompanhamento constante da saúde dos gatos por veterinário, a fim de possibilitar a rápida identificação de doenças.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 02 de outubro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.258, de 2 de outubro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-04257",
+   "short": "Lei 4257/2023",
+   "title": "Lei nº 4.257, de 2 de outubro de 2023",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1705",
+   "first_law": "lei-2023-04257",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-10-04",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2023/1705/4.257-2023_-_materia_publicada_no_dia_04_10_2023._edicao_1422_2023.pdf",
+     "sha256": "23bc7078d101fdee8bfd612760993849ccd4333f8fead562d28943a0f5c9f638",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.257, DE 02 DE OUTUBRO DE 2023.\nDispõe sobre a não obrigatoriedade do motoboy entregador de alimentos ou entregas de serviços em geral, adentrar no condomínio (espaço e áreas comuns), para a realização das entregas no Município de Araucária, como especifica e dá outras providências.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° Fica instituída no âmbito do Município de Araucária a criação da Lei que regulamenta medidas de proteção aos entregadores e clientes consumidores de serviços de en-trega em domicílio (delivery) na compra de refeições prontas, alimentos, medicação, produtos e serviços em geral.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2°",
+       "kind": "article",
+       "text": "Art. 2° O entregador ao realizar o serviço em condomínios residenciais de prédios de apartamentos ou de casas não deverão adentrar nos limites do imóvel devendo finalizar as entregas nas portarias dos mesmos.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º No caso de pessoas com problemas de locomoção, deverá ser feito um acordo entre a empresa entregadora e o consumidor na hora da compra.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4°",
+       "kind": "article",
+       "text": "Art. 4° Caberá ao Poder Executivo, através de Decreto, regulamentar esta Lei no que couber e achar necessário nos aspectos administrativos e operacionais.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entra em vigor na data da sua publicação.\nPrefeitura do Município de Araucária, 02 de outubro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.257, de 2 de outubro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}
