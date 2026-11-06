@@ -1,13 +1,13 @@
 {
  "check": {
-  "acts": 18,
+  "acts": 246,
   "backwards": 0,
-  "corpus_sha256": "bf669f36574deb391155e846ba7c795826d42276f143083c65a18d2c70f8c327",
+  "corpus_sha256": "c633be6c468b656def7ae7d7e1363a758088252c8829c7853baedecae424382b",
   "future_dated": 0,
   "merges": 0,
   "mismatches": 0,
   "missing_in_force": 0,
   "trailer_errors": 0,
-  "versions": 18
+  "versions": 246
  }
 }
