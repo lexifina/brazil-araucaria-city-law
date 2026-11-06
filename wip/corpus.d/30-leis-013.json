@@ -1,0 +1,1556 @@
+{
+ "country": {
+  "code": "BR-PR-ARAUCARIA",
+  "name": "Araucária",
+  "slug": "brazil-araucaria-city",
+  "lang": "pt",
+  "tz": "America/Sao_Paulo",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Araucária (SAPL)",
+   "email": "sapl@araucaria.pr.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Araucária, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.araucaria.pr.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Araucária, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-06",
+   "licence": "Texts: Câmara Municipal de Araucária, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.araucaria.pr.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "20 acts in this part."
+  }
+ ],
+ "laws": {
+  "lei-2023-04165": {
+   "label": "Lei nº 4.165, de 14 de junho de 2023",
+   "title": "Autoriza o Poder Executivo a efetuar doação dos imóveis, matrículas 51.420 e 51.421, pertencentes ao patrimônio do Município de Araucária em favor da Companhia Municipal de Habitação de Araucária, conforme específica.",
+   "kind": "law",
+   "enacted": "2023-06-14",
+   "published": "2023-06-16",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1748",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-04164": {
+   "label": "Lei nº 4.164, de 14 de junho de 2023",
+   "title": "Dispõe sobre a afixação de placas informativas nas Unidades de Saúde do Município de Araucária, a respeito da amamentação durante e após a aplicação de vacinas injetáveis em crianças.",
+   "kind": "law",
+   "enacted": "2023-06-14",
+   "published": "2023-06-16",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1743",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-04161": {
+   "label": "Lei nº 4.161, de 6 de junho de 2023",
+   "title": "Transfere imóveis, matrículas 563, 8.941, 21.591 e 28.018, para a Companhia Municipal de Habitação de Araucária por doação, conforme especifica.",
+   "kind": "law",
+   "enacted": "2023-06-06",
+   "published": "2023-06-16",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1652",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-04160": {
+   "label": "Lei nº 4.160, de 24 de maio de 2023",
+   "title": "Autoriza o Poder Executivo a criar o Disque Idoso, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2023-05-24",
+   "published": "2023-05-29",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1610",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-04159": {
+   "label": "Lei nº 4.159, de 18 de maio de 2023",
+   "title": "Cria o programa Troco Solidário e dá outras providências.",
+   "kind": "law",
+   "enacted": "2023-05-18",
+   "published": "2023-05-26",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1609",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-04158": {
+   "label": "Lei nº 4.158, de 17 de maio de 2023",
+   "title": "Encaminhamos o Veto proposto pelo Executivo Municipal ao Projeto de Lei nº 85/2022 de autoria do Vereador Fabio Almeida Pavoni, que institui a obrigatoriedade da realização do Circuito de Corrida de Rua do Município de Araucária.",
+   "kind": "law",
+   "enacted": "2023-05-17",
+   "published": "2023-05-23",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1608",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-04157": {
+   "label": "Lei nº 4.157, de 17 de maio de 2023",
+   "title": "Institui o programa de Prevenção ao Abandono e a Evasão Escolar no Município de Araucária/PR.",
+   "kind": "law",
+   "enacted": "2023-05-17",
+   "published": "2023-05-23",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1607",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-04156": {
+   "label": "Lei nº 4.156, de 17 de maio de 2023",
+   "title": "Autoriza o Executivo a instituir o Projeto Desperdício Zero no Município de Araucária, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2023-05-17",
+   "published": "2023-05-19",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1606",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-04155": {
+   "label": "Lei nº 4.155, de 15 de maio de 2023",
+   "title": "Transfere imóvel, matrícula 18.887, para a Companhia Municipal de Habitação de Araucária por doação, conforme especifica.",
+   "kind": "law",
+   "enacted": "2023-05-15",
+   "published": "2023-05-19",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1605",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-04154": {
+   "label": "Lei nº 4.154, de 15 de maio de 2023",
+   "title": "Transfere imóveis, matrículas 22.439 e 22.450, para a Companhia Municipal de Habitação de Araucária por doação, conforme especifica.",
+   "kind": "law",
+   "enacted": "2023-05-15",
+   "published": "2023-05-18",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1604",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-04153": {
+   "label": "Lei nº 4.153, de 15 de maio de 2023",
+   "title": "Instituí e regulamenta o Programa Guarda Subsidiada no município de Araucária/PR.",
+   "kind": "law",
+   "enacted": "2023-05-15",
+   "published": "2023-05-18",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1603",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-04152": {
+   "label": "Lei nº 4.152, de 15 de maio de 2023",
+   "title": "Dispõe sobre a Política Pública de Assistência Social e institui o Sistema Único de Assistência Social - SUAS no Município de Araucária e dá outras providências.",
+   "kind": "law",
+   "enacted": "2023-05-15",
+   "published": "2023-05-19",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1611",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-04149": {
+   "label": "Lei nº 4.149, de 11 de maio de 2023",
+   "title": "Autoriza o Executivo Municipal a criar A Rede de Urgência e Emergência de Araucária.",
+   "kind": "law",
+   "enacted": "2023-05-11",
+   "published": "2023-05-19",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1600",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-04148": {
+   "label": "Lei nº 4.148, de 8 de maio de 2023",
+   "title": "Responsabiliza aluno e seus responsáveis legais por atos de vandalismo em patrimônio escolar e destruição de mobiliário em Unidade de Ensino municipal, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2023-05-08",
+   "published": "2023-05-18",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1599",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-04145": {
+   "label": "Lei nº 4.145, de 3 de maio de 2023",
+   "title": "Reconhece a surdez unilateral como Deficiência Auditiva no Município de Araucária.",
+   "kind": "law",
+   "enacted": "2023-05-03",
+   "published": "2023-05-19",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1598",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-04144": {
+   "label": "Lei nº 4.144, de 2 de maio de 2023",
+   "title": "Dispõe sobre a nomeação de Logradouro Professor Ricardo Szarneski, conforme especifica.",
+   "kind": "law",
+   "enacted": "2023-05-02",
+   "published": "2023-05-08",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1594",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-04143": {
+   "label": "Lei nº 4.143, de 28 de abril de 2023",
+   "title": "Dispõe sobre a nomeação de Logradouro Doraci Kicot, conforme especifica.",
+   "kind": "law",
+   "enacted": "2023-04-28",
+   "published": "2023-05-08",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1593",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-04142": {
+   "label": "Lei nº 4.142, de 28 de abril de 2023",
+   "title": "Dispõe sobre a nomeação de Logradouro Público de Dr. Nestor Saucedo Saucedo, conforme especifica.",
+   "kind": "law",
+   "enacted": "2023-04-28",
+   "published": "2023-05-08",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1592",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-04141": {
+   "label": "Lei nº 4.141, de 25 de abril de 2023",
+   "title": "Altera a redação da Lei n° 3.582, de 31 de janeiro de 2020, que cria o Programa Residência Cidadã em cumprimento a acordo realizado na Ação Civil Pública n° 0001626-12.2010.8.16.0025, para fornecimento de casas populares para famílias com crianças em situação de vulnerabilidade social.",
+   "kind": "law",
+   "enacted": "2023-04-25",
+   "published": "2023-05-02",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1589",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-04140": {
+   "label": "Lei nº 4.140, de 25 de abril de 2023",
+   "title": "Transfere imóveis, matrícula 40.330, para a Companhia Municipal de habitação de Araucária por doação, conforme especifica.",
+   "kind": "law",
+   "enacted": "2023-04-25",
+   "published": "2023-05-02",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1588",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2023-04165",
+   "short": "Lei 4165/2023",
+   "title": "Lei nº 4.165, de 14 de junho de 2023",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1748",
+   "first_law": "lei-2023-04165",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-06-16",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2023/1748/4.165-2023_-_materia_publicada_no_dia_16_06_2023_edicao_1346_2023.pdf",
+     "sha256": "e35e81132b6fc060924fae77c843f81b609bdaad9d744b1b93405b93e9f82ce4",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.165, DE 14 DE JUNHO DE 2023 Autoriza o Poder Executivo a efetuar doação dos imóveis pertencentes ao patrimônio do Município de Araucária em favor da Companhia Municipal de Habitação de Araucária, conforme especifica.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica o Poder Executivo autorizado a transferir por doação, com a finalidade de regularização fundiária de interesse social (Reurb-S) do bairro Tindiquera pela Companhia Municipal de Habitação de Araucária, criada pela Lei Municipal nº 1.559 de 19 de abril de 2005, alterada pelas Leis Municipais nºs 1.575 de 04 de julho de 2005, 1.640 de 18 de maio de 2006 e 2.008 de 03 de julho de 2009, os lotes de terreno urbano abaixo especificados, pertencentes ao patrimônio do Município de Araucária:\nI - Área de terreno urbano de forma irregular, sob denominação \"A\", da Planta MORADIAS MARANHÃO, com 99,70 m2 (noventa e nove metros e setenta decímetros quadrados), sito no bairro TINDIQUERA, Araucária-PR, confrontando-se: pela frente em 20,00 metros com a Rua Francisco Drewniak; pelo lado direito em 1,87 metros com a área de propriedade do Município de Araucária; pelo lado esquerdo em 8,10 metros com o lote X4 de propriedade da Cohab Araucária; e, finalmente pelos fundos em 21,10 metros com área da Rua José Júlio Bueno a ser suprimida no Jardim Chantilly, conforme matrícula nº 51.420 do Cartório de Registro de Imóveis da Comarca de Araucária;\nII - A área de terreno urbano de forma irregular, sob denominação \"A\", da Planta JARDIM CHANTILLY, com 655,00 m2 (seiscentos e cinquenta e cinco metros quadrados), sito no bairro TINDIQUERA, Araucária-PR, confrontando-se: pela frente em 20,00 metros para a Rua Segismundo Kuchenny; pelo lado direito em 29,00 metros com os lotes X1, X2, X3 e X4 de propriedade da Cohab Araucária; pelo lado esquerdo em 36,50 metros com o lote 14 da quadra 3 do Jardim Chantilly; e, finalmente pelos fundos em 21,10 metros com área da Rua José Júlio Bueno a ser suprimida nas Moradias Maranhão, conforme matrícula nº 51.421 do Cartório de Registro de Imóveis da Comarca de Araucária.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Chefe do Poder Executivo fica autorizado a desafetar os lotes de terrenos urbanos transferidos, na eventualidade de estarem sujeitos à destinação específica.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º As áreas descritas no artigo 1º deverão ser unificadas aos lotes registrados sob as matrículas nºs. 31.816 a 31.821 do Cartório de Registro de Imóveis de Araucária, de propriedade da Companhia Municipal de Habitação de Araucária, para a especial finalidade de regularização fundiária de interesse social (Reurb-S) do núcleo urbano informal, a cargo da donatária.\nLei nº 4.165/2023 - pág. 2/2\n§ 1º O projeto de regularização fundiária deverá contemplar a regularização da Rua Antônio Pereira Bastos.\n§ 2º As áreas doadas reverterão, automaticamente, ao domínio do Município, se, no prazo de 02 (dois) anos, contados a partir da vigência desta Lei, não for aprovado o projeto de regularização fundiária de interesse social (Reurb-S), ou ainda, se, a qualquer tempo, forem modificadas as suas destinações.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 14 de junho de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.165, de 14 de junho de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-04164",
+   "short": "Lei 4164/2023",
+   "title": "Lei nº 4.164, de 14 de junho de 2023",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1743",
+   "first_law": "lei-2023-04164",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-06-16",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2023/1743/4.164-2023_-_materia_publicada_no_dia_16_06_2023_edicao_1346_2023.pdf",
+     "sha256": "fd2cbfe6139e942c18bf2d2a313be65aeeffb4f195c33b183582b60d36c7595c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.164, DE 14 DE JUNHO DE 2023 Dispõe sobre a afixação de placas informativas nas Unidades de Saúde do Município de Araucária, a respeito da amamentação durante e após a aplicação de vacinas injetáveis em crianças.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º As Unidades de Saúde do Município de Araucária poderão afixar placas informativas, em local visível e de fácil acesso pelos usuários, contendo os seguintes dizeres: ''A AMAMENTAÇÃO DEVER SER INCENTIVADA DURANTE O PROCEDIMENTO DE VACINAÇÃO\" e ''A AMAMENTAÇÃO DURANTE E APÓS A VACINAÇÃO É RECOMENDADA PELA ORGANIZAÇÃO MUNDIAL DA SAÚDE E MINISTÉRIO DA SAÚDE COMO FORMA DE CONFORTO, ALÍVIO DA DOR E REDUÇÃO DO MEDO E O ESTRESSE NAS CRIANÇAS\".\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 14 de junho de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.164, de 14 de junho de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-04161",
+   "short": "Lei 4161/2023",
+   "title": "Lei nº 4.161, de 6 de junho de 2023",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1652",
+   "first_law": "lei-2023-04161",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-06-16",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2023/1652/4.161-2023_-_materia_publicada_no_dia_16062023._edicao_13462023.pdf",
+     "sha256": "bbb317e2bead7c58ccd5615aa6e3d456d7dee79ba80a221b94e25f2c8a7cede9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.161, DE 06 DE JUNHO DE 2023 Transfere imóveis para a Companhia Municipal de Habitação de Araucária por doação, conforme especifica.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica o Poder Executivo autorizado a transferir, por doação, com a finalidade de integrar recursos para a Companhia Municipal de Habitação de Araucária, criada pela Lei Municipal n° 1.559 de 19 de abril de 2005, alterada pelas Leis Municipais n°s 1.575 de 04 de julho de 2005, 1.640 de 18 de maio de 2006 e 2.008 de 03 de julho de 2009, os lotes de terrenos urbanos, pertencentes ao patrimônio do Município de Araucária, que abaixo se especificam:\nI - o lote de terreno urbano n° 13 (treze) da quadra 5 (cinco) da Planta Jardim Petrópolis, com a área de 420,00 (quatrocentos e vinte metros quadrados), confrontando-se: pela frente, em 14,00 m, com a Rua 1; pelo lado direito, em 30,00 m, com o lote 12; aos fundos, em 14,00 m, com o lote 27; e, pelo lado esquerdo, em 30,00 m, com o lote 14, da referida Planta, conforme matrícula n° 563 do Cartório de Registro de Imóveis de Araucária.\nII - a área de terreno urbano denominado Quadra 11, com a área de 337,49 m2 (trezentos e trinta e sete metros e quarenta e nove decímetros quadrados), da Planta JARDIM CHANTILLY, desta Cidade, confrontando-se: pela frente, em 24,50 metros, com a Rua 15; pelo lado esquerdo em 27,55 metros, com a rua 07 e fundos em 36,86 metros, com Ivo Boutim, conforme matrícula n° 8.941 do Cartório de Registro de Imóveis de Araucária.\nIII - o lote de terreno urbano sob n° 14 (quatorze) da quadra \"B\" da Planta SANTA IZABEL, desta Cidade com a área de 264,00 m2 (duzentos e sessenta e quatro metros quadrados) confrontando-se: pela frente em 12,00 metros com a Rua Projetada; pelo lado direito em 22,00 metros com o lote 13; pelo lado esquerdo em 22,00 metros com a Rua Burkowski e pelos fundos em 12,00 metros com o lote 15, conforme matrícula n° 21.591 do Cartório do Registro de Imóveis de Araucária.\nIV - o lote de terreno urbano de forma irregular, sob n° 01 (um), da Quadra \"B\" da Planta JARDIM DONA CLARINDA, desta Cidade com a área de 644,30 m (seiscentos e quarenta e quatro metros e trinta decímetros quadrados), sem benfeitorias, confrontando-se: Pela frente me 68,00 metros com a rua Manoel da Motta Correia; Pelo lado direito em 15,00 metros com a Rua Valentin Wall e, finalmente aos fundos em 69,00 metros com a quadra D da Planta João Biscaia, conforme matrícula n° 28.018 do Cartório de Registro de Imóveis de Araucária.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Chefe do Poder Executivo fica autorizado a desafetar os lotes de terrenos urbanos transferidos, na eventualidade de estarem sujeitos a destinação específica.\nLei nº 4.161/2023 - pág. 2/2\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Os imóveis aludidos nesta Lei serão utilizados pela Companhia Municipal de Habitação de Araucária para os fins previstos na Lei nº 1.559 de 19 de abril de 2005, alterada pelas Leis nºs 1.575 de 04 de julho de 2005, 1.640 de 18 de maio de 2006 e 2.008 de 03 de julho de 2009.\nParágrafo único. Os lotes doados reverterão automaticamente ao domínio do Município se, a qualquer tempo, for modificada a sua destinação.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 06 de junho de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.161, de 6 de junho de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-04160",
+   "short": "Lei 4160/2023",
+   "title": "Lei nº 4.160, de 24 de maio de 2023",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1610",
+   "first_law": "lei-2023-04160",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-05-29",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2023/1610/4.160-2023_-_materia_publicada_no_dia_29052023._edicao_13342023.pdf",
+     "sha256": "e479333e18fb16620f20ca39f78fa1ad048ac60dba91b92378562368004fd052",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.160, DE 24 DE MAIO DE 2023 Autoriza o Poder Executivo a criar o Disque Idoso, e dá outras providências.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica o Poder Executivo autorizado a criar dentro do Conselho Municipal do Idoso o Disque Idoso, uma central de atendimento telefônico de forma a divulgar e preservar os direitos dos idosos, bem como receber denúncias de desrespeito, abandono, violência e maus-tratos aos mesmos.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Disque Idoso terá como principais finalidades:\nI - prestar informações aos idosos sobre os serviços disponíveis aos mesmos no município, e suas formas de acesso;\nII - receber denúncias da população referentes a idosos desaparecidos, em perigo, que tenham sofrido abusos ou maus-tratos, bem como toda forma de desrespeito às leis do idoso;\nIII - prestar informações aos idosos relacionadas a seus direitos e formas de obtê-los, auxiliando-os e encaminhando-os aos órgãos competentes.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O recebimento de denúncias será efetuado sem qualquer identificação, com sigilo absoluto, mediante pedido de protocolo, preservando o anonimato.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4°",
+       "kind": "article",
+       "text": "Art. 4° A comunicação à autoridade policial deve ser realizada em até vinte e quatro horas após o recebimento da denúncia para averiguação da veracidade dos fatos.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5°",
+       "kind": "article",
+       "text": "Art. 5° Todos os atendimentos feitos pelo Disque Idoso serão registrados em boletins devidamente confeccionados para fins de estatísticas e informação, posteriormente cópias serão enviadas à autoridade sanitária.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6°",
+       "kind": "article",
+       "text": "Art. 6° Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 24 de maio de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.160, de 24 de maio de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-04159",
+   "short": "Lei 4159/2023",
+   "title": "Lei nº 4.159, de 18 de maio de 2023",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1609",
+   "first_law": "lei-2023-04159",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-05-26",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2023/1609/4.159-2023_-_materia_publicada_no_dia_26052023._edicao_13332023.pdf",
+     "sha256": "6ff8a3c775090d8cfc04e174edfd01c2eb5a9ddbaa7b976e7c4d50f291cec929",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.159, DE 18 DE MAIO DE 2023 Cria o programa Troco Solidário e dá outras providências.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído o programa de Troco Solidário no Município de Araucária, com os seguintes objetivos:\nI - Fomentar a solidariedade dos munícipes para com as entidades filantrópicas de nosso município;\nII - Proporcionar a parceria da iniciativa privada através do engajamento voluntário dos empresários e consumidores;\nIII - Aproveitar a capacidade técnica a serviço da solidariedade, facilitando a participação do cidadão para auxílio de entidades de nosso município;\nIV - Promover amplos benefícios que contemplem um objetivo comum: a solidariedade e cooperação mútua para o apoio a entidades do município.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A Prefeitura Municipal de Araucária, através da Secretaria de Assistência Social, em parceria com a Associação Comercial, será considerada o organismo gerenciador do programa.\nParágrafo único. A implantação do convênio para operação do programa é exclusiva para comércios que possuem a caixa registradora eletrônica, devidamente enquadrada nas regras que disciplinam o uso das mesmas.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O processo de implantação Programa Troco Solidário seguirá os seguintes passos:\nI - Solicitação dos convênios por parte das entidades que desejam captar recursos através do programa;\nII - Formação da parceria entre a prefeitura e comércios do município;\nIII - Oficialização e ampla divulgação das parcerias e convênios, para o início do implemento técnico da referida lei.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Cada estabelecimento comercial de nosso município, quando oficializada sua parceria com o programa, deverá implantar em seu serviço de caixa registradora uma opção na qual o consumidor devidamente orientado poderá renunciar a parte de seu troco, e a somatória Lei nº 4.159/2023 - pág. 2/2 de todas essas pequenas contribuições serão repassadas a uma entidade conveniada entre o executivo e o estabelecimento.\nI - O executivo, os parceiros e entidades participantes, podem solicitar apoio técnico a instituições ou empresas que possam operacionalizar a parte técnica das programações e adaptações das caixas registradoras;\nII - A doação do troco não poderá ultrapassar o valor total dos centavos discriminados na nota fiscal;\nIII - Caso aprovado pelo consumidor a doação da parte referente aos centavos em seu troco, esse deverá constar discriminado na nota fiscal a ser entregue ao consumidor.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Os estabelecimentos comerciais que realizam arrecadação de doações financeiras para entidades filantrópicas e afins através da modalidade \"Troco Solidário\", deverão informar ao público a entidade beneficiada no mês, além do valor total arrecadado no mês anterior e a entidade agraciada.\nParágrafo único. Quando houver mais de uma entidade beneficiada no mês anterior deverá ser especificado o montante financeiro destinado para cada uma.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º As entidades que forem beneficiadas com o \"Troco Solidário\", deverão informar ao público através das redes sócias, sites e cartazes fixados na sede da instituição, o valor total recebido no mês anterior.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º O Executivo municipal poderá, na regulamentação dessa Lei, oferecer isenções, ou benefícios diversos, por premiação ou descontos aos consumidores e estabelecimentos participantes desse programa, assim como criar um \"selo\" que identifique os participantes desse programa.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º O Executivo municipal regulamentará a presente lei no prazo de até 90 dias.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 18 de maio de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.159, de 18 de maio de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-04158",
+   "short": "Lei 4158/2023",
+   "title": "Lei nº 4.158, de 17 de maio de 2023",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1608",
+   "first_law": "lei-2023-04158",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-05-23",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2023/1608/4.158-2023_-_materia_publicada_no_dia_23052023._edicao_13302023.pdf",
+     "sha256": "460523ed5cb0f21470f619d0470ceb122dade0a60e08f88ee44a7defd985e021",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.158, DE 17 DE MAIO DE 2023 Institui a obrigatoriedade da realização do Circuito de Corrida de Rua do Município de Araucária.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Estabelece a obrigatoriedade da realização do circuito de corrida de rua do Município de Araucária.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A realização Circuito de Corrida de Rua do Município de Araucária deverá ser organizado e realizado pela Secretaria Municipal de Esportes e Lazer e contemplará no mínimo quatro etapas, realizadas trimestralmente, se forem mais etapas essas realizar-se-ão bimestralmente, sendo que independente do número, a primeira será em comemoração à Emancipação Política de Araucária.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O calendário e o regulamento do referido circuito de Corridas deverá ser amplamente divulgado pela Secretaria de Esportes a toda comunidade.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º As inscrições não terão custo aos interessados em participar do circuito de Corridas, e estas serão abertas a moradores de Araucária e demais cidades do território nacional.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º A Secretaria de Esportes e Lazer poderá utilizar para a realização das inscrições os meios eletrônicos ou outro, a definir.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º As premiações devem ser para os três primeiros melhores classificados no geral, nos naipes masculinos e femininos, bem como os três primeiros nas categorias por idades, obedecendo ao seguinte:\nI - 16-19 anos;\nII - 20-24 anos;\nIII - 25-29 anos;\nIV - 30-34 anos;\nV - 35-39 anos\nVI - 40-44 anos;\nVII - 45-49 anos;\nLei nº 4.158/2023 - pág. 2/2\nVIII - 50-54 anos;\nIX - 55-59 anos;\nX - 60- 64 anos;\nXI - 65-69 anos;\nXII - 70 anos ou mais.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Os percursos e as distâncias serão definidos pela Secretaria Municipal de Esportes e Lazer.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º Os valores adicionais para a realização do Circuito de Corridas de Araucária serão contemplados no orçamento municipal a ser destinado para a Secretaria de Esportes e Lazer para o ano subsequente.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º Esta lei entra em vigor a partir de sua publicação.\nPrefeitura do Município de Araucária, 17 de maio de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.158, de 17 de maio de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-04157",
+   "short": "Lei 4157/2023",
+   "title": "Lei nº 4.157, de 17 de maio de 2023",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1607",
+   "first_law": "lei-2023-04157",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-05-23",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2023/1607/4.157-2023_-_materia_publicada_no_dia_23052023._edicao_13302023.pdf",
+     "sha256": "5aa7ef519cc65c3858468f8b2ea4aa8e4f93a47319fdc0ffc6471e9bd78261d1",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.157, DE 17 DE MAIO DE 2023 Institui o programa de Prevenção ao Abandono e à Evasão Escolar no Município de Araucária..\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica Instituído o programa de Prevenção ao Abandono e à Evasão Escolar no Município de Araucária/PR e define princípios e diretrizes para a formulação e implementação de políticas públicas.\n§ 1º A implementação das diretrizes e ações do Programa de Prevenção ao Abandono e à Evasão escolar será executada de forma intersetorial, integrada e coordenadas, principalmente pela Secretaria Municipal de Educação\n§ 2º As ações do programa relacionadas nesta Lei poderão ser complementadas e desenvolvidas conjuntamente com outras secretarias ou órgãos municipais de outras áreas correlatas, como: saúde, assistência social, cultura e esportes.\n§ 3º Para a consecução do programa, serão empreendidos esforços para a atuação conjunta entre diferentes órgãos municipais, estaduais e federais, bem como entidades não governamentais, da sociedade civil e da iniciativa privada.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2°",
+       "kind": "article",
+       "text": "Art. 2° Para os fins estabelecidos nesta Lei, considera-se:\nI - abandono escolar: a situação que ocorre quando o aluno deixa de frequentar as aulas durante o ano letivo, mas retorna no ano seguinte;\nII - evasão escolar: a situação do aluno que abandonou a escola ou foi reprovado em determinado ano letivo, e que no ano seguinte não efetuou a matrícula para dar continuidade aos estudos, não retornando para o sistema educacional;\nIII - projeto educacional de vida: atividades e/ou disciplinas desenvolvidas nas escolas, em que se discutam as aspirações dos alunos para o futuro e as principais possibilidades acadêmicas e profissionais disponíveis após a conclusão do ensino básico;\nIV - incentivo escolar e estímulos de comportamento promovidos pelo Poder Público por meio de políticas públicas que possam conduzir, prevenir e combater o abandono e evasão escolar.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° O Programa de Prevenção ao Abandono e à Evasão Escolar terá as seguintes diretrizes:\nLei nº 4.157/2023 - pág. 2/2\nI - desenvolver planejamento e ações entre os órgãos públicos, organizações sem fim lucrativos e a sociedade civil para apoio e evolução das competências e habilidades socioemocionais e cognitivas dos alunos durante o ano letivo;\nII - aproximar a família nas atividades escolares, promoção de metas pessoais e planejamento futuro do aluno e do ambiente estudantil;\nIII - construção de currículos complementares para a inserção tecnológica educacional;\nIV - possibilitar atividades de autoconhecimento e que estreitem os laços dos alunos com aulas interativas entre corpo docente e corpo discente;\nV - estruturar avaliações diagnósticas e convocar aulas de reforço aos alunos que necessitarem;\nVI - promover ações que estimulem a participação dos alunos nas decisões de suas turmas e séries;\nVII - estimular a construção de um ambiente escolar democrático, com a formação de grêmios, grupos esportivos, grupos de estudos, permitindo autonomia aos alunos para a condução de seus trabalhos;\nVIII - ofertar palestras de conscientização e combate ao bullying e gravidez precoce;\nIX - identificar os alunos e famílias que necessitam de apoio social e encaminhar para os respectivos órgãos;\nX - promover visitas aos alunos evadidos como forma de incentivo ao seu retorno escolar.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4°",
+       "kind": "article",
+       "text": "Art. 4° Fica criado o Cadastro de Permanência do Aluno, com a finalidade de acompanhamento estatístico nas situações estabelecidas e definidas nos incisos I e II do Art. 2º desta Lei, de forma individualizada por escola, bairro e localidade com a finalidade de criação de futuras políticas públicas.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5°",
+       "kind": "article",
+       "text": "Art. 5° Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 17 de maio de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.157, de 17 de maio de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-04156",
+   "short": "Lei 4156/2023",
+   "title": "Lei nº 4.156, de 17 de maio de 2023",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1606",
+   "first_law": "lei-2023-04156",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-05-19",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2023/1606/4.156-2023_-_materia_publicada_no_dia_19052023._edicao_13282023.pdf",
+     "sha256": "6c5d6e5b34d7bcace587179e7e93448b71689e7bfb28bce74a9938629dbe7f83",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.156, DE 17 DE MAIO DE 2023 Autoriza o Executivo a instituir o \"Projeto Desperdício Zero\" no Município de Araucária, e dá outras providências.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Autoriza o Executivo a instituir o \"Projeto Desperdício Zero\" no Município de Araucária, com o objetivo de viabilizar a doação de alimentos para o consumo humano, na forma desta Lei.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Os estabelecimentos dedicados à produção e ao fornecimento de alimentos, incluídos os alimentos in natura, produtos industrializados e produtos prontos para o consumo, ficam autorizados a doar os excedentes não comercializados, desde que atendem aos seguintes critérios:\nI - Estejam dentro do prazo de validade e nas condições de conservação especificadas pelo fabricante, quando aplicáveis;\nII - Não tenham comprometidas sua integridade e a segurança sanitária, mesmo que haja danos à sua embalagem;\nIII - Tenham mantidas suas propriedades nutricionais e a segurança sanitária, ainda que tenham sofrido dano parcial ou apresentem aspecto comercialmente indesejável.\n§ 1º O disposto no caput deste artigo abrange empresas, supermercados, padarias, cooperativas, restaurantes, lanchonetes, feiras livres e todos os demais estabelecimentos que forneçam alimentos preparados prontos para o consumo.\n§ 2º A doação de que trata o caput deste artigo poderá ser feita diretamente em colaboração com o Poder Público, ou por meio de bancos de alimentos, de outras entidades beneficentes de assistência social certificadas na forma da lei ou de entidades religiosas e será realizada de forma gratuita, sem a incidência de qualquer encargo que a torne onerosa.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Fica estabelecido que a doação a que se refere esta Lei, em nenhuma hipótese configurará relação de consumo.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Serão passíveis de sanções civis, penais e administrativas, os responsáveis envolvidos que, comprovadamente, causarem danos à saúde de outrem.\n§ 1º A responsabilidade do doador encerra-se no momento da primeira entrega do alimento ao intermediário ou, no caso de doação direta, ao beneficiário final.\nLei nº 4.156/2023 - pág. 2/2\n§ 2º A responsabilidade do intermediário encerra-se no momento da primeira entrega do alimento ao beneficiário final.\n§ 3º Entende-se por primeira entrega o primeiro desfazimento do objeto doado pelo doador ao intermediário ou ao beneficiário final, ou pelo intermediário ao beneficiário final.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5°",
+       "kind": "article",
+       "text": "Art. 5° Poderá o Poder Público Municipal, a título de estímulo, conceder incentivos fiscais às pessoas jurídicas que colaborarem regularmente na doação de alimentos, proporcionalmente ao volume doado.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6°",
+       "kind": "article",
+       "text": "Art. 6° Poderá, ainda, ser estipulado pelo Poder Executivo um selo de identificação, que deverá ser afixado em local visível no estabelecimento comercial, com o objetivo de identificar que aquele estabelecimento faz parte do Projeto Desperdício Zero.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º O Poder Executivo regulamentará a presente Lei no que couber.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º Esta lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 17 de maio de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.156, de 17 de maio de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-04155",
+   "short": "Lei 4155/2023",
+   "title": "Lei nº 4.155, de 15 de maio de 2023",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1605",
+   "first_law": "lei-2023-04155",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-05-19",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2023/1605/4.155-2023_-_materia_publicada_no_dia_19052023._edicao_13282023.pdf",
+     "sha256": "47c9f2a7cd7a9d999a54bafc58b9f94f0b96cd8cccfad98482fdab7e29f1de80",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.155, DE 15 DE MAIO DE 2023 Transfere imóveis para a Companhia Municipal de Habitação de Araucária por doação, conforme especifica.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica o Poder Executivo autorizado a transferir, por doação, com a finalidade de integrar recursos para a Companhia Municipal de Habitação de Araucária, criada pela Lei Municipal n° 1.559 de 19 de abril de 2005, alterada pelas Leis Municipais n°s 1.575 de 04 de julho de 2005, 1.640 de 18 de maio de 2006 e 2.008 de 03 de julho de 2009, o lote de terreno urbano, pertencente ao patrimônio do Município de Araucária, que abaixo se especifica:\nI - área de terreno urbano sob denominação de Quadra \"D\", com a área de 519,87 m2 (quinhentos e dezenove metros e oitenta e sete decímetros quadrados), da Planta JARDIM LUCIANA, confrontando-se: pela frente em 62,00 metros com a Rua Margarida, lado direito em 10,70 metros com a rua Prímulas, fundos em 62,09 metros com o Jardim Tupy, lado esquerdo em 6,70 metros com a rua Primavera, conforme matrícula n° 18.887 do Cartório de Registro de Imóveis de Araucária.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Chefe do Poder Executivo fica autorizado a desafetar os lotes de terrenos urbanos transferidos, na eventualidade de estar sujeito a destinação específica.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O imóvel aludido nesta Lei será utilizado pela Companhia Municipal de Habitação de Araucária para os fins previstos na Lei nº 1.559 de 19 de abril de 2005, alterada pelas Leis nºs 1.575 de 04 de julho de 2005, 1.640 de 18 de maio de 2006 e 2.008 de 03 de julho de 2009.\nParágrafo único. Os lotes doados reverterão automaticamente ao domínio do Município se, a qualquer tempo, for modificada a sua destinação.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 15 de maio de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.155, de 15 de maio de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-04154",
+   "short": "Lei 4154/2023",
+   "title": "Lei nº 4.154, de 15 de maio de 2023",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1604",
+   "first_law": "lei-2023-04154",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-05-18",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2023/1604/4.154-2023_-_materia_publicada_no_dia_18052023._edicao_13272023.pdf",
+     "sha256": "939ee82ceb0d83bbc6e18c3407f2050404374dc4f7c18a90533dd47c5045829c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.154, DE 15 DE MAIO DE 2023 Transfere imóveis para a Companhia Municipal de Habitação de Araucária por doação, conforme especifica.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica o Poder Executivo autorizado a transferir, por doação, com a finalidade de integrar recursos para a Companhia Municipal de Habitação de Araucária, criada pela Lei Municipal n° 1.559 de 19 de abril de 2005, alterada pelas Leis Municipais n°s 1.575 de 04 de julho de 2005, 1.640 de 18 de maio de 2006 e 2.008 de 03 de julho de 2009, os lotes de terreno urbano, pertencentes ao patrimônio do Município de Araucária, que abaixo se especificam:\nI - O lote de terreno urbano sob denominação \"3-A\" com 1.190,00 m2 (hum mil, cento e noventa metros quadrados) destinada a abertura da Rua Aleixo Wzorek, sito no lugar CACHOEIRA, desta Cidade, confrontando-se: pela frente em 33,50 metros com a Rua Papa João XXIII (Estrada para Coudelaria Tindiquera; pelo lado direito em 94,20 metros com a área 2 pertencente ao Conjunto Nova Europa, pelo lado esquerdo em 61,50 metros com a área 3-B e pelos fundos em 20,00 metros com o quinhão n° 05, conforme matrícula n° 22.439 do Cartório de Registro de Imóveis de Araucária;\nII - O lote de terreno urbano sob denominação \"3-B\" de forma triangular, com 552,00 m2 (quinhentos e cinquenta e dois metros quadrados) sito no lugar CACHOEIRA, desta Cidade, confrontando-se: pela frente em 61,50 metros com a área \"3-A\" destinada ao prolongamento da Rua Aleixo Wzorek, pelo lado direito em 31,61 metros com o quinhão n° 05 e pelos fundos em 48,58 metros com a Rua Papa João XXIII (Estrada para Coudelaria Tindiquera), conforme matrícula nº 22.450 do Cartório de Registro de Imóveis de Araucária;\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Chefe do Poder Executivo fica autorizado a desafetar os lotes de terrenos urbanos transferidos, na eventualidade de estarem sujeitos a destinação específica.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Os imóveis aludidos nesta Lei serão utilizados pela Companhia Municipal de Habitação de Araucária para os fins previstos na Lei nº 1.559 de 19 de abril de 2005, alterada pelas Leis nºs 1.575 de 04 de julho de 2005, 1.640 de 18 de maio de 2006 e 2.008 de 03 de julho de 2009.\nLei nº 4.154/2023 - pág. 2/2\nParágrafo único. Os lotes doados reverterão automaticamente ao domínio do Município se, a qualquer tempo, for modificada a sua destinação.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 15 de maio de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.154, de 15 de maio de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-04153",
+   "short": "Lei 4153/2023",
+   "title": "Lei nº 4.153, de 15 de maio de 2023",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1603",
+   "first_law": "lei-2023-04153",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-05-18",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2023/1603/4.153-2023_-_materia_publicada_no_dia_18052023._edicao_13272023.pdf",
+     "sha256": "c7a74a1ec38981535a2df2cddf7eeed0f2b3ba40ced08fd0f45c7ae49d2264b0",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.153, DE 15 DE MAIO DE 2023 Institui e regulamenta o Programa Guarda Subsidiada no município de Araucária/PR.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "## CAPÍTULO I DEFINIÇÃO\nArt. 1º Fica instituído o Programa Guarda Subsidiada, de responsabilidade da Secretaria Municipal de Assistência Social, para atendimento de Crianças e Adolescentes em Situação de Risco por Violação de Direitos.\nParágrafo único. Em caráter excepcional aos jovens de 18 a 21 anos, amparados pelo art. 101 da Lei Federal nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente - ECA), também podem ser beneficiados pelo referido Programa.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2°",
+       "kind": "article",
+       "text": "## CAPÍTULO II DO OBJETIVO\nArt. 2° O Programa Guarda Subsidiada terá como objetivo proporcionar às crianças e adolescentes com seus direitos violados:\nI - preservação dos vínculos familiares e comunitários;\nII - promoção de reintegração familiar;\nIII - redução da aplicação de Medidas de Proteção de acolhimento institucional e familiar.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "## CAPÍTULO III DO PÚBLICO ATENDIDO\nArt. 3° Serão atendidos pelo Programa Guarda Subsidiada: crianças, adolescentes e excepcionalmente jovens de 18 à 21 anos, em situação de risco por violação de direitos, prioritariamente:\nI - crianças e adolescentes com aplicação de medidas de acolhimento familiar e institucional, em processo de reintegração familiar, determinados pela autoridade judiciária competente;\nII - jovens egressos dos serviços de acolhimento familiar e institucional;\nIII - crianças e adolescentes sob responsabilidade de família extensa ou ampliada;\nIV - crianças e adolescentes com Medidas de Proteção por violação de direitos;\nV - crianças, adolescentes e suas famílias ameaçadas de morte.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "## CAPÍTULO IV DOS CRITÉRIOS E DOCUMENTOS\nArt. 4º São critérios para concessão:\nI - criança ou adolescente em acompanhamento pela Rede de Proteção Social e/ou com medidas protetivas conforme art. 101 do ECA;\nII - renda familiar de até 3 (três) salários-mínimos ou per capta inferior a ½ (meio) salário-mínimo;\nIII - apresentação dos documentos, conforme art. 5º;\nIV - avaliação e parecer técnico.\nParágrafo único. Famílias que não atendam o inciso II do caput desse artigo serão avaliados pela Equipe Técnica de Gestão da SMAS.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º São documentos necessários para concessão do Programa Guarda Subsidiada:\nI - documento de identificação pessoal com foto, válido no território nacional, do responsável familiar;\nII - CPF, do responsável familiar;\nIII - comprovante de endereço;\nIV - comprovante de dados bancários em nome do responsável familiar.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "## CAPÍTULO V DO SUBSIDIO FINANCEIRO\nArt. 6º A família inserida no Programa receberá subsídio financeiro mensal, em forma de pecúnia, conforme necessidade e avaliação técnica, com base no número de crianças e adolescentes atendidos.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7°",
+       "kind": "article",
+       "text": "Art. 7° O valor referente a 1 (uma) cota mensal será de 50% do salário-mínimo nacional vigente.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º O subsídio será organizado por meio de cotas mensais, sendo possível o pagamento fracionado por diárias.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9°",
+       "kind": "article",
+       "text": "Art. 9° O subsídio financeiro será repassado por meio de transferência ao responsável familiar.\nParágrafo único. É vedado a utilização do subsídio financeiro para finalidade que não reverta, de qualquer forma, em benefício da criança, adolescente ou jovem, sob risco de desligamento do Programa, sem prejuízo de demais sanções judiciais cabíveis.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "## CAPÍTULO VI DO FUNCIONAMENTO\nArt. 10. Para inclusão no Programa Guarda Subsidiada será designada Comissão para avaliação e deferimento das solicitações, considerando os públicos-alvo prioritários descritos nesta Lei, disponibilidade orçamentária e número de cotas.\nParágrafo único. As requisições de inclusão do Ministério Público e decisões judiciais serão comunicadas à Comissão que fará os trâmites para cumprimento da determinação.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11. A família será incluída no Programa Guarda Subsidiada pelo período de 3 (três) meses, podendo ser prorrogado por igual período e não excedendo a permanência por tempo superior a 12 (doze) meses.\nParágrafo único. Para situações em que haja necessidade de permanência da família no Programa Guarda Subsidiada superior a 12 meses, a equipe técnica deverá encaminhar parecer fundamentado para a Comissão que emitirá parecer e solicitará a concordância do Ministério Público ou do Poder Judiciário.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12. A equipe de referência da unidade solicitante deverá apresentar relatório trimestral para manutenção ou desligamento da família.\n"
+      },
+      "art-0013": {
+       "label": "Art. 13",
+       "kind": "article",
+       "text": "## CAPÍTULO VII A COMISSÃO\nArt. 13. A Comissão deverá ser composta pelos seguintes integrantes:\nI - 2 representantes da Proteção Social Básica;\nII - 1 representante da Proteção Social Especial de Média Complexidade;\nIII - 3 representantes da Gestão Municipal da Secretaria de Assistência Social.\n§ 1º Podem participar desta Comissão os servidores estatutários efetivos em pleno exercício de sua função.\n§ 2º Para fins desta Lei, a participação nesta Comissão não será remunerada.\n§ 3º A Comissão será nomeada por meio de Decreto Municipal.\n"
+      },
+      "art-0014": {
+       "label": "Art. 14",
+       "kind": "article",
+       "text": "## CAPÍTULO VIII DAS RESPONSABILIDADES\n## Seção I Família Beneficiária\nArt. 14. É responsabilidade da família beneficiária garantir a convivência familiar e comunitária, a assistência material, moral, educacional e de saúde em ambiente favorável ao desenvolvimento das potencialidades da criança ou do adolescente e demais direitos previstos no Estatuto da Criança e do Adolescente (Lei n° 8.069/1990).\n"
+      },
+      "art-0015": {
+       "label": "Art. 15",
+       "kind": "article",
+       "text": "Art. 15. Prestar informações à equipe técnica responsável sempre que solicitado.\n"
+      },
+      "art-0016": {
+       "label": "Art. 16",
+       "kind": "article",
+       "text": "Art. 16. Em caso de descumprimento dos acordos estabelecidos junto a equipe técnica, Rede de Proteção e regras previstas no art. 14, a família será desligada imediatamente do Programa Guarda Subsidiada.\n"
+      },
+      "art-0017": {
+       "label": "Art. 17",
+       "kind": "article",
+       "text": "## Seção II Das Equipes Técnicas\nArt. 17. São atribuições da Equipe Técnica:\nI - encaminhar relatório de solicitação de inclusão à Secretaria de Assistência Social;\nII - acompanhar as famílias atendidas pelo Programa Guarda Subsidiada construindo Plano de Acompanhamento Familiar;\nIII - orientar a família sobre os documentos, critérios e demais disposições estabelecidas nesta Lei;\nIV - criar estratégias para superação da vulnerabilidade apresentada pela família;\nV - realizar as avaliações e relatórios trimestrais com parecer para manutenção ou desligamento da família no Programa;\nVI - informar, em caso de mudança de endereço da família à Unidade que deverá dar continuidade ao acompanhamento familiar;\nVII - informar a Secretaria Municipal de Assistência Social quaisquer irregularidades no uso do subsídio recebido.\nParágrafo único. No que se refere o inciso V do caput deste artigo, quando as inclusões forem requeridas pelo Ministério Público ou determinações judiciais a equipe técnica deverá emitir relatórios trimestrais, endereçado Judiciário, referente ao acompanhamento familiar de manutenção ou desligamento da família no Programa.\n"
+      },
+      "art-0018": {
+       "label": "Art. 18",
+       "kind": "article",
+       "text": "## Seção III Da Comissão do Programa\nArt. 18. São atribuições da Comissão do Programa:\nI - receber as solicitações de inclusão no Programa;\nII - avaliar as solicitações de inclusão no Programa, emitidas pelas equipes técnicas dos serviços da SMAS;\nIII - emitir parecer sobre o deferimento ou indeferimento da inclusão;\nIV - encaminhar para os trâmites do pagamento;\nV - analisar os relatórios trimestrais emitidos pelas equipes técnicas dos serviços da SMAS;\nVI - emitir parecer sobre os desligamentos do Programa.\n"
+      },
+      "art-0019": {
+       "label": "Art. 19",
+       "kind": "article",
+       "text": "## Seção IV Da Secretaria Municipal de Assistência Social\nArt. 19. À Secretaria Municipal de Assistência Social compete:\nI - a coordenação geral, a operacionalização, o acompanhamento e pagamento do benefício conforme dotação orçamentária;\nII - expedir as instruções e instituir formulários e modelos de documentos necessários à operacionalização do Programa;\nIII - indicar componentes para compor a Comissão do Programa Guarda Subsidiada.\n"
+      },
+      "art-0020": {
+       "label": "Art. 20",
+       "kind": "article",
+       "text": "## Seção V Do Conselho Municipal de Assistência Social\nArt. 20. Ao Conselho Municipal de Assistência Social compete:\nI - acompanhar e fiscalizar a utilização dos recursos do Fundo Municipal para este fim;\nII - apreciar os estudos de demanda, revisão dos valores e reformular a sua regulamentação com base nos dados e ou propostas da Secretaria Municipal de Assistência Social ou em razão de regulamentação federal ou estadual.\n"
+      },
+      "art-0021": {
+       "label": "Art. 21",
+       "kind": "article",
+       "text": "## CAPÍTULO IX DAS DISPOSIÇÕES FINAIS\nArt. 21. Os casos omissos serão analisados pela Comissão do Programa Guarda Subsidiada ou técnico de referência do Programa Guarda Subsidiada da Secretaria Municipal de Assistência Social.\n"
+      },
+      "art-0022": {
+       "label": "Art. 22",
+       "kind": "article",
+       "text": "Art. 22. Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 15 de maio de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.153, de 15 de maio de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-04152",
+   "short": "Lei 4152/2023",
+   "title": "Lei nº 4.152, de 15 de maio de 2023",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1611",
+   "first_law": "lei-2023-04152",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-05-19",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2023/1611/4.152-2023_-_materia_publicada_no_dia_19052023._edicao_13282023.pdf",
+     "sha256": "45ba15a21ca49863948b36e8aa3e626c001d99f86a373d033aa003aa30939e6f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.152, DE 15 DE MAIO DE 2023 Dispõe sobre a Política Pública de Assistência Social e institui o Sistema Único de Assistência Social - SUAS no Município de Araucária e dá outras providências.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "## CAPÍTULO I DAS DISPOSIÇÕES GERAIS\nArt. 1º A Assistência Social, direito do cidadão e dever do Estado, é Política de Seguridade Social não contributiva, que provê os mínimos sociais, realizada por meio de um conjunto integrado de ações de iniciativa pública e da sociedade, para garantir o atendimento às necessidades básicas.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Sistema Único de Assistência Social é o modelo de gestão que operacionaliza as ações de Assistência Social sendo composto pelo órgão gestor da Política de Assistência Social em âmbito municipal, Conselho Municipal de Assistência Social, entidades e organizações de assistência social do município abrangidos pela Lei Federal nº 8.742, de 7 de dezembro de 1993, alterada pela Lei nº 12.435, de 6 de julho de 2011.\n§ 1º Para fins desta lei considera-se Conselho Municipal da Assistência Social o órgão de deliberação colegiada, de caráter permanente e composição paritária entre governo e sociedade civil, vinculado à Secretaria Municipal de Assistência Social.\n§ 2º Para fins desta lei consideram-se entidades e organizações da Assistência Social toda pessoa jurídica de direito privado, sem fins lucrativos, que atue preponderantemente na Assistência Social, de forma gratuita, permanente e planejada, devidamente inscritas nos Conselhos Municipais da Assistência Social.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Constitui público usuário da Política de Assistência Social, cidadãos que se encontram em situação de vulnerabilidade e riscos tais como:\nI - famílias e indivíduos com perdas ou fragilidade de vínculos de afetividade, pertencimento ou sociabilidade;\nII - ciclos de vida;\nIII - identidades estigmatizadas em termos étnico, cultural e sexual;\nIV - desvantagem pessoal resultante de deficiências;\nV - exclusão pela pobreza e/ou no acesso as demais políticas públicas;\nVI - uso de substâncias psicoativas;\nVII - diferentes formas de violência do núcleo familiar, grupos e indivíduos;\nVIII - inserção precária ou não inserção no mercado de trabalho formal e informal;\nIX - estratégias e alternativas diferenciadas de sobrevivência que podem representar risco pessoal e social.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º A Política de Assistência Social do Município de Araucária tem por objetivos:\nI - a proteção social, que visa à garantia da vida, à redução de danos e à prevenção da incidência de riscos, especialmente:\na) a proteção à família, à maternidade, à infância, à adolescência e à velhice;\nb) o amparo às crianças e aos adolescentes em vulnerabilidade social;\nc) fomento à inserção ao mundo do trabalho, em articulação com outras políticas setoriais;\nd) fortalecer a inserção e a reinserção das pessoas com deficiência à vida familiar e comunitária, acesso aos direitos e a participação plena e efetiva na sociedade;\nII - a vigilância socioassistencial, que visa analisar territorialmente a ocorrência de vulnerabilidades, de ameaças, de vitimizações e danos que possam afetar a capacidade protetiva das famílias;\nIII - a defesa de direitos, que visa a garantir o pleno acesso aos direitos no conjunto das provisões socioassistenciais;\nIV - participação da população, por meio de organizações representativas, na formulação das políticas e no controle de ações em todos os níveis;\nV - primazia da responsabilidade do ente público na condução da Política de Assistência Social em cada esfera de governo;\nVI - centralidade na família para concepção e implementação dos benefícios, serviços, programas e projetos, tendo como base o território;\nVII - prover serviços, programas, projetos e benefícios de Proteção Social Básica e/ou Especial para famílias, indivíduos e/ou grupos que deles necessitem;\nVIII - contribuir com a inclusão e a equidade dos usuários e grupos específicos, ampliando o acesso aos bens e serviços socioassistenciais.\nParágrafo único. Para o enfrentamento da pobreza, a Assistência Social realiza-se de forma integrada às políticas setoriais e intersetoriais visando universalizar a proteção social e atender às contingências sociais.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "## CAPÍTULO II DOS PRINCÍPIOS E DIRETRIZES\n## Seção I DOS PRINCÍPIOS\nArt. 5º A política pública de Assistência Social rege-se pelos seguintes princípios:\nI - universalidade: todos têm direito à proteção socioassistencial, prestada a quem dela necessitar, com respeito à dignidade e à autonomia do cidadão, sem discriminação de qualquer espécie ou comprovação vexatória da sua condição;\nII - gratuidade: a Assistência Social deve ser prestada sem exigência de contribuição ou contrapartida, exceto o que dispõe o art. 35, da Lei Federal nº 10.741, de 1º de outubro de 2003 - Estatuto do Idoso;\nIII - integralidade da proteção social: oferta das provisões em sua completude, por meio de conjunto articulado de serviços, programas, projetos e benefícios socioassistenciais;\nIV - intersetorialidade: integração e articulação da rede socioassistencial com as demais políticas e órgãos setoriais de defesa de direitos e Sistema de Justiça;\nV - equidade: respeito às diversidades regionais, culturais, socioeconômicas, políticas e territoriais, priorizando aqueles que estiverem em situação de vulnerabilidade e risco pessoal e social;\nVI - supremacia do atendimento às necessidades sociais sobre as exigências de rentabilidade econômica;\nVII - universalização dos direitos sociais, a fim de tornar o destinatário da ação assistencial alcançável pelas demais políticas públicas;\nVIII - respeito à dignidade do cidadão, à sua autonomia e ao seu direito a benefícios e serviços de qualidade, bem como à convivência familiar e comunitária, vedando-se qualquer comprovação vexatória de necessidade;\nIX - igualdade de direitos no acesso ao atendimento, sem discriminação de qualquer natureza, garantindo-se equivalência às populações urbanas e rurais;\nX - divulgação ampla dos benefícios, serviços, programas e projetos socioassistenciais, bem como dos recursos oferecidos pelo Poder Público e dos critérios para sua concessão.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "## Seção II DAS DIRETRIZES\nArt. 6º A organização da Assistência Social no Município observará as seguintes diretrizes:\nI - primazia da responsabilidade do Estado na condução da política de Assistência Social em cada esfera de governo;\nII - descentralização político-administrativa e comando único em cada esfera de gestão;\nIII - cofinanciamento partilhado dos entes federados;\nIV - matricialidade sociofamiliar;\nV - territorialização;\nVI - fortalecimento da relação democrática entre Estado e Sociedade Civil;\nVII - participação popular e controle social, por meio de organizações representativas, na formulação das políticas e no controle das ações em todos os níveis;\nVIII - política de recursos humanos estabelecida em conformidade com o que dispõe a NOB-RH/SUAS e demais legislações pertinentes;\nIX - aprimoramento das condições de trabalho e formação continuada dos trabalhadores do SUAS do município de Araucária, da rede pública e privada;\nX - a instituição de serviços socioassistenciais cuja execução seja garantida, como primazia do governo municipal, mediante parcerias estabelecidas com as entidades e organizações de Assistência Social.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "## CAPÍTULO III DA GESTÃO E ORGANIZAÇÃO DA POLÍTICA MUNICIPAL DE ASSISTÊNCIA SOCIAL\n## Seção I DA GESTÃO\nArt. 7º A gestão das ações na área de Assistência Social é organizada sob a forma de sistema descentralizado e participativo, denominado Sistema Único de Assistência Social - SUAS, conforme estabelece a Lei Federal nº 8.742, de 7 de dezembro de 1993, cujas normas gerais e coordenação são de competência da União.\nParágrafo único. O SUAS é integrado pelos entes federativos, pelos respectivos conselhos de Assistência Social e pelas entidades e organizações de Assistência Social abrangida pela Lei Federal nº 8.742, de 1993.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º O Município de Araucária atuará de forma articulada com as esferas federal e estadual, observadas as normas gerais do SUAS, cabendo-lhe coordenar e executar os serviços, programas, projetos e benefícios socioassistenciais em seu âmbito.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º O órgão gestor da política de Assistência Social no Município de Araucária é a Secretaria Municipal de Assistência Social - SMAS.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10. O conselho municipal da política setorial de Assistência Social e de direitos, conforme leis específicas, estão vinculados a SMAS, que proverá a infraestrutura necessária para o seu funcionamento, garantindo recursos materiais, humanos e financeiros.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "## Seção II DA ORGANIZAÇÃO\nArt. 11. O órgão gestor da política da Assistência Social será organizado segundo as seguintes funções essenciais:\nI - Gestão do SUAS;\nII - Gestão da Proteção Social Básica;\nIII - Gestão da Proteção Social Especial de Média Complexidade;\nIV - Gestão da Proteção Social Especial de Alta Complexidade;\nV - Gestão da Vigilância Socioassistencial;\nVI - Gestão do Trabalho;\nVII - Gestão de Programas, Projetos e Benefícios Socioassistenciais;\nVIII - Gestão Orçamentário-financeira;\nIX - Gestão de regulação do SUAS;\nX - Gestão do Cadastro Único;\nXI - Gestão de Garantia de Direitos e Redes de Proteção;\nXII - Gestão de Segurança Alimentar e Nutricional.\nParágrafo único. Outras funções poderão ser acrescidas conforme necessidades apresentadas, sem prejuízo às acima elencadas.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12. O Sistema Único de Assistência Social no âmbito do Município de Araucária organiza-se pelos seguintes níveis de proteção:\nI - Proteção Social Básica - PSB: conjunto de serviços, programas, projetos e benefícios da Assistência Social que visa a prevenir situações de vulnerabilidade e risco social, por meio de aquisições e do desenvolvimento de potencialidades e do fortalecimento de vínculos familiares e comunitários;\nII - Proteção Social Especial - PSE: conjunto de serviços, programas e projetos que tem por objetivo contribuir para a reconstrução de vínculos familiares e comunitários, a defesa de direitos, o fortalecimento das potencialidades e aquisições e a proteção de famílias e indivíduos para o enfrentamento das situações de violação de direitos.\n§ 1º Superadas as garantias das equipes mínimas, conforme NOB-RH/SUAS, a ampliação deverá respeitar os dados levantados pela gestão da Vigilância Socioassistencial que se utilizará dos registros dos sistemas informatizados.\n§ 2º O Sistema Único de Assistência Social do município de Araucária poderá instituir, em caráter definitivo ou temporário, unidades públicas para executar serviços de Proteção Social Básica e Especial, bem como poderá credenciar com a rede privada a oferta de programas, projetos, serviços ou benefícios socioassistenciais, respeitando os dispositivos legais vigentes.\n"
+      },
+      "art-0013": {
+       "label": "Art. 13",
+       "kind": "article",
+       "text": "Art. 13. A Proteção Social Básica compõem-se precipuamente dos seguintes serviços socioassistenciais, nos termos da Tipificação Nacional dos Serviços Socioassistenciais, sem prejuízo de outros que vierem a ser instituídos:\nI - Serviço de Proteção e Atendimento Integral à Família - PAIF;\nII - Serviço de Convivência e Fortalecimento de Vínculos - SCFV;\nIII - Serviço de Proteção Social Básica no Domicílio para Pessoas com Deficiência e Idosas.\n§ 1º O PAIF deve ser ofertado exclusivamente nos Centros de Referência de Assistência Social - CRAS.\n§ 2º Os serviços socioassistenciais de Proteção Social Básica poderão ser executados por Equipes Volantes.\n§ 3º O SCFV poderá ser executado por unidades públicas, entidades ou organizações da sociedade civil vinculadas ao SUAS, sendo que os mesmos devem ser referenciados à execução do PAIF do CRAS correspondente ao território de abrangência.\n"
+      },
+      "art-0014": {
+       "label": "Art. 14",
+       "kind": "article",
+       "text": "Art. 14. A Proteção Social Especial ofertará precipuamente os seguintes serviços socioassistenciais, nos termos da Tipificação Nacional dos Serviços Socioassistenciais, sem prejuízo de outros que vierem a ser instituídos:\nI - Proteção Social Especial de Média Complexidade:\na) Serviço de Proteção e Atendimento Especializado a Famílias e Indivíduos - PAEFI;\nb) Serviço Especializado de Abordagem Social;\nc) Serviço de Proteção Social a Adolescentes em Cumprimento de Medida Socioeducativa de Liberdade Assistida e de Prestação de Serviços à Comunidade;\nd) Serviço de Proteção Social Especial para Pessoas com Deficiência, Idosas e suas Famílias;\ne) Serviço Especializado para Pessoas em Situação de Rua;\nII - Proteção Social Especial de Alta Complexidade:\na) Serviço de Acolhimento Institucional;\nb) Serviço de Acolhimento em República;\nc) Serviço de Acolhimento em Família Acolhedora;\nd) Serviço de Proteção em Situações de Calamidades Públicas e de Emergências.\nParágrafo único. O PAEFI deve ser ofertado exclusivamente no Centro de Referência Especializado de Assistência Social - CREAS, ou em unidade pública a ele vinculado.\n"
+      },
+      "art-0015": {
+       "label": "Art. 15",
+       "kind": "article",
+       "text": "Art. 15. As proteções sociais Básica e Especial serão ofertadas pela rede socioassistencial, de forma integrada, diretamente pelos entes públicos ou pelas entidades ou organizações de Assistência Social, vinculadas ao SUAS, respeitadas as especificidades de cada serviço, programa ou projeto socioassistencial.\n§ 1º Considera-se rede socioassistencial o conjunto integrado da oferta de serviços, programas, projetos e benefícios de Assistência Social mediante a articulação entre todas as unidades do SUAS.\n§ 2º São vinculadas ao SUAS as entidades ou organizações de Assistência Social reconhecidas pelo órgão gestor, bem como, pelo Conselho Municipal de Assistência Social.\n"
+      },
+      "art-0016": {
+       "label": "Art. 16",
+       "kind": "article",
+       "text": "Art. 16. As unidades públicas estatais instituídas no âmbito do SUAS integram a estrutura administrativa do Município de Araucária, quais sejam:\nI - CRAS;\nII - CREAS.\nParágrafo único. As instalações das unidades públicas estatais devem ser compatíveis com os serviços neles ofertados, observadas as normas gerais.\n"
+      },
+      "art-0017": {
+       "label": "Art. 17",
+       "kind": "article",
+       "text": "Art. 17. As proteções sociais Básica e Especial serão ofertadas precipuamente no Centro de Referência de Assistência Social - CRAS e no Centro de Referência Especializado de Assistência Social - CREAS, respectivamente, e pelas entidades e organizações de Assistência Social, de forma complementar.\n§ 1º O CRAS é a unidade pública municipal, de base territorial, localizada em áreas com maiores índices de vulnerabilidade e risco social, destinada à articulação e execução de serviços, programas e projetos socioassistenciais de Proteção Social Básica às famílias no seu território de abrangência.\n§ 2º O CREAS é a unidade pública de abrangência municipal ou regional, destinada à prestação de serviços a indivíduos e famílias que se encontram em situação de risco pessoal ou social, por violação de direitos ou contingência, que demandam intervenções especializadas da Assistência Social.\n§ 3º Os CRAS, os CREAS e equipamentos relacionados, são unidades públicas estatais instituídas no âmbito do SUAS, que possuem interface com as demais políticas públicas e articulam, coordenam e ofertam os serviços, programas, projetos e benefícios da Assistência Social.\n"
+      },
+      "art-0018": {
+       "label": "Art. 18",
+       "kind": "article",
+       "text": "Art. 18. A implantação das unidades de CRAS e CREAS deve observar as diretrizes da:\nI - Territorialização - oferta capilarizada de serviços com áreas de abrangência definidas, baseada na lógica da proximidade do cotidiano de vida dos cidadãos; respeitando as identidades dos territórios locais, e considerando as questões relativas às dinâmicas sociais, distâncias percorridas e fluxos de transportes, com o intuito de potencializar o caráter preventivo, educativo e protetivo das ações em todo o município, mantendo simultaneamente a ênfase e prioridade nos territórios de maior vulnerabilidade e risco social.\nII - Universalização - a fim de que a Proteção Social Básica e a Proteção Social Especial sejam asseguradas na totalidade dos territórios dos municípios e com capacidade de atendimento compatível com o volume de necessidades da população;\nIII - Regionalização - participação, quando for o caso, em arranjos institucionais que envolvam municípios circunvizinhos e o governo estadual, visando assegurar a prestação de serviços socioassistenciais de Proteção Social Especial cujos custos ou baixa demanda municipal justifiquem rede regional e desconcentrada de serviços no âmbito do Estado.\n"
+      },
+      "art-0019": {
+       "label": "Art. 19",
+       "kind": "article",
+       "text": "Art. 19. As ofertas socioassistenciais nas unidades públicas pressupõem a constituição de equipe de referência na forma das Resoluções nº 269, de 13 de dezembro de 2006; nº 17, de 20 de junho de 2011; e nº 9, de 25 de abril de 2014, do CNAS.\nParágrafo único. O diagnóstico socioterritorial e os dados da Vigilância Socioassistencial são fundamentais para a definição da forma de oferta da Proteção Social Básica e Especial.\n"
+      },
+      "art-0020": {
+       "label": "Art. 20",
+       "kind": "article",
+       "text": "Art. 20. O SUAS afiança as seguintes seguranças, observado as normas gerais:\nI - acolhida;\nII - renda;\nIII - convívio ou vivência familiar, comunitária e social;\nIV - desenvolvimento de autonomia;\nV - apoio e auxílio.\n"
+      },
+      "art-0021": {
+       "label": "Art. 21",
+       "kind": "article",
+       "text": "## Seção III DAS RESPONSABILIDADES\nArt. 21. Compete ao Município de Araucária, por meio da Secretaria Municipal de Assistência Social:\nI - destinar recursos financeiros para custeio dos benefícios eventuais de que trata o inciso I, do art. 15 e art. 22 ambos da Lei Federal nº 8.742, de 1993 e a Lei Municipal nº 3.709, de 28 de junho de 2021, mediante critérios estabelecidos pelo Conselho Municipal de Assistência Social;\nII - efetuar o pagamento dos benefícios eventuais conforme legislação vigente instituída pela Política de Assistência Social;\nIII - executar os projetos de enfrentamento da pobreza, incluindo a parceria com Organizações da Sociedade Civil;\nIV - atender às ações socioassistenciais de caráter de emergência;\nV - prestar os serviços socioassistenciais de que trata o art. 23, da Lei Federal nº 8.742, de 1993, e a Tipificação Nacional dos Serviços Socioassistenciais;\nVI - implantar a Vigilância Socioassistencial no âmbito municipal, visando ao planejamento e à oferta qualificada de serviços, benefícios, programas e projetos socioassistenciais;\nVII - alimentar sistema de informação, acompanhamento, monitoramento e avaliação para promover o aprimoramento, qualificação e integração contínua dos serviços da rede socioassistencial, conforme Pacto de Aprimoramento do SUAS e Plano de Assistência Social;\nVIII - regulamentar e coordenar a formulação e a implementação da Política Municipal de Assistência Social, em consonância com a Política Nacional de Assistência Social, com a Política Estadual de Assistência Social e as deliberações de competência do Conselho Municipal de Assistência Social, observando as deliberações das Conferências Nacional, Estadual e Municipal da Assistência Social;\nIX - regulamentar os benefícios eventuais em consonância com as deliberações do Conselho Municipal de Assistência Social;\nX - cofinanciar o aprimoramento da gestão e dos serviços, programas, projetos e benefícios eventuais de Assistência Social, em âmbito local;\nXI - cofinanciar em conjunto com a esfera federal e estadual, a Política Nacional de Educação Permanente, com base nos princípios da Norma Operacional Básica de Recursos Humanos do SUAS - NOB-RH/SUAS, coordenando-a e executando-a em seu âmbito;\nXII - realizar o monitoramento e a avaliação da política de Assistência Social em seu âmbito;\nXIII - realizar a gestão local do Beneficio de Prestação Continuada - BPC, garantindo aos seus beneficiários e famílias o acesso aos serviços, programas e projetos da rede socioassistencial;\nXIV - realizar em conjunto com o Conselho Municipal de Assistência Social, as conferências de Assistência Social;\nXV - gerir de forma integrada, os serviços, benefícios e programas de transferência de renda de sua competência;\nXVI - gerir o Fundo Municipal de Assistência Social;\nXVII - gerir no âmbito municipal, o Cadastro Único para Programas Sociais do Governo Federal e o Programa Bolsa Família, nos termos do art. 8° da Lei nº 10.836, de 2004;\nXVIII - organizar a oferta de serviços de forma territorializada, em áreas de maior vulnerabilidade e risco, de acordo com o diagnóstico socioterritorial;\nXIX - organizar e monitorar a rede de serviços, benefícios, programas e projetos da Proteção Social Básica e Especial, articulando suas ofertas;\nXX - organizar e coordenar o SUAS em seu âmbito, observando as deliberações e pactuações de suas respectivas instâncias, normatizando e regulando a política de Assistência Social em seu âmbito em consonância com as normas gerais da União;\nXXI - elaborar a proposta orçamentária da Assistência Social no Município assegurando recursos do tesouro municipal;\nXXII - elaborar e submeter ao Conselho Municipal de Assistência Social, anualmente, a proposta orçamentária dos recursos do Fundo Municipal de Assistência Social - FMAS;\nXXIII - elaborar e executar a política de recursos humanos, de acordo com a NOB/RH - SUAS;\nXXIV - elaborar o Plano Municipal de Assistência Social, em consonância ao plano plurianual do período correspondente;\nXXV - elaborar e expedir os atos normativos necessários à gestão do FMAS, de acordo com as diretrizes estabelecidas pelo Conselho Municipal de Assistência Social;\nXXVI - elaborar e aprimorar os equipamentos e serviços socioassistenciais, observando os indicadores de monitoramento e avaliação pactuados;\nXXVII - elaborar, alimentar e manter atualizado o Censo SUAS;\nXXVIII - alimentar o Sistema de Cadastro Nacional de Entidade de Assistência Social - CNEAS de que trata o inciso XI do art. 19 da Lei Federal nº 8.742, de 1993;\nXXIX - alimentar o conjunto de aplicativos do Sistema de Informação do Sistema Único de Assistência Social - Rede SUAS;\nXXX - garantir a infraestrutura necessária ao funcionamento do respectivo Conselho Municipal de Assistência Social, garantindo recursos materiais, humanos e financeiros, inclusive com despesas referentes a passagens, traslados e diárias de conselheiros representantes do governo e da sociedade civil, quando estiverem no exercício de suas atribuições;\nXXXI - garantir que a elaboração da peça orçamentária esteja de acordo com o Plano Plurianual e o Plano de Assistência Social;\nXXXII - garantir a integralidade da proteção socioassistencial à população, primando pela qualificação dos serviços do SUAS, exercendo essa responsabilidade de forma compartilhada entre a União, Estados, Distrito Federal e Municípios;\nXXXIII - garantir a capacitação para gestores, trabalhadores, dirigentes de entidades e organizações, usuários e conselheiros de Assistência Social;\nXXXIV - desenvolver, participar e apoiar a realização de estudos, pesquisas e diagnósticos relacionados à política de Assistência Social, em especial para fundamentar a análise de situações de vulnerabilidade e risco dos territórios e o equacionamento da oferta de serviços em conformidade com a Tipificação Nacional;\nXXXV - garantir o comando único das ações do SUAS pelo órgão gestor da política de Assistência Social, conforme preconiza a LOAS;\nXXXVI - definir os fluxos de referência e contrarreferência do atendimento nos serviços socioassistenciais, com respeito às diversidades em todas as suas formas;\nXXXVII - definir os indicadores necessários ao processo de acompanhamento, monitoramento e avaliação, observado a suas competências;\nXXXVIII - implementar os protocolos pactuados na Comissão Intergestores Tripartite - CIT;\nXXXIX - implementar a gestão do trabalho e a educação permanente;\nXL - promover a integração da política municipal de Assistência Social com outros sistemas públicos que fazem interface com o SUAS;\nXLI - promover a articulação intersetorial do SUAS com as demais políticas públicas e Sistema de Garantia de Direitos e Sistema de Justiça;\nXLII - promover a participação da sociedade, especialmente dos usuários, na elaboração da política de Assistência Social;\nXLIII - assumir as atribuições, no que lhe couber, no processo de municipalização dos serviços de Proteção Social Básica;\nXLIV - participar dos mecanismos formais de cooperação intergovernamental que viabilizem técnica e financeiramente os serviços de referência regional, definindo as competências na gestão e no cofinanciamento, a serem pactuadas na CIB;\nXLV - prestar informações que subsidiem o acompanhamento estadual e federal da gestão municipal;\nXLVI - zelar pela execução direta ou indireta dos recursos transferidos pela União e pelo Estado ao Município, inclusive em relação a prestação de contas;\nXLVII - assessorar as entidades e organizações de Assistência Social visando à adequação dos seus serviços, programas, projetos e benefícios socioassistenciais às normas do SUAS, viabilizando estratégias e mecanismos de organização para aferir o pertencimento à rede socioassistencial, em âmbito local, de serviços, programas, projetos e benefícios socioassistenciais ofertados pelas entidades e organizações de Assistência Social de acordo com as normativas federais;\nXLVIII - acompanhar a execução de parcerias firmadas entre os municípios e as entidades e organizações de Assistência Social e promover a avaliação das prestações de contas;\nXLIX - normatizar, em âmbito local, o financiamento integral dos serviços, programas, projetos e benefícios de Assistência Social, ofertados pelas entidades e organizações vinculadas ao SUAS, conforme § 3º do art. 6º-B da Lei Federal nº 8.742, de 1993, e sua regulamentação em âmbito federal;\nL - aferir os padrões de qualidade de atendimento, a partir dos indicadores de acompanhamento definidos pelo respectivo Conselho Municipal de Assistência Social para a qualificação dos serviços e benefícios em consonância com as normas gerais;\nLI - encaminhar para apreciação do Conselho Municipal de Assistência Social os relatórios trimestrais de execução físico-financeira e anuais de atividades a título de prestação de contas;\nLII - compor as instâncias de pactuação e negociação do SUAS;\nLIII - estimular a mobilização e organização dos usuários e trabalhadores do SUAS para a participação nas instâncias de controle social da política de Assistência Social;\nLIV - instituir o planejamento contínuo e participativo no âmbito da política de Assistência Social;\nLV - dar publicidade ao dispêndio dos recursos públicos destinados à Assistência Social;\nLVI - submeter trimestralmente, de forma sintética, e anualmente, de forma analítica, os relatórios de execução orçamentária e financeira do Fundo Municipal de Assistência Social à apreciação do CMAS;\nLVII - formular, planejar e coordenar a execução da política pública de Assistência Social no município de Araucária.\nParágrafo único. Cabe a Secretaria Municipal de Assistência Social estabelecer sistema de regulação para efetivação dos princípios e diretrizes, mediante a normatização dos processos de trabalho, a definição dos padrões de qualidade, os fluxos e interfaces entre os serviços, a promoção da articulação interinstitucional e intersetorial, o estabelecimento de mecanismos de acompanhamento técnico metodológico e a supervisão da rede socioassistencial direta e credenciada, assim como monitoramento da execução e resultados dos serviços.\n"
+      },
+      "art-0022": {
+       "label": "Art. 22",
+       "kind": "article",
+       "text": "## Seção IV DO PLANO MUNICIPAL DE ASSISTÊNCIA SOCIAL\nArt. 22. O Plano Municipal de Assistência Social é um instrumento de planejamento estratégico que contempla propostas para execução e o monitoramento da política de Assistência Social no âmbito do Município de Araucária.\n§ 1º A elaboração do Plano Municipal de Assistência Social dar-se-á cada 4 (quatro) anos, coincidindo com a elaboração do Plano Plurianual e contemplará:\nI - diagnóstico socioterritorial;\nII - objetivos gerais e específicos;\nIII - diretrizes e prioridades deliberadas;\nIV - ações estratégicas para sua implementação;\nV - metas estabelecidas;\nVI - resultados e impactos esperados;\nVII - recursos materiais, humanos e financeiros disponíveis e necessários;\nVIII - mecanismos e fontes de financiamento;\nIX - indicadores de monitoramento e avaliação;\nX - cronograma de execução.\n§ 2º O Plano Municipal de Assistência Social, além do estabelecido no § 1º deste artigo, deverá observar:\nI - as deliberações das conferências de Assistência Social;\nII - ações articuladas e intersetoriais;\nIII - ações de apoio técnico e financeiro à gestão descentralizada do SUAS, conforme consta no art. 22 da Lei nº 8.742, de 1993.\n"
+      },
+      "art-0023": {
+       "label": "Art. 23",
+       "kind": "article",
+       "text": "## CAPÍTULO IV DAS INSTÂNCIAS DE ARTICULAÇÃO, PACTUAÇÃO E DELIBERAÇÃO DO SUAS\n## Seção I DO CONSELHO MUNICIPAL DE ASSISTÊNCIA SOCIAL\nArt. 23. Institui o Conselho Municipal de Assistência Social - CMAS do Município de Araucária, órgão de deliberação colegiada, de caráter permanente e composição paritária entre governo e sociedade civil, vinculado à Secretaria Municipal de Assistência Social.\n§ 1º Para fins de representação governamental devem compor o CMAS as seguintes secretarias:\nI - Secretaria Municipal de Assistência Social;\nII - Secretaria Municipal de Educação;\nIII - Secretaria Municipal de Saúde;\nIV - Secretaria Municipal de Finanças;\nV - Secretaria Municipal de Agricultura e Abastecimento;\nVI - Secretaria Municipal de Planejamento;\nVII - Secretaria Municipal de Meio Ambiente;\nVIII - Secretaria Municipal de Urbanismo;\nIX - Secretaria Municipal de Esporte e Lazer;\nX - Secretaria Municipal de Segurança Pública/Defesa Civil;\nXI - Secretaria Municipal de Cultura e Turismo;\nXII - Secretaria Municipal de Governo.\n§ 2º Consideram-se para fins de representação no Conselho Municipal os segmentos:\nI - de usuários: àqueles vinculados aos serviços, programas, projetos e benefícios da política de assistência social, organizados, sob diversas formas, em grupos que têm como objetivo a luta por direitos;\nII - de organizações de usuários: aquelas que tenham entre seus objetivos a defesa e garantia de direitos de indivíduos e grupos vinculados à política de Assistência Social;\nIII - de trabalhadores: são legítimas todas as formas de organização de trabalhadores do setor, como associações de trabalhadores, sindicatos, federações, conselhos regionais de profissões regulamentadas, fóruns de trabalhadores, que defendem e representam os interesses dos trabalhadores da política de Assistência Social;\nIV - Organizações da Sociedade Civil: pessoa jurídica de direito privado, sem fins lucrativos, que atue preponderantemente na Assistência Social, de forma gratuita, permanente e planejada.\n§ 3º Os trabalhadores investidos de cargo de direção ou chefia, seja no âmbito da gestão das unidades públicas estatais ou das entidades e organizações de Assistência Social não serão considerados representantes de trabalhadores no âmbito dos Conselhos.\n§ 4º O CMAS é presidido por um de seus integrantes, eleito dentre seus membros, para mandato de 1 (um) ano, podendo ser reconduzido por igual período, conforme deliberação do conselho.\n§ 5° Deve-se observar a alternância entre representantes da sociedade civil e governo na presidência e vice-presidência do CMAS a cada 2 (dois) anos.\n"
+      },
+      "art-0024": {
+       "label": "Art. 24",
+       "kind": "article",
+       "text": "Art. 24. Para representatividade da sociedade civil haverá eleição a cada 4 (quatro) anos, preferencialmente durante o período da conferência de Assistência Social.\n"
+      },
+      "art-0025": {
+       "label": "Art. 25",
+       "kind": "article",
+       "text": "Art. 25. O CMAS contará com uma Secretaria Executiva, composta por técnico de nível superior do SUAS, o qual terá suas atribuições regulamentadas em decreto.\n"
+      },
+      "art-0026": {
+       "label": "Art. 26",
+       "kind": "article",
+       "text": "Art. 26. O CMAS reunir-se-á ordinariamente, uma vez ao mês e, extraordinariamente, sempre que necessário; suas reuniões devem ser abertas ao público, com pauta e datas previamente divulgadas, e funcionará de acordo com o Regimento Interno.\nParágrafo único. O Regimento Interno definirá, também, o quórum mínimo para o caráter deliberativo das reuniões do Plenário, para as questões de suplência e perda de mandato por faltas.\n"
+      },
+      "art-0027": {
+       "label": "Art. 27",
+       "kind": "article",
+       "text": "Art. 27. A participação dos conselheiros no CMAS é de interesse público e relevante valor social e não será remunerada.\n"
+      },
+      "art-0028": {
+       "label": "Art. 28",
+       "kind": "article",
+       "text": "Art. 28. O controle social do SUAS no Município de Araucária efetiva-se por intermédio do Conselho Municipal de Assistência Social - CMAS e das Conferências Municipais de Assistência Social, além de outros fóruns de discussão da sociedade civil.\n"
+      },
+      "art-0029": {
+       "label": "Art. 29",
+       "kind": "article",
+       "text": "Art. 29. Compete ao Conselho Municipal de Assistência Social:\nI - elaborar, aprovar e publicar seu regimento interno;\nII - convocar, num processo articulado com a Conferência Estadual e Nacional, a Conferência Municipal de Assistência Social, bem como aprovar as normas de funcionamento da mesma e constituir a comissão organizadora e o respectivo Regimento Interno;\nIII - encaminhar as deliberações da conferência aos órgãos competentes e monitorar seus desdobramentos;\nIV - aprovar, monitorar, avaliar e fiscalizar a Política Municipal de Assistência Social, em consonância com as diretrizes da Política Nacional, Estadual e das conferências de Assistência Social;\nV - apreciar e aprovar a proposta orçamentária, em consonância com as diretrizes das conferências municipais e da Política Municipal de Assistência Social;\nVI - aprovar, monitorar, avaliar e fiscalizar o Plano Municipal de Assistência Social, apresentado pelo órgão gestor da assistência social;\nVII - aprovar o Plano de Educação Permanente de Recursos Humanos da área de Assistência Social, elaborado pelo órgão gestor de acordo com as Normas Operacionais Básicas do SUAS (NOB-SUAS) e de Recursos Humanos (NOB-RH/SUAS);\nVIII - acompanhar, avaliar e fiscalizar a gestão do Programa Bolsa Família - PBF;\nIX - normatizar as ações e regular a prestação de serviços de natureza pública e privada no campo da assistência social, exercendo essas funções num relacionamento ativo e dinâmico com os órgãos gestores, resguardando-se as respectivas competências;\nX - apreciar e aprovar informações da Secretaria Municipal de Assistência Social inseridas nos sistemas nacionais e estaduais de informação referentes ao planejamento do uso dos recursos de cofinanciamento e a prestação de contas;\nXI - apreciar e aprovar os dados e informações inseridas pela Secretaria Municipal de Assistência Social, unidades públicas e privadas da Assistência Social, nos sistemas nacionais e estaduais de coleta de dados e informações sobre o sistema municipal de Assistência Social;\nXII - alimentar os sistemas nacionais e estaduais de coleta de dados e informações sobre os Conselhos Municipais de Assistência Social;\nXIII - zelar pela efetivação e manutenção do SUAS no Município;\nXIV - zelar pela efetivação da participação da população na formulação da política e no controle social;\nXV - deliberar sobre as prioridades e metas de desenvolvimento do SUAS em seu âmbito de competência;\nXVI - estabelecer critérios e prazos para concessão dos benefícios eventuais;\nXVII - aprovar, monitorar, avaliar e fiscalizar a proposta orçamentária dos recursos destinados a todas as ações da Política de Assistência Social, tanto os recursos próprios quanto os oriundos da esfera de governo estadual e/ou federal, alocados no Fundo Municipal de Assistência Social em consonância com as legislações vigentes;\nXVIII - acompanhar, avaliar e fiscalizar a gestão dos recursos, bem como os ganhos sociais e o desempenho dos serviços, programas, projetos e benefícios socioassistenciais do SUAS;\nXIX - fiscalizar a gestão e execução dos recursos do Índice de Gestão Descentralizada do Programa Bolsa Família - IGD-PBF, e do Índice de Gestão Descentralizada do Sistema Único de Assistência Social - IGD-SUAS;\nXX - planejar e deliberar sobre a aplicação dos recursos IGD-PBF e IGD-SUAS destinados às atividades de apoio técnico e operacional ao CMAS;\nXXI - participar da elaboração do Plano Plurianual, da Lei de Diretrizes Orçamentárias e da Lei Orçamentária Anual no que se refere à Assistência Social, bem como do planejamento e da aplicação dos recursos destinados às ações de Assistência Social, tanto dos recursos próprios quanto dos oriundos do Estado e da União, alocados no FMAS;\nXXII - aprovar critérios de partilha de recursos, respeitando os parâmetros adotados na LOAS e explicitar os indicadores de acompanhamento;\nXXIII - aprovar o aceite da expansão dos serviços, programas e projetos socioassistenciais, objetos de cofinanciamento;\nXXIV - orientar e fiscalizar o FMAS;\nXXV - publicizar e divulgar as sessões do CMAS com antecedência mínima de 48 horas;\nXXVI - divulgar no Diário Oficial Municipal todas as suas decisões na forma de deliberações ou resoluções, bem como as deliberações ou resoluções acerca da execução orçamentária e financeira do FMAS e os respectivos pareceres emitidos;\nXXVII - receber, apurar e dar o devido prosseguimento a denúncias;\nXXVIII - estabelecer articulação permanente com os demais conselhos de políticas públicas setoriais e conselhos de direitos;\nXXIX - inscrever e fiscalizar as entidades e organizações de assistência social, serviços, programas, projetos ou benefícios em âmbito municipal e propor ao Conselho Nacional de Assistência Social o cancelamento de registro das mesmas que incorrerem em descumprimento dos princípios previstos no art. 4º da LOAS e em irregularidades na aplicação dos recursos que lhes forem repassados pelos poderes públicos;\nXXX - notificar por meio de ofício fundamentadamente a entidade ou organização de Assistência Social no caso de indeferimento do requerimento de inscrição;\nXXXI - emitir deliberação com relação a suas resoluções;\nXXXII - registrar em ata as reuniões;\nXXXIII - instituir comissões e convidar especialistas sempre que se fizerem necessários;\nXXXIV - avaliar e elaborar parecer sobre a prestação de contas dos recursos repassados ao Município;\nXXXV - aprovar o relatório anual de gestão;\nXXXVI - acompanhar as fiscalizações realizadas no município pelas instâncias estadual e federal;\nXXXVII - acionar o Ministério Público, como instância de defesa e garantia de suas prerrogativas legais.\n"
+      },
+      "art-0030": {
+       "label": "Art. 30",
+       "kind": "article",
+       "text": "Art. 30. O CMAS deverá planejar suas ações de forma a garantir a consecução das suas atribuições e o exercício do controle social, primando pela efetividade e transparência das suas atividades.\nParágrafo único. O planejamento das ações do conselho deve orientar a construção do orçamento da gestão da Assistência Social para o apoio financeiro e técnico às funções do Conselho.\n"
+      },
+      "art-0031": {
+       "label": "Art. 31",
+       "kind": "article",
+       "text": "Art. 31. O CMAS é composto por no mínimo 24 (vinte e quatro) membros e respectivos suplentes, cujos nomes são indicados pelo Poder Executivo municipal, de acordo com os critérios seguintes:\nI - 12 (doze) representantes governamentais;\nII - 12 (doze) representantes da sociedade civil, dentre representantes dos usuários ou de organizações de usuários, das entidades e organizações de assistência social e dos trabalhadores do setor.\n§ 1º Cada titular do CMAS terá um suplente, oriundo da mesma categoria representativa, devendo ser observada a paridade entre representantes governamentais e não governamentais.\n§ 2º Cada membro poderá representar somente um órgão ou entidade.\n§ 3º Somente será admitida a participação no CMAS de entidades juridicamente constituídas, inscritas no conselho e em regular funcionamento, salvo representantes de usuários da política da Assistência Social.\n§ 4º Quando na sociedade civil houver uma única entidade habilitada de uma dada categoria, admitir-se-á, provisória e excepcionalmente, enquanto novas entidades surjam, que o CMAS preencha as vagas de titular e suplência com representantes da mesma entidade.\n§ 5º Os representantes da Sociedade Civil, serão eleitos em fórum próprio sob a fiscalização do Ministério Público, eleitos preferencialmente na Conferência Municipal de Assistência Social.\n§ 6º Fica vedada a representação das entidades e usuários por servidor público.\n§ 7º A indicação pelo poder público, dos representantes governamentais, deverá ser realizada preferencialmente entre os funcionários de carreira (estatutários) da administração pública.\n"
+      },
+      "art-0032": {
+       "label": "Art. 32",
+       "kind": "article",
+       "text": "Art. 32. Os membros titulares e suplentes do CMAS serão nomeados pelo Prefeito mediante indicação:\nI - do representante legal das entidades, quando da sociedade civil;\nII - do Prefeito ou dos titulares das Pastas respectivas dos órgãos do governo municipal.\nParágrafo único. Os membros do CMAS poderão ser substituídos mediante solicitação da entidade, ou órgão que representam, mediante ofício, apresentada ao próprio Conselho que encaminhará os novos nomes para nomeação imediata pelo Prefeito Municipal.\n"
+      },
+      "art-0033": {
+       "label": "Art. 33",
+       "kind": "article",
+       "text": "Art. 33. O CMAS terá seu funcionamento regido por decreto regulamentador e Regimento Interno próprio, devendo obedecer as seguintes normas:\nI - plenário como órgão de deliberação máxima;\nII - as sessões plenárias serão realizadas ordinariamente a cada mês, conforme calendário anual previamente acordado e, extraordinariamente quando convocadas pelo Presidente ou por requerimento da maioria simples dos seus membros;\nIII - cada membro titular do CMAS terá direito a um único voto por matéria na sessão plenária.\n"
+      },
+      "art-0034": {
+       "label": "Art. 34",
+       "kind": "article",
+       "text": "Art. 34. A Secretaria Municipal de Assistência Social prestará apoio técnico e administrativo, necessário ao funcionamento do CMAS, garantindo recursos materiais, humanos e financeiros, capacitação continuada e arcando com despesas de passagens, traslados, alimentação e hospedagem dos conselheiros, tanto do governo como da sociedade civil, quando estiverem no exercício de suas atribuições.\n"
+      },
+      "art-0035": {
+       "label": "Art. 35",
+       "kind": "article",
+       "text": "Art. 35. O CMAS poderá recorrer a pessoas ou entidades especializadas para assessorar em assuntos específicos com a finalidade de melhorar o desempenho de suas funções.\n"
+      },
+      "art-0036": {
+       "label": "Art. 36",
+       "kind": "article",
+       "text": "## Seção II DA CONFERÊNCIA MUNICIPAL DE ASSISTÊNCIA SOCIAL\nArt. 36. A Conferência Municipal de Assistência Social é instância máxima de debate, de formulação e de avaliação da política pública de Assistência Social e definição de diretrizes para o aprimoramento do SUAS, com a participação de representantes do governo e da sociedade civil.\n"
+      },
+      "art-0037": {
+       "label": "Art. 37",
+       "kind": "article",
+       "text": "Art. 37. A Conferência Municipal de Assistência Social deve observar as seguintes diretrizes:\nI - divulgação ampla e prévia do documento convocatório, especificando objetivos, prazos, responsáveis, fonte de recursos e comissão organizadora;\nII - garantia da diversidade dos sujeitos participantes, inclusive da acessibilidade às pessoas com deficiência;\nIII - estabelecimento de critérios e procedimentos para a designação dos delegados governamentais e para a escolha dos delegados da sociedade civil;\nIV - publicidade de seus resultados;\nV - determinação do modelo de acompanhamento de suas deliberações;\nVI - articulação com a Conferência Estadual e Nacional de Assistência Social.\n"
+      },
+      "art-0038": {
+       "label": "Art. 38",
+       "kind": "article",
+       "text": "Art. 38. A Conferência Municipal de Assistência Social será convocada conforme calendário do Conselho Nacional de Assistência Social.\n"
+      },
+      "art-0039": {
+       "label": "Art. 39",
+       "kind": "article",
+       "text": "## Seção III DA PARTICIPAÇÃO DOS USUÁRIOS\nArt. 39. É condição fundamental para viabilizar o exercício do controle social e garantir os direitos socioassistenciais o estímulo à participação e ao protagonismo dos usuários no Conselho e Conferência Municipal de Assistência Social.\nParágrafo único. Os usuários são sujeitos de direitos e público da política de Assistência Social e os representantes de organizações de usuários são sujeitos coletivos expressos nas diversas formas de participação, nas quais esteja caracterizado o seu protagonismo direto enquanto usuário.\n"
+      },
+      "art-0040": {
+       "label": "Art. 40",
+       "kind": "article",
+       "text": "Art. 40. O estímulo à participação dos usuários pode se dar a partir de articulação com movimentos sociais e populares e de apoio à organização de diversos espaços tais como: fórum de debate, audiência pública, comissão de bairro, coletivo de usuários junto aos serviços, programas, projetos e benefícios socioassistenciais.\nParágrafo único. São estratégias para garantir a presença dos usuários, dentre outras, o planejamento do conselho e do órgão gestor; ampla divulgação do processo nas unidades prestadoras de serviços; descentralização do controle social por meio de comissões regionais ou locais.\n"
+      },
+      "art-0041": {
+       "label": "Art. 41",
+       "kind": "article",
+       "text": "## Seção IV DA REPRESENTAÇÃO DO MUNICÍPIO NAS INSTÂNCIAS DE NEGOCIAÇÃO E PACTUAÇÃO DO SUAS\nArt. 41. O Município é representado nas Comissões Intergestores Bipartite - CIB e Tripartite - CIT, instâncias de negociação e pactuação dos aspectos operacionais de gestão e organização do SUAS, respectivamente, em âmbito estadual e nacional, pelo Colegiado Estadual de Gestores Municipais de Assistência Social - COEGEMAS e pelo Colegiado Nacional de Gestores Municipais de Assistência Social - CONGEMAS.\n§ 1º O CONGEMAS E COEGEMAS constituem entidades sem fins lucrativos que representam as Secretarias Municipais de Assistência Social, declarados de utilidade pública e de relevante função social, onerando o município quanto a sua associação a fim de garantir os direitos e deveres de associado.\n§ 2º O COEGEMAS poderá assumir outras denominações a depender das especificidades regionais.\n"
+      },
+      "art-0042": {
+       "label": "Art. 42",
+       "kind": "article",
+       "text": "## CAPÍTULO V DOS BENEFÍCIOS EVENTUAIS, DOS SERVIÇOS, DOS PROGRAMAS DE ASSISTÊNCIA SOCIAL\n## Seção I DOS BENEFÍCIOS EVENTUAIS\nArt. 42. Benefícios eventuais são provisões suplementares e provisórias prestadas aos indivíduos e às famílias em virtude de nascimento, morte, situações de vulnerabilidade temporária e calamidade ou emergência pública, conforme regulamentação e lei específica vigente.\n§ 1º Não se incluem na modalidade de benefícios eventuais da assistência social as provisões relativas a programas, projetos, serviços e benefícios vinculados ao campo da saúde, da educação, da integração nacional, da habitação e das demais políticas públicas setoriais.\n§ 2º Os critérios e prazos para prestação dos benefícios eventuais devem ser estabelecidos por meio de Resolução do Conselho Municipal de Assistência Social, conforme prevê o art. 22, § 1º, da Lei Federal nº 8.742, de 1993.\n"
+      },
+      "art-0043": {
+       "label": "Art. 43",
+       "kind": "article",
+       "text": "Art. 43. Os benefícios eventuais integram organicamente as garantias do SUAS, devendo sua prestação observar:\nI - não subordinação a contribuições prévias e vinculação a quaisquer contrapartidas;\nII - desvinculação de comprovações complexas e vexatórias, que estigmatizam os beneficiários;\nIII - garantia de qualidade e prontidão na concessão dos benefícios;\nIV - garantia de igualdade de condições no acesso às informações e à fruição dos benefícios eventuais;\nV - ampla divulgação dos critérios para a sua concessão;\nVI - integração da oferta com os serviços socioassistenciais.\n"
+      },
+      "art-0044": {
+       "label": "Art. 44",
+       "kind": "article",
+       "text": "Art. 44. Os benefícios eventuais podem ser prestados na forma de pecúnia, bens de consumo ou prestação de serviços.\n"
+      },
+      "art-0045": {
+       "label": "Art. 45",
+       "kind": "article",
+       "text": "Art. 45. O público-alvo para acesso aos benefícios eventuais deverá ser identificado pelo Município a partir de estudos da realidade social e diagnóstico elaborado com uso de informações disponibilizadas pela Vigilância Socioassistencial, com vistas a orientar o planejamento da oferta.\n"
+      },
+      "art-0046": {
+       "label": "Art. 46",
+       "kind": "article",
+       "text": "## Seção II DOS RECURSOS ORÇAMENTÁRIOS PARA OFERTA DE BENEFÍCIOS EVENTUAIS\nArt. 46. As despesas decorrentes da execução dos benefícios eventuais serão providas por meio de dotações orçamentárias do Fundo Municipal de Assistência Social.\nParágrafo único. As despesas com Benefícios Eventuais devem ser previstas anualmente na Lei Orçamentária Anual do Município - LOA.\n"
+      },
+      "art-0047": {
+       "label": "Art. 47",
+       "kind": "article",
+       "text": "## Seção III DOS SERVIÇOS\nArt. 47. Serviços socioassistenciais são atividades continuadas que visem à melhoria de vida da população e cujas ações, voltadas para as necessidades básicas, observem os objetivos, princípios e diretrizes estabelecidas na Lei Federal nº 8.742, de 1993, e na Tipificação Nacional dos Serviços Socioassistenciais.\n"
+      },
+      "art-0048": {
+       "label": "Art. 48",
+       "kind": "article",
+       "text": "## Seção IV DOS PROGRAMAS DE ASSISTÊNCIA SOCIAL\nArt. 48. Os programas de assistência social compreendem ações integradas e complementares com objetivos, tempo e área de abrangência definidos para qualificar, incentivar e melhorar os benefícios e os serviços assistenciais.\n§ 1º Os programas serão definidos pelo Conselho Municipal de Assistência Social, obedecidas a Lei Federal nº 8.742, de 1993, e as demais normas gerais do SUAS, com prioridade para a inclusão social.\n§ 2º Os programas voltados para o idoso e a integração da pessoa com deficiência serão devidamente articulados com o benefício de prestação continuada estabelecido no art. 20 da Lei Federal nº 8.742, de 1993.\n"
+      },
+      "art-0049": {
+       "label": "Art. 49",
+       "kind": "article",
+       "text": "## Seção V DA RELAÇÃO COM AS ENTIDADES E ORGANIZAÇÕES DE ASSISTÊNCIA SOCIAL\nArt. 49. São entidades ou organizações de Assistência Social aquelas sem fins lucrativos que, isolada ou cumulativamente, prestam atendimento e assessoramento aos beneficiários abrangidos pela Lei Federal nº 8.742, de 1993, bem como as que atuam na defesa e garantia de direitos.\n"
+      },
+      "art-0050": {
+       "label": "Art. 50",
+       "kind": "article",
+       "text": "Art. 50. As entidades e organizações de Assistência Social e os serviços, programas, projetos e benefícios socioassistenciais deverão ser inscritos no Conselho Municipal de Assistência Social para que obtenha a autorização de funcionamento no âmbito da Política Nacional de Assistência Social, observado os parâmetros nacionais de inscrição definidos pelo Conselho Nacional de Assistência Social.\n"
+      },
+      "art-0051": {
+       "label": "Art. 51",
+       "kind": "article",
+       "text": "Art. 51. Constituem critérios para a inscrição das entidades ou organizações de Assistência Social, bem como dos serviços, programas, projetos e benefícios socioassistenciais:\nI - executar ações de caráter continuado, permanente e planejado;\nII - assegurar que os serviços, programas, projetos e benefícios socioassistenciais sejam ofertados na perspectiva da autonomia e garantia de direitos dos usuários;\nIII - garantir a gratuidade e a universalidade em todos os serviços, programas, projetos e benefícios socioassistenciais;\nIV - garantir a existência de processos participativos dos usuários na busca do cumprimento da efetividade na execução de seus serviços, programas, projetos e benefícios socioassistenciais.\n"
+      },
+      "art-0052": {
+       "label": "Art. 52",
+       "kind": "article",
+       "text": "Art. 52. As entidades e organizações de Assistência Social no ato da inscrição demonstrarão:\nI - ser pessoa jurídica de direito privado, devidamente constituída;\nII - aplicar suas rendas, seus recursos e eventual resultado integralmente no território nacional e na manutenção e no desenvolvimento de seus objetivos institucionais;\nIII - elaborar plano de ação anual;\nIV - ter expresso em seu relatório de atividades:\na) finalidades estatutárias;\nb) objetivos;\nc) origem dos recursos;\nd) infraestrutura;\ne) identificação de cada serviço, programa, projeto e benefício socioassistencial executado.\n§ 1º Os pedidos de inscrição, devidamente protocolados em sistema informatizado da Prefeitura, observarão as seguintes etapas de análise:\nI - análise documental;\nII - visita técnica, quando necessária, para subsidiar a análise do processo;\nIII - elaboração do parecer da Comissão;\nIV - pauta, discussão e deliberação sobre os processos em reunião plenária;\nV - publicação em diário oficial da decisão plenária;\nVI - notificação à entidade ou organização de Assistência Social por ofício.\n§ 2º as entidades e organizações de Assistência Social que incorrerem em irregularidades na aplicação dos princípios e diretrizes desta lei, bem como dos recursos que eventualmente lhe forem repassados pelos poderes públicos terão sua vinculação cancelada mediante deliberação do Conselho Municipal da Assistência Social, sem prejuízo de responsabilidade civil e penal.\n"
+      },
+      "art-0053": {
+       "label": "Art. 53",
+       "kind": "article",
+       "text": "## CAPÍTULO VI DO FINANCIAMENTO DA POLÍTICA MUNICIPAL DE ASSISTÊNCIA SOCIAL\nArt. 53. O financiamento da Política Municipal de Assistência Social é previsto e executado por meio dos instrumentos de planejamento orçamentário municipal, que se desdobram no Plano Plurianual, na Lei de Diretrizes Orçamentárias e na Lei Orçamentária Anual.\nParágrafo único. O orçamento da Assistência Social deverá ser inserido na Lei Orçamentária Anual, devendo os recursos alocados no Fundo Municipal de Assistência Social serem voltados à operacionalização, prestação, aprimoramento e viabilização dos serviços, programas, projetos e benefícios socioassistenciais.\n"
+      },
+      "art-0054": {
+       "label": "Art. 54",
+       "kind": "article",
+       "text": "Art. 54. Caberá ao órgão gestor da Assistência Social responsável pela utilização dos recursos do respectivo Fundo Municipal de Assistência Social o controle e o acompanhamento dos serviços, programas, projetos e benefícios socioassistenciais, por meio dos respectivos órgãos de controle, independentemente de ações do órgão repassador dos recursos.\nParágrafo único. Os entes transferidores poderão requisitar informações referentes à aplicação dos recursos oriundos do seu fundo de Assistência Social, para fins de análise e acompanhamento de sua boa e regular utilização.\n"
+      },
+      "art-0055": {
+       "label": "Art. 55",
+       "kind": "article",
+       "text": "## Seção I DO FUNDO MUNICIPAL DE ASSISTÊNCIA SOCIAL\nArt. 55. O Fundo Municipal de Assistência Social - FMAS, instituído pela Lei nº 1028/1995 e Lei nº 2738/2014, e neste momento ratificado, é órgão permanente de administração financeiro-orçamentária, que será gerido pela Secretaria Municipal de Assistência Social, responsável pela coordenação da política municipal de assistência social, sob a orientação e controle do Conselho Municipal de Assistência Social.\nParágrafo único. O Orçamento do Fundo Municipal de Assistência Social - FMAS integrará o orçamento da Secretaria Municipal de Assistência Social.\n"
+      },
+      "art-0056": {
+       "label": "Art. 56",
+       "kind": "article",
+       "text": "Art. 56. O FMAS tem objetivo de financiar a gestão, serviços, programas, projetos e benefícios socioassistenciais.\n"
+      },
+      "art-0057": {
+       "label": "Art. 57",
+       "kind": "article",
+       "text": "Art. 57. Constituem receitas do Fundo Municipal de Assistência Social - FMAS:\nI - recursos provenientes da transferência dos Fundos Nacional e Estadual de Assistência Social;\nII - dotações orçamentárias do Município e recursos adicionais que a Lei estabelecer no transcorrer de cada exercício;\nIII - doações, auxílios, contribuições, subvenções de organizações internacionais e nacionais, Governamentais e não Governamentais;\nIV - receitas de aplicações financeiras de recursos do fundo, realizadas na forma da lei;\nV - as parcelas do produto de arrecadação de outras receitas próprias oriundas de financiamentos das atividades econômicas, de prestação de serviços e de outras transferências que o Fundo Municipal de Assistência Social terá direito a receber por força da lei e de convênios no setor;\nVI - produtos de convênios firmados com outras entidades financiadoras públicas e privadas;\nVII - doações em espécie, auxílios, contribuições e legados públicos e privados feitos diretamente ao Fundo;\nVIII - multas e juros de mora;\nIX - outras receitas que venham a ser legalmente instituídas.\n§ 1º A dotação orçamentária prevista para o Fundo Municipal de Assistência Social será automaticamente transferida a sua conta, tão logo sejam realizadas as receitas correspondentes.\n§ 2º Os recursos que compõem o Fundo serão depositados em instituições financeiras oficiais, em conta especial sobre a denominação - Fundo Municipal de Assistência Social - FMAS.\n§ 3º As contas recebedoras dos recursos do cofinanciamento federal das ações socioassistenciais serão abertas pelo Fundo Nacional de Assistência Social.\n§ 4º As fontes de recursos vinculadas na forma do caput deste artigo não poderão ser objeto de movimentos dos tipos conversão ou transferência para outra fonte diversa da área de sua destinação.\n"
+      },
+      "art-0058": {
+       "label": "Art. 58",
+       "kind": "article",
+       "text": "Art. 58. Os recursos do Fundo Municipal de Assistência Social - FMAS, serão aplicados em:\nI - financiamento total ou parcial de programas, projetos e serviços de Assistência Social desenvolvidos pela Secretaria Municipal de Assistência Social ou por órgão conveniado;\nII - em parcerias entre poder público e entidades ou organizações de assistência social para a execução de serviços, programas e projetos socioassistencial específicos;\nIII - aquisição de material permanente e de consumo e de outros insumos necessários ao desenvolvimento das ações socioassistenciais;\nIV - construção, reforma, ampliação, aquisição ou locação de imóveis para prestação de serviços de Assistência Social;\nV - desenvolvimento e aperfeiçoamento dos instrumentos de gestão, planejamento, administração e controle das ações de Assistência Social;\nVI - pagamento dos benefícios eventuais, conforme o disposto no inciso I do art.\n15 da Lei Federal nº 8.742, de 1093;\nVII - pagamento de profissionais que integrarem as equipes de referência, responsáveis pela organização e oferta daquelas ações, conforme percentual apresentado pelo Ministério correspondente e aprovado pelo Conselho Nacional de Assistência Social - CNAS;\nVIII - implementação e manutenção do Plano Municipal de Educação Permanente.\n"
+      },
+      "art-0059": {
+       "label": "Art. 59",
+       "kind": "article",
+       "text": "Art. 59. O repasse de recursos para as entidades e organizações de Assistência Social, devidamente inscritas no CMAS, será efetivado por intermédio do FMAS, de acordo com critérios estabelecidos pelo Conselho Municipal de Assistência Social, observando o disposto nas legislações vigentes.\n"
+      },
+      "art-0060": {
+       "label": "Art. 60",
+       "kind": "article",
+       "text": "Art. 60. Os bens adquiridos com recursos vinculados à Assistência Social farão parte do patrimônio do FMAS devendo, em caso de alienação, o produto arrecadado ser vinculado à fonte especificada para reinvestimento no mesmo setor.\nParágrafo único. Os recursos de responsabilidade do Município, destinados à Assistência Social serão automaticamente repassados ao Fundo, à medida que se forem realizando as receitas.\n"
+      },
+      "art-0061": {
+       "label": "Art. 61",
+       "kind": "article",
+       "text": "Art. 61. O município de Araucária realizará a execução de todos os Serviços, Programas, Projetos e Benefícios Socioassistenciais de sua responsabilidade descritos nesta Lei, anualmente, com recursos oriundos de cofinanciamentos Federais e Estadual, bem como, da receita corrente líquida na manutenção do desenvolvimento da Política de Assistência Social, levada a efeito, pela Secretaria Municipal de Assistência Social, por meio do Fundo Municipal de Assistência Social.\nParágrafo único. As Entidades e Organizações da Sociedade Civil poderão receber repasse de recursos públicos mediante termo de colaboração celebrado de acordo com as normas vigentes.\n"
+      },
+      "art-0062": {
+       "label": "Art. 62",
+       "kind": "article",
+       "text": "Art. 62. O funcionamento e administração do Fundo Municipal de Assistência Social serão objeto de regulamentação pelo Executivo Municipal, ouvido o Conselho Municipal de Assistência Social.\n"
+      },
+      "art-0063": {
+       "label": "Art. 63",
+       "kind": "article",
+       "text": "Art. 63. Esta lei entra em vigor na data da sua publicação.\n"
+      },
+      "art-0064": {
+       "label": "Art. 64",
+       "kind": "article",
+       "text": "Art. 64. Fica revogada a Lei nº 2738, de 07 de julho de 2014.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.152, de 15 de maio de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-04149",
+   "short": "Lei 4149/2023",
+   "title": "Lei nº 4.149, de 11 de maio de 2023",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1600",
+   "first_law": "lei-2023-04149",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-05-19",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2023/1600/4.149-2023_-_materia_publicada_no_dia_19052023._edicao_13282023.pdf",
+     "sha256": "966121573cce47640fda734256256f3ea67bce80c4a78aba532652897a5fb40e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 4.149, DE 11 DE MAIO DE 2023 Autoriza o Executivo Municipal a criar a Rede de Urgência e Emergência de Araucária\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica autorizado o Poder Executivo a criar a rede de urgência e emergência de Araucária.\nParágrafo único. A rede funcionará como uma emergência para atendimentos 24 horas.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A rede será em postos de saúde estrategicamente localizado nos seguintes bairros:\nI - Rede Posto Tupi;\nII - Rede Posto Santa Mônica;\nIII - Rede Posto CSU;\nIV - Rede Posto Industrial;\nV - Rede Posto Vila-Angélica.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Para cada rede será ofertado atendimento com pediatra e clínico geral, atendimentos de emergência nos casos de pequenos acidentes domésticos e para situações de primeiros socorros.\nParágrafo único. Constatando a necessidade será encaminhado para a Unidade de Pronto Atendimento - UPA ou para o Hospital Municipal de Araucária - HMA.\n"
+      },
+      "art-0004": {
+       "label": "Art.4º",
+       "kind": "article",
+       "text": "Art.4º Após o atendimento emergencial em uma das redes, o paciente será direcionado para acompanhamento na sua Unidade de Saúde de referência, definida pelo endereço de moradia.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei deverá ser regulamentada através de decreto no prazo de (90 noventa) dias após sua publicação.\n"
+      },
+      "art-0006": {
+       "label": "Art.6º",
+       "kind": "article",
+       "text": "Art.6º Esta Lei entrará em vigor na data de sua publicação.\nCâmara Municipal de Araucária, 11 de maio de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.149, de 11 de maio de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-04148",
+   "short": "Lei 4148/2023",
+   "title": "Lei nº 4.148, de 8 de maio de 2023",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1599",
+   "first_law": "lei-2023-04148",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-05-18",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2023/1599/4.148-2023_-_materia_publicada_no_dia_18052023._edicao_13272023.pdf",
+     "sha256": "29b4e8db87f61c52774dafdace9b8ef072a5ef26456388e99d0201df69aa6415",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.148, DE 08 DE MAIO DE 2023 Responsabiliza aluno e seus responsáveis legais por atos de vandalismo em patrimônio escolar e destruição de mobiliário em Unidade de Ensino Municipal e dá outras providências.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica o Poder Executivo obrigado a implantar gradativamente na gestão educacional das Unidades Escolares do Município o processo de orientação educacional para responsabilização do aluno e de seus responsáveis legais, perante a escola, no que diz respeito à destruição de mobiliário e patrimônio escolar.\n§ 1º A gestão educacional engloba todos os processos gerenciais, administrativos e pedagógicos desenvolvidos no ambiente escolar com a finalidade de otimizar as atividades diárias que potencializam a aprendizagem, incluindo o papel pedagógico preponderante da escola de orientar, instruir e formar indivíduos responsáveis e participativos para o pleno exercício da cidadania na sociedade, com seus direitos e deveres a partir da convivência salutar no ambiente escolar.\n§ 2º Para efeito de mobiliário e patrimônio escolar, entende-se todo e qualquer utensílio/equipamento no interior das escolas que integrem suas dependências, seja de uso comum dos professores, alunos e funcionários das escolas, excluindo-se qualquer patrimônio de caráter particular, que deverá ser tratado com lei própria.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Todo e qualquer aluno que for devidamente comprovado ou flagrado com evidências irrefutáveis praticando atos de vandalismo contra patrimônio escolar deverá ser encaminhado para o serviço de orientação educacional da direção da escola e, imediatamente à constatação e veracidade dos fatos, convocar os pais e, tão logo apurado o valor do patrimônio destruído, o valor deverá ser restituído.\n§ 1º A constatação do ato de vandalismo deve ser apurada e concluída mediante provas irrefutáveis, sejam elas fotos, vídeos ou testemunhas, de forma a não restar qualquer dúvida, a fim de não praticar qualquer injustiça.\n§ 2º Na ausência ou falta de interesse dos pais ou responsáveis, deverá ser comunicado o conselho tutelar para as devidas providências.\nLei nº 4.148/2023 - pág. 2/2\n§ 3º O valor a ser restituído poderá ser convertido em ações sociais na escola, inclusive no que tange às consequências de atos de vandalismo, de forma socioeducativa, a fim de promover o processo educacional, tais como:\nI - pequenos reparos na própria escola ou nos arredores;\nII - serviços sociais;\nIII - limpeza na escola e nos arredores; e\nIV - qualquer outra medida que a direção da escola julgar necessário.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Caberá à Secretaria de Educação a supervisão e coordenação desta gestão educacional, inclusive apurando despropósitos ou abuso de poder por parte das partes envolvidas.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O Poder Executivo regulamentará esta Lei.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 08 de maio de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.148, de 8 de maio de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-04145",
+   "short": "Lei 4145/2023",
+   "title": "Lei nº 4.145, de 3 de maio de 2023",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1598",
+   "first_law": "lei-2023-04145",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-05-19",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2023/1598/4.145-2023_-_materia_publicada_no_dia_19052023._edicao_13282023.pdf",
+     "sha256": "de7aefdf8e278b6198406f04e11c632f4e98971feee29e729c4d8934f1862a6b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 4.145, DE 03 DE MAIO DE 2023 Reconhece a surdez unilateral como Deficiência Auditiva no Município de Araucária.\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica reconhecida a surdez unilateral como Deficiência Auditiva no Município de Araucária.\nParágrafo único. A classificação a que se refere o caput deste artigo possibilitará à pessoa portadora de surdez unilateral os mesmos direitos e garantias assegurados às pessoas portadoras de deficiência.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Poder Executivo regulamentará esta Lei no que couber.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Araucária, 03 de maio de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.145, de 3 de maio de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-04144",
+   "short": "Lei 4144/2023",
+   "title": "Lei nº 4.144, de 2 de maio de 2023",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1594",
+   "first_law": "lei-2023-04144",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-05-08",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2023/1594/4.144-2023_materia_publicada_no_dia_08-05-2023._edicao_1319_2023.pdf",
+     "sha256": "740d835b506f8efe03af9fb59fc75b8d6d5b65f481fcbe968d88f5038322edbe",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.144, DE 02 DE MAIO DE 2023 Denomina de Professor Ricardo Szarneski, logradouro público do Município de Araucária, conforme especifica.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Denomina de Rua Professor Ricardo Szarneski, logradouro público localizado no Município de Araucária ainda não nominado.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 02 de maio de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.144, de 2 de maio de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-04143",
+   "short": "Lei 4143/2023",
+   "title": "Lei nº 4.143, de 28 de abril de 2023",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1593",
+   "first_law": "lei-2023-04143",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-05-08",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2023/1593/4.143-2023_materia_publicada_no_dia_08-05-2023._edicao_1319_2023.pdf",
+     "sha256": "d818db19a79e53417389fb65776687b4106fd134d3e11c5264f6f2ed714e2d99",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.143, DE 28 DE ABRIL DE 2023 Denomina de Doraci Kicot, logradouro público do Município de Araucária, conforme especifica.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominado de Doraci Kicot, logradouro público do Município de Araucária ainda não nominado.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 28 de abril de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.143, de 28 de abril de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-04142",
+   "short": "Lei 4142/2023",
+   "title": "Lei nº 4.142, de 28 de abril de 2023",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1592",
+   "first_law": "lei-2023-04142",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-05-08",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2023/1592/4.142-2023_materia_publicada_no_dia_08-05-2023._edicao_1319_2023.pdf",
+     "sha256": "ce2c7ccc5ffb13e56e325f30ddf350202ebbd1992a9fd9fbb3f0a097e0cda847",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.142, DE 28 DE ABRIL DE 2023 Denomina de Dr. Nestor Saucedo Saucedo, logradouro público do Município de Araucária, conforme especifica.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Denomina de Rua Dr. Nestor Saucedo Saucedo, logradouro público localizado do Município de Araucária ainda não nominado.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 28 de abril de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.142, de 28 de abril de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-04141",
+   "short": "Lei 4141/2023",
+   "title": "Lei nº 4.141, de 25 de abril de 2023",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1589",
+   "first_law": "lei-2023-04141",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-05-02",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2023/1589/4.141-2023_materia_publicada_no_dia_02052023._edicao_1315_2023.pdf",
+     "sha256": "b5960ea1e48c31245322a04c2250d4a203cdc71b51bded49a64267ad285fc5f9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.141, DE 25 DE ABRIL DE 2023 Altera a redação da Lei nº 3.582, de 31 de janeiro de 2020, que cria o Programa Residência Cidadã em cumprimento a acordo realizado na Ação Civil Pública nº 0001626-12.2010.8.16.0025, para fornecimento de casas populares para famílias com crianças em situação de vulnerabilidade social.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Insere os §§ 7º e 8º ao art. 4º da Lei nº 3.582, de 31 de janeiro de 2020, com a seguinte redação:\n\"Art. 4º ......................\n......................\n§ 7º No caso de falecimento do cessionário, poderá ser firmado termo aditivo ao termo de cessão, inserindo o novo responsável legal dos menores beneficiários, com as seguintes condições:\nI - que o novo responsável pela família seja maior de idade;\nII - seja o responsável legal pelos menores beneficiários do Programa;\nIII - resida com os menores na unidade habitacional do Programa;\nIV - caso os beneficiários do Programa (criança em situação de vulnerabilidade), quando do falecimento do responsável/cessionário, já tenham atingido a maioridade civil, fica autorizada a alteração do termo de cessão para o nome dos beneficiários que estejam residindo no imóvel.\n§ 8º Enquanto perdurar o Termo de Cessão e até que se realize a doação prevista no art. 5º desta Lei, em nenhuma hipótese o termo de cessão ou o direito a moradia objeto do presente Programa será considerado como herança.\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta lei entrará em vigor da data de sua publicação.\nPrefeitura do Município de Araucária, 25 de abril de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.141, de 25 de abril de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-04140",
+   "short": "Lei 4140/2023",
+   "title": "Lei nº 4.140, de 25 de abril de 2023",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1588",
+   "first_law": "lei-2023-04140",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-05-02",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2023/1588/4.140-2023_materia_publicada_no_dia_02052023._edicao_1315_2023.pdf",
+     "sha256": "13dd40029a74fa7a50d38626bc929987265b53282f4ddb9f94de08d9580c77a4",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.140, DE 25 DE ABRIL DE 2023 Transfere imóveis para a Companhia Municipal de Habitação de Araucária por doação, conforme especifica.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica o Poder Executivo autorizado a transferir, por doação, com a finalidade de integrar recursos para a Companhia Municipal de Habitação de Araucária, criada pela Lei Municipal n° 1.559 de 19 de abril de 2005, alterada pelas Leis Municipais n°s 1.575 de 04 de julho de 2005, 1.640 de 18 de maio de 2006 e 2.008 de 03 de julho de 2009, o lote de terreno urbano, pertencente ao patrimônio do Município de Araucária, que abaixo se especifica:\nI - lote de terreno urbano, sob denominação \"E-2\" da quadra \"M\", da Planta JARDIM INDUSTRIAL, sito no bairro CAPELA VELHA, desta Cidade, com a área de 2.988,00 m2 (dois mil, novecentos e oitenta e oito metros quadrados), sendo 1.060,34 m2 (um mil, sessenta metros e trinta e quatro decímetros quadrados) de área de preservação de fundo de vale - APFV, sem benfeitorias, confrontado-se: pela frente em 49,80 metros para a Rua Pinguim; pelo lado direito em 60,00 metros com a área de preservação de fundo de vale - APFV; pelo lado esquerdo em 60,00 metros com o lote \"E-1\"; e, finalmente pelos fundos em 49,80 metros com a Rua Flamingo, conforme matrícula n° 40.330 do Cartório de Registro de Imóveis de Araucária.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Chefe do Poder Executivo fica autorizado a desafetar o lote de terreno urbano transferido, na eventualidade de estarem sujeitos a destinação específica.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O imóvel aludido nesta Lei será utilizado pela Companhia Municipal de Habitação de Araucária para os fins previstos na Lei nº 1.559 de 19 de abril de 2005, alterada pelas Leis nºs 1.575 de 04 de julho de 2005, 1.640 de 18 de maio de 2006 e 2.008 de 03 de julho de 2009.\nParágrafo único. Os lotes doados reverterão automaticamente ao domínio do Município se, a qualquer tempo, for modificada a sua destinação.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 25 de abril de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.140, de 25 de abril de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}
