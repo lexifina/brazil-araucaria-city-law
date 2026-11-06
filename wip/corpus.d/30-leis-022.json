@@ -1,0 +1,1656 @@
+{
+ "country": {
+  "code": "BR-PR-ARAUCARIA",
+  "name": "Araucária",
+  "slug": "brazil-araucaria-city",
+  "lang": "pt",
+  "tz": "America/Sao_Paulo",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Araucária (SAPL)",
+   "email": "sapl@araucaria.pr.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Araucária, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.araucaria.pr.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Araucária, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-06",
+   "licence": "Texts: Câmara Municipal de Araucária, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.araucaria.pr.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "30 acts in this part."
+  }
+ ],
+ "laws": {
+  "lei-2021-03736": {
+   "label": "Lei nº 3.736, de 3 de setembro de 2021",
+   "title": "Altera a redação da Lei nº 1.493, de 14 de maio de 2004, em cumprimento a Emenda Constitucional nº 103/2019, conforme especifica.",
+   "kind": "law",
+   "enacted": "2021-09-03",
+   "published": "2021-09-03",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1150",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-03735": {
+   "label": "Lei nº 3.735, de 2 de setembro de 2021",
+   "title": "Denomina de Wilson Roberto David Mota, espaço a ser construído na Câmara Municipal de Araucária.",
+   "kind": "law",
+   "enacted": "2021-09-02",
+   "published": "2021-09-09",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1149",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-03734": {
+   "label": "Lei nº 3.734, de 2 de setembro de 2021",
+   "title": "Autoriza o Órgão Executivo a instituir um programa de orientação e conscientização, voltada à coleta seletiva de lixo e dá outras providências.",
+   "kind": "law",
+   "enacted": "2021-09-02",
+   "published": "2021-09-09",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1148",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-03733": {
+   "label": "Lei nº 3.733, de 1 de setembro de 2021",
+   "title": "Dispõe sobre o instrumento da Operação Urbana Consorciada, instituído pelo Plano Diretor do Município de Araucária e dá outra providências.",
+   "kind": "law",
+   "enacted": "2021-09-01",
+   "published": "2021-09-03",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1147",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-03731": {
+   "label": "Lei nº 3.731, de 30 de agosto de 2021",
+   "title": "Autoriza a cessão ao Estado do Paraná, de imóvel municipal, para fins de utilização de unidade escolar, conforme especifica.",
+   "kind": "law",
+   "enacted": "2021-08-30",
+   "published": "2021-09-01",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1145",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-03723": {
+   "label": "Lei nº 3.723, de 5 de agosto de 2021",
+   "title": "Altera redação da Lei nº 2940, de 14 de dezembro de 2015, que autoriza a venda de ações da Companhia de Saneamento do Paraná - SANEPAR; Companhia Paranaense de Energia Elétrica - COPEL, OI S/A; Petróleo Brasileiro S.A - PETROBRÁS.",
+   "kind": "law",
+   "enacted": "2021-08-05",
+   "published": "2021-08-09",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1133",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-03721": {
+   "label": "Lei nº 3.721, de 13 de julho de 2021",
+   "title": "Autoriza o Poder Executivo Municipal a doar bens móveis inservíveis do município de Araucária para entidades sem fins lucrativos e dá outras providências.",
+   "kind": "law",
+   "enacted": "2021-07-13",
+   "published": "2021-07-15",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1130",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-03720": {
+   "label": "Lei nº 3.720, de 13 de julho de 2021",
+   "title": "Autoriza o Poder Executivo Municipal a criar um Memorial em homenagem às vítimas da COVID-19 no Município de Araucária, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2021-07-13",
+   "published": "2021-07-15",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1129",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-03719": {
+   "label": "Lei nº 3.719, de 13 de julho de 2021",
+   "title": "Autoriza o Executivo Municipal a instituir o Teste de Acuidade Visual e Triagem Auditiva Escolar em estudantes matriculados na Rede Pública Municipal de Ensino Fundamental do Município de Araucária.",
+   "kind": "law",
+   "enacted": "2021-07-13",
+   "published": "2021-07-15",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1128",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-03718": {
+   "label": "Lei nº 3.718, de 7 de julho de 2021",
+   "title": "Dispõe a regularização de Conjuntos Habitacionais Horizontais e Habitações Unifamiliares em Série, que possuam Alvará de Construção para adequação aos termos da Lei Federal nº 13.465/2017 como Condomínios de Lotes, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2021-07-07",
+   "published": "2021-07-09",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1122",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-03717": {
+   "label": "Lei nº 3.717, de 6 de julho de 2021",
+   "title": "Dispõe sobre a obrigatoriedade das agências bancárias disponibilizarem agendamento para atendimento aos diretores, dirigentes das APPFs - Associações de Pais, Professores e Funcionários e APMFs - Associações de Pais, Mestres e Funcionários dos colégios, escolas e centros municipais de educação infantil do Município de Araucária, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2021-07-06",
+   "published": "2021-07-08",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1121",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-03716": {
+   "label": "Lei nº 3.716, de 6 de julho de 2021",
+   "title": "Altera a redação da Lei Municipal 3.297/2018, de 26/04/2018, que determina a implantação de equipamentos de segurança (sistema de áudio e vídeo) nas viaturas automotivas da Guarda Municipal de Araucária e câmeras chamadas inteligentes (microcâmeras), acopladas nas fardas dos guardas municipais, nos óculos e bonés, conforme específica.",
+   "kind": "law",
+   "enacted": "2021-07-06",
+   "published": "2021-07-08",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1120",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-03715": {
+   "label": "Lei nº 3.715, de 29 de junho de 2021",
+   "title": "Institui a Semana Municipal da Mulher Agricultora, conforme especifica.",
+   "kind": "law",
+   "enacted": "2021-06-29",
+   "published": "2021-07-02",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1127",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-03714": {
+   "label": "Lei nº 3.714, de 29 de junho de 2021",
+   "title": "Denomina de Rua Celso Gondek logradouro público do Município de Araucária, conforme especifica.",
+   "kind": "law",
+   "enacted": "2021-06-29",
+   "published": "2021-07-02",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1126",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-03713": {
+   "label": "Lei nº 3.713, de 29 de junho de 2021",
+   "title": "Denomina de Jair Arcelino dos Santos logradouro público do Município de Araucária, conforme especifica",
+   "kind": "law",
+   "enacted": "2021-06-29",
+   "published": "2021-07-02",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1125",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-03712": {
+   "label": "Lei nº 3.712, de 29 de junho de 2021",
+   "title": "Denomina de Marcos Fernandes Rute logradouro público do Município de Araucária, conforme especifica.",
+   "kind": "law",
+   "enacted": "2021-06-29",
+   "published": "2021-07-02",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1124",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-03711": {
+   "label": "Lei nº 3.711, de 28 de junho de 2021",
+   "title": "Denomina de Rua Tereza Joslin logradouro público do Município de Araucária, conforme especifica.",
+   "kind": "law",
+   "enacted": "2021-06-28",
+   "published": "2021-07-02",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1123",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-03707": {
+   "label": "Lei nº 3.707, de 22 de junho de 2021",
+   "title": "Institui o Dia Municipal do Incentivo ao Primeiro Emprego no Calendário de Comemorações Oficiais do Município de Araucária, conforme especifica.",
+   "kind": "law",
+   "enacted": "2021-06-22",
+   "published": "2021-06-24",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1115",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-03706": {
+   "label": "Lei nº 3.706, de 22 de junho de 2021",
+   "title": "Denomina de Rua Augostinho Balbinott logradouro público do Município, conforme especifica.",
+   "kind": "law",
+   "enacted": "2021-06-22",
+   "published": "2021-06-24",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1114",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-03705": {
+   "label": "Lei nº 3.705, de 16 de junho de 2021",
+   "title": "Denomina Campo de Futebol José Antônio Dobjanski, logradouro público do Município de Araucária, conforme especifica.",
+   "kind": "law",
+   "enacted": "2021-06-16",
+   "published": "2021-06-17",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1113",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-03703": {
+   "label": "Lei nº 3.703, de 14 de junho de 2021",
+   "title": "Altera a redação da Lei nº 3.637 de 26 de agosto de 2020, conforme especifica.",
+   "kind": "law",
+   "enacted": "2021-06-14",
+   "published": "2021-06-15",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1111",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-03699": {
+   "label": "Lei nº 3.699, de 7 de junho de 2021",
+   "title": "Autoriza o Poder Executivo a abrir crédito adicional especial no orçamento do Município, com base em anulação parcial de dotação orçamentária, no valor de R$ 1.010.000,00 (um milhão, dez mil reais), na forma em que especifica abaixo.",
+   "kind": "law",
+   "enacted": "2021-06-07",
+   "published": "2021-06-08",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1104",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-03696": {
+   "label": "Lei nº 3.696, de 7 de junho de 2021",
+   "title": "Altera a redação da Lei nº 3444, de 22 de janeiro de 2019 e autoriza o município a realizar aporte de valor em conta corrente bancária específica, a título de garantia de financiamentos concedidos por instituições financeiras, em convênio ou termo de parceria com a Sociedade de Garantia de Crédito - SGC.",
+   "kind": "law",
+   "enacted": "2021-06-07",
+   "published": "2021-06-09",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1103",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-03692": {
+   "label": "Lei nº 3.692, de 20 de maio de 2021",
+   "title": "Reconhece a prática da atividade física, exercícios físicos e similares, como essenciais para a população em Araucária, em estabelecimentos prestadores de serviços destinados a essa finalidade, bem como em espaços públicos, conforme especifica.",
+   "kind": "law",
+   "enacted": "2021-05-20",
+   "published": "2021-05-24",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1100",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-03691": {
+   "label": "Lei nº 3.691, de 18 de maio de 2021",
+   "title": "Concede o título de Cidadão Honorário do Município de Araucária ao Excelentíssimo Senhor Hissam Hussein Dehaini, conforme especifica.",
+   "kind": "law",
+   "enacted": "2021-05-18",
+   "published": "2021-05-20",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1099",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-03690": {
+   "label": "Lei nº 3.690, de 18 de maio de 2021",
+   "title": "Denomina de Carlos José Rybinski logradouro público do Município de Araucária, conforme especifica.",
+   "kind": "law",
+   "enacted": "2021-05-18",
+   "published": "2021-05-20",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1098",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-03689": {
+   "label": "Lei nº 3.689, de 18 de maio de 2021",
+   "title": "Concede o título de Cidadão Honorário do Município de Araucária à Senhora Noemi Maria Magalhães Gotfrid, conforme especifica.",
+   "kind": "law",
+   "enacted": "2021-05-18",
+   "published": "2021-05-20",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1097",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-03688": {
+   "label": "Lei nº 3.688, de 18 de maio de 2021",
+   "title": "Concede o título de Cidadão Honorário do Município de Araucária ao Excelentíssimo Reverendo Dom Celso Antônio Marchiori, conforme especifica.",
+   "kind": "law",
+   "enacted": "2021-05-18",
+   "published": "2021-05-20",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1096",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-03687": {
+   "label": "Lei nº 3.687, de 18 de maio de 2021",
+   "title": "Denomina de Moacir José Rybinski logradouro público do Município de Araucária, conforme especifica.",
+   "kind": "law",
+   "enacted": "2021-05-18",
+   "published": "2021-05-20",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1095",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-03686": {
+   "label": "Lei nº 3.686, de 17 de maio de 2021",
+   "title": "Anula parcialmente a dotação orçamentária, no valor de R$ 3.000.000,00 (três milhões de reais), na forma em que especifica abaixo.",
+   "kind": "law",
+   "enacted": "2021-05-17",
+   "published": "2021-05-18",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1094",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2021-03736",
+   "short": "Lei 3736/2021",
+   "title": "Lei nº 3.736, de 3 de setembro de 2021",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1150",
+   "first_law": "lei-2021-03736",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-09-03",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2021/1150/lei_3.736-2021.pdf",
+     "sha256": "0d0c716f390e5e6bec5e3fbff6b6c7534862317013d071fa2c5cc4e372389e44",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.736, DE 03 DE SETEMBRO DE 2021.\nAltera a redação da Lei nº 1.493, de 14 de maio de 2004, em cumprimento à Emenda Constitucional nº 103/2019, conforme especifica.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Altera a redação do art. 81, e seu § 1º, da Lei nº 1.493, de 14 de maio de 2004, para que passem a vigorar com a seguinte redação:\n\"Art. 81. A contribuição previdenciária do servidor público municipal para manutenção do regime de previdência social dos seus servidores será de 14% (quatorze por cento) sobre a totalidade da remuneração de contribuição, e sobre parcela de remuneração de provento ou pensão.\n§ 1º Incidirá contribuição sobre os proventos de aposentadorias e pensões concedidas pelo regime de que trata este artigo que superem o limite máximo estabelecido para os benefícios do regime geral de previdência social que trata o art. 201.\n..................\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Revogam-se as alíneas \"e\", \"f\" e \"g\", do inciso I e alínea \"a\", do inciso II, ambos do art. 26, da Lei nº 1.493, de 14 de maio de 2004.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Insere o art. 26-A, à Lei nº 1.493, de 14 de maio de 2004, com a seguinte redação:\n\"Art. 26-A. Correrão diretamente por conta e responsabilidade do Município o ônus financeiro e o pagamento respectivo dos seguintes benefícios:\nI - Quanto ao servidor:\na) auxílio-doença;\nb) salário-família;\nc) salário-maternidade.\nII - Quanto aos dependentes:\na) auxílio-reclusão.\"\nLei nº 3.736/2021 - Pág. 2/2\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Revoga-se o art. 32, da Lei nº 1.493, de 14 de maio de 2004.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º As contribuições a que se referem o art. 81, da Lei nº 1.493, de 14 de maio de 2004, na nova redação dada pelo art. 1º desta Lei, serão exigíveis a partir do primeiro dia do quarto mês subsequente ao da data de publicação desta Lei.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 03 de setembro de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.736, de 3 de setembro de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-03735",
+   "short": "Lei 3735/2021",
+   "title": "Lei nº 3.735, de 2 de setembro de 2021",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1149",
+   "first_law": "lei-2021-03735",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-09-09",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2021/1149/lei_3.735-2021.pdf",
+     "sha256": "f51c7c50623d86afcf1e9cc640d1ef9292fa3fce93c87438fafda7067fb753e1",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.735, DE 02 DE SETEMBRO DE 2021.\nDenomina de WILSON ROBERTO DAVID MOTA, espaço a ser construído na Câmara Municipal de Araucária.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Denomina de WILSON ROBERTO DAVID MOTA, espaço a ser construído na Câmara Municipal de Araucária.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 02 de setembro de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.735, de 2 de setembro de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-03734",
+   "short": "Lei 3734/2021",
+   "title": "Lei nº 3.734, de 2 de setembro de 2021",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1148",
+   "first_law": "lei-2021-03734",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-09-09",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2021/1148/lei_3.734-2021.pdf",
+     "sha256": "c5463a6d643ce9d258dbf7d72d2b8b6b29afa3e413f48f974c213ace0ab47fa7",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.734, DE 02 DE SETEMBRO DE 2021.\nAutoriza o Poder Executivo a instituir um programa de orientação e conscientização voltada a coleta seletiva de lixo e dá outras providências.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° Fica autorizado o Poder Executivo a instituir o programa de orientação e conscientização voltado à coleta seletiva de lixo em todo o Município de Araucária.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2°",
+       "kind": "article",
+       "text": "Art. 2° O programa terá por objetivo:\nI - Promover campanhas periódicas que estimulem a população a separar e destinar corretamente os resíduos;\nII - Dispor de lixeiras exclusivas para a armazenamento dos recicláveis onde não há coleta porta a porta.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° O programa ainda, deverá informar por meio de cartazes fixados em espaços públicos e no site oficial da Prefeitura:\nI - O calendário da coleta seletiva e do lixo comum para cada setor/região da cidade;\nII - A importância da coleta seletiva;\nIII - O modo adequado de separar os materiais recicláveis.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4°",
+       "kind": "article",
+       "text": "Art. 4° Esta lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 02 de setembro de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.734, de 2 de setembro de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-03733",
+   "short": "Lei 3733/2021",
+   "title": "Lei nº 3.733, de 1 de setembro de 2021",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1147",
+   "first_law": "lei-2021-03733",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-09-03",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2021/1147/lei_3.733-2021.pdf",
+     "sha256": "dcd6027943e6e945aec5249644f8daa22bfb24d3a82a800e6a81c9fff9b580c3",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI MUNICIPAL N° 3.733, DE 01 DE SETEMBRO DE 2021.\nDispõe sobre o instrumento da Operação Urbana Consorciada, instituído pelo Plano Diretor do Município de Araucária e dá outras providências.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Esta Lei regulamenta a Operação Urbana Consorciada, conforme o disposto nos arts. 32, 33, 34 e 34-A da Lei Federal nº 10.257, de 10 de julho de 2001 (Estatuto da Cidade), bem como no art. 77 da Lei Complementar nº 19/2019, que dispõe sobre o Plano Diretor Municipal de Araucária.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Considera-se Operação Urbana Consorciada (OUC) o conjunto de intervenções e medidas coordenadas pelo Poder Público Municipal, com a participação dos proprietários, moradores, usuários permanentes e investidores privados, com o objetivo de alcançar em uma área de transformações urbanísticas estruturais, melhorias sociais e valorização ambiental.\n§ 1º Para cada Operação Urbana Consorciada deverá ser criada uma Lei Específica, definindo seus objetivos e o seu perímetro de intervenção, na forma das disposições contidas na Lei Federal nº 10.257/01 e na presente Lei.\n§ 2º A OUC poderá ser proposta por entidade privada.\n§ 3º As propostas elaboradas por entidades privadas de que trata o § 2º deste artigo, serão submetidas à análise e aprovação do órgão gestor municipal de planejamento, da população diretamente afetada, do Conselho Municipal do Plano Diretor (CMPD) e do Legislativo Municipal.\n§ 4º A gestão e a coordenação de cada OUC será do órgão gestor municipal de planejamento.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A OUC tem, no seu contexto geral, os seguintes objetivos:\nI - implantar e/ou qualificar espaços públicos e equipamentos públicos comunitários;\nII - otimizar áreas envolvidas em intervenções urbanísticas de porte e reciclar áreas consideradas subutilizadas;\nIII - implantar programas de habitação de interesse social;\nIV - ampliar e melhorar o sistema de transporte público coletivo;\nV - implantar circuitos cicloviários nas áreas urbana e rural;\nVI - valorizar, proteger e/ou recuperar patrimônio ambiental e cultural;\nVII - implantar, adequar e/ou ampliar equipamentos urbanos;\nVIII - dinamizar áreas visando a geração de empregos;\nIX - executar a reurbanização e tratamento urbanístico de áreas;\nX - fortalecer a Gestão Pública e Participativa nos processos de desenvolvimento local;\nXI - promover a sustentabilidade como responsabilidade comum a todos os usuários da cidade;\nXII - garantir o cumprimento da função social da propriedade;\nXIII - promover de modo mais justo e adequado os ônus e benefícios do processo de urbanização.\n§ 1º Os Anexos I, II e III, da presente Lei indicam a delimitação das áreas para aplicação de operações urbanas consorciadas, denominadas de OUC do Bairro Estação, OUC do Terminal Central e OUC do Thomaz Coelho.\n§ 2º O Anexo IV, da presente Lei indica a OUC Circuito Turístico.\n§ 3º Tanto as áreas indicadas no § 1º como o traçado do circuito cicloviário indicado no § 2º poderão sofrer adequações e/ou ajustes em função do Plano de Operação Urbana Consorciada.\n§ 4º No caso do traçado do circuito cicloviário, elaborado com base em diretrizes cicloviárias, qualquer adequação do traçado deverá ser aprovada pela Comissão do Plano de Mobilidade.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Fica o Executivo Municipal autorizado a proceder ao chamamento público de manifestação de interesse em empreendimentos viabilizáveis através de operações urbanas consorciadas para apresentação de propostas e recebimento de propostas, ficando assegurados os regimes urbanísticos e as regras estabelecidas na Lei Específica da OUC, bem como contrapartidas exigidas.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Poderão ser previstas nas operações urbanas consorciadas, entre outras medidas:\nI - a modificação de características de parcelamento do uso urbano;\nII - flexibilização dos parâmetros de uso e de ocupação do solo e subsolo;\nIII - alterações das normas edilícias estabelecidas no Código de Obras e Edificações, considerado o impacto de vizinhança delas decorrente;\nIV - a regularização de construções, reformas ou ampliações executadas em desacordo com a legislação vigente;\nV - a concessão de incentivos a operações urbanas que utilizam tecnologias visando a redução de impactos ambientais, e que comprovem a utilização, nas construções e uso de edificações urbanas, de tecnologias que reduzam os impactos ambientais e economizem recursos naturais, especificadas as modalidades de design e de obras a serem contempladas;\nVI - possibilidade de utilização de potencial construtivo adicional, alienado e aplicado na intervenção relacionada diretamente a área de abrangência da OUC, definido na Lei Específica.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Da Lei Específica que aprovar a OUC constará o Plano de operação urbana consorciada, contendo, no mínimo:\nI - definição da área a ser atingida;\nII - programa básico de ocupação da área, constando termo de referência que orientará os projetos e ações a serem desenvolvidas;\nIII - programa de atendimento econômico e social para a população diretamente afetada pela operação;\nIV - finalidades da operação;\nV - Estudo de Impacto de Vizinhança (EIV);\nVI - relação das contrapartidas ou dimensionamento dos esforços das partes envolvidas para a realização da OUC - proprietários, investidores privados, usuários, em função dos benefícios previstos no art. 5º, incisos I ao VI, desta Lei;\nVII - forma de controle e gestão de implantação da OUC, obrigatoriamente compartilhado com representação da sociedade civil;\nVIII - natureza dos incentivos a serem concedidos às partes envolvidas, uma vez atendido o disposto no art. 5º, inciso IV, desta Lei;\nIX - prazo de vigência e cronograma para implantação da OUC.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º O Plano de cada OUC, de qualquer natureza, será submetido à apreciação da população diretamente afetada por meio de Audiência Pública.\n§ 1º Após audiência, o órgão gestor municipal de planejamento deverá elaborar minuta da Lei específica da OUC e encaminhá-la ao CMPD, que deverá emitir parecer sobre o projeto, conforme disposto no Art.189, inciso V, da Lei Complementar nº 19/2019.\n§ 2º Após a aprovação da Lei Especificada OUC pelo CMPD, a mesma será enviado para a Câmara Municipal.\n§ 3º A Câmara Municipal poderá realizar Audiência Pública, para apreciação e aprovação final da matéria.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º Após a aprovação da Lei específica da OUC, deverá ser instituído Conselho Gestor para cada OUC, de modo a atender o disposto no Art. 6º, inciso VII, desta Lei.\nParágrafo único. A composição do Conselho de cada operação deverá ser paritária, incluindo representantes do Poder Público e da sociedade civil, sendo estes diretamente relacionados à área de abrangência da operação.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º Caberá ao Conselho Gestor da OUC:\nI - fiscalizar a aplicação das normativas definidas na Lei específica que criou a Operação Urbana;\nII - avaliar as contrapartidas;\nIII - controlar o fluxo financeiro nas contas vinculadas específicas à sua aplicação; e\nIV - solucionar conflitos no decorrer do processo de implantação da Operação Urbana.\nParágrafo único. Cada OUC deverá regulamentar o Conselho Gestor por Decreto Municipal.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10. Após a análise e aprovação, pelos órgãos municipais competentes, das propostas compatíveis com as diretrizes e disposições da Lei Específica da OUC, serão definidas as contrapartidas e responsabilidades do Poder Público, investidores privados, agentes imobiliários, proprietários, moradores e usuários permanentes, em função dos benefícios decorrentes da intervenção urbana que será realizada.\n§ 1º As contrapartidas a serem definidas na Lei Específica de uma OUC poderão ser:\nI - contrapartidas financeiras, integradas à conta da OUC;\nII - obras públicas ou outros investimentos vinculadas aos objetivos da OUC; e\nIII - habitação de interesse social, equipamentos públicos comunitários, equipamentos urbanos, parques, praças e áreas verdes urbanas, na área de abrangência da OUC.\n§ 2º As contrapartidas deverão ser aplicados exclusivamente na própria OUC.\n§ 3º Para o recebimento das contrapartidas financeiras, deverá ser criada uma conta vinculada a OUC ou deverá ser criado um fundo municipal específico, para gerenciamento e controle de recursos.\n§ 4º Cada OUC deverá regulamentar os procedimentos de pagamento das contrapartidas para obtenção dos benefícios previstos por Decreto Municipal.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11. Havendo interesse público, poderão ser definidas outras áreas para realização de operação urbana consorciada, devendo-se observar na Lei Específica as diretrizes estabelecidas nesta Lei.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12. A partir da aprovação da Lei Específica da operação, serão nulas as licenças e autorizações a cargo do Poder Público municipal expedidas em desacordo com os critérios estabelecidos por esta Lei, nas áreas de aplicação da OUC.\n"
+      },
+      "art-0013": {
+       "label": "Art. 13",
+       "kind": "article",
+       "text": "Art. 13. O prazo de vigência da Operação Urbana Consorciada poderá ser prorrogado por período igual ao prazo inicial, observado o interesse público.\n"
+      },
+      "art-0014": {
+       "label": "Art. 14",
+       "kind": "article",
+       "text": "Art. 14. Os procedimentos específicos para a licença de construção dos empreendimentos na área da OUC deverão ser regulamentados por Decreto Municipal.\n"
+      },
+      "art-0015": {
+       "label": "Art. 15",
+       "kind": "article",
+       "text": "Art. 15. Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 01 de setembro de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.733, de 1 de setembro de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-03731",
+   "short": "Lei 3731/2021",
+   "title": "Lei nº 3.731, de 30 de agosto de 2021",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1145",
+   "first_law": "lei-2021-03731",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-09-01",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2021/1145/lei_3.731-2021.pdf",
+     "sha256": "d9f2d51f035fe1e892ea3d09c83cd47071d720596b2a4110763fc43196cc284f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI MUNICIPAL N° 3.731, DE 30 DE AGOSTO DE 2021.\nAutoriza a cessão ao Estado do Paraná, de imóvel municipal, para fins de utilização de unidade escolar, conforme especifica.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Na forma do disposto no art. 5°, XIII e 83, § 1º, da Lei Orgânica Municipal, fica o Poder Executivo autorizado a ceder ao Estado do Paraná em caráter de utilização gratuita para o fim de funcionamento de unidade escolar estadual, o imóvel urbano de propriedade municipal objeto da matrícula imobiliária n° 21.576, do Cartório de Registro de Imóveis de Araucária-PR.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O prédio ou parte do prédio a que se refere o art. 1º, desta Lei, serão destinados exclusivamente ao funcionamento do Colégio Estadual Rocha Pombo-Ensino Fundamental, Médio e Normal, mediante autorização expressa, do Chefe do poder Executivo e da Secretária Municipal da Educação.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O bem cedido não poderá ser utilizado para outros fins, nem transferidos a terceiros sob pena de se tornar a cessão automaticamente sem efeito, ficando ainda o cessionário responsável pela guarda, proteção e conservação do bem cedido, bem como pelas medidas e despesas necessárias ao fiel cumprimento do Termo, sem direito a futuro ressarcimento.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Para efetivação da presente cessão será preenchido o respectivo \"Termo de Cessão de Uso do Patrimônio Municipal\", onde deverá constar obrigatoriamente, as características e condições do imóvel, a localização e sua matrícula, destinação e finalidade, prazo e condições de extinção.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Fica a Secretaria Municipal de Educação, em conjunto com o Departamento do Patrimônio Público da Secretaria Municipal de Administração, encarregada de efetuar o controle e a vistoria no imóvel cedido, a fim de se aferir o fiel cumprimento da cessão, devendo a Secretaria Municipal de Administração ser comunicada das cessões de uso e qualquer alteração ocorrida.\nLei nº 3.731/2021 - Pág. 2/2\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Esta Lei entrará em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 30 de agosto de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.731, de 30 de agosto de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-03723",
+   "short": "Lei 3723/2021",
+   "title": "Lei nº 3.723, de 5 de agosto de 2021",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1133",
+   "first_law": "lei-2021-03723",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-08-09",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2021/1133/lei_3.723-2021.pdf",
+     "sha256": "71f0615cc0c812460faf63796a891d9bd6bacc089ddeb430398e179e9e7a1f50",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.723, DE 05 DE AGOSTO DE 2021.\nAltera redação da Lei nº 2940, de 14 de dezembro de 2015, que autoriza a venda de ações da Companhia de Saneamento do Paraná - SANEPAR; Companhia Paranaense de Energia Elétrica - COPEL, OI S/A; Petróleo Brasileiro S.A - PETROBRÁS.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° Altera a redação do § 3°, do art. 1°, da Lei nº 2940, de 14 de dezembro de 2015, que passa a vigorar com a seguinte redação:\n\"Art. 1º ……………..\n………………\n§ 3º O montante obtido com a venda das ações será depositado em conta corrente específica aberta no Banco do Brasil e será integralmente utilizado para pagamento dos equipamentos comunitários educacionais relacionados no ANEXO II.\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2°",
+       "kind": "article",
+       "text": "Art. 2° Altera a redação do Anexo I, da Lei nº 2940, de 14 de dezembro de 2015 que passa a vigorar com a seguinte redação:\n\"ANEXO I - QUADRO DE COTAÇÕES Empresa Ação Espécie Quantidade de Ações Valor Mínimo Unitário (RS) COPEL CPLE3 ON 891.450,00 5,87 COPEL CPLE6 PNB 34.710,00 6,07 OI SA OIBR3 ON 1.090,00 1,88 OI SA OIBR4 PNB 1.497,00 2,38 PETROBRAS PETR3 ON 4.792,00 20,59 PETROBRAS PETR4 ON 2.144,00 20,51 SANEPAR SAPR4 EP 251.484,00 4,03\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° Altera a redação do Anexo II, da Lei nº 2940, de 14 de dezembro de 2015 que passa a vigorar com a seguinte redação:\n\"ANEXO II - RELAÇÃO DE EQUIPAMENTOS COMUNITÁRIOS Lei nº 3.723/2021 - Pág. 2/2 Os recursos provenientes da venda das Ações relacionadas serão utilizados na construção, reforma e/ou ampliação de equipamentos comunitários educacionais conforme listados abaixo, visando requalificar os espaços e aumentar a capacidade de atendimento da demanda de alunos.\n1. Construção do novo Centro de Educação Infantil Industrial, localizado na Rua Gralha Azul, 2183, Bairro: Capela Velha.\n2. Reforma e ampliação da Escola Municipal Ayrton Senna da Silva, localizado na Rua Avestruz, 160, Bairro: Capela Velha.\n3. Construção de Cobertura de Quadra poliesportiva e acessibilidade para a Escola Profª Silda Sally Wille Ehlke, localizado na Rua Mato Grosso, 631 - Bairro: Iguaçu.\n4. Desapropriação de área e construção do novo CMEI Vila Angélica, localizado no bairro Thomaz Coelho.\"\n"
+      },
+      "art-0004": {
+       "label": "Art. 4°",
+       "kind": "article",
+       "text": "Art. 4° Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 05 de agosto de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.723, de 5 de agosto de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-03721",
+   "short": "Lei 3721/2021",
+   "title": "Lei nº 3.721, de 13 de julho de 2021",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1130",
+   "first_law": "lei-2021-03721",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-07-15",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2021/1130/lei_3.721-2021.pdf",
+     "sha256": "a622e3120bcb8cbaea9d0411e1b77352438bbd5fe6fc0ddadfc81677f522b6d5",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.721, DE 13 DE JULHO DE 2021.\nAutoriza o Poder Executivo Municipal a doar bens móveis inservíveis do município de Araucária para entidades sem fins lucrativos e dá outras providências.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° Fica o Executivo autorizado a proceder a doação de bens considerados inservíveis ao Patrimônio Público, recolhidos através de coletas urbanas, bem como os gerados pelo desgaste natural, às instituições sem fins lucrativos em atividade no município, tais como:\nI - ONGs;\nII - Associações de Moradores.\n§ 1º Considera-se inservível para efeito desta Lei, o bem que não puder ser utilizado pelo poder publico para fim a que se destina, devido a perda de suas características, especialmente utilidades de cama, mesa e banho, equipamentos de informática, eletrodoméstico e mobiliário cuja recuperação seja considerada antieconômica.\nI - ocioso é o bem que, embora em condições de uso, não estiver sendo ocupado em razão da perda de sua utilidade, demonstrando-se defasado ou ultrapassado em relação à necessidade do órgão ou Poder;\nII - antieconômico é o bem cuja manutenção for excessivamente onerosa;\nIII - irrecuperável é o bem para o qual não exista no mercado peça de reposição para conserto e que, consequentemente, perdeu as características para a sua utilização.\n§ 2º Poderão realizar o disposto no caput, os órgãos da Administração Direta e Indireta.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º As entidades sem fins lucrativos, de que trata o Art 1º, deverão estar regularmente constituídas.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O processo para a doação de bens inservíveis ficará a cargo da Secretaria Municipal de Administração, por intermédio do Departamento de Patrimônio, no âmbito da Administração Direta e Indireta.\n§ 1º Para a declaração de inservibilidade, a Administração Direta e Indireta, deverá assim proceder:\nLei nº 3.721/2021 - Pág. 2/2\nI - realizar a averiguação física, relatando por escrito as condições dos bens e classificando-os conforme o disposto no Art. 1º;\nII - realizar a avaliação dos bens considerados inservíveis;\nIII - elaborar relatório conclusivo quanto à destinação dos bens, demonstrando a conveniência sócio-econômica, relativamente à escolha de outra forma de alienação;\nIV - dar baixa do item no Patrimônio.\n§ 2º Após a realização das providências previstas no § 1º, deverá ser confeccionado edital, relacionando os bens disponíveis para doação, bem como convocando as entidades interessadas no recebimento dos bens a se cadastrarem, a fim de se dar a destinação final.\n§ 3º As entidades a que se refere o parágrafo anterior deverão ser aquelas, comprovadamente, sem fins lucrativos e que demonstrarem que darão aos bens uso e fins de interesse social, conforme disposto no Art. 1º.\n§ 4º Em havendo mais de uma entidade interessada, quando for o caso, dependendo da quantidade de bens inservíveis, os mesmos serão distribuídos entre todas, ou, quando não for possível, deverá ser utilizado como critério aquela que melhor atender aos interesses coletivos de acordo com o uso do bem.\n§ 5º A entidade a ser beneficiada deverá declarar qual a destinação que será dada ao objeto doado, de modo que o interesse público seja devidamente justificado.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Os bens arrecadados através da coleta publica, também poderão ser doados as instituições sem fins lucrativos de acordo com o que dispõe esta Lei.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º O Poder Executivo regulamentará esta Lei, no que couber.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 13 de julho de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.721, de 13 de julho de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-03720",
+   "short": "Lei 3720/2021",
+   "title": "Lei nº 3.720, de 13 de julho de 2021",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1129",
+   "first_law": "lei-2021-03720",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-07-15",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2021/1129/lei_3.720-2021.pdf",
+     "sha256": "9a4e9e9e33c07f7c356db8edf1dc4b55fd547dbf2b3505612f7a1d714383c873",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.720, DE 13 DE JULHO DE 2021.\nAutoriza o Poder Executivo Municipal a criar um Memorial em homenagem às vítimas da COVID-19 no Município de Araucária, e dá outras providências.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica o Poder Executivo Municipal autorizado a criar um Memorial em homenagem às vítimas fatais do novo coronavírus (COVID-19) no Município de Araucária.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Memorial será implantado por meio de monumento físico em local a ser definido pelo Poder Executivo, em memória e reverência a todas as vítimas fatais da COVID-19.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º São objetivos precípuos do Memorial, dentre outros:\nI - preservar a memória das vítimas fatais em decorrência da pandemia da COVID-19 no Município;\nII - prestar homenagem às pessoas que tiveram suas vidas interrompidas por consequência da doença;\nIII - registrar historicamente os óbitos e o enfrentamento à pandemia no Município;\nIV - oferecer ao povo araucariense, aos familiares e amigos das vítimas da COVID-19, um local de luto e de homenagem;\nV - homenagear os profissionais da saúde que foram acometidos pela doença ao desempenharem suas funções no enfrentamento à pandemia da COVID-19.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O Memorial conterá, no mínimo, as seguintes informações concernentes às vítimas:\nI - fotografia;\nII - nome completo;\nIII - datas de nascimento e de óbito.\nParágrafo único.\nA divulgação dos dados pessoais deverá ser autorizada pelos familiares, sem prejuízo de outros aspectos legais a serem observados.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Poderá ser criado Memorial Virtual, por meio de página oficial da Prefeitura Municipal de Araucária na Internet, com as informações descritas no art. 4º desta Lei.\nLei nº 3.720/2021 - Pág. 2/2\nParágrafo único.\nPoderá constar, sem prejuízo do disposto no artigo anterior, outras informações que se fizerem relevantes para a identificação pessoal e a preservação da memória das vítimas.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º As despesas decorrentes da execução desta Lei correrão por conta das dotações orçamentárias próprias, suplementadas, se necessário.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º O Poder Executivo regulamentará a presente Lei, no prazo de 30 (trinta) dias contados da data de sua publicação.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º Esta Lei entrará em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 13 de julho de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.720, de 13 de julho de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-03719",
+   "short": "Lei 3719/2021",
+   "title": "Lei nº 3.719, de 13 de julho de 2021",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1128",
+   "first_law": "lei-2021-03719",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-07-15",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2021/1128/lei_3.719-2021.pdf",
+     "sha256": "2504a6a26b6f0449b43e51d89183d45711f4bf4c8f7b95ce1a8641e5f360b5db",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.719, DE 13 DE JULHO DE 2021.\nAutoriza o Executivo Municipal a instituir o Teste de Acuidade Visual e Triagem Auditiva Escolar em estudantes matriculados na Rede Pública Municipal de Ensino Fundamental do Município de Araucária A CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Autoriza o Executivo Municipal a instituir no âmbito do Município de Araucária, o Teste Anual de Acuidade Visual e Triagem Auditiva para os alunos matriculados na Rede Pública Municipal de Ensino Fundamental.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Para maior compreensão deste projeto de Lei, entende-se por:\nACUIDADE VISUAL - o grau de aptidão do olho, para discriminar os detalhes espaciais, ou seja, a capacidade de perceber a forma e o contorno dos objetos. Em outras palavras, é o nível de \"nitidez\" com que o olho consegue enxergar.\nTESTE DE ACUIDADE VISUAL- conhecido como \"exame de vista\".\nTRIAGEM AUDITIVA ESCOLAR (TAE) - processo simples e rápido realizado em sala silenciosa que identifica os indivíduos com alterações na função auditiva e que, se detectada falha nessa triagem, deverão ser encaminhados para avaliação otorrinolaringológica e audiológica completa.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O Teste Anual de Acuidade Visual e Triagem Auditiva de que trata o Art. 1º desta lei, será realizado pela Rede Pública de Saúde do Município de Araucária no início de cada ano letivo mediante agendamento.\n§1º O agendamento estabelecido no caput deste artigo será realizado pela unidade de ensino que o aluno estiver devidamente matriculado de acordo com a disponibilidade de datas e horários no sistema de saúde do Município de Araucária.\n§2º A partir do diagnóstico obtido, se for o caso, o órgão de saúde responsável promoverá os encaminhamentos para tratamento das alterações cognitivas e comunicativas detectadas e comunicará à unidade educacional com as orientações necessárias.\n§3º É facultado ao aluno realizar o Teste Anual de Acuidade Visual e Triagem Auditiva com profissional de sua escolha, de forma particular e às suas expensas.\nLei nº 3.719/2021 - Pág. 2/2\n"
+      },
+      "art-0004": {
+       "label": "Art.4º",
+       "kind": "article",
+       "text": "Art.4º As despesas decorrentes da aplicação desta Lei correrão à conta das dotações orçamentárias próprias das pastas de educação e saúde.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 13 de julho de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.719, de 13 de julho de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-03718",
+   "short": "Lei 3718/2021",
+   "title": "Lei nº 3.718, de 7 de julho de 2021",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1122",
+   "first_law": "lei-2021-03718",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-07-09",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2021/1122/lei_3.718-2021.pdf",
+     "sha256": "2af7213f55142104dba28058c4a3928c32e56905cca5a8bd0aad3377e15d521c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.718, DE 07 DE JULHO DE 2021.\nDispõe a regularização de Conjuntos Habitacionais Horizontais e Habitações Unifamiliares em Série, que possuam Alvará de Construção para adequação aos termos da Lei Federal nº 13.465/2017 como Condomínios de Lotes, e dá outras providências.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Esta lei regulamenta e estabelece critérios para regularização de Conjuntos Habitacionais Horizontais e Habitações Unifamiliares em Série como Condomínios de Lotes para adequação aos termos da Lei Federal nº 13.465/2017.\n§ 1º Os Conjuntos Habitacionais Horizontais e Habitações Unifamiliares em Série de que trata o caput deste artigo são classificados como Condomínios Edilícios nos termos do Capítulo VI, da Lei Federal nº 13.465/2017.\n§ 2º Além dos critérios estabelecidos por esta Lei, deverão ser cumpridos demais dispositivos das legislações federal, estadual e municipal pertinentes.\n§ 3º São passíveis de regularização, os Conjuntos Habitacionais Horizontais e Habitações Unifamiliares em Série que tenham sido aprovados até o início da vigência da Lei Municipal de Condomínio Habitacional de Lotes Urbanos.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Os Conjuntos Habitacionais Horizontais aprovados por meio da Lei Municipal nº 2.765/2014 poderão ser adequados à Lei Federal nº 13.465/2017, quanto à sua constituição como Condomínios de Lotes.\nParágrafo único. Para os Conjuntos Habitacionais Horizontais que se enquadrem no disposto neste artigo, deverão ser analisados os parâmetros específicos dos sublotes definidos na legislação vigente no momento de sua aprovação.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º As Habitações Unifamiliares em Série, aprovadas a partir da vigência da Lei nº 2.752/2014, poderão ser adequadas à Lei Federal nº 13.465/2017, quanto à sua constituição como Condomínios de Lotes.\n§ 1º O disposto neste artigo aplica-se a todas as tipologias de Habitações Unifamiliares em Série, sejam paralelas ao alinhamento predial e/ou transversais ao alinhamento predial.\n§ 2º Para as Habitações Unifamiliares em Série que se enquadrem no disposto neste artigo, deverão ser analisados os parâmetros específicos dos sublotes definidos na legislação vigente no momento de sua aprovação.\nLei Nº 3.718/2021 - pág. 2/2\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º A adequação e a regularização dos Conjuntos Habitacionais Horizontais e de Habitações Unifamiliares em Série, aprovados anteriormente à vigência da Lei nº 2.765/2014 e nº 2.752/2014 respectivamente, nos termos dos Condomínios de Lotes estabelecidos Capítulo VIII da Lei Federal nº 13.465/2017, ficarão a critério do órgão gestor municipal de urbanismo, com base na legislação vigente e deliberações do momento de suas aprovações.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Para aprovação de Condomínio nos termos desta Lei o interessado deverá protocolar requerimento junto ao órgão gestor municipal de urbanismo.\nParágrafo único. O interessado deverá apresentar, anexa ao requerimento de que trata o caput deste artigo, a respectiva documentação que comprove o enquadramento do empreendimento para os casos estabelecidos nos arts. 2º ao 4º desta Lei.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Ao órgão gestor municipal de urbanismo compete a análise e a deliberação dos processos de regularização de Conjuntos Habitacionais Horizontais e Habitação Unifamiliar em Série.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Os Conjuntos Habitacionais Horizontais e Habitação Unifamiliar em Série, com aprovação a partir da Lei nº 2.752/2014 e que se enquadrem nos termos da presente Lei, ficarão dispensados do pagamento de taxas relativas aos serviços municipais de análise e aprovação de projetos, assim como da retificação do Alvará de Construção de substituição de projeto e do Certificado de Vistoria de Conclusão de Obra.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 07 de julho de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.718, de 7 de julho de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-03717",
+   "short": "Lei 3717/2021",
+   "title": "Lei nº 3.717, de 6 de julho de 2021",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1121",
+   "first_law": "lei-2021-03717",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-07-08",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2021/1121/lei_3.717-2021.pdf",
+     "sha256": "ceac9096c437467b2e47d938b4a400328019b3863099f5a7b03623f79ad1bacf",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.717, DE 06 DE JULHO DE 2021.\nDispõe sobre a obrigatoriedade das agências bancárias disponibilizarem agendamento para atendimento aos diretores, dirigentes das APPFs - Associações de Pais, Professores e Funcionários e APMFs - Associações de Pais, Mestres e Funcionários dos colégios, escolas e centros municipais de educação infantil do Município de Araucária, e dá outras providências.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Ficam as agências bancárias obrigadas a disponibilizarem agendamento para atendimento aos diretores que possuem poder sobre contas jurídicas das instituições estaduais e municipais, dirigentes das APPFs - Associações de Pais, Professores e Funcionários das Escolas e Centros Municipais de Educação Infantil do Município de Araucária, dirigentes das APMFs - Associações de Pais, Mestres e Funcionários nos assuntos relacionados às atribuições do cargo.\n§ 1º O agendamento de que trata o caput poderá ser feito pelo telefone, site ou aplicativo do próprio banco.\n§ 2º No caso da impossibilidade do agendamento, a agência bancária deverá disponibilizar horário exclusivo de atendimento para os diretores e dirigentes de APPF e APMF.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O descumprimento desta Lei acarretará a aplicação de multa de R$ 500,00 (quinhentos reais) por infração.\n§1º Nas reincidências as multas serão cobradas em dobro, cumulativamente.\n§ 2º Caberá ao órgão gestor municipal de Urbanismo, mediante processo próprio, notificar o banco descumpridor das disposições previstas nesta Lei e, garantida a ampla defesa e o contraditório, aplicação da multa prevista, se for o caso.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 06 de julho de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.717, de 6 de julho de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-03716",
+   "short": "Lei 3716/2021",
+   "title": "Lei nº 3.716, de 6 de julho de 2021",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1120",
+   "first_law": "lei-2021-03716",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-07-08",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2021/1120/lei_3.716-2021.pdf",
+     "sha256": "7c9472b634192405ac13064631932832d57fd21268d2b4701efc55bf77564708",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.716, DE 06 DE JULHO DE 2021.\nAltera a redação da Lei Municipal 3.297/2018, de 26/04/2018, que determina a implantação de equipamentos de segurança (sistema de áudio e vídeo) nas viaturas automotivas da Guarda Municipal de Araucária e câmeras chamadas inteligentes (microcâmeras), acopladas nas fardas dos guardas municipais, nos óculos e bonés, conforme específica.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Altera a redação do Parágrafo único do Art. 2° da Lei 3.297/2018, que terá a seguinte redação.\n\"Art. 2º ...\nParágrafo único. O controle deverá ser inviolável, não possibilitando que o guarda municipal tenha acesso antecipado aos registros, cabendo ao centro de controle aferir simultaneamente a rota dos mesmos e mantê-las na rede de dados.\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Altera a redação do Art. 4° da Lei 3.297/2018, que terá a seguinte redação:\n\"Art. 4º As imagens devem ser arquivadas por um período mínimo de 90 (noventa) dias, objetivando atender a demanda administrativa e judicial ou conforme estabelecido pelo órgão responsável pela implantação.\"\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 06 de julho de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.716, de 6 de julho de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-03715",
+   "short": "Lei 3715/2021",
+   "title": "Lei nº 3.715, de 29 de junho de 2021",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1127",
+   "first_law": "lei-2021-03715",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-07-02",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2021/1127/lei_3.715-2021.pdf",
+     "sha256": "d49d3e33498d57b86edfa1f81e56b9fba96900de51f3c3354f8ad72c34769ba8",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.715, DE 29 DE JUNHO DE 2021.\nInstitui a Semana Municipal da Mulher Agricultora, conforme especifica.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Esta Lei institui a Semana Municipal da Mulher Agricultora, a ser comemorada anualmente na semana de 15 de outubro.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A Semana Municipal da Mulher Agricultora tem como finalidade:\nI - promover debates, palestras e outros eventos acerca da importância da mulher na agricultura familiar;\nII - realizar cursos de capacitação técnica em áreas de atuação rural;\nIII - divulgar políticas públicas voltadas às mulheres;\nIV - incentivar a criação de grupos, associações ou cooperativas de trabalhadoras rurais.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O Poder Executivo poderá firmar convênios e parcerias com entidades e instituições que tratem do tema atinente aos afazeres da mulher agricultora, com o objetivo de implementar atividades, palestras e afins que deem efetividade aos eventos instituídos por esta Lei.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º A Semana Municipal da Mulher Agricultora passa a integrar o Calendário Oficial de Eventos do Município de Araucária.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 29 de junho de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.715, de 29 de junho de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-03714",
+   "short": "Lei 3714/2021",
+   "title": "Lei nº 3.714, de 29 de junho de 2021",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1126",
+   "first_law": "lei-2021-03714",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-07-02",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2021/1126/lei_3.714-2021.pdf",
+     "sha256": "b2a1bca94a4093ff2e11d447cc454757002629f6e2374a7a40e5a96641cad47d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.714, DE 29 DE JUNHO DE 2021.\nDenomina de Rua Celso Gondek logradouro público do Município de Araucária, conforme especifica.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica, por esta Lei, denominado de Celso Gondek logradouro público do Município de Araucária ainda não nominado.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 29 de junho de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.714, de 29 de junho de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-03713",
+   "short": "Lei 3713/2021",
+   "title": "Lei nº 3.713, de 29 de junho de 2021",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1125",
+   "first_law": "lei-2021-03713",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-07-02",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2021/1125/lei_3.713-2021.pdf",
+     "sha256": "25de4406ec3a341876b2847a0c196696050fb53bcc7d4cb7fd074eb01bf9c23f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.713, DE 29 DE JUNHO DE 2021.\nDenomina de Jair Arcelino dos Santos logradouro público do Município de Araucária, conforme especifica A CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica, por esta Lei, denominado de Jair Arcelino dos Santos, logradouro público do Município, ainda não nominado, em reconhecimento pelos relevantes serviços prestados à comunidade araucariense.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 29 de junho de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.713, de 29 de junho de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-03712",
+   "short": "Lei 3712/2021",
+   "title": "Lei nº 3.712, de 29 de junho de 2021",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1124",
+   "first_law": "lei-2021-03712",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-07-02",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2021/1124/lei_3.712-2021.pdf",
+     "sha256": "f9c979b2c257f18d42e51bcfbc1d7e501271731220d0f72544d8bed8420f0304",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.712, DE 29 DE JUNHO DE 2021.\nDenomina de Marcos Fernandes Rute logradouro público do Município de Araucária, conforme especifica.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica, por esta Lei, denominado de Marcos Fernandes Rute, logradouro público do Município, ainda não nominado, em reconhecimento pelos relevantes serviços prestados à comunidade araucariense.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 29 de junho de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.712, de 29 de junho de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-03711",
+   "short": "Lei 3711/2021",
+   "title": "Lei nº 3.711, de 28 de junho de 2021",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1123",
+   "first_law": "lei-2021-03711",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-07-02",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2021/1123/lei_3.711-2021.pdf",
+     "sha256": "40e95b9652bbf920c2e493da59bd2ded4ef1d5fbe4a1b6fc063eadd1dc9e3165",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.711, DE 28 DE JUNHO DE 2021.\nDenomina de Rua Tereza Joslin logradouro público do Município de Araucária, conforme especifica.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica, por esta Lei, denominado de Tereza Joslin logradouro público do Município de Araucária, ainda não nominado.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 28 de junho de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.711, de 28 de junho de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-03707",
+   "short": "Lei 3707/2021",
+   "title": "Lei nº 3.707, de 22 de junho de 2021",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1115",
+   "first_law": "lei-2021-03707",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-06-24",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2021/1115/lei_3.707-2021.pdf",
+     "sha256": "606b93ac46a147e4eee354baddecbba14f4bb571847a0cabacf96e70e7f3cbfc",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.707, DE 22 DE JUNHO DE 2021.\nInstitui o Dia Municipal do Incentivo ao Primeiro Emprego no Calendário de Comemorações Oficiais do Município de Araucária, conforme especifica.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído no Calendário de Comemorações Oficiais do Município de Araucária o Dia Municipal do Incentivo ao Primeiro Emprego, a ser celebrado anualmente no dia 24 de abril.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A instituição da referida data comemorativa tem por objetivo transmitir aos jovens orientações sobre o primeiro emprego, carteira de trabalho, noções de empreendedorismo, testes vocacionais e elaboração de currículo, dentre outras.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º No Dia Municipal do Incentivo ao Primeiro Emprego poderão ser realizadas diversas atividades que visem concretizar o objetivo descrito no artigo 2° desta Lei, como treinamentos, palestras, cursos, seminários, eventos e outras ações correlatas, com as entidades sociais envolvidas com o tema.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 22 de junho de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.707, de 22 de junho de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-03706",
+   "short": "Lei 3706/2021",
+   "title": "Lei nº 3.706, de 22 de junho de 2021",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1114",
+   "first_law": "lei-2021-03706",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-06-24",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2021/1114/lei_3.706-2021.pdf",
+     "sha256": "5a6fe660758d944f0ae3fe498ddb01b7a446ccdb1f1acf047abdc2eeb8524833",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.706, DE 22 DE JUNHO DE 2021.\nDenomina de Rua Augostinho Balbinott logradouro público do Município, conforme especifica.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Denomina de Rua Augostinho Balbinott logradouro público do Município de Araucária ainda não nominado.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 22 de junho de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.706, de 22 de junho de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-03705",
+   "short": "Lei 3705/2021",
+   "title": "Lei nº 3.705, de 16 de junho de 2021",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1113",
+   "first_law": "lei-2021-03705",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-06-17",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2021/1113/lei_3.705-2021.pdf",
+     "sha256": "b26773ebf3d63f983347ae63bd9017cd409f8bd94757a2d573be257973b4a3a9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.705, DE 16 DE JUNHO DE 2021.\nDenomina Campo de Futebol José Antônio Dobjanski, logradouro público do Município de Araucária, conforme especifica.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica, por esta Lei, denominado de José Antônio Dobjanski o Campo de Futebol localizado no Distrito de Guajuvira, Município de Araucária.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 16 de junho de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.705, de 16 de junho de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-03703",
+   "short": "Lei 3703/2021",
+   "title": "Lei nº 3.703, de 14 de junho de 2021",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1111",
+   "first_law": "lei-2021-03703",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-06-15",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2021/1111/lei_3.703-2021.pdf",
+     "sha256": "6ed021899dd329addaea63a38aee5afcc2778788df38a1e78a2ac1e39416629c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.703, DE 14 DE JUNHO DE 2021.\nAltera a redação da Lei nº 3.637, de 26 de agosto de 2020, conforme especifica.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Altera a redação do art. 2º, da Lei nº 3.637, de 26 de agosto de 2020, que passa a vigorar com a seguinte redação:\n\"Art. 2º Fica o Chefe do Poder Executivo Municipal autorizado a ceder à Caixa Econômica Federal, como garantia da operação de crédito de que trata esta lei, em caráter irrevogável e irretratável, a modo \"pro solvendo\", as quotas-partes do Fundo a que se referem os artigos 158 e 159, inciso I, alínea \"b\", ou outras que venham a substituir, nos termos do inciso IV do art.\n167, todos da Constituição Federal, em montantes necessários para o pagamento do principal e demais encargos\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 14 de junho de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.703, de 14 de junho de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-03699",
+   "short": "Lei 3699/2021",
+   "title": "Lei nº 3.699, de 7 de junho de 2021",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1104",
+   "first_law": "lei-2021-03699",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-06-08",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2021/1104/lei_3.699-2021.pdf",
+     "sha256": "7ff9fc9c97873429ee41c090f09d4286449a0122499e2fd73a2c7b17ce5eba78",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.699, DE 07 DE JUNHO DE 2021.\nAutoriza o Poder Executivo a abrir crédito adicional especial no orçamento do Município, com base em anulação parcial de dotação orçamentária, no valor de R$ 1.010.000,00 (um milhão, dez mil reais), na forma em que especifica abaixo.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O Poder Executivo Municipal fica autorizado a abrir crédito adicional especial, com base em anulação parcial, no valor de R$ 1.010.000,00 (um milhão, dez mil reais), para criação no exercício financeiro de 2021 da(s) seguinte(s) dotação(ões) orçamentária(s):\nCRÉDITO ADICIONAL ESPECIAL Secretaria Municipal de Assistência Social Unidade Orçamentária: 14.001 fundo Municipal de Assistência Social Funcional Programática:\n14.001.0008.0244.0008.2152 Atividade:Manter, Implementar e Implantar os Programas da Proteção Social Especial (Acolhimentos Institucionais, Família Acolhedora e Oficinas Sócioeducativas).\nElemento de Despesa Fonte de Recurso Valor 3350430000 - Subvenções sociais 01000 - Recursos Ordinários (Livres)-Exercício Corrente R$ 900.000,00 Secretaria Municipal de Assistência Social Unidade Orçamentária: 14.001 fundo Municipal de Assistência Social Funcional Programática:\n14.001.0008.0244.0008.2151 Atividade:Manter, Implementar e Implantar Programas da Proteção Social Básica (Renda Cidadã, Benefícios Eventuais e Oficinas Sócio educativas).\nElemento de Despesa Fonte de Recurso Valor 3350430000 - Subvenções sociais 01000 - Recursos Ordinários (Livres)-Exercício Corrente R$ 110.000,00 VALOR TOTAL DA SUPLEMENTAÇÃO: R$ 1.010.000,00\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Para dar cobertura ao(s) crédito(s) indicado(s) no artigo anterior será(ão) anulada(s) parcialmente a(s) seguinte(s) dotação(ões) especificada(s):\nANULAÇÃO DE DOTAÇÃO Secretaria Municipal de Assistência Social Unidade Orçamentária: 14.001 fundo Municipal de Assistência Social Funcional Programática:\n14.001.0008.0244.0008.2151 Atividade: Manter, Implementar e Implantar Programas da Proteção Social Básica (Renda Cidadã, Benefícios Eventuais e Oficinas Sócio educativas).\nElemento de Despesa Fonte de Recurso Valor 3390390000 - Outros serviços 01000 - Recursos Ordinários (Livres)-R$ 210.000,00 Lei nº 3.699/2021 - pág. 2/2 de terceiros - pessoa jurídica Exercício Corrente Secretaria Municipal de Assistência Social Unidade Orçamentária: 14.001 fundo Municipal de Assistência Social Funcional Programática:\n14.001.0008.0244.0008.2152 Atividade: Manter, Implementar e Implantar os Programas da Proteção Social Especial (Acolhimentos Institucionais, Família Acolhedora e Oficinas Sócioeducativas).\nElemento de Despesa Fonte de Recurso Valor 3390390000 - Outros serviços de terceiros - pessoa jurídica 01000 - Recursos Ordinários (Livres)-Exercício Corrente R$ 700.000,00 Secretaria Municipal de Assistência Social Unidade Orçamentária: 14.001 fundo Municipal de Assistência Social Funcional Programática:\n14.001.0008.0122.0008.2154 Atividade: Manter as unidades da SMAS (Órgão Gestor, Proteção Social Básica, Proteção Social Especial, Cadúnico, Casa dos Conselho Tutelar.\nElemento de Despesa Fonte de Recurso Valor 3390390000 - Outros serviços de terceiros - pessoa jurídica 01000 - Recursos Ordinários (Livres)-Exercício Corrente R$ 100.000,00 VALOR TOTAL DA ANULAÇÃO: R$ 1.010.000,00\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O crédito adicional especial, a ser aberto na conformidade desta lei, terá vigência até 31 de Dezembro de 2021.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 07 de junho de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.699, de 7 de junho de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-03696",
+   "short": "Lei 3696/2021",
+   "title": "Lei nº 3.696, de 7 de junho de 2021",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1103",
+   "first_law": "lei-2021-03696",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-06-09",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2021/1103/lei_3.696-2021.pdf",
+     "sha256": "a6db8a11b01826151b7fe7d9df9bf6bc875e2ebc2c6587ccc9ddecb64d3e4dca",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.696, DE 07 DE JUNHO DE 2021.\nAltera a redação da Lei nº 3444, de 22 de janeiro de 2019 e autoriza o município a realizar aporte de valor em conta corrente bancária específica, a título de garantia de financiamentos concedidos por instituições financeiras, em convênio ou termo de parceria com a Sociedade de Garantia de Crédito - SGC.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Insere o § 3º no art, 1º da Lei nº 3.444, de 22 de janeiro e 2019, que passa a vigorar com a seguinte redação:\n\"Art. 1º …....................\n…....................\n§ 3º Fica autorizado o Poder Executivo a realizar aporte de valor em conta-corrente bancária específica, a título de garantia de financiamentos concedidos por instituições financeiras, em conformidade com as determinações desta Lei, com valor máximo desse aporte de R$ 3.000.000,00 (Três milhões de reais).\nI - Os valores serão depositados de acordo com a disponibilidade financeira e de acordo com a quantidade de empréstimos que forem sendo realizados.\nII - Fica o poder executivo autorizado a realizar as alterações orçamentárias necessárias para o cumprimento desta lei.\nIII - Deverão ser priorizadas as micro e pequenas empresas diretamente afetadas pela crise gerada pela pandemia do coronavírus, em especial as que exercem atividades não essenciais.\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 07 de junho de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.696, de 7 de junho de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-03692",
+   "short": "Lei 3692/2021",
+   "title": "Lei nº 3.692, de 20 de maio de 2021",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1100",
+   "first_law": "lei-2021-03692",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-05-24",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2021/1100/lei_3.692-2021.pdf",
+     "sha256": "9904433e34fa5cc58c0fd07ee0036062303830aab67aa4ea8f9d826b6d9beb53",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.692, DE 20 DE MAIO DE 2021.\nReconhece a prática da atividade física, exercícios físicos e similares, como essenciais para a população em Araucária, em estabelecimentos prestadores de serviços destinados a essa finalidade, bem como em espaços públicos, conforme especifica.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica reconhecido no Município de Araucária a prática da atividade física, exercícios físicos e similares, como essenciais para a população, podendo ser realizados em estabelecimentos prestadores de serviços destinados a essa finalidade, bem como em espaços públicos.\n§ 1º A prática para qualquer atividade física de que abrange essa Lei se submeterá aos cuidados e protocolos contidos em decreto e resoluções de prevenção ao COVID-19.\n§ 2º A autorização para as atividades contidas no caput deste artigo será fornecida pela Secretaria Municipal de Saúde e com fiscalização de órgãos competentes.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Caberá ao Poder Executivo estabelecer normas sanitárias e protocolos a serem seguidos.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 20 de maio de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.692, de 20 de maio de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-03691",
+   "short": "Lei 3691/2021",
+   "title": "Lei nº 3.691, de 18 de maio de 2021",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1099",
+   "first_law": "lei-2021-03691",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-05-20",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2021/1099/lei_3.691-2021.pdf",
+     "sha256": "0f39c1dba76dbd8632902705b67370dca4506380ffb3bb5ca2be759385789544",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.691, DE 18 DE MAIO DE 2021.\nConcede o título de Cidadão Honorário do Município de Araucária ao Excelentíssimo Senhor Hissam Hussein Dehaini, conforme especifica.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica concedido o título de Cidadão Honorário do Município de Araucária ao Senhor Hissam Hussein Dehaini, em reconhecimento pelos relevantes serviços prestados à comunidade araucariense e ao incansável trabalho em prol da população, buscando a melhoria e garantia aos direitos de todos.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O título ora outorgado será entregue em Sessão Solene desta Casa de Leis em data especialmente designada para tal pela Mesa Diretora da Câmara Municipal de Araucária.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entrará em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 18 de maio de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.691, de 18 de maio de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-03690",
+   "short": "Lei 3690/2021",
+   "title": "Lei nº 3.690, de 18 de maio de 2021",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1098",
+   "first_law": "lei-2021-03690",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-05-20",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2021/1098/lei_3.690-2021.pdf",
+     "sha256": "591f20307b3fef5ea105ad8c0fb7b224796bdf68f8a9ac2cf4d7b1e2fa79b607",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.690, DE 18 DE MAIO DE 2021.\nDenomina de Carlos José Rybinski logradouro público do Município de Araucária, conforme especifica.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica, por esta Lei, denominado de Carlos José Rybinski logradouro público do Município de Araucária, ainda não nominado.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 18 de maio de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.690, de 18 de maio de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-03689",
+   "short": "Lei 3689/2021",
+   "title": "Lei nº 3.689, de 18 de maio de 2021",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1097",
+   "first_law": "lei-2021-03689",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-05-20",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2021/1097/lei_3.689-2021.pdf",
+     "sha256": "a2b286633e0512a49db981376170583c89afdcfbfd92cb7cc009502a69c2250b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.689, DE 18 DE MAIO DE 2021.\nConcede o título de Cidadão Honorário do Município de Araucária à Senhora Noemi Maria Magalhães Gotfrid, conforme especifica.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica concedido o título de Cidadão Honorário do Município de Araucária à Senhora Noemi Maria Magalhães Gotfrid, pelos relevantes serviços prestados à comunidade araucariense.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O título ora outorgado será entregue em Sessão Solene do Legislativo em data especialmente a ser designada pela Mesa Diretora da Câmara Municipal de Araucária.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entrará em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 18 de maio de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.689, de 18 de maio de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-03688",
+   "short": "Lei 3688/2021",
+   "title": "Lei nº 3.688, de 18 de maio de 2021",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1096",
+   "first_law": "lei-2021-03688",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-05-20",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2021/1096/lei_3.688-2021.pdf",
+     "sha256": "850de096ed9fd5b7318695271ba6bdc123939791572c454218bbf0b8b4a0b320",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.688, DE 18 DE MAIO DE 2021.\nConcede o título de Cidadão Honorário do Município de Araucária ao Excelentíssimo Reverendo Dom Celso Antônio Marchiori, conforme especifica.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica concedido o título de Cidadão Honorário do Município de Araucária ao Excelentíssimo Reverendo Dom Celso Antônio Marchiori, em reconhecimento pelos relevantes serviços prestados à comunidade araucariense.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O título ora outorgado será entregue em Sessão Solene desta Casa de Leis em data especialmente designada para tal pela Mesa Diretora da Câmara Municipal de Araucária.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 18 de maio de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.688, de 18 de maio de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-03687",
+   "short": "Lei 3687/2021",
+   "title": "Lei nº 3.687, de 18 de maio de 2021",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1095",
+   "first_law": "lei-2021-03687",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-05-20",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2021/1095/lei_3.687-2021.pdf",
+     "sha256": "c7810cd1e311c289bbed858dcf47a15e5ea3cfb15731b67008d44484ed76dce5",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.687, DE 18 DE MAIO DE 2021.\nDenomina de Moacir José Rybinski logradouro público do Município de Araucária, conforme especifica.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica, por esta Lei, denominado de Moacir José Rybinski logradouro público do Município de Araucária, ainda não nominado.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 18 de maio de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.687, de 18 de maio de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-03686",
+   "short": "Lei 3686/2021",
+   "title": "Lei nº 3.686, de 17 de maio de 2021",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1094",
+   "first_law": "lei-2021-03686",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-05-18",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2021/1094/lei_3.686-2021.pdf",
+     "sha256": "28f2f4974eb52ea7147a2ebe8da7c17c0e52f6507e5f63ff8f4c8fe066ee3ca7",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.686, DE 17 DE MAIO DE 2021.\nAnula parcialmente a dotação orçamentária, no valor de R$ 3.000.000,00 (três milhões de reais), na forma em que especifica abaixo.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Será(ão) anulada(s) parcialmente a(s) seguinte(s) dotação(ões) especificada(s):\nANULAÇÃO DE DOTAÇÃO Câmara Municipal de Araucária Unidade Orçamentária Câmara de Vereadores Funcional Programática:\n01.001.0001.0031.0001.1004 Atividade: Reformar e ampliar a sede da Câmara de Vereadores.\nElemento de Despesa Fonte de Recurso Valor 4490510000 - Obras e instalações 01000 - Recursos Ordinários (Livres) - Exercício Corrente R$ 3.000.000,00 VALOR TOTAL DA ANULAÇÃO: R$ 3.000.000,00\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Ficam alteradas as Leis de Diretrizes Orçamentárias do exercício de 2021 anexo I e Plano Plurianual anexo II, em valores iguais aos desta Lei, no órgão, Programa e Projetos/Atividades respectivos, nos termos do artigo 166, § 3º, inciso I da Constituição da República Federativa do Brasil.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O crédito adicional especial, a ser aberto na conformidade desta Lei, terá vigência até 31 de dezembro de 2021.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 17 de maio de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.686, de 17 de maio de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}
