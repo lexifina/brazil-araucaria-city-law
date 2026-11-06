@@ -1,0 +1,2185 @@
+{
+ "country": {
+  "code": "BR-PR-ARAUCARIA",
+  "name": "Araucária",
+  "slug": "brazil-araucaria-city",
+  "lang": "pt",
+  "tz": "America/Sao_Paulo",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Araucária (SAPL)",
+   "email": "sapl@araucaria.pr.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Araucária, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.araucaria.pr.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Araucária, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-06",
+   "licence": "Texts: Câmara Municipal de Araucária, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.araucaria.pr.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "36 acts in this part."
+  }
+ ],
+ "laws": {
+  "lei-2023-04088": {
+   "label": "Lei nº 4.088, de 13 de janeiro de 2023",
+   "title": "Declara de Utilidade Pública a Associação Apadrinhamento Canino - Acolhimento e bem-estar animal, conforme especifica.",
+   "kind": "law",
+   "enacted": "2023-01-13",
+   "published": "2023-01-17",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1529",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-04087": {
+   "label": "Lei nº 4.087, de 29 de dezembro de 2022",
+   "title": "Autoriza a criação de um complexo de referência e atendimento especializado às pessoas com Transtorno do Espectro Autista (TEA) e pessoas Síndrome de Down.",
+   "kind": "law",
+   "enacted": "2022-12-29",
+   "published": "2023-01-11",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1527",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-04086": {
+   "label": "Lei nº 4.086, de 29 de dezembro de 2022",
+   "title": "Dispõe sobre a implantação de lixeiras para coleta seletiva em todos os órgãos da Prefeitura Municipal de Araucária.",
+   "kind": "law",
+   "enacted": "2022-12-29",
+   "published": "2023-01-10",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1526",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-04084": {
+   "label": "Lei nº 4.084, de 28 de dezembro de 2022",
+   "title": "Dispõe sobre a concessão de ajuda de custo aos médicos participantes do Programa Médicos pelo Brasil, instituído pela Lei Federal nº 13.958/2019.",
+   "kind": "law",
+   "enacted": "2022-12-28",
+   "published": "2023-01-05",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1525",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-04083": {
+   "label": "Lei nº 4.083, de 28 de dezembro de 2022",
+   "title": "Transfere imóvel para a Companhia Municipal de Habitação de Araucária por doação, conforme especifica.",
+   "kind": "law",
+   "enacted": "2022-12-28",
+   "published": "2023-01-03",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1523",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-04081": {
+   "label": "Lei nº 4.081, de 26 de dezembro de 2022",
+   "title": "Dispõe sobre o Dia Municipal de conscientização do Sepse (Septicemia), e dá outras providências.",
+   "kind": "law",
+   "enacted": "2022-12-26",
+   "published": "2022-12-29",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1521",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-04080": {
+   "label": "Lei nº 4.080, de 26 de dezembro de 2022",
+   "title": "Institui a Semana Municipal de Incentivo ao Esporte Paraolímpico.",
+   "kind": "law",
+   "enacted": "2022-12-26",
+   "published": "2022-12-29",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1520",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-04079": {
+   "label": "Lei nº 4.079, de 26 de dezembro de 2022",
+   "title": "Concede o título de Cidadão Honorário do Município de Araucária à Senhora Maria das Graças dos Santos, conforme especifica.",
+   "kind": "law",
+   "enacted": "2022-12-26",
+   "published": "2022-12-29",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1519",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-04078": {
+   "label": "Lei nº 4.078, de 26 de dezembro de 2022",
+   "title": "Altera a redação da Lei n° 3.926, de 19 de julho de 2022 prorrogando a concessão de isenção do pagamento da tarifa de passageiros do Transporte Público Coletivo Integrado de Araucária/TRiAR - Araucária aos Agentes Censitários e os Recenseadores contratados pelo Instituto Brasileiro de Geografia e Estatística - IBGE para atuarem no Município de Araucária.",
+   "kind": "law",
+   "enacted": "2022-12-26",
+   "published": "2022-12-29",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1518",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-04077": {
+   "label": "Lei nº 4.077, de 23 de dezembro de 2022",
+   "title": "Dispõe sobre a criação do Dia da Troca do livro nas escolas da rede Municipal de Ensino de Araucária, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2022-12-23",
+   "published": "2022-12-29",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1517",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-04076": {
+   "label": "Lei nº 4.076, de 23 de dezembro de 2022",
+   "title": "Dispõe sobre a prestação de assistência espiritual e religiosa aos pacientes internados em estabelecimentos de saúde pública e privada do Município de Araucária.",
+   "kind": "law",
+   "enacted": "2022-12-23",
+   "published": "2022-12-29",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1516",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2022-00028": {
+   "label": "Lei Complementar nº 28, de 22 de dezembro de 2022",
+   "title": "Altera, acresce e revoga dispositivos da Lei Complementar nº 23, de 22 de outubro de 2020, que \"dispõe sobre o Código de Posturas do Município de Araucária.",
+   "kind": "law",
+   "enacted": "2022-12-22",
+   "published": "2022-12-29",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1524",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-04074": {
+   "label": "Lei nº 4.074, de 16 de dezembro de 2022",
+   "title": "Institui o dia de conscientização sobre o combate ao trabalho análogo à escravidão.",
+   "kind": "law",
+   "enacted": "2022-12-16",
+   "published": "2022-12-20",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1510",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-04072": {
+   "label": "Lei nº 4.072, de 16 de dezembro de 2022",
+   "title": "Autoriza o Executivo criar o Programa Municipal de Prevenção ao Suicídio e de Promoção do Direito ao acesso à Saúde Mental entre Jovens e Adolescentes do Município de Araucária.",
+   "kind": "law",
+   "enacted": "2022-12-16",
+   "published": "2022-12-21",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1512",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-04071": {
+   "label": "Lei nº 4.071, de 15 de dezembro de 2022",
+   "title": "Altera a redação da Lei n° 3.817, de 21 de dezembro de 2021, que institui programa de fornecimento de absorventes higiênicos para adolescentes e mulheres em situações de vulnerabilidade no Município de Araucária.",
+   "kind": "law",
+   "enacted": "2022-12-15",
+   "published": "2022-12-19",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1509",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-04067": {
+   "label": "Lei nº 4.067, de 8 de dezembro de 2022",
+   "title": "Dispõe sobre a extinção do cargo de Braçal do Quadro Geral de Servidores do Município de Araucária, previsto na Lei nº 1704, de 11 de dezembro de 2006, conforme estabelece.",
+   "kind": "law",
+   "enacted": "2022-12-08",
+   "published": "2022-12-13",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1505",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-04066": {
+   "label": "Lei nº 4.066, de 2 de dezembro de 2022",
+   "title": "Transfere imóvel, matrícula 21.832, para a Companhia Municipal de Habitação de Araucária por doação, conforme especifica.",
+   "kind": "law",
+   "enacted": "2022-12-02",
+   "published": "2022-12-05",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1501",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-04065": {
+   "label": "Lei nº 4.065, de 2 de dezembro de 2022",
+   "title": "Transfere imóveis para a Companhia Municipal de Habitação de Araucária por doação, conforme especifica.",
+   "kind": "law",
+   "enacted": "2022-12-02",
+   "published": "2022-12-06",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1536",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-04064": {
+   "label": "Lei nº 4.064, de 1 de dezembro de 2022",
+   "title": "Institui o Programa de qualificação de mão de obra feminina no âmbito do município de Araucária e dá outras providências.",
+   "kind": "law",
+   "enacted": "2022-12-01",
+   "published": "2022-12-06",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1535",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-04063": {
+   "label": "Lei nº 4.063, de 1 de dezembro de 2022",
+   "title": "Autoriza o Poder Executivo Municipal a proceder a construção de uma \"Concha Acústica\" no Município de Araucária.",
+   "kind": "law",
+   "enacted": "2022-12-01",
+   "published": "2022-12-06",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1534",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-04062": {
+   "label": "Lei nº 4.062, de 1 de dezembro de 2022",
+   "title": "Institui o \"Dia do Bombeiro Civil\" no Calendário Oficial de Eventos do Município de Araucária/ PR, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2022-12-01",
+   "published": "2022-12-06",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1533",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-04061": {
+   "label": "Lei nº 4.061, de 1 de dezembro de 2022",
+   "title": "Institui no Calendário Oficial do Município de Araucária a Campanha \"Mulher na Política\", e dá outras providências.",
+   "kind": "law",
+   "enacted": "2022-12-01",
+   "published": "2022-12-05",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1500",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-04060": {
+   "label": "Lei nº 4.060, de 30 de novembro de 2022",
+   "title": "Transfere imóveis, matrículas 18.906, 24.350 e 24.366, para a Companhia Municipal de Habitação de Araucária por doação, conforme especifica.",
+   "kind": "law",
+   "enacted": "2022-11-30",
+   "published": "2022-12-02",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1499",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-04058": {
+   "label": "Lei nº 4.058, de 29 de novembro de 2022",
+   "title": "Autoriza o Poder Executivo a abrir crédito adicional especial no orçamento do Município, com base em anulação parcial de dotação orçamentária, no valor de R$ 44.409,35 (quarenta e quatro mil, quatrocentos e nove reais e trinta e cinco centavos), na forma em que especifica abaixo.",
+   "kind": "law",
+   "enacted": "2022-11-29",
+   "published": "2022-11-30",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1495",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-04057": {
+   "label": "Lei nº 4.057, de 28 de novembro de 2022",
+   "title": "Denomina de Eurides José Túlio, logradouro público do Município de Araucária, conforme especifica.",
+   "kind": "law",
+   "enacted": "2022-11-28",
+   "published": "2022-11-30",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1494",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-04056": {
+   "label": "Lei nº 4.056, de 28 de novembro de 2022",
+   "title": "Dispõe sobre a autorização da criação do Festival da Canção Angélica Pires no âmbito do município de Araucária.",
+   "kind": "law",
+   "enacted": "2022-11-28",
+   "published": "2022-11-30",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1493",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-04055": {
+   "label": "Lei nº 4.055, de 25 de novembro de 2022",
+   "title": "Institui o Dia Municipal da Juventude Cristã no âmbito do Município de Araucária.",
+   "kind": "law",
+   "enacted": "2022-11-25",
+   "published": "2022-12-01",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1497",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-04054": {
+   "label": "Lei nº 4.054, de 25 de novembro de 2022",
+   "title": "Institui no calendário oficial do município de Araucária, a \"semana municipal de conscientização, prevenção e combate ao transtorno de ansiedade generalizada provocados no ambiente escolar\".",
+   "kind": "law",
+   "enacted": "2022-11-25",
+   "published": "2022-11-30",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1492",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-04053": {
+   "label": "Lei nº 4.053, de 25 de novembro de 2022",
+   "title": "Autoriza o Poder executivo a criar O Projeto Obra Segura nos Próprios Públicos.",
+   "kind": "law",
+   "enacted": "2022-11-25",
+   "published": "2022-12-01",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1496",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-04048": {
+   "label": "Lei nº 4.048, de 22 de novembro de 2022",
+   "title": "Institui a Política Municipal para acompanhamento integral de alunos com Dislexia,Transtorno do Déficit de Atenção com Hiperatividade (TDAH), altas habilidades ou outros transtornos de aprendizagem no âmbito do Município de Araucária.",
+   "kind": "law",
+   "enacted": "2022-11-22",
+   "published": "2022-11-24",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1491",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-04047": {
+   "label": "Lei nº 4.047, de 18 de novembro de 2022",
+   "title": "Declara de Utilidade Pública a Associação de Pais, Mestres e Funcionários (APMF) do Colégio Estadual Professora Agalvira Bittencourt Pinto, conforme especifica.",
+   "kind": "law",
+   "enacted": "2022-11-18",
+   "published": "2022-11-22",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1490",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-04046": {
+   "label": "Lei nº 4.046, de 18 de novembro de 2022",
+   "title": "Autoriza o Poder Executivo Municipal a criar no âmbito Municipal o \"Dia Municipal do Ecumenismo\" no Município de Araucária e dá outras providências.",
+   "kind": "law",
+   "enacted": "2022-11-18",
+   "published": "2022-11-22",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1489",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-04045": {
+   "label": "Lei nº 4.045, de 18 de novembro de 2022",
+   "title": "Inclui no calendário de eventos do Município, o Dia Municipal do Ciclista de Araucária/PR.",
+   "kind": "law",
+   "enacted": "2022-11-18",
+   "published": "2022-11-22",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1488",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-04044": {
+   "label": "Lei nº 4.044, de 16 de novembro de 2022",
+   "title": "Autoriza o Executivo Municipal a criar o serviço de acolhimento para adultos e grupos familiares - Abrigo Municipal.",
+   "kind": "law",
+   "enacted": "2022-11-16",
+   "published": "2022-11-21",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1482",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-04043": {
+   "label": "Lei nº 4.043, de 16 de novembro de 2022",
+   "title": "Cria a Carteira de Identificação da pessoa portadora de Neoplasia Maligna (Câncer) no âmbito do Município de Araucária e dá outras providências.",
+   "kind": "law",
+   "enacted": "2022-11-16",
+   "published": "2022-11-21",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1481",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-04042": {
+   "label": "Lei nº 4.042, de 16 de novembro de 2022",
+   "title": "Institui a Campanha de Conscientização de Combate ao Tabagismo no mês de agosto no Município de Araucária, Estado do Paraná.",
+   "kind": "law",
+   "enacted": "2022-11-16",
+   "published": "2022-11-21",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1480",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2023-04088",
+   "short": "Lei 4088/2023",
+   "title": "Lei nº 4.088, de 13 de janeiro de 2023",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1529",
+   "first_law": "lei-2023-04088",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-01-17",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2023/1529/4.088.2023.pdf",
+     "sha256": "ab4d3dc99784a9b80d39c1924a818de37e08a5f4963d0ed9215bc03fa21fcd6c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.088, DE 13 DE JANEIRO DE 2023 Declara de Utilidade Pública a Associação Apadrinhamento Canino - Acolhimento e bem-estar animal, conforme especifica.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Declara de Utilidade Pública Associação Apadrinhamento Canino - Acolhimento e Bem-estar Animal, entidade sem fins lucrativos, inscrita no CNPJ sob o nº 43.141.124/0001-08, com sede na Rua José Wilczak, s/n, Área Rural, no Município de Araucária, Estado do Paraná.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A entidade a que se refere esta Lei, salvo por motivo justo, a critério do Chefe do Poder Executivo, deverá apresentar em cada exercício, ao Prefeito, relatório circunstanciado dos serviços prestados à coletividade araucariense, no ano precedente, no setor definido pelo seu Estatuto Social.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Cessarão os efeitos da declaração de utilidade pública se a entidade:\na) deixar de apresentar o relatório dos serviços prestados à coletividade por mais de 12 (doze) meses;\nb) substituir os fins previstos nos seus estatutos sem prévio conhecimento do Executivo Municipal, cuja alteração, todavia, não poderá modificar os objetivos do Estatuto originário;\nc) alterar sua denominação dentro de 1 (um) ano e, após ocorrido o prazo, se pretender fazê-lo, deverá providenciar a averbação junto ao Cartório competente, bem como comunicar à Secretaria Municipal à qual deve prestação de contas;\nd) passar a remunerar membros de sua Diretoria pelo exercício específico de suas funções;\ne) distribuir lucros, vantagens ou bonificações a dirigentes, associados ou mantenedores, sob qualquer forma;\nf) deixar de destinar a totalidade das rendas apuradas ao atendimento de finalidades previstas nos seus estatutos.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 13 de janeiro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.088, de 13 de janeiro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-04087",
+   "short": "Lei 4087/2022",
+   "title": "Lei nº 4.087, de 29 de dezembro de 2022",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1527",
+   "first_law": "lei-2022-04087",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-01-11",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2022/1527/4.087-2022.pdf",
+     "sha256": "9cae3eeac0eb4a822d52f66fdfb0ad5b8fe4382bf14dfaabb79e522a5836b683",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.087, DE 29 DE DEZEMBRO DE 2022 Autoriza a criação de um complexo de referência e atendimento especializado às pessoas com o Transtorno do espectro autista (TEA) e pessoas Síndrome de Down em Araucária.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O Poder Executivo Municipal fica autorizado a criar o Complexo de Referência da Pessoa com TEA (Transtorno do Espectro Autista) e da pessoa com Síndrome de Down.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Complexo de Referência da Pessoa com Transtorno do Espectro Autista e da pessoa com Síndrome de Down promoverá:\nI - Atendimento psicossocial;\nII - Atendimento médico e agendamento de consultas;\nIII - Ações e programas de inclusão em modalidades esportivas;\nIV - Ações de inclusão social;\nV - Ações e programas de informação social sobre o Transtorno do Espectro Autista (TEA) e a Síndrome de Down, tendo em vista a educação, saúde e trabalho;\nVI - Ações e programas que integrem pessoas com Autismo e pessoas com Síndrome de Down em programas de educação e saúde, além dos seus familiares;\nVII - Atividades em conjunto com entidades que promovam a interação, recuperação e tratamento das pessoas com Autismo (TEA) e pessoas com Síndrome de Down;\nVIII - Atendimento fonoaudiólogo;\nIX - Pediatra;\nX - Fisioterapia;\nXI - Psicólogo.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O Complexo de Referência da Pessoa com Transtorno do Espectro autista (TEA) e Síndrome de Down, deverá:\nI - Realizar estudos e divulgar periodicamente informações e relatórios que envolvam a população a que se refere esta lei;\nII - Auxiliar, com o objetivo de facilitar a utilização dos serviços municipais existentes, por parte da população com Transtorno do Espectro Autista, bem como as pessoas com Síndrome de Down.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O Complexo de Referência da Pessoa com Transtorno do Espectro Autista e da pessoa com Síndrome de Down, poderá firmar convênio ou parceria com organizações e instituições para a realização de trabalhos e projetos de desenvolvimento Lei nº 4.087/2022 - pág. 2/2 intelectual e motor das pessoas com Transtorno do Espectro Autista (TEA) e pessoas com Síndrome de Down.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º As despesas com a execução desta Lei correrão por conta de dotações orçamentárias próprias, suplementadas se necessário.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º O Poder Executivo regulamentará essa lei.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Esta lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 29 de dezembro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.087, de 29 de dezembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-04086",
+   "short": "Lei 4086/2022",
+   "title": "Lei nº 4.086, de 29 de dezembro de 2022",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1526",
+   "first_law": "lei-2022-04086",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-01-10",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2022/1526/4.086-2022.pdf",
+     "sha256": "c959cba0ce186e39cb9e32441f586ebb0dd7874764e7e1d045e2a5175925a2b0",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.086, DE 29 DE DEZEMBRO DE 2022 Dispõe sobre a implantação de lixeiras para coleta seletiva em todos os órgãos da Prefeitura Municipal de Araucária.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Esta Lei obriga a implantação de lixeiras seletivas, em número suficiente, em todos os órgãos da administração pública municipal, para receber separadamente os materiais de descarte.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º As lixeiras devem ser seletivas e coloridas, e, obrigatoriamente devem conter o local para descarte de:\nI - Plástico;\nII - Papéis;\nIII - Metais;\nIV - Vidros.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data da sua publicação.\nPrefeitura do Município de Araucária, 29 de dezembro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.086, de 29 de dezembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-04084",
+   "short": "Lei 4084/2022",
+   "title": "Lei nº 4.084, de 28 de dezembro de 2022",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1525",
+   "first_law": "lei-2022-04084",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-01-05",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2022/1525/4.084-2022.pdf",
+     "sha256": "43decbffc38d437be3adaf7064bab5e03cc533778d4fbd29bc0f4522ae98a41c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.084, DE 28 DE DEZEMBRO DE 2022 Dispõe sobre a concessão de ajuda de custo aos médicos participantes do Programa Mé-dicos pelo Brasil, instituído pela Lei Federal nº 13.958/2019.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O Poder Executivo fica autorizado, nos termos desta Lei, a conceder ajuda de custo mensal aos médicos que participam do Programa Médicos pelo Brasil, instituído pela Lei Federal nº 13.958, de 18 de dezembro de 2019, designados a atuar no território municipal, em cumprimento a Portaria GM/MS nº 3.353, de 2 de dezembro de 2021.\nParágrafo único. Os médicos farão jus a ajuda de custo, desde que efetivamente cumpram seus deveres e compromissos assumidos junto ao Município e ao Ministério da Saúde.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A ajuda de custo mensal prevista no art. 1º desta Lei, consiste no pagamento do valor de R$1.100,00 (mil e cem reais) ao médico bolsista lotado no município do Programa Médicos pelo Brasil (PMpB).\nParágrafo único. A ajuda de custo tem característica indenizatória, não será incorporada, nem utilizada como base de incidência de outras verbas, e não é base previdenciária.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A ajuda de custo especificada no art. 2º desta Lei será concedida em pecúnia, diretamente ao profissional médico pertencente ao referido Programa e serão disponibilizados até o 5º (quinto) dia útil de cada mês de atividade do médico, a partir da data do efetivo exercício no Município.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º No caso de afastamento das atividades do Programa Médicos pelo Brasil, por qualquer motivação, o médico participante deverá comunicar à Secretaria Municipal de Saúde, que suspenderá de imediato a concessão dos benefícios previstos nesta Lei.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º As despesas orçamentárias decorrentes desta Lei correrão à conta de rubrica orçamentária própria prevista na Lei Orçamentária Anual.\nLei nº 4.084/2022 - pág. 2/2\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 28 de dezembro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.084, de 28 de dezembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-04083",
+   "short": "Lei 4083/2022",
+   "title": "Lei nº 4.083, de 28 de dezembro de 2022",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1523",
+   "first_law": "lei-2022-04083",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-01-03",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2022/1523/4.083-2022.pdf",
+     "sha256": "c33e136a527b8e6468431cf0a2aa2c820a3ccf43c51c463e446d523324b640ec",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.083, DE 28 DE DEZEMBRO DE 2022 Transfere imóvel para a Companhia Municipal de Habitação de Araucária por doação, conforme es-pecifica.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica o Poder Executivo autorizado a transferir, por doação, com a finalidade de integrar recursos para a Companhia Municipal de Habitação de Araucária, criada pela Lei Municipal n° 1.559 de 19 de abril de 2005, alterada pelas Leis Municipais n°s 1.575 de 04 de julho de 2005, 1.640 de 18 de maio de 2006 e 2.008 de 03 de julho de 2009, o lote de terreno urbano, pertencente ao patrimônio do Município de Araucária, que abaixo se especifica:\nI - O lote de terreno urbano, de forma irregular, sob denominação \"QUADRA M\", da Planta JARDIM REBECA, com a área de 788,80m² (setecentos e oitenta e oito metros e oitenta decímetros quadrados) sito no bairro CAMPINA DA BARRA, Araucária/PR, confrontando-se: pela frente em 43,40 metros para a Rua Begônia; pelo lado direito em 28,20 metros com a Rua das Papoulas; pelo lado esquerdo em 16,71 metros com o Lote 01, 14,70 metros, 0,50 metros e 10,40 metros com o Lote 02; e finalmente pelos fundos em 13,34 metros com o Lote 02, conforme matrícula n° 56.740 do Cartório de Registro de Imóveis de Araucária.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Chefe do Poder Executivo fica autorizado a desafetar o lote de terreno urbano transferido, na eventualidade de estar sujeito a destinação específica.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O imóvel aludido nesta Lei será utilizado pela Companhia Municipal de Habitação de Araucária para os fins previstos na Lei nº 1.559 de 19 de abril de 2005, alterada pelas Leis nºs 1.575 de 04 de julho de 2005, 1.640 de 18 de maio de 2006 e 2.008 de 03 de julho de 2009.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 28 de dezembro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.083, de 28 de dezembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-04081",
+   "short": "Lei 4081/2022",
+   "title": "Lei nº 4.081, de 26 de dezembro de 2022",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1521",
+   "first_law": "lei-2022-04081",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-12-29",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2022/1521/4.081-2022.pdf",
+     "sha256": "cd7365a8dad769e08a7d09cf335c60c5a43fa9872f63e783a51e03617bba2f76",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.081, DE 26 DE DEZEMBRO DE 2022 Dispõe sobre o Dia Municipal de conscientização da Sepse (Septicemia), e dá outras providências.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica Instituído no Calendário Oficial de Eventos do Município de Araucária, o Dia Municipal de conscientização da Sepse (Septicemia), a ser celebrado sempre no dia 06 do mês de Abril de cada ano.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2°",
+       "kind": "article",
+       "text": "Art. 2° O Dia da Sepse, consistirá no desenvolvimento das seguintes atividades:\nI - Promoção de ampla divulgação nos meios de comunicação, respeitado o disposto no Art. 37, § 1º, da Constituição Federal;\nII - Celebração de parcerias com universidades, sindicatos e demais entidades da sociedade civil, para a organização de debates e palestras sobre a sepse, formas de diagnóstico, combate e prevenção;\nIII - Realização de outros procedimentos úteis para a consecução dos objetivos desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º As despesas com a execução desta Lei correrão por conta de dotações orçamentárias próprias, suplementadas se necessário.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 26 de dezembro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.081, de 26 de dezembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-04080",
+   "short": "Lei 4080/2022",
+   "title": "Lei nº 4.080, de 26 de dezembro de 2022",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1520",
+   "first_law": "lei-2022-04080",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-12-29",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2022/1520/4.080-2022.pdf",
+     "sha256": "8efa1b45bbfdfc6bb7c4735df80a4462684d1f53a9d8258a65a5bfbb6af226c0",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.080, DE 26 DE DEZEMBRO DE 2022 Institui a Semana Municipal de Incentivo ao Es-porte Paraolímpico.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituída a Semana Municipal de Incentivo ao Esporte Paraolímpico, a ocorrer anualmente na penúltima semana de setembro, semana correspondente aos dias 21 e 22 de setembro, quando se comemora o dia Nacional da Luta das Pessoas com Deficiência e o dia Nacional do Atleta Paraolímpico, respectivamente.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A Semana Municipal de Incentivo ao Esporte Paraolímpico tem como objetivos:\nI - Estimular a prática de esporte por pessoas com deficiência;\nII - Sensibilizar e integrar a sociedade em seus diversos segmentos para debates relativos ao assunto;\nIII - Promover ações públicas conjuntas entre órgãos da Administração Pública Municipal, entidades voltadas ao deficiente e comunidade em geral;\nIV - Realizar atividades de divulgação e a valorização da prática do esporte por pessoas com deficiência;\nV - Incentivar o acesso e disponibilização ao esporte adaptado desde a infância, incluindo nas agendas escolares.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 26 de dezembro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.080, de 26 de dezembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-04079",
+   "short": "Lei 4079/2022",
+   "title": "Lei nº 4.079, de 26 de dezembro de 2022",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1519",
+   "first_law": "lei-2022-04079",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-12-29",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2022/1519/4.079-2022.pdf",
+     "sha256": "c2b404f5c625cbb1969176a83eb76f45ba4227f9170f2853565fbc2f6d1d3f66",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.079, DE 26 DE DEZEMBRO DE 2022 Concede o título de Cidadão Honorário do Muni-cípio de Araucária à Senhora Maria das Graças dos Santos, conforme especifica.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° Fica concedido o título de Cidadão Honorário do Município de Araucária à Senhora Maria das Graças dos Santos, em reconhecimento pelos relevantes serviços prestados à comunidade araucariense.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O título ora outorgado será entregue em Sessão Solene desta Casa de Leis em data especialmente designada para tal pela Mesa Diretora da Câmara Municipal de Araucária.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 26 de dezembro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.079, de 26 de dezembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-04078",
+   "short": "Lei 4078/2022",
+   "title": "Lei nº 4.078, de 26 de dezembro de 2022",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1518",
+   "first_law": "lei-2022-04078",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-12-29",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2022/1518/4.078-2022.pdf",
+     "sha256": "7dcae91c545487ecf12a43a7540587f29d10ab8bbd388b3fbd86652b4803f023",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.078, DE 26 DE DEZEMBRO DE 2022 Altera a redação da Lei nº 3.926, de 19 de julho de 2022 prorrogando a concessão de isenção do pagamento da tarifa de passageiros do Transpor-te Público Coletivo Integrado de Araucária / TRI-AR - Araucária aos Agentes Censitários e os Re-censeadores contratados pelo Instituto Brasileiro de Geografia e Estatística - IBGE para atuarem no Município de Araucária.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° Altera a redação dos incisos I e II do art. 1º da Lei nº 3.926, de 19 de julho de 2022, que passam a vigorar com a seguinte redação:\n\"Art. 1º ..................\nI - Agentes Censitários: entre 01/07/2022 a 31/01/2023; e\nII - Recenseadores: entre 01/07/2022 a 31/01/2023.\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 26 de dezembro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.078, de 26 de dezembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-04077",
+   "short": "Lei 4077/2022",
+   "title": "Lei nº 4.077, de 23 de dezembro de 2022",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1517",
+   "first_law": "lei-2022-04077",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-12-29",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2022/1517/4.077-2022.pdf",
+     "sha256": "b26869030d7f505314d048326a1a3ab1961dfdd41660d4672059aee3c5d40564",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.077, DE 23 DE DEZEMBRO DE 2022 Dispõe sobre a criação do \"Dia da Troca do Livro\" nas escolas da rede Municipal de Ensino de Arau-cária, e dá outras providências.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° Fica instituído o dia 23 de abril como o \"Dia da Troca de Livros\" entre os Estudantes, em todas as escolas do Município de Araucária\n"
+      },
+      "art-0002": {
+       "label": "Art. 2°",
+       "kind": "article",
+       "text": "Art. 2° Ficam autorizadas as Unidades Escolares do Município a Organizarem as trocas de livros entre seus alunos no dia 23 de abril \"Dia da Troca Livros\".\nParágrafo único. No caso do dia 23 de abril coincidir com final de semana, o Dia da Troca de Livros deverá ser antecipado para a sexta-feira anterior.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° Os livros deverão ser de literatura, gibis, paradidáticos, podendo ter variados temas e classes indicativas.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4°",
+       "kind": "article",
+       "text": "Art. 4° Todos os livros deverão ser de boa qualidade, com assuntos positivos e relevantes, sem alusão a preconceitos de qualquer espécie, além de estar em bom estado de conservação e deverão ser encaminhados às escolas com uma semana de antecedência.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5°",
+       "kind": "article",
+       "text": "Art. 5° Cada unidade escolar poderá promover trabalhos pedagógicos que abranjam todos os alunos, a fim de conscientizá-los sobre a importância da leitura e o cuidado com o manuseio dos livros e gibis.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6°",
+       "kind": "article",
+       "text": "Art. 6° Visando à boa organização, os alunos que trouxerem os livros receberão a mesma quantidade entregue na hora da troca.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7°",
+       "kind": "article",
+       "text": "Art. 7° A Secretaria Municipal da Educação fica autorizada a colaborar com o Dia da Troca de Livros, doando livros para cada unidade escolar pública municipal participante\n"
+      },
+      "art-0008": {
+       "label": "Art. 8°",
+       "kind": "article",
+       "text": "Art. 8° Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 23 de dezembro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.077, de 23 de dezembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-04076",
+   "short": "Lei 4076/2022",
+   "title": "Lei nº 4.076, de 23 de dezembro de 2022",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1516",
+   "first_law": "lei-2022-04076",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-12-29",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2022/1516/4.076-2022.pdf",
+     "sha256": "7b2d67e8e63f3cf052bb8d0a700aef868e85210bfaefa0e6403344d13110c6e4",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.076, DE 23 DE DEZEMBRO DE 2022 Dispõe sobre a prestação de assistência espiritual e religiosa aos pacientes internados em estabele-cimentos de saúde pública e privada do Município de Araucária.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Esta Lei dispõe sobre a prestação de assistência espiritual e religiosa aos pacientes internados em estabelecimentos de saúde pública e privada do Município de Araucária.\nParágrafo único. A prestação de assistência espiritual e religiosa em estabelecimentos de saúde pública ou privada, será prestada na forma do artigo 5º, inciso VII da Constituição Federal.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A assistência espiritual e religiosa em estabelecimentos de saúde pública ou privada, será prestada em respeito à liberdade de consciência, de religião e de culto.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Para os efeitos desta Lei, entende-se por assistente espiritual ou religioso, o ministro de culto ou outra pessoa idônea que tenham sido indicados por uma organização ou entidade religiosa para prestar tal assistência.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º A assistência espiritual e religiosa será prestada por solicitação do paciente ou, quando este não a possa solicitar e se presuma ser essa a sua vontade, de seus familiares, ou ainda, na falta destes, de outros cuja proximidade ao paciente seja significativa.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º A assistência espiritual e religiosa poderá ser prestada a qualquer hora, de acordo com a vontade do paciente e sem prejuízo do repouso dos demais pacientes e da prestação dos cuidados de saúde.\nParágrafo único. O indeferimento ao acesso do assistente espiritual ou religioso deve ser precedido de decisão fundamentada por escrito do médico do paciente, devidamente assinada e timbrada pela unidade hospitalar de saúde pública e privada.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Os assistentes espirituais ou religiosos deverão portar o credenciamento realizado pela organização ou entidade religiosa, acompanhado de documento de identificação com foto, identificando-se sempre que solicitado por funcionário ou paciente.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Os assistentes espirituais ou religiosos devem, no âmbito da sua atividade, respeitar a liberdade de consciência, de religião e de culto dos demais pacientes, dos profissionais de saúde, dos funcionários e voluntários dos estabelecimentos de saúde.\nLei nº 4.076/2022 - pág. 2/2\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º Os assistentes espirituais ou religiosos têm direito ao uso de hábito religioso ou de outras vestes com sinais espirituais ou religiosos identificativos.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º Os estabelecimentos de saúde públicos e privados devem disponibilizar ao público e aos seus funcionários, em local visível e de fácil acesso, uma cópia da presente Lei.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10. Esta lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 23 de dezembro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.076, de 23 de dezembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2022-00028",
+   "short": "LC 28/2022",
+   "title": "Lei Complementar nº 28, de 22 de dezembro de 2022",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1524",
+   "first_law": "lc-2022-00028",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-12-29",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2022/1524/lei_complementar_28-2022_-_com_anexos.pdf",
+     "sha256": "46730a7ed0f9958d5d43f6e8ab0d87b48082a8c8b723c426cd534210aa0c7618",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 28, DE 22 DE DEZEMBRO DE 2022 Altera, acresce e revoga dispositivos da Lei Complementar nº 23, de 22 de outubro de 2020, que \"dispõe sobre o Código de Posturas do Município de Araucária..\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O § 3º do art. 3º da Lei Complementar nº 23, de 22 de outubro de 2020, passa a vigorar com a seguinte redação:\n\"Art. 3º ..................................\n...............................…\n§ 3º A expedição de Alvará de Localização e Funcionamento, para atividades de indústria e comércio, deverá atender ao Código de Segurança Contra Incêndio e Pânico do Corpo de Bombeiros do Paraná\".\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O art. 4º da Lei Complementar nº 23, de 22 de outubro de 2020, passa a vigorar com os incisos IV a X, com a seguinte redação:\n\"Art. 4º ..................................\n...............................… ANEXO IV - Tabela de Taxas ANEXO V - Lista de Classificação de Atividades Econômicas de Baixo Risco para a Vigilância Sanitária ANEXO VI - Lista de Classificação de Atividades Econômicas de Médio Risco para a Vigilância Sanitária ANEXO VII - Lista de Classificação de Atividades Econômicas de Alto Risco para a Vigilância Sanitária ANEXO VIII - Lista de Classificação de Atividades Econômicas de Risco Condicionado para a Vigilância Sanitária ANEXO IX - Prazo de Validade da Licença Sanitária dos Estabelecimentos por Tipo de Risco para a Vigilância Sanitária\nX. ANEXO X - Modelo de Termo de Ciência e Responsabilidade\"\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O inciso V do Art. 11 da Lei Complementar n° 23, de 22 de outubro de ...............................…\nV - instalações que armazenam resíduos sólidos, inclusive os ferros-velhos, devem possuir infraestrutura ambientalmente adequada de modo a impedir a poluição ambiental, proliferação de vetores e animais peçonhentos, acúmulo de água e prover condições adequadas de higiene e limpeza\".\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O art. 12 da Lei Complementar nº 23, de 22 de outubro de 2020, passa a vigorar com a seguinte redação:\n\"Art. 12. O Alvará de Localização e Funcionamento de estabelecimentos - pessoa física ou jurídica - será expedido pelo órgão gestor municipal de finanças depois de cumpridas as disposições deste Código, do Código de Obras e Edificações, do Código Ambiental Municipal, da Lei do Zoneamento de Uso e Ocupação do Solo e procedida à juntada dos seguintes documentos:\nI - licença sanitária, quando exigida pelo órgão municipal competente;\nII - licenciamento ambiental, caso necessário;\nIII - Certificado de Licenciamento do Corpo de Bombeiros (CLCB);\nIV - Certificado de Vistoria de Conclusão de Obra - CVCO\n§ 1º Serão dispensados tanto do Alvará de Localização e Funcionamento quanto da apresentação dos documentos descritos no caput deste artigo, os estabelecimentos e/ou atividades determinados pela legislação federal.\n§ 2º Decreto Municipal poderá regulamentar a exigência de outros documentos e também a determinação dos graus de risco, conforme legislações pertinentes.\n§ 3º Na ausência do Certificado de Vistoria de Conclusão de Obra (CVCO), poderá ser apresentado o Termo de Segurança da edificação, conforme Lei nº 27/2022 (Lei de Regularização)\".\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º O art. 20 da Lei Complementar nº 23, de 22 de outubro de 2020, passa a vigorar com a seguinte redação:\n\"Art. 20 A classificação geral das atividades econômicas será definida como Baixo Risco, Médio Risco, Alto Risco e Risco Condicionado, conforme estabelecido nos Anexos V, VI, VII e VIII desta Lei.\n§ 1º Ficam sujeitas ao licenciamento sanitário as atividades econômicas classificadas como Médio Risco, Alto Risco e aquelas consideradas Risco Condicionado que, depois de respondidas as questões do Anexo VIII, forem classificadas como médio ou Alto Risco\".\n§ 2º A Classificação de risco seguirá a Resolução SESA n° 1034/2020 ou outra que venha a substituí-la\".\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Ficam incluídos os arts. 20-A, 20-B, 20-C, 20-D, 20-E, 20-F, 20-G e 20-H na Lei Complementar nº 23, de 22 de outubro de 2020, com a seguinte redação:\n\"Art. 20-A. As atividades econômicas exercidas no local e classificadas como Baixo Risco ficam dispensadas de licenciamento sanitário.\n§ 1º Para as atividades classificadas como Baixo Risco não é necessária a formalização de processo de licenciamento.\n§ 2º A dispensa de licenciamento não se aplica a atividade auxiliar albergada no estabelecimento e classificada como médio ou alto risco sanitário.\n§ 3º A dispensa de licenciamento sanitário não isenta o estabelecimento de ser fiscalizado pelos órgãos de controle quando apresente situação de risco à saúde pública.\n"
+      },
+      "art-0020-b": {
+       "label": "Art. 20-B",
+       "kind": "article",
+       "text": "Art. 20-B. O estabelecimento que exerça atividade econômica classificada como Médio Risco fica dispensado de inspeção sanitária e análise documental prévias para o licenciamento da atividade, sendo-lhe concedida Licença Sanitária Simplificada, após a apresentação das informações exigidas no ato do requerimento da referida licença\n§ 1° É de inteira responsabilidade do representante legal do estabelecimento o reconhecimento formal do cumprimento dos requisitos exigidos para o exercício da atividade de Médio Risco, mediante assinatura do Termo de Ciência e Responsabilidade, conforme Anexo X desta Lei.\n§ 2º Para as atividades de Médio Risco, a inspeção sanitária, análise documental e/ou demais ações de pós-mercado ocorrerão posteriormente à emissão da Licença Sanitária Simplificada.\n§ 3º A concessão da Licença Sanitária Simplificada não isenta o estabelecimento de atender integralmente a legislação vigente aplicável à atividade desenvolvida, sendo passível de fiscalização, a qualquer tempo, pelos órgãos de controle, sujeito ainda às medidas administrativas e sanções previstas na legislação.\n"
+      },
+      "art-0020-c": {
+       "label": "Art. 20-C",
+       "kind": "article",
+       "text": "Art. 20-C. O licenciamento sanitário de estabelecimento cuja atividade econômica exercida no local seja classificada como Alto Risco fica condicionado à inspeção sanitária e/ou análise documental pr;évias.\n"
+      },
+      "art-0020-d": {
+       "label": "Art. 20-D",
+       "kind": "article",
+       "text": "Art. 20-D. O estabelecimento que exerça atividade econômica definida como Risco Condicionado terá o grau de risco sanitário classificado em Baixo, Médio ou Alto, após respostas às perguntas do Anexo VIII desta Lei.\n§ 1º Definidos o risco sanitário e a classificação da atividade econômica, o processo de licenciamento seguirá os trâmites previstos de acordo com o grau de risco identificado.\n§ 2º Atividades econômicas não exercidas no local para o qual se requer a licença sanitária devem ser claramente informadas no requerimento de licenciamento e não serão consideradas para a definição do grau de risco sanitário, nem serão objetos do licenciamento.\n§ 3º A omissão ou incorreção de informação da atividade econômica ou ausência de documento exigido para o licenciamento implicará na suspensão do processo, por meio de despacho fundamentado, até que o interessado regularize a(s) pendência(s) para a continuidade do licenciamento.\n§ 4º O requerente terá no máximo 30 (trinta) dias corridos, contados da data da suspensão mencionada no § 3º, para se manifestar sobre as omissões e/ou incorreções verificadas no processo de requerimento de licença sanitária e, ao final desse prazo, caso não supra a(s) pendência(s), terá sua solicitação indeferida.\n"
+      },
+      "art-0020-e": {
+       "label": "Art. 20-E",
+       "kind": "article",
+       "text": "Art. 20-E. O processo de concessão de Licença Sanitária para estabelecimentos que exercem atividades de riscos variados observará o CNAE de maior risco sanitário.\n"
+      },
+      "art-0020-f": {
+       "label": "Art 20-F",
+       "kind": "article",
+       "text": "Art 20-F. As atividades que fizerem uso de radiação ionizante ficam obrigadas a submeter o projeto de blindagem para aprovação do órgão competente.\n"
+      },
+      "art-0020-g": {
+       "label": "Art. 20-G",
+       "kind": "article",
+       "text": "Art. 20-G. Ações de pós-mercado serão estabelecidas, independentemente do grau de risco do estabelecimento, podendo incluir inspeções programadas, monitoramento e investigação de notificações de eventos adversos e queixas técnicas, surtos, intoxicações ou contaminações, levantamento e gestão de informação, atendimento de denúncias, coletas de amostras para análise laboratorial, dentre outras.\n"
+      },
+      "art-0020-h": {
+       "label": "Art. 20-H",
+       "kind": "article",
+       "text": "Art. 20-H. Excetuam-se do disposto no § 2º, Art. 20-D, as atividades desenvolvidas por empresas importadoras e/ou distribuidoras de medicamentos, insumos farmacêuticos, de produtos para saúde, cosméticos, perfumes, produtos de higiene pessoal e saneantes, que atuem com terceirização total ou parcial de armazenamento, consoante Norma Técnica aprovada pela Resolução SESA nº 260, de 07 de maio de 2018, ou outra que venha a substituí-la.\nParágrafo único. Empresas com as características mencionadas no caput podem receber a licença sanitária para o CNPJ da matriz ou da unidade que detém a Autorização de Funcionamento de Empresa deferida pela Agência Nacional de Vigilância Sanitária (ANVISA), desde que atendidos os requisitos estabelecidos na Resolução SESA nº 260, de 07 de maio de 2018, ou outra que venha a substituí-la\".\nArt. 7º O caput do art. 22 da Lei Complementar nº 23, de 22 de outubro de 2020, passa a vigorar com a seguinte redação:\n\"Art. 22 O prazo de validade da Licença Sanitária será estabelecido de acordo com a classificação do grau de risco sanitário associado à atividade econômica desenvolvida pelo estabelecimento de interesse da saúde\".\nArt. 8º Fica incluído o parágrafo único ao art. 22 da Lei Complementar nº 23, de 22 de outubro de 2020, com a seguinte redação:\n\"Art. 22. ...................................\n...............................…\nParágrafo único. O prazo de validade da Licença Sanitária dos estabelecimentos está definido no anexo IX desta Lei\".\nArt. 9º O art. 38 da Lei Complementar nº 23, de 22 de outubro de 2020, passa a vigorar com a seguinte redação:\n\"Art. 38. São considerados divertimento público ou evento, para os efeitos deste Código, todo exercício temporário de atividade econômica, cultural, de entretenimento, de lazer, esportiva, recreativa, musical, artística, acadêmica, técnico-científica, expositiva, cívica, comemorativa, social, religiosa ou política, com fins lucrativos ou não, com ou sem a utilização de estruturas temporárias, que gere, em maior ou menor grau:\nI - concentração ou afluência significativa de público em áreas abertas ou fechadas, particulares ou públicas;\nII - intervenção relevante em logradouro público, parque, espaço não edificado ou espaço edificado\".\nArt. 10. Ficam incluídos os arts. 38-A e 38-B, na Lei Complementar nº 23, de 22 de outubro de 2020, com a seguinte redação:\n\"Art. 38-A Ficam dispensados da obtenção de Alvará de Eventos Temporários:\nI - eventos realizados em espaços previamente licenciados e destinados a um dos fins estabelecidos no art. 38, que possuam capacidade de público atendida e não ultrapassada;\nII - manifestações decorrentes da liberdade de reunião, nos termos do inciso XVI do art. 5º da Constituição Federal;\nIII - sessões fotográficas e filmagens, como de novelas, filmes e comerciais;\nIV - festas de inauguração ou reinauguração de estabelecimento, desde que restritas aos limites do próprio espaço;\nV - festas não comerciais em espaços próprios;\nVI - festas juninas, quermesses e congêneres restritas aos limites do próprio espaço;\nVII - jogos de futebol realizados em estádios destinados a esse fim, obedecidas as disposições contidas no Estatuto de Defesa do Torcedor - Lei Federal nº 10.671, de 15 de maio de 2003;\nVIII - jogos, individuais ou coletivos, realizados em espaços esportivos;\nIX - eventos esportivos realizados nas dependências de clubes sociais legalmente constituídos e/ou por estes promovidos, desde que restritos aos limites do próprio espaço;\nX - eventos científicos, culturais, empresariais ou acadêmicos, palestras, seminários ou eventos de natureza familiar, quando realizados em espaços próprios.\nParágrafo único. Será necessária a obtenção de alvará para eventos realizados no interior de edificação ou estabelecimento particular quando o evento for realizado em local com licenciamento permanente diverso do constante do Alvará de Localização e Funcionamento ou não se aplicando o disposto no caput e inciso I deste artigo.\n"
+      },
+      "art-0038-b": {
+       "label": "Art. 38-B",
+       "kind": "article",
+       "text": "Art. 38-B. Para fins de melhor organização dos serviços públicos inerentes à realização de eventos, é obrigatória a comunicação prévia ao órgão municipal de finanças de toda e qualquer realização de eventos, independentemente de possuírem alvará, exceto festas não comerciais em residências\".\nArt. 11. Fica incluído o inciso IV no art. 39 da Lei Complementar nº 23, de 22 de ...............................…\nIV - Mínima dimensão: são os eventos que possuem público limitado a 200 (duzentas) pessoas e que estão dispensados do Alvará de Eventos Temporários, desde que não haja controle de acesso, barreiras que impeçam o trânsito livre de pessoas e público\".\nArt. 12. Fica incluído o art. 39-A na Lei Complementar nº 23, de 22 de outubro de 2020, com a seguinte redação:\n\"Art. 39-A. O interessado em obter o Alvará de Eventos Temporários formalizará o pedido ao órgão municipal de finanças, preenchendo o requerimento, a ser acompanhado das declarações e dos documentos exigidos e do comprovante de pagamento da taxa correspondente, conforme estabelecido em decreto regulamentador.\n§ 1º A solicitação deverá ser feita no prazo máximo de 30 (trinta) dias anteriores à realização do evento.\n§ 2º Em caso de deferimento, o alvará será expedido pelo órgão municipal de finanças.\n§ 3º O alvará terá validade de até 30 (trinta) dias, podendo ser renovado por iguais períodos.\n§ 4º O alvará deverá ser mantido em local de fácil acesso e em bom estado de conservação\".\n\"Art. 46. O Alvará de Eventos Temporários será expedido após o lançamento dos tributos municipais devidos, relacionados ao evento, previstos no Decreto de Preços Públicos, Taxas e Penalidades do Exercício, da pessoa física ou jurídica solicitante\".\nArt. 14. Acresce o § 1º e § 2º no art. 48 da Lei Complementar nº 23, de 22 de outubro de 2020, que passa a vigorar com a seguinte redação:\n\"Art. 48....................................\n...............................…\n§ 1º Caso as vias, onde será realizado o evento, façam parte do itinerário de linhas de transporte coletivo, os órgãos competentes deverão ser informados, devendo ser previamente apresentadas aos mesmos as informações descritas no caput do artigo e observado o prazo mínimo de 30 (trinta) dias.\n§ 2º A emissão do Alvará de Eventos de que trata este artigo ficará condicionada à autorização para realização do evento emitida:\na) pelo órgão municipal de trânsito;\nb) pelos órgãos de transporte coletivo, se couber\".\n\"Art. 58. A Comissão de Avaliação de Eventos é um órgão de caráter consultivo e deliberativo em matérias relacionadas à realização de eventos no Município de Araucária, com sua estrutura administrativa vinculada ao órgão gestor municipal de governo\".\nArt. 16. O § 2º do art. 70 da Lei Complementar nº 23, de 22 de outubro de 2020, passa a vigorar com a seguinte redação:\n\"Art. 70....................................\n...............................…\n§ 2º A destinação de qualquer animal não mais desejado por seus proprietários ou mantenedores é de inteira responsabilidade desses\".\nArt. 17. O § 2º do art. 72 da Lei Complementar nº 23, de 22 de outubro de 2020, passa a vigorar com a seguinte redação:\n\"Art. 72....................................\n§ 2º Os atos danosos cometidos pelos animais são de inteira responsabilidade de seus proprietários ou mantenedores\".\nArt. 18. O § 1º do art. 73 da Lei Complementar nº 23, de 22 de outubro de 2020, passa a vigorar com a seguinte redação:\n\"Art. 73…\n§1º Serão mantenedores do animal comunitário os membros da comunidade que com ele tenham estabelecido vínculo de afeto e dependência recíproca, e que para tal fim se disponham voluntariamente a providenciar os cuidados básicos do animal, tais como abrigo e fornecimento de alimentação e água fresca\".\nArt. 19. Fica incluído o § 3º ao art. 74 da Lei Complementar nº 23, de 22 de \"Art. 74....................................\n§ 3º O disposto no caput deste artigo não se aplica a animais de grande porte, exceto quando se enquadrar no disposto no art. 85, incisos I e II desta Lei Complementar\".\nArt. 20. Fica incluído o § 4º no art. 76 da Lei Complementar nº 23, de 22 de \"Art. 76....................................\n§ 4º Deverão ser microchipados outros animais domésticos a critério de programas e campanhas municipais\".\n\"Art. 77. Em caso de morte do animal sob a guarda do proprietário, cabe a este a disposição adequada do cadáver de forma a não oferecer incômodo ou risco à saúde pública\".\n\"Art. 78. Os cadáveres de animais sem identificação do proprietário, encontrados na área urbana do Município, serão recolhidos pelo órgão gestor municipal de meio ambiente que providenciará destino final adequado\".\nArt. 23. O inciso I, do § 4º, do art. 79 da Lei Complementar nº 23, de 22 de outubro de 2020, passa a vigorar com a seguinte redação:\n\"Art. 79....................................\n§ 4º...................................\nI - o benefício poderá ser em ração para alimentação dos animais resgatados\".\n\"Art. 80. A Prefeitura do Município de Araucária poderá dispor de estruturas, instalações próprias e servidores de seu quadro para atendimento clínico de animais para proprietários que comprovarem baixa renda e/ou firmar contrato e/ou parceria com clínica, hospitais veterinários, universidades e unidades móveis para atendimento clínico\".\nArt. 25. Fica alterado o § 1º do art. 83 da Lei Complementar nº 23, de 22 de outubro de 2020, e acresce as alíneas \"a\", \"b\" e \"c\", com a seguinte redação:\n§ 1º Os animais destinados à adoção devem possuir os seguintes documentos assinados por médico veterinário:\na) atestado sanitário emitido até 5 (cinco) dias antes do evento;\nb) comprovante de controle de parasitos; e\nc) esquema atualizado de vacinação, conforme faixa etária\".\nArt. 26. Ficam incluídos os §§ 3º e 4º no art. 83 da Lei Complementar nº 23, de 22 de outubro de 2020, com a seguinte redação:\n§ 3º Os animais destinados à adoção deverão ser microchipados.\n§ 4º O médico veterinário responsável técnico pelo evento deverá estar presente neste\".\nArt. 27. O inciso IV do art. 85 da Lei Complementar nº 23, de 22 de outubro de\nIV - exposições e campeonatos de aves de estimação e/ou ornamentação, desde que atendidos os critérios do respectivo setor regulador competente, e que sejam garantidos os direitos de bem-estar dos animais\".\nArt. 28. Os parágrafos 2º e 4º do art. 87 da Lei Complementar nº 23, de 22 de outubro de 2020, passam a vigorar com a seguinte redação:\n§ 2º Os locais de criação de animais com finalidade comercial só serão permitidos na Macrozona Rural onde deverão ser implementadas e mantidas as normas constantes em regulamentação e legislação específica.\n(…)\n§ 4º A comercialização de animais vivos só poderá ser realizada por criadores, regularmente estabelecidos no Município, detentores do devido Alvará de Localização e Funcionamento, Laudo de Bem-Estar Animal, Responsável Técnico e registrados nos demais órgãos competentes\".\nArt. 29. O art. 88 da Lei Complementar nº 23, de 22 de outubro de 2020, passa a vigorar com a seguinte redação:\n\"Art. 88. As atividades de comercialização ou prestação de serviços de qualquer natureza, realizadas em vias ou logradouros públicos, parques e praças públicas, dependem de autorização dos órgãos competentes da Prefeitura Municipal de Araucária.\n§ 1º As atividades mencionadas no caput deste artigo classificam-se em:\nI - fixas (ou pontos fixos) - aquelas destinadas ao comércio e prestação de serviços, cujas características estruturais das instalações são fixas, como:\na) bancas de jornal, floricultura, bicicletário ou afins;\nb) quiosques para venda de lanches ou afins;\nc) quiosques para locação de equipamentos;\nd) deques e terraços em parques ou praças públicas.\nII - móveis circulantes motorizados - aquelas que utilizam veículos motorizados destinados ao comércio ou prestação de serviços cujas instalações se desloquem pelo espaço urbano, podendo ter local estabelecido de parada, porém sem nenhuma fixação, senão pelo tempo estritamente necessário ao ato da venda;\nIII - móveis circulantes - aquelas que não utilizam veículos, a não ser pequenos e não motorizados, ou atividades destinados ao comércio ou prestação de serviços cujas instalações se desloquem pelo espaço urbano, não podendo ter local estabelecido de parada, tampouco de fixação, senão pelo tempo estritamente necessário ao ato da venda, sendo conhecida como comércio ambulante, vedada a instalação de mesas, cadeiras ou assemelhados;\nIV - móveis de ponto definido - aquelas destinadas ao comércio ou prestação de serviços, cujas características estruturais das instalações ofereçam condições de deslocamento todos os dias, ao final de suas atividades devendo ocupar sempre o mesmo ponto no logradouro público;\nV - atividades temporárias - como feiras municipais e demais ocupações itinerantes em áreas públicas com fins lucrativos.\n§ 2º A autorização é expedida mediante alvará, licença, permissão ou concessão e, independentemente do prazo de validade, pode ser revogada, cassada ou não prorrogada, em caso de descumprimento do fim declarado pelo autorizatário, ou no caso de interesse público, desde que as decisões sejam motivadas.\n§ 3º A revogação, a cassação ou a não prorrogação da autorização não enseja indenização do autorizado pelo Município, salvo os autorizatários estruturalmente fixos, de pontos definidos, previamente licitados, quando decorrido o prazo do ato de concessão.\n§ 4º As pessoas físicas ou jurídicas, microempreendedores individuais, microempresas ou empresas de pequeno porte que exercem os serviços de que trata este artigo, são denominados autorizatários, no caso do inciso I, do §1º deste artigo, licenciados no caso dos incisos II, III e IV, e autorizatário por prazo determinado no caso do inciso V.\n§ 5º Os autorizatários sujeitam-se ao pagamento pela ocupação em parques, praças e vias públicas.\n§ 6º Os licenciados sujeitam-se ao pagamento pelo exercício de atividade eventual ou ambulante, conforme determinação do Código Tributário do Município.\n§ 7º O exercício de atividades móveis circulantes deve ser submetido, previamente, à autorização do órgão gestor municipal de finanças.\n§ 8º O exercício de atividades móveis com ponto definido deve ser submetido, previamente, à autorização dos setores competentes da Prefeitura.\n§ 9º A instalação de atividades fixas e móveis de ponto definido deverão ser previamente definidas pelo Município, obedecidas as disposições legais e urbanísticas e a disponibilização de pontos às atividades fixas se dará mediante processo licitatório, nos termos da Lei Federal nº 8.666 de 21 de junho de 1993, e suas atualizações, cujos procedimentos devem ser previstos em regulamento.\n§ 10 É proibida a autorização das atividades classificadas como fixas e móveis de ponto definido para o mesmo autorizatário, parente em linha reta ou colateral até o 3º (terceiro) grau, no mesmo logradouro público, mesmo que seja referente à venda de outras mercadorias.\n§ 11 É proibido o exercício das atividades descritas no caput deste artigo, fora dos horários e locais demarcados estabelecidos em legislação específica.\n§ 12 Poderão ser incluídas novas atividades de venda a varejo e prestação de serviços por legislação específica.\n§ 13 Os produtos e serviços referidos no caput deste artigo deverão atender às normas de higiene e outras pertinentes\".\n\"Art. 91. A localização e implantação das atividades fixas ou móveis de ponto definido ou feiras será previamente definida pela Prefeitura, através dos órgãos competentes, devendo obedecer às seguintes exigências mínimas:\"\nArt. 31. Os incisos I, II, IV, VI e VII do art. 91 da Lei Complementar nº 23, de 22 de outubro de 2020, passam a vigorar com a seguinte redação:\nI - as atividades fixas deverão ser implantadas exclusivamente em parques e praças públicas;\nII - foodtrucks e trailers deverão estar localizados em vagas de estacionamento público ou áreas previamente autorizadas para esta finalidade;\n...................................\nIV - não ocupar calçadões, vias exclusivas de pedestres, locais destinados a carga e descarga, ponto de ônibus, táxi e mototáxi, locais de entrada e saída de veículos,logradouros definidos para estacionamento rotativo no horário de funcionamento, ou sobre poços de visita de redes de serviços públicos, rotatórias, trevos, canteiros centrais de vias ou em desacordo com o Código de Trânsito Brasileiro;\n...................................\nVI - as atividades móveis circulantes não poderão ocupar, nem comercializar mercadorias no interior de Terminais Urbanos ou Interurbanos de Transporte, de Mercados Municipais, de Cemitérios, órgãos municipais, feiras e eventos descritos neste Código, nos locais para os quais foram concedidas autorizações de pontos fixos e de ponto definido por concessão;\nVII - não ocupar parte do logradouro situado defronte às portas de entradas e vitrines de edificações comerciais e de serviços em funcionamento;\"\nArt. 32. Fica incluído o inciso VIII ao art. 91 da Lei Complementar nº 23, de 22 de\nVIII - não ocupar parte do logradouro defronte a imóveis tombados e unidades de interesse de preservação (UIP)\".\n\"Art. 98. As feiras livres têm por finalidade a exposição e venda de mercadorias no varejo, sejam elas alimentícias ou não, em local público\".\nArt. 34. Fica incluído o art. 110-A na Lei Complementar nº 23, de 22 de outubro de 2020, com a seguinte redação:\n\"Art. 110-A. A Secretaria Municipal de Agricultura e Abastecimento é responsável pela promoção e viabilização das feiras livres\".\nArt. 35. O inciso IV do art. 124 da Lei Complementar nº 23, de 22 de outubro de\nIV - eutanásia, para os casos enquadrados nos termos da Lei Federal nº 14.228/2021 ou outra que venha a substituí-la\".\nArt. 36. Ficam incluídos os arts. 127-A, 127-B, 127-C, 127-D e 127-E na Lei Complementar nº 23, de 22 de outubro de 2020, com a seguinte redação:\n\"Art. 127-A. As taxas de Vigilância Sanitária são classificadas conforme o grau de complexidade, sendo Baixo Risco, Médio Risco e Alto Risco e área total do estabelecimento, conforme estabelecido no Anexo IV.\nI -Os valores das taxas de: Licenciamento Sanitário e Análise e Aprovação de Projeto Arquitetônico serão calculados conforme área total do estabelecimento e pela complexidade da análise da atividade econômica de maior risco para a Vigilância Sanitária, independente das mesmas serem atividade principal ou secundária; e os valores das taxas de: Certificado de Vistoria de Veículos, Plano de Gerenciamento de Resíduos de Serviços de Saúde (PGRSS), Ingresso e Baixa de Responsável Técnico (RT) e edital para Retinóides/ Misoprostol serão determinados no quadro 3 do anexo IV.\nII - Para fins da emissão da Dispensa de Licenciamento Sanitário, será cobrada a taxa de serviço de expediente, cujo valor corresponde à taxa de emissão de Alvará de Localização e Funcionamento.\nIII - O valor das taxas de Vigilância Sanitária, para fins de emissão dos documentos constantes nesta Lei, será atualizado anualmente pelo órgão gestor municipal de finanças, através de ato específico do Executivo Municipal, cujo preço público passará a vigorar no exercício anual seguinte.\n"
+      },
+      "art-0127-b": {
+       "label": "Art. 127-B",
+       "kind": "article",
+       "text": "Art. 127-B. Todos os estabelecimentos já instalados e em funcionamento no Município de Araucária, anteriores a esta Lei, que exerçam alguma das atividades econômicas de interesse à saúde, relacionadas nos Anexo VI, VII e VIII deverão requerer o licenciamento sanitário junto à Vigilância Sanitária Municipal, mediante protocolo e pagamento de taxas conforme estabelecido nesta Lei e no Código Tributário Municipal, ou outra que venha a substituí-las.\nParágrafo único. Os estabelecimentos que exerçam as atividades econômicas de interesse à saúde, relacionadas no Anexo V desta Lei, classificados como ISENTOS/Baixo Risco, poderão requerer a Declaração de Dispensa de Licenciamento Sanitário, junto à Vigilância Sanitária Municipal, mediante protocolo e pagamento de taxa de expediente.\n"
+      },
+      "art-0127-c": {
+       "label": "Art. 127-C",
+       "kind": "article",
+       "text": "Art. 127-C. A autoridade sanitária, no desempenho de suas atribuições legais, terá livre acesso, em qualquer dia e hora, atendidas as formalidades legais, em estabelecimentos, ambientes e serviços de interesse direto ou indireto à saúde, visando fiscalização e aplicação de medidas de controle sanitário.\n"
+      },
+      "art-0127-d": {
+       "label": "Art. 127-D",
+       "kind": "article",
+       "text": "Art. 127-D. As atividades econômicas criadas após a publicação desta Lei serão tratadas como de Alto Risco até a definição do grau de risco pelo órgão de Vigilância Sanitária a ser regulamentado por Decreto.\n"
+      },
+      "art-0127-e": {
+       "label": "Art. 127-E",
+       "kind": "article",
+       "text": "Art. 127-E. Atividades auxiliares albergadas em um estabelecimento e sujeitas ao licenciamento sanitário devem ser informadas no requerimento de Licença Sanitária.\nParágrafo único: A classificação de grau de risco de atividade auxiliar de saúde ou de interesse a saúde se dará conforme o disposto na Resolução SESA nº 1034/2020 ou outra que venha a substituí-la\".\nArt. 37. Fica incluído o art. 129-A na Lei Complementar nº 23, de 22 de outubro de 2020, com a seguinte redação:\n\"Art. 129-A As chaminés, exaustores e dutos de estabelecimentos comerciais, industriais e de prestadores de serviços de qualquer natureza deverão possuir altura mínima de 01 m (um metro) acima da parte mais alta da cobertura.\n§ 1° Os exaustores e dutos deverão ser implantados a no mínimo 1,5 m (um metro e cinquenta centímetros) das divisas laterais e fundo.\n§ 2° Nos casos em que a fumaça, fuligem ou outros resíduos causarem incômodo à vizinhança o proprietário deverá implantar medidas para mitigar o problema.\n§ 3° As chaminés deverão ser dotadas de equipamentos antipoluentes ou trocadas por aparelhos que produzam idêntico efeito e substituídas sempre que for necessário\".\nArt. 38. Os §§ 1º e 2º do art. 131 da Lei Complementar nº 23, de 22 de outubro de 2020, passam a vigorar com a seguinte redação:\n§ 1° Aos proprietários de terrenos, nas condições previstas neste artigo, será concedido o prazo de 30 (trinta) dias, a partir do recebimento da Notificação Preliminar ou da publicação de edital no Diário Oficial do Município, para que procedam à sua limpeza e, quando for o caso, à remoção dos resíduos neles depositados.\n§ 2º Expirado o prazo, o órgão gestor municipal de meio ambiente deverá prover ou terceirizar, mediante licitação, o serviço de roçada e remoção de resíduos, exigindo do proprietário:\n...................................\n.........................….\".\nArt. 39. O parágrafo 5º do art. 137 da Lei Complementar nº 23, de 22 de outubro de 2020, passa a vigorar com a seguinte redação:\n§ 5° Em caso de reincidência das infrações dispostas neste artigo, no período de até 1 (um) ano, será lavrado auto de infração e respectiva multa, dispensado nova notificação preliminar.\"\nArt. 40. Fica incluído o art. 165-A na Lei Complementar nº 23, de 22 de outubro de 2020, com a seguinte redação:\n\"Art. 165-A Os proprietários de terrenos marginais às estradas rurais municipais são obrigados a manter uma faixa de vegetação de no mínimo 2 (dois) metros ao longo das estradas para evitar o carreamento de solo para as mesmas, sendo que nos terrenos ao longo das estradas com maior declividade, a faixa exigida poderá ser maior para evitar o carreamento de solo para a estrada.\nParágrafo único. A faixa de vegetação mencionada no caput deste artigo deverá ser composta de vegetação rasteira e/ou arbustiva, de modo a não prejudicar a visibilidade.\"\nArt. 41. O § 2º do art. 187 da Lei Complementar nº 23, de 22 de outubro de\n§ 2º A taxa de publicidade deverá ser paga uma única vez no ato de implantação da publicidade\".\nArt. 42. Fica incluído o art. 188-A na Lei Complementar nº 23, de 22 de outubro de 2020, com a seguinte redação:\n\"Art. 188-A A publicidade em imóveis tombados, em unidades de interesse de preservação ou em imóveis abarcados pelo cone de atingimento e sombreamento deverão atender o disposto na Lei Municipal nº 2970/2016, Lei da Política Municipal do Patrimônio Cultural, e demais regulamentações pertinentes.\"\nArt. 43. Fica incluído o § 4º no art. 190 da Lei Complementar nº 23, de 22 de\n§ 4° Fica dispensado o pagamento de taxa para as publicidades de estabelecimentos localizados no próprio imóvel\".\nArt. 44. Fica incluído o parágrafo único no art. 210 na Lei Complementar nº 23, de 22 de outubro de 2020, com a seguinte redação:\nParágrafo único. Será proibido o sepultamento e interditado o cemitério quando as condições higiênicas, sanitárias e ambientais forem inadequadas e/ou quando ocorrer saturação dos terrenos, obstadas suas reutilizações\".\nArt. 45. Fica incluído o parágrafo único no art. 240 na Lei Complementar nº 23, de 22 de outubro de 2020, com a seguinte redação:\nParágrafo único. Quando se tratar de jazigos históricos tombados, o órgão administrativo dos cemitérios solicitará previamente a análise e aprovação do Conselho Municipal do Patrimônio Cultural - COMPAC\".\nArt. 46. Fica renomeado na Lei Complementar nº 23, de 22 de outubro de 2020, o Capítulo IV do Título XI, agrupando os artigos 265, 266 e 267, que passa a vigorar com a seguinte redação:\n\"CAPÍTULO IV - DOS CEMITÉRIOS, CREMATÓRIOS E INCINERADORES DE ANIMAIS\n"
+      },
+      "art-0265": {
+       "label": "Art. 265",
+       "kind": "article",
+       "text": "Art. 265...................................\n"
+      },
+      "art-0266": {
+       "label": "Art. 266",
+       "kind": "article",
+       "text": "Art. 266...................................\n"
+      },
+      "art-0267": {
+       "label": "Art. 267",
+       "kind": "article",
+       "text": "Art. 267...................................\n.........................….\"\nArt. 47. Fica acrescido o capítulo V ao título XI, agrupando os arts. 268, 268-A, 269 e 270 da Lei Complementar n° 23, de 22 de outubro de 2020, que passam a vigorar com a seguinte redação:\n\"CAPÍTULO V - DAS DISPOSIÇÕES FINAIS\n"
+      },
+      "art-0268": {
+       "label": "Art. 268",
+       "kind": "article",
+       "text": "Art. 268. A fiscalização dos cemitérios realizar-se-á pelos órgãos municipais em suas atribuições de poder de polícia.\nParágrafo único. Compete a Guarda Municipal realizar rondas periódicas no interior dos cemitérios municipais, para garantir a segurança pública e o bem-estar de seus frequentadores.\n"
+      },
+      "art-0268-a": {
+       "label": "Art. 268-A",
+       "kind": "article",
+       "text": "Art. 268-A. Será proibido o sepultamento e interditado o cemitério quando:\nI - as condições higiênicas, sanitárias e ambientais forem inadequadas;\nII - ocorrer saturação dos terrenos, obstadas sua reutilização.\n"
+      },
+      "art-0269": {
+       "label": "Art. 269",
+       "kind": "article",
+       "text": "Art. 269. Os administradores de cemitérios serão responsabilizados pela inobservância das disposições destes Capítulos.\n"
+      },
+      "art-0270": {
+       "label": "Art. 270",
+       "kind": "article",
+       "text": "Art. 270. Para fins de sepultamento, cremação, embalsamamento, exumação, transporte e exposição de cadáveres, observar-se-á o que dispõe o presente Código, bem como o Código Sanitário Estadual e normas técnicas pertinentes.\"\nArt. 48. O Título XII da Lei Complementar nº 23, de 22 de outubro de 2020, passa a vigorar com a seguinte redação:\n\"TÍTULO XII - DA COLOCAÇÃO DE PLACAS COM NOME DE LOGRADOURO, CONCESSÃO DE CERTIDÃO DE NUMERAÇÃO PREDIAL E DO FORNECIMENTO DE ENERGIA ELÉTRICA E DE ABASTECIMENTO DE ÁGUA EM ÁREAS URBANAS E RURAIS DO MUNICÍPIO\"\nArt. 49. Ficam incluídos os arts. 271-A e 271-B na Lei Complementar nº 23, de 22 de outubro de 2020, com as seguintes redações:\n\"Art. 271-A. Cabe ao Município a denominação das vias e logradouros públicos, para a qual deverá ser obedecido os seguintes critérios:\nI - não poderá ser demasiado extensa, de modo que prejudique a precisão e clareza das indicações;\nII - não poderá conter nomes de pessoas vivas;\nIII - não poderá haver no Município duas ruas com o mesmo nome;\nIV - a nomenclatura deverá seguir preferencialmente o padrão da região, como espécies de animais, de plantas, de estados brasileiros e outros.\n§ 1º O nome do logradouro público deverá ser mantido, em caso de continuidade do sistema viário.\n§ 2º No caso de interrupção do sistema viário, a nomenclatura da via poderá ser alterada.\n"
+      },
+      "art-0271-b": {
+       "label": "Art. 271-B",
+       "kind": "article",
+       "text": "Art. 271-B. Cabe ao Município a definição da numeração predial dos imóveis, para a qual deverá ser obedecido os seguintes critérios:\nI - cada terreno ou lote deverá ter somente uma numeração, independente do número de unidades construídas aprovadas;\nII - deverá ser solicitada a numeração oficial ao órgão gestor municipal de urbanismo;\nIII - o número de cada terreno ou lote corresponderá à distância em metros medida desde o ponto que determina o início do logradouro público até o fim do lote;\nIV - a numeração será par à direita e ímpar para a esquerda, a partir do ponto inicial do logradouro público;\nV - a numeração deverá iniciar no ponto mais próximo à região central da cidade;\nVI - quando a distância em metros, de que trata o inciso III deste art., não for número inteiro, adotar-se-á o inteiro imediatamente superior;\nVII - é obrigatória a colocação de placa de numeração do tipo oficial ou artística, com altura mínima do algarismo de 10,00 cm (dez centímetros), com o número designado, devendo ser implantada em local visível para quem estiver no logradouro público;\nVIII - em caso de imóveis com mais de uma edificação aprovada no mesmo lote, poderão ser adicionados hífen e letra, ou número da unidade interna;\nIX - a numeração predial poderá sofrer alterações decorrentes de incorporações, subdivisões, instituição de condomínio ou abertura de loteamento e prolongamento de via, entre outros casos, sendo de obrigação do proprietário sua alteração sempre que necessária ou quando solicitado pela Municipalidade;\nX - quando um prédio ou terreno, regularmente aprovado pelo Município, além da sua entrada principal, possuir entrada por mais de um logradouro, o proprietário poderá obter, mediante requerimento, a designação da numeração suplementar relativa à posição do imóvel em cada um destes logradouros;\nXI - o proprietário tem o dever de garantir a conservação da placa de numeração, para que esteja legível para quem estiver no logradouro público.\n§ 1º Para o caso de condomínios habitacionais paralelos ao alinhamento predial poderá ser definida mais de uma numeração predial.\n§ 2º Em casos específicos, mediante justificativa, poderá ser definida mais de uma numeração predial por lote.\"\nArt. 50. O parágrafo único do art. 275 da Lei Complementar nº 23, de 22 de outubro de 2020, passa a vigorar com a seguinte redação:\nParágrafo único. O proprietário terá um prazo de 30 (trinta) dias para regularizar a situação.\"\nArt. 51. Ficam incluídos os arts. 276-A e 276-B na Lei Complementar nº 23, de 22 de outubro de 2020, com a seguinte redação:\n\"Art. 276-A. O fornecimento de energia elétrica e o abastecimento de água potável são direitos fundamentais, atrelados à dignidade da pessoa humana e ao direito à moradia, constituindo-se como serviços públicos essenciais e universais, que devem estar disponíveis a todos os cidadãos por contraprestação devida e de acordo com as condições de segurança que se façam necessárias, conforme regulamentação federal sobre o tema.\n"
+      },
+      "art-0276": {
+       "label": "Art. 276",
+       "kind": "article",
+       "text": "Art. 276-B As solicitações de novas ligações de energia elétrica predial e/ou abastecimento de água, em áreas urbanas ou rurais do Município, deverão ser realizadas diretamente na concessionária ou permissionária de serviços públicos, ficando vedada a emissão de autorização por parte do Município.\n§ 1º A concessão de ligação de energia elétrica predial e/ou abastecimento de água, por parte da concessionária ou permissionária de serviços públicos, não impede o Município de executar ação fiscalizatória quanto ao cumprimento da legislação urbanística e ambiental pertinente.\n§ 2º A concessionária ou permissionária de serviços públicos poderá solicitar ao Município, em casos concretos, a emissão de parecer urbanístico e/ou ambiental.\"\nArt. 52. O parágrafo único do art. 284 da Lei Complementar nº 23, de 22 de outubro de 2020, passa a vigorar com a seguinte redação:\nParágrafo Único. A notificação poderá ser realizada por meio de publicação de edital apenas nos casos em que não for possível a notificação presencial ou por via postal.\"\nArt. 53. O caput do art. 287 da Lei Complementar nº 23, de 22 de outubro de \"Art. 287 O notificado terá prazo de 30 (trinta) dias para apresentar sua manifestação à Notificação Preliminar.\"\nArt. 54. O § 1º do art. 289 da Lei Complementar nº 23, de 22 de outubro de\n§ 1º Na execução das ações mencionadas neste artigo deverá ser lavrado o termo de apreensão, interdição cautelar e/ou inutilização, o qual poderá ser acompanhado do respectivo auto de infração e conterá:\"\nArt. 55. O inciso III do § 1º do art. 289 da Lei Complementar nº 23, de 22 de outubro de 2020, passa a vigorar com a seguinte redação:\n§ 1º...................................\nIII - descrição do fato que originou a apreensão, inutilização e/ou interdição, além do número e data do auto de infração, se for o caso.\"\nArt. 56. Ficam renumerados os §§ 3º, 4º, 5º, 6º e 7º para §§ 4º, 5º, 6º, 7º e 8º, respectivamente, do art. 289 da Lei Complementar nº 23, de 22 de outubro de 2020, incluindo-se o § 3º com a seguinte redação:\n§ 3º No caso de emissão de termo de inutilização, não caberá recurso.\"\nArt. 57. O parágrafo único do art. 294 da Lei Complementar nº 23, de 22 de outubro de 2020, passa a vigorar com a seguinte redação:\nParágrafo único. A devolução dos objetos apreendidos só se fará após cumpridas as penalidades que tiverem sido aplicadas.\"\nArt. 58. O caput do art. 298 da Lei Complementar nº 23, de 22 de outubro de \"Art. 298. Para cada reincidência o valor da multa será dobrado em relação à anterior.\"\nArt. 59. Fica incluído o parágrafo único no art. 303 na Lei Complementar nº 23, de 22 de outubro de 2020, com a seguinte redação:\nParágrafo Único. A notificação poderá ser realizada por meio de publicação de edital apenas nos casos em que não for possível a notificação presencial ou por via postal.\"\nArt. 60. O art. 306 da Lei Complementar nº 23, de 22 de outubro de 2020, passa a vigorar com a seguinte redação:\n\"Art. 306. Uma vez lavrado o Auto de Infração, no qual constará a multa, o infrator terá o prazo de 30 (trinta) dias, contados a partir do primeiro dia útil seguinte da data da ciência do Auto de Infração, para apresentação de sua Defesa ao titular do órgão municipal responsável, alegando, de uma só vez, toda matéria que entender útil, juntando ao requerimento os documentos comprobatórios.\n§ 1º Será aberto processo administrativo digital no sistema do Município para cada Auto de Infração lavrado e todos os atos a eles relativos serão praticados no processo digital.\n§ 2° Apresentada e deferida a Defesa dentro do prazo estabelecido nesta Lei, será cancelado o Auto de Infração e respectiva multa, bem como será encerrado o processo administrativo.\"\nArt. 61. Ficam incluídos os termos \"ANIMAL DOMÉSTICO\", \"ANIMAL DE ESTIMAÇÃO\", \"ANIMAL DE PRODUÇÃO\" e \"ANIMAL DE GRANDE PORTE\" abaixo do termo \"ALVARÁ\", no Anexo I da Lei Complementar nº 23, de 22 de outubro de 2020, com a seguinte redação:\n\"ANEXO I - Glossário de Definições e Termos Técnicos …………..\nALVARÁ: ...\nANIMAL DOMÉSTICO: são aqueles que possuem características apropriadas para convivência com ser humano;\nANIMAL DE ESTIMAÇÃO: são os animais domésticos que possuem vínculo afetivo com o ser humano;\nANIMAL DE PRODUÇÃO: aqueles criados para fins de alimentação humana e outros subprodutos;\nANIMAL DE GRANDE PORTE: refere-se a equinos, asininos, muares, bovinos e bubalinos;\"\nArt. 62. O Anexo II da Lei Complementar nº 23, de 22 de outubro de 2020, passa a vigorar conforme o Anexo I da presente Lei.\nArt. 63. Fica incluído o item \"LI\", no Anexo III da Lei Complementar nº 23, de 22 de outubro de 2020, com a seguinte redação:\nANEXO III - Tabela de Infrações Sanitárias e Valores de Multas … … … … ...\nLI Manipular, armazenar, comercializar produtos alimentícios vencidos ou com validade adulterada ou sem prazo de validade, deteriorados, alterados, fraudados ou adulterados e em más condições de conservação De 500,00 a 1.500,00 De 1.500,00 a 2.500,00 De 2.500,00 a 5.000,00\nArt. 64. Ficam incluídos os Anexos IV, V, VI, VII, VIII, IX e X na Lei Complementar nº 23/2020, de 07 de dezembro de 2020, conforme Anexo II da presente Lei.\nArt. 65. Ficam revogados os seguintes dispositivos da Lei Complementar nº 23, de 22 de outubro de 2020:\nI. o parágrafo único do art. 6°;\nII. os incisos I e II, e os §§ 1º, 2º, 3º, 5º e 6º, do art. 11;\nIII. o parágrafo único do art. 21;\nIV. o inciso I do art. 22;\nV. o art. 36;\nVI. o art. 40;\nVII. o art. 41;\nVIII. o art. 42;\nIX. o art. 43;\nX. o art. 44;\nXI. o art. 45;\nXII. o art. 47;\nXIII. o art. 49\nXIV. o art. 50;\nXV. o art. 51;\nXVI. os §§ 1º e 2º do art. 52;\nXVII. o inciso I do § 4° do art. 87;\nXVIII. o inciso III do art. 91;\nXIX. o parágrafo único do art. 92;\nXX. o inciso VIII e o § 3º do art. 95;\nXXI. o parágrafo único do art. 127;\nXXII. o parágrafo único do art. 132;\nXXIII. o inciso I do art. 180;\nXXIV. o art. 264;\nXXV. o art. 271;\nXXVI. os arts. 272, 273 e 276;\nXXVII. os arts. 277, 278 e 279;\nXXVIII. o inciso I e o parágrafo único do art. 291;\nXXIX. os incisos I, II e III dos §§ 3º, 4º e 5º do art. 12.\nArt. 66. Esta Lei Complementar entrará em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 22 de dezembro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei Complementar nº 28, de 22 de dezembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-04074",
+   "short": "Lei 4074/2022",
+   "title": "Lei nº 4.074, de 16 de dezembro de 2022",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1510",
+   "first_law": "lei-2022-04074",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-12-20",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2022/1510/lei_4.074-2022.pdf",
+     "sha256": "36c209f0aba034a918eb7aa9f248387f65e97c0670aa106c1462d52237f1a06c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.074, DE 16 DE DEZEMBRO DE 2022 Institui o dia de conscientização sobre o combate ao trabalho análogo à escravidão.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído no Município de Araucária o dia de conscientização sobre o trabalho análogo à escravidão.\nParágrafo único. O dia de Conscientização sobre o trabalho análogo à escravidão deverá ser incorporado ao Calendário Oficial de Eventos do Município.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Essa lei tem como objetivo a conscientização e divulgação dos canais de denúncia contra o trabalho análogo à escravidão, através da afixação, em locais de fácil visualização de cartazes e/ou placas e por meios digitais.\nParágrafo único. O comunicado deste artigo deve conter a tipificação penal da prática de trabalho análogo à escravidão, conforme previsto no art. 149 do Código Penal, e os canais de denúncia disque 100 e 190.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data da sua publicação.\nPrefeitura do Município de Araucária, 16 de dezembro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.074, de 16 de dezembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-04072",
+   "short": "Lei 4072/2022",
+   "title": "Lei nº 4.072, de 16 de dezembro de 2022",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1512",
+   "first_law": "lei-2022-04072",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-12-21",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2022/1512/lei_4.072-2022.pdf",
+     "sha256": "85903b6a1180729c86ce08b13f4c164b026830d2284d7c6859f1945a21f7911c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.072, DE 16 DE DEZEMBRO DE 2022 Autoriza o Executivo a criar o Programa Municipal de Prevenção ao Suicídio e de Promoção do Di-reito ao acesso à Saúde Mental entre Jovens e Adolescentes do Município de Araucária.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica autorizado o Poder Executivo a criar o \"Programa Municipal de Prevenção ao Suicídio e de Promoção do Direito ao acesso à Saúde Mental entre Jovens e Adolescentes\", no âmbito do Município de Araucária.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O referido Programa terá por objetivo ampliar a conscientização sobre o tema, capacitar cidadãos a identificar sintomas presentes entre jovens e adolescentes, e garantir o direito ao acompanhamento e à prevenção de quadros de sofrimento ou transtorno psíquicos que possam conduzir ao suicídio.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O referido programa deverá ser desenvolvido no âmbito da Secretaria Municipal de Saúde e deverá ter como espaço prioritário de atuação as escolas, cursos técnicos e universidades, além de serviços de acolhimento institucional, podendo ser estendido para outros locais de estudo, trabalho, moradia e socialização.\nParágrafo único. Para esta finalidade, a Secretaria Municipal de Saúde poderá firmar convênios e parcerias com instituições públicas de ensino fundamental, médio, técnico ou superior, bem como realizar ações no interior de instituições particulares do mesmo perfil.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O referido programa poderá contar com as seguintes iniciativas, sem prejuízo de outras que venham a ser desenvolvidas:\nI - realização de palestras, discussões, rodas e eventos com especialistas que abordem o tema;\nII - informação, por meio de folhetos e cartazes, de serviços para atendimento psicológico e psiquiátrico na rede pública de saúde;\nIII - montagem, temporária ou permanente, em articulação com as Unidades Básicas de Saúde, com os Centros de Apoio Psicossocial, centros de atendimento para diagnóstico primário e orientação de tratamento aos que apresentam sintomas de tentativa de suicídio;\nIV - montagem, temporária ou permanente, em articulação e parceria com os Cursos de Ensino Superior de Psicologia, de atendimento primário e gratuito aos que apresentam sintomas de tentativa de suicídio;\nV - monitoramento de grupos em situação de vulnerabilidade para o desenvolvimento de ações interdisciplinares de promoção da saúde mental.\nLei nº 4.072/2022 - pág. 2/2\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º O \"Programa Municipal de Prevenção ao Suicídio e de Promoção do Direito ao acesso à Saúde Mental entre Jovens e Adolescentes\" deverá desenvolver ações que levem em conta as especificidades em saúde da população de Lésbicas, Gays, Bissexuais.\nTravestis, Transexuais e Transgêneros (LGBTQIAP+), de mulheres cis ou transgêneras, de negras e negros, de pessoas com deficiência, e de quaisquer outros setores sociais que sejam vítimas de preconceito, violência ou discriminação.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º O referido Programa deverá desenvolver ações que levem em conta as pressões específicas sofridas por jovens e adolescentes nos ambientes de trabalho e de estudo, apoiando-os no enfrentamento dos desafios e dificuldades enfrentados nessa etapa da vida.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º O \"Programa Municipal de Prevenção ao Suicídio e de Promoção do Direito ao acesso à Saúde Mental entre Jovens e Adolescentes\" deverá ser estruturado de forma constante ao longo do calendário anual, sendo permitidas ações especiais durante o chamado \"Setembro Amarelo\", desde que não representem uma limitação das atividades a apenas este mês.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º O Poder Executivo regulamentará a presente lei no prazo de 90 (noventa) dias a contar de sua publicação.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 16 de dezembro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.072, de 16 de dezembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-04071",
+   "short": "Lei 4071/2022",
+   "title": "Lei nº 4.071, de 15 de dezembro de 2022",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1509",
+   "first_law": "lei-2022-04071",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-12-19",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2022/1509/lei_4.071-2022.pdf",
+     "sha256": "73ce43654ce63af9e68cd407019da291f1fb2d8b1ef560a2336632f611821481",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.071, DE 15 DE DEZEMBRO DE 2022 Altera a redação da Lei nº 3.817, de 21 de de-zembro de 2021, que institui programa de forneci-mento de absorventes higiênicos para adolescen-tes e mulheres em situações de vulnerabilidade no Município de Araucária.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Altera a redação do art. 5º da Lei nº 3.817, de 21 de dezembro de 2021 que passa a vigorar com a seguinte redação:\n\"Art. 5º Com relação aos recursos para a execução desta lei fica estabelecido que:\nI - Compete à Secretaria Municipal de Saúde - SMSA a aquisição dos itens a serem distribuídos entre as Secretarias que realizarão o fornecimento às usuárias cadastradas no programa;\nII - Compete à SMSA realizar ações de promoção da saúde, prevenção, recuperação, reabilitação de doenças e agravos mais frequentes relacionados à Saúde da Mulher, no que tange à higiene íntima, realizando, também, a entrega dos absorventes higiênicos nas unidades básicas de saúde e unidades básicas de saúde da família, conforme a distribuição e os critérios estabelecidos pela Secretaria de Assistência Social - SMAS;\nIII - Os recursos para aquisição dos absorventes podem ser próprios do município ou oriundos de repasse federal ou estadual;\nIV - Na eventualidade de indisponibilidade de recursos pela SMSA a SMAS poderá custear total ou parcialmente a aquisição dos absorventes e promoção de ações relacionadas ao objeto desta Lei.\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 15 de dezembro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.071, de 15 de dezembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-04067",
+   "short": "Lei 4067/2022",
+   "title": "Lei nº 4.067, de 8 de dezembro de 2022",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1505",
+   "first_law": "lei-2022-04067",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-12-13",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2022/1505/lei_4.067-2022.pdf",
+     "sha256": "e0576af2a6c9881bf4008b9199256b924e9fe78309bd8eff0b4f98fdcec6bbca",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.067, DE 08 DE DEZEMBRO DE 2022 Dispõe sobre a extinção do cargo de Braçal do Quadro Geral de Servidores do Município de Araucária, previsto na Lei nº 1704, de 11 de de-zembro de 2006, conforme estabelece.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica em extinção o cargo de Braçal, previsto no Subgrupo I - Tabela A, alínea \"a\", do parágrafo único, do art. 8º, da Lei nº 1704, de 11 de dezembro de 2006, com perfil profissiográfico constante no Anexo IV, da Lei nº 1704, de 11 de dezembro de 2006, que possui 150 (cento e cinquenta) vagas, com 96 (noventa e seis) vagas ocupadas atualmente.\n§ 1º Para os servidores do cargo em extinção ficam assegurados os direitos previstos em lei, especialmente aqueles previstos na Lei nº 1704, de 11 de dezembro de 2006 (Plano de Cargos, Carreiras e Vencimentos do Quadro Geral da Prefeitura).\n§ 2º Havendo vacância do cargo de Braçal, por qualquer das formas previstas no art. 35 da Lei nº 1703 de 11 de dezembro de 2006, o cargo ficará automaticamente extinto.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 08 de dezembro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.067, de 8 de dezembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-04066",
+   "short": "Lei 4066/2022",
+   "title": "Lei nº 4.066, de 2 de dezembro de 2022",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1501",
+   "first_law": "lei-2022-04066",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-12-05",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2022/1501/lei_4.066-2022.pdf",
+     "sha256": "0d66fdccbc05c2d26d6cd5e46516c403af0339259ece015956da4117975bf314",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.066, DE 02 DE DEZEMBRO DE 2022 Transfere imóveis para a Companhia Municipal de Habitação de Araucária por doação, conforme especifica.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica o Poder Executivo autorizado a transferir, por doação, com a finalidade de integrar recursos para a Companhia Municipal de Habitação de Araucária, criada pela Lei Municipal n° 1.559 de 19 de abril de 2005, alterada pelas Leis Municipais n°s 1.575 de 04 de julho de 2005, 1.640 de 18 de maio de 2006 e 2.008 de 03 de julho de 2009, o lote de terreno urbano, pertencente ao patrimônio do Município de Araucária, que abaixo se especifica:\nI - o lote de terreno urbano sob o n° 17 (dezessete) sito no lugar FAZENDA VELHA, deste Município, com a área de 264,00 m2 (duzentos e sessenta e quatro metros quadrados) sem benfeitorias, confrontando-se pela frente em 12,00 metros para a Rua Avestruz;\npelo lado direito em 22,00 metros para a Rua Siriema; e finalmente pelos fundos em 12,00 metros com o lote 16, conforme matrícula n° 21.832 do Cartório de Registro de Imóveis de Araucária.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Chefe do Poder Executivo fica autorizado a desafetar o lote de terreno urbano transferido, na eventualidade de estar sujeito a destinação específica.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O imóvel aludido nesta Lei será utilizado pela Companhia Municipal de Habitação de Araucária para os fins previstos na Lei nº 1.559 de 19 de abril de 2005, alterada pelas Leis nºs 1.575 de 04 de julho de 2005, 1.640 de 18 de maio de 2006 e 2.008 de 03 de julho de 2009.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 02 de dezembro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.066, de 2 de dezembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-04065",
+   "short": "Lei 4065/2022",
+   "title": "Lei nº 4.065, de 2 de dezembro de 2022",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1536",
+   "first_law": "lei-2022-04065",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-12-06",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2022/1536/lei_4.065-2022.pdf",
+     "sha256": "b87ef5f86270a907c989708bc5ca929d9e2dc91df2a1c6349bfbd117da3a8c84",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.065, DE 02 DE DEZEMBRO DE 2022 Transfere imóveis para a Companhia Municipal de Habitação de Araucária por doação, conforme especifica.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica o Poder Executivo autorizado a transferir, por doação, com a finalidade de integrar recursos para a Companhia Municipal de Habitação de Araucária, criada pela Lei Municipal n° 1.559 de 19 de abril de 2005, alterada pelas Leis Municipais n°s 1.575 de 04 de julho de 2005, 1.640 de 18 de maio de 2006 e 2.008 de 03 de julho de 2009, os lotes de terrenos urbanos, pertencentes ao patrimônio do Município de Araucária, que abaixo se especifica:\nI - área de terreno urbano, sob denominação lote \"01\" da quadra \"T\" da Planta JARDIM TUPY, bairro Campina da Barra deste Município, com 159,90 m² (cento e cinquenta e nove metros e noventa decímetros quadrados), sem benfeitorias, confrontando-se: pela frente em 8,20 metros com a Rua Hortência, distante 26,60 metros da Rua Primavera; pelo lado direito em 19,50 metros com o lote 02; pelo lado esquerdo em 19,50 metros com o lote 14 e pelos fundos em 8,20 metros com o lote 14, conforme matrícula n° 33.129 do Cartório de Registro de Imóveis de Araucária.\nII - área de terreno urbano sob denominação lote \"02\" da quadra \"T\" da planta JARDIM TUPY, bairro Campina da Barra deste Município, com 154,04 m² (cento e cinquenta e quatro metros e quatro decímetros quadrados), sem benfeitorias, confrontando-se: pela frente em 7,90 metros com a Rua Hortência, distante 18,70 metros da Rua Primavera; pelo lado direito em 19,50 metros com os lotes 03 e 04; pelo lado esquerdo em 19,50 metros com o lote 01 e pelos fundos em 7,90 metros com os lotes 05 e 14, conforme matrícula n° 33.130 do Cartório de Registro de Imóveis de Araucária.\nIII - área de terreno urbano sob denominação lote \"03\" da quadra \"T\" da planta JARDIM TUPY, bairro Campina da Barra deste Município, com 224,40 m² (duzentos e vinte e quatro metros e quarenta decímetros quadrados), sem benfeitorias, confrontando-se: pela frente 12 metros com a Rua Primavera; pelo lado direito em 18,70 metros com o lote 04; pelo lado esquerdo em 18,70 metros com a Rua Hortência e pelos fundos em 12,00 metros com o lote 02, conforme matrícula n° 33.131 do Cartório de Registro de Imóveis de Araucária.\nIV - área de terreno urbano sob denominação lote \"04\" da quadra \"T\" da Planta JARDIM TUPY, bairro Campina da Barra deste Município, com 140,25 m² (cento e quarenta metros e vinte e cinco decímetros quadrados), sem benfeitorias, confrontando-se: pela frente em 7,50 metros com a Rua Primavera, distante 12,00 metros da Rua Hortência; pelo lado direito em 18,70 metros com o lote 05; pelo lado esquerdo em 18,70 metros com o lote 03 e pelos fundos em 7,50 metros com o lote 02, conforme matrícula n° 33.132 do Cartório do Registro de Imóveis de Araucária.\nV - área de terreno urbano sob denominação lote \"05\" da quadra \"T\" da Planta JARDIM TUPY, deste Município, com 150,00 (cento e cinquenta metros quadrados), sem benfeitorias, confrontando-se: pela frente em 7,50 metros com a Rua Primavera, distante 19,50 metros da Rua Hortência; pelo lado direito em 20,00 metros com o lote 06; pelo lado esquerdo em 20,00 metros com os lotes 04 e 02 e pelos fundos em 7,50 metros com o lote 14, conforme matrícula n° 33.133 do Cartório de Registro de Imóveis de Araucária.\nVI - área de terreno urbano sob denominação lote \"06\" da quadra \"T\" da Planta JARDIM TUPY bairro Campina da Barra deste Município, com 156,20 m² (cento e cinquenta e seis metros e vinte decímetros quadrados), sem benfeitorias, confrontando-se: pela frente em 7,81 metros com a Rua Primavera, distante 27,00 metros da Rua Hortência; pelo lado direito em 20,00 metros com o lote 07; pelo lado esquerdo em 20,00 metros com o lote 05 e pelos fundos em 7,81 metros com o lote 14, conforme matrícula n° 33.134 do Cartório de Registro de Imóveis de Araucária.\nVII - área de terreno urbano sob denominação lote \"07\" da quadra \"T\" da Planta JARDIM TUPY, bairro Campina da Barra, deste Município, com 144,00 m² (cento e quarenta e quatro metros quadrados), sem benfeitorias, confrontando-se: pela frente 7,20 metros com a Rua Primavera, distante 34,81 metros da Rua Hortência; pelo lado direito em 20,00 metros com o lote 08; pelo lado esquerdo em 20,00 metros com o lote 08; pelo lado esquerdo em 20,00 metros 33.135 do Cartório de Registro de Imóveis de Araucária.\nVIII - área de terreno urbano sob denominação lote \"08\" da quadra \"T\" da Planta JARDIM TUPY, bairro Campina da Barra deste Município, com 152,00 m² (cento e cinquenta e dois metros quadrados), sem benfeitorias, confrontando-se: pela frente em 7,60 metros com a Rua Primavera, distante 42,01 metros da Rua Hortência pelo lado direito em 20,00 metros com o lote 09; pelo lado esquerdo em 20,00 metros com o lote 07 e pelos fundos em 7,60 metros com o lote 14, conforme matrícula n° 33.136 do Cartório de Registro de Imóveis de Araucária.\nIX - área de terreno urbano sob denominação lote \"09\" da quadra \"T\" da Planta JARDIM TUPY, bairro Campina da Barra, deste Município, com 160,00 m² (cento e sessenta Primavera, distante 49,61 metros da Rua Hortência; pelo lado direito em 20,00 metros com o lote 10; pelo lado esquerdo em 20,00 metros com o lote 08 e pelos fundos em 8,00 metros com o lote 14, conforme matrícula n° 33.137 do Registro de Imóveis de Araucária.\nX - área de terreno urbano sob denominação lote \"10\" da quadra \"T\" da Planta JARDIM TUPY, bairro Campina da Barra, deste Município, com 140,00 m² (cento e quarenta Primavera, distante 57,61 metros da Rua Hortência; pelo lado direito em 20,00 metros com o lote 11; pelo lado esquerdo em 20,00 metros com o lote 09 e pelos fundos em 7,00 metros com o lote 14, conforme matrícula n° 33.138 do Registro de Imóveis de Araucária.\nXI - área de terreno urbano sob denominação lote \"11\" da quadra \"T\" da Planta JARDIM TUPY, bairro Campina da Barra deste Município, com 150,00 m² (cento e cinquenta Primavera, distante 64,61 metros da Rua Hortência; pelo lado direito em 20,00 metros com o lote 12; pelo lado esquerdo em 20,00 metros com o lote 10 e pelos fundos em 7,50 metros com o lote 14, conforme matrícula nº 33.139 do Registro de Imóveis de Araucária.\nXII - área de terreno urbano sob denominação lote \"12\" da quadra \"T\" da Planta JARDIM TUPY, bairro Campina da Barra, deste Município, com 152,00 m² (cento e cinquenta e dois metros quadrados), sendo 1,26 m² ( um metros e vinte e seis decímetros quadrados) de área de preservação de fundo de vale, confrontando-se: pela frente em 7,60 metros com a Rua Primavera, distante 72,11 metros da Rua Hortência; pelo lado direito em 20,00 metros com o lote 13; pelo lado esquerdo em 20,00 metros com o lote 11 e pelos fundos em 7,60 metros com o lote 14, conforme matrícula nº 33.140 do Registro de Imóveis de Araucária.\nXIII - área de terreno urbano sob denominação lote \"13\" da quadra \"T\" da Planta JARDIM TUPY, bairro Campina da Barra deste Município, com 160,00 m² (cento e sessenta metros quadrados), sendo 35,57 m² (trinta e cinco metros e cinquenta e sete decímetros quadrados) de área de preservação de fundo de vale, sem benfeitorias, confrontando-se: pela frente em 8,00 metros com a Rua Primavera, distante 79,71 metros da Rua Hortência; pelo lado direito em 20,00 metros com o lote 14; pelo lado esquerdo em 20,00 metros com o lote 12 e pelos fundos em 8,00 metros com área de preservação de fundo de vale do lote 14, conforme matrícula n° 33.141 do Registro de Imóveis de Araucária.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Chefe do Poder Executivo fica autorizado a desafetar os lotes de terrenos urbanos transferidos, na eventualidade de estarem sujeitos a destinação específica.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Os imóveis aludidos nesta Lei serão utilizados pela Companhia Municipal de Habitação de Araucária para os fins previstos na Lei nº 1.559 de 19 de abril de 2005, alterada pelas Leis nºs 1.575 de 04 de julho de 2005, 1.640 de 18 de maio de 2006 e 2.008 de 03 de julho de 2009.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 02 de dezembro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.065, de 2 de dezembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-04064",
+   "short": "Lei 4064/2022",
+   "title": "Lei nº 4.064, de 1 de dezembro de 2022",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1535",
+   "first_law": "lei-2022-04064",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-12-06",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2022/1535/lei_4.064-2022.pdf",
+     "sha256": "38a9a12858e9c97f77c54f1d78f35e46c4be3ea0c34b7b1d68b65e015a898922",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.064, DE 01 DE DEZEMBRO DE 2022 Institui o Programa de qualificação de mão de obra feminina no âmbito do município de Araucária e dá outras providências.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica criado o Programa de Qualificação de Mão de Obra Feminina no Município de Araucária.\nParágrafo único. O Programa será desenvolvido, implantado e executado pela Secretaria Municipal do Trabalho e demais órgãos competentes, e poderá estabelecer parcerias com outras Secretarias e demais órgãos municipais.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2°",
+       "kind": "article",
+       "text": "Art. 2° O Programa atenderá, prioritariamente a mulher que tenha sob sua responsabilidade a direção, administração ou manutenção familiar, e que se encontre desempregada, ou que trabalhe no mercado informal.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° O Programa a ser desenvolvido fica também autorizado a celebrar convênios com universidades, empresas públicas ou privadas e organizações não governamentais.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4°",
+       "kind": "article",
+       "text": "Art. 4° Para a eficácia do Programa, a Secretaria Municipal do Trabalho e Assistência Social terá como atribuição a execução das seguintes ações, entre outras correlatas:\nI - criação, manutenção e atualização de banco de dados contendo cadastros:\na) de mulheres interessadas em participar do Programa;\nb) de universidades, empresas públicas ou privadas, organizações não governamentais, órgãos e entidades públicas que sejam parceiros do Programa;\nc) de oferta de emprego destinada às mulheres beneficiadas pelo Programa.\nII - promoção da qualificação da mão de obra feminina, encaminhando as mulheres cadastradas para:\na) cursos que promovam a melhoria do nível educacional e cultural;\nLei nº 4.064/2022 - pág. 2/2\nb) cursos profissionalizantes, observando-se os parâmetros e a aptidão profissional da demanda;\nc) prioritariamente, a empregos oferecidos pelos parceiros do Programa.\nIII - divulgação constante sobre a oferta de empregos e cursos de qualificação, por meio de parceria com a imprensa em geral e com o Sistema Nacional de Emprego (SINE);\nIV - geração de emprego, incentivo e fomento à formação de cooperativas de trabalho.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5°",
+       "kind": "article",
+       "text": "Art. 5° As despesas com a execução da presente lei correrão por conta de dotação orçamentária própria.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6°",
+       "kind": "article",
+       "text": "Art. 6° Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 01 de dezembro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.064, de 1 de dezembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-04063",
+   "short": "Lei 4063/2022",
+   "title": "Lei nº 4.063, de 1 de dezembro de 2022",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1534",
+   "first_law": "lei-2022-04063",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-12-06",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2022/1534/lei_4.063-2022.pdf",
+     "sha256": "b3c2ee3c33820b804d92ed5565a78355eb0e24cdf71fa73ab0695986350b7c16",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.063, DE 01 DE DEZEMBRO DE 2022 Autoriza o Poder Executivo Municipal a pro-ceder a construção de uma \"Concha Acústi-ca\" no Município de Araucária.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica o Poder Executivo Municipal autorizado a proceder a construção de uma \"Concha Acústica\" no Município de Araucária.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A Concha Acústica de que trata o artigo anterior será construída e implantada em área a ser destinada pelo Poder Executivo, por meio da Secretaria de Cultura, tendo por objetivo:\nI - Ser um espaço físico adequado para a prática e a promoção artística;\nII - Garantir um local permanente para o lazer e o entretenimento da população;\nIII - Promover o surgimento de talentos artísticos na região.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A Concha Acústica, objeto desta Lei, passará a integrar a estrutura da Secretaria Municipal de Cultura.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta lei entrará em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 01 de dezembro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.063, de 1 de dezembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-04062",
+   "short": "Lei 4062/2022",
+   "title": "Lei nº 4.062, de 1 de dezembro de 2022",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1533",
+   "first_law": "lei-2022-04062",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-12-06",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2022/1533/lei_4.062-2022.pdf",
+     "sha256": "cf30dc043e2fe927baf57501d29bce6127349a637fbaab83529ed195403e44ad",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.062, DE 01 DE DEZEMBRO DE 2022 Institui o \"Dia do Bombeiro Civil\" no Calendá-rio Oficial de Eventos do Município de Arau-cária/PR, e dá outras providências.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica Instituído no Calendário Oficial de Eventos do Município de Araucária, o \"Dia do Bombeiro Civil\", a ser celebrado sempre no dia 02 do mês de julho de cada ano.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2°",
+       "kind": "article",
+       "text": "Art. 2° O Poder Executivo, por meio de convênios entre parcerias públicas ou privadas, poderá promover atividades comemorativas na data, visando à conscientização e importância do exercício de profissionais da segurança contra incêndios, ações de prevenção e resposta a emergências.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° Está Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 01 de dezembro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.062, de 1 de dezembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-04061",
+   "short": "Lei 4061/2022",
+   "title": "Lei nº 4.061, de 1 de dezembro de 2022",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1500",
+   "first_law": "lei-2022-04061",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-12-05",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2022/1500/lei_4.061-2022.pdf",
+     "sha256": "01496d7e45cbbf1364407b3b8902a10466e93d717a7c1fc9a998c91e3d77a5a6",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.061, DE 01 DE DEZEMBRO DE 2022 Institui no Calendário Oficial do Município de Araucária a Campanha \"Mulher na Política\", e dá outras providências.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituída no Calendário Oficial de Eventos do Município de Araucária a Campanha \"Mulher na Política\", a ser realizada no mês de março de cada ano.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2°",
+       "kind": "article",
+       "text": "Art. 2° A Campanha poderá promover, dentre outras atividades:\nI - palestras sobre a importância da participação da mulher na política;\nII - incentivo às mulheres filiadas a Partido Político a:\na) concorrerem a cargos eletivos;\nb) filiar-se ao partido político com o qual tenha afinidade ideológica.\nIII - incentivo às jovens mulheres entre 16 e 18 anos ao alistamento eleitoral;\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data da sua publicação.\nPrefeitura do Município de Araucária, 01 de dezembro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.061, de 1 de dezembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-04060",
+   "short": "Lei 4060/2022",
+   "title": "Lei nº 4.060, de 30 de novembro de 2022",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1499",
+   "first_law": "lei-2022-04060",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-12-02",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2022/1499/lei_4.060-2022.pdf",
+     "sha256": "66013f4793c23eb0cfe965579224e0aa27a152b151b45bab2e58ebbe348b63b2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.060, DE 30 DE NOVEMBRO DE 2022 Transfere imóveis para a Companhia Munici-pal de Habitação de Araucária por doação, conforme especifica.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica o Poder Executivo autorizado a transferir, por doação, com a finalidade de integrar recursos para a Companhia Municipal de Habitação de Araucária, criada pela Lei Municipal n° 1.559 de 19 de abril de 2005, alterada pelas Leis Municipais n°s 1.575 de 04 de julho de 2005, 1.640 de 18 de maio de 2006 e 2.008 de 03 de julho de 2009, os lotes de terrenos urbanos, pertencentes ao patrimônio do Município de Araucária, que abaixo se especifica:\nI - área de terreno urbano com 212,75 m² (duzentos e doze metros e setenta e cinco decímetros quadrados), da quadra F, da Planta JARDIM REBECCA, sem benfeitorias, de forma triangular, confronta-se pela frente em 18,50 metros com a rua Acácias, pelo lado esquerdo em 23,00 metros com a rua Narcisos, e, aos fundos com o córrego, conforme matrícula n° 18.906 do Cartório de Registro de Imóveis de Araucária.\nII - lote de terreno urbano sob o n° 02 (dois) da Quadra 01 (um) da Planta JARDIM DO BOSQUE II, com a área de 347,25 (trezentos e quarenta e sete metros e vinte e cinco decímetros quadrados), sem benfeitorias, confrontando-se: pela frente em 21,00 metros para a Rua dos Narcisos; pelo lado direito em 24,00 metros com o lote 01;\npelo lado esquerdo em 6,00 metros para um córrego e travessão; e finalmente pelos fundos em 24,18 metros para o Jardim Bosque I, conforme matrícula n° 24.350 do Cartório de Registro de Imóveis de Araucária.\nIII - lote de terreno urbano de forma irregular sob n° 10 (dez) da quadra 11 (onze) da Planta JARDIM DO BOSQUE I, desta Cidade com a área de 2.109,00 m2 (dois mil, cento e nove metros quadrados) sem benfeitorias, confrontando-se: Inicia na confluência do lote 11, com o prolongamento da rua das Acácias, seguindo à esquerda por esta por 39,00 metros, deflete à esquerda seguindo por 41,00 metros por um córrego, deflete à esquerda por 30,00 metros, confrontando com o loteamento Jardim do Bosque II, deflete à esquerda confrontando por 28,00 metros com o lote 09, deflete à direita seguindo em linha reta por 28,00 metros com o lote 09, deflete à direita seguindo em linha reta por 34,00 metros confrontando com os lotes 07, 08 e 09, deflete à esquerda seguindo por 31,00 metros pela divisa com o lote 11 até chegar ao ponto inicial, conforme matrícula 24.366 do Cartório de Registro de Imóveis de Araucária.\nLei nº 4.060/2022 - pág. 2/2\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Chefe do Poder Executivo fica autorizado a desafetar os lotes de terrenos urbanos transferidos, na eventualidade de estarem sujeitos a destinação específica.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Os imóveis aludidos nesta Lei serão utilizados pela Companhia Municipal de Habitação de Araucária para os fins previstos na Lei nº 1.559 de 19 de abril de 2005, alterada pelas Leis nºs 1.575 de 04 de julho de 2005, 1.640 de 18 de maio de 2006 e 2.008 de 03 de julho de 2009.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 30 de novembro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.060, de 30 de novembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-04058",
+   "short": "Lei 4058/2022",
+   "title": "Lei nº 4.058, de 29 de novembro de 2022",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1495",
+   "first_law": "lei-2022-04058",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-11-30",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2022/1495/lei_4.058-2022.pdf",
+     "sha256": "dd0b987739718d7b3e6af055d47804379ea1a3b4b684ac10326ac976fccac702",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.058, DE 29 DE NOVEMBRO DE 2022 Autoriza o Poder Executivo a abrir crédito adicional especial no orçamento do Municí-pio, com base em anulação parcial de dota-ção orçamentária, no valor de R$ 44.409,35 (quarenta e quatro mil, quatrocentos e nove reais e trinta e cinco centavos), na forma em que especifica abaixo.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O Poder Executivo Municipal fica autorizado a abrir crédito adicional especial, com base em anulação parcial, no valor de R$ 44.409,35 (quarenta e quatro mil, quatrocentos e nove reais e trinta e cinco centavos), para criação no exercício financeiro de 2022 da(s) seguinte(s) dotação(ões) orçamentária(s):\nCRÉDITO ADICIONAL ESPECIAL Secretaria Municipal de Cultura e Turismo Unidade Orçamentária:\n18.001 Gabinete do Secretário - Smct Funcional Programática:\n18.001.0013.0392.0010.2170 Atividade:Ampliar, adaptar, revitalizar ou reformar os espa-ços da SMCT Elemento de Despesa Fonte de Recurso Valor 4490930000 - Indenizações e restituições 01942 - Reforma do Centro de Apoio ao Turista - Proposta SI-CONV nº 1951/2019 R$ 44.409,35 VALOR TOTAL DA SUPLEMENTAÇÃO: R$ 44.409,35\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Para dar cobertura ao(s) crédito(s) indicado(s) no artigo anterior será(ão) anulada(s) parcialmente a(s) seguinte(s) dotação(ões) especificada(s):\nANULAÇÃO DE DOTAÇÃO Secretaria Municipal de Cultura e Turismo Unidade Orçamentária:\n18.001 Gabinete do Secretário - Smct Funcional Programática:\n18.001.0013.0392.0010.2170 Atividade: Ampliar, adaptar, revitalizar ou reformar os espa-ços da SMCT Elemento de Despesa Fonte de Recurso Valor 4490510000 - Obras e insta-01942 - Reforma do Centro de R$ 44.409,35 Lei nº 4.058/2022 - pág. 2/2 lações Apoio ao Turista - Proposta SI-CONV nº 1951/2019 VALOR TOTAL DA ANULAÇÃO: R$ 44.409,35\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O crédito adicional especial, a ser aberto na conformidade desta lei, terá vigência até 31 de Dezembro de 2022.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 29 de novembro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.058, de 29 de novembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-04057",
+   "short": "Lei 4057/2022",
+   "title": "Lei nº 4.057, de 28 de novembro de 2022",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1494",
+   "first_law": "lei-2022-04057",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-11-30",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2022/1494/lei_4.057-2022.pdf",
+     "sha256": "a530d7d5d856e373f3a7f30d8ca5aadf847a87161c82175810598e4dd3e173ac",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.057, DE 28 DE NOVEMBRO DE 2022 Denomina de Eurides José Túlio, logradouro público do Município de Araucária, conforme especifica.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Denomina de Rua Eurides José Túlio, logradouro público localizado do Município de Araucária ainda não nominado.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O poder executivo regulamentará por decreto essa Lei no que couber.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 28 de novembro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.057, de 28 de novembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-04056",
+   "short": "Lei 4056/2022",
+   "title": "Lei nº 4.056, de 28 de novembro de 2022",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1493",
+   "first_law": "lei-2022-04056",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-11-30",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2022/1493/lei_4.056-2022.pdf",
+     "sha256": "52e0c226216863b4a957243896bca391628b0e265363d08d071e6e28afd05da3",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.056, DE 28 DE NOVEMBRO DE 2022 Dispõe sobre a autorização da criação do Festival da Canção Angélica Pires no âmbito do município de Araucária.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica o Executivo autorizado a criar o Festival da Canção Angélica Pires no Município de Araucária, que será realizado no segundo semestre de cada ano, em datas a serem fixadas de acordo com os demais eventos municipais.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Para os efeitos desta Lei, contempla-se todas as Secretarias Municipais que necessitem dar suporte para a execução do evento.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Dos objetivos do Festival:\nI - estimular o desenvolvimento musical do nosso Município;\nII - conscientizar e divulgar a importância da Música nas mais variadas categorias;\nIII - revelar novos talentos;\nIV - a produção cultural e entretenimento na região;\nV - a valorização dos artistas locais, com premiações específicas;\nVI - valorização de candidatos de outros municípios.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Fica o Poder Executivo encarregado de nomear uma Comissão Organizadora do Festival da Canção Angélica Pires, que deverá:\nI - Promover a organização, coordenação e regulamentação do mesmo;\nII - cadastrar os patrocinadores e colaboradores, podendo ser pessoa física ou jurídica, pública ou privada para realização, divulgação e premiação do evento.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º As premiações serão feitas em espécie e troféus, sendo determinadas pela Comissão Organizadora do Festival de acordo com regulamentação do Poder Executivo.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Os artistas que forem premiados no Festival da Canção Angélica Pires, poderão se apresentar em festas e eventos promovidos pelo Poder Executivo de Araucária.\nLei nº 4.056/2022 - pág. 2/2\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Caso o valor com o patrocínio não baste para as premiações e realização do evento, o Poder executivo deverá complementar com verba própria do orçamento vigente, suplementadas se necessário.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º O poder executivo regulamentará por decreto essa Lei no que couber.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 28 de novembro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.056, de 28 de novembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-04055",
+   "short": "Lei 4055/2022",
+   "title": "Lei nº 4.055, de 25 de novembro de 2022",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1497",
+   "first_law": "lei-2022-04055",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-12-01",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2022/1497/lei_4.055-2022.pdf",
+     "sha256": "1eac5c20747d453c45c1bb33e3101bdfd8649342b5188cb3d39644d2d40fa608",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.055, DE 25 DE NOVEMBRO DE 2022 Institui o Dia Municipal da Juventude Cristã no âmbito do Município de Araucária.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído, no Calendário Oficial de Eventos do Município de Araucária, o Dia Municipal da Juventude Cristã, a ser comemorado anualmente, no dia 21 de abril.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 25 de novembro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.055, de 25 de novembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-04054",
+   "short": "Lei 4054/2022",
+   "title": "Lei nº 4.054, de 25 de novembro de 2022",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1492",
+   "first_law": "lei-2022-04054",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-11-30",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2022/1492/lei_4.054-2022.pdf",
+     "sha256": "206d20f36e1cac49446d27c1aeffec50244ee5396602ab9cf52208bbbcbfd1d3",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.054, DE 25 DE NOVEMBRO DE 2022 Institui no calendário oficial do município de Araucária a semana municipal de conscienti-zação, prevenção e combate ao transtorno de ansiedade generalizada provocados no ambiente escolar.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica Instituído no Calendário Oficial do Município de Araucária, a Semana Municipal de Conscientização, Prevenção e Combate ao Transtorno de Ansiedade Generalizada provocados no ambiente escolar.\nParágrafo único. A Semana Municipal de Conscientização, Prevenção e Combate ao Transtorno de Ansiedade Generalizada provocados no ambiente escolar será celebrada anualmente na segunda semana do mês de outubro que coincidirá com o dia 10 de outubro, Dia Mundial da Saúde Mental, instituído em 1992 pela Federação Mundial de Saúde Mental.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A Semana Municipal de Conscientização, Prevenção e Combate ao Transtorno de Ansiedade Generalizada provocados pelo ambiente escolar nortearão atividades a nível escolar no município e terão como objetivos:\nI - Desenvolvimento de ações no sentido da prevenção e combate à ansiedade;\nII - Fomentar a capacitação de todos os agentes educacionais, implementando no ambiente escolar ações preventivas;\nIII - Estimular o desenvolvimento de práticas restaurativas nos estabelecimentos de ensino que identificarem a violência física, psicológica e o Bullying como desencadeadores de ansiedade e depressão no ambiente escolar;\nIV - Realizar ações educacionais que permitam a aproximação da escola com as famílias dos alunos.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O Poder executivo poderá realizar parcerias com Instituições de Ensino Superior, públicas e privadas, que possibilitarão apoio técnico e científico para as ações que serão realizadas.\nLei nº 4.054/2022 - pág. 2/2\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º As despesas decorrentes da execução desta Lei correrão à conta de dotações orçamentárias e financeiras próprias do Município, e suplementadas, se necessárias.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 25 de novembro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.054, de 25 de novembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-04053",
+   "short": "Lei 4053/2022",
+   "title": "Lei nº 4.053, de 25 de novembro de 2022",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1496",
+   "first_law": "lei-2022-04053",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-12-01",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2022/1496/lei_4.053-2022.pdf",
+     "sha256": "b84340bc92864b2e5b213596f9fc939a827eece14fb5c6af5940f3d954ae0819",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.053, DE 25 DE NOVEMBRO DE 2022 Autoriza o Poder executivo a criar O Projeto Obra Segura nos Próprios Públicos.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica autorizado o Poder Executivo Municipal a criar o Projeto Obra Segura nos próprios públicos.\n§ 1º O Projeto de que se trata o art. 1° desta Lei consiste na instalação de itens de proteção de segurança, medidas de prevenção e sistema de segurança em próprios Públicos previstos no projeto de construção.\n§ 2º O Projeto Obra Segura deverá ser implantado em todos os novos projetos das obras que o Executivo construirá.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Projeto obra segura será formado por:\nI - Grades de proteção em janelas e portas;\nII - Sistema de alarme monitorado;\nIII - Sistema de câmeras de segurança monitoradas;\nIV - Grades de segurança em equipamentos para prevenir acidentes de trabalho;\nV - Video porteiro em Escolas e Centros Municipais de Ensino.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º As obras já construídas deverão se adequar implantando os itens do projeto Obra Segura.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º As despesas para execução do projeto de que trata esta Lei, correrão por conta de dotação orçamentária do Município, sendo suplementada se necessário.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5°",
+       "kind": "article",
+       "text": "Art. 5° Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 25 de novembro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.053, de 25 de novembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-04048",
+   "short": "Lei 4048/2022",
+   "title": "Lei nº 4.048, de 22 de novembro de 2022",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1491",
+   "first_law": "lei-2022-04048",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-11-24",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2022/1491/lei_4.048-2022.pdf",
+     "sha256": "050d8821c5c82ee19c602d4a31af8bcfff13daee2dc0783cd8d0c4587fb34359",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.048, DE 22 DE NOVEMBRO DE 2022 Institui a Política Municipal para acompanha-mento integral de alunos com Dislexia, Transtorno do Déficit de Atenção com Hipe-ratividade (TDAH), altas habilidades ou ou-tros transtornos de aprendizagem no âmbito do Município de Araucária.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituída a Política Municipal para acompanhamento integral de estudantes com Dislexia, Transtorno de Déficit de Atenção com Hiperatividade (TDAH), altas habilidades e outros transtornos de aprendizagem.\nParágrafo único. Esta Lei tem caráter complementar à Lei Federal nº 14.254, de 30 de novembro de 2021, para o acompanhamento integral, além da identificação e acompanhamento precoce das questões previstas no caput.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º São Princípios e Diretrizes desta Política:\nI - Concretização do direito social à educação, previsto no art. 205, da Constituição da República Federativa do Brasil;\nII - Promoção e incentivo para o pleno desenvolvimento pessoal e com qualidade;\nIII - Valorização da diversidade no processo de aprendizagem favorecendo a igualdade de oportunidades;\nIV - Ampliação e efetivação da pesquisa, formação continuada, aplicação e manutenção de tecnologias educacionais no ambiente escolar, que facilitem o processo de aprendizagem;\nV - Acesso à informação e a conscientização de toda a sociedade sobre Dislexia, Transtorno de Déficit de Atenção com Hiperatividade (TDAH) e outros transtornos de aprendizagem;\nVI - Desenvolvimento da autonomia, independência e acessibilidade, favorecendo o processo de inclusão escolar dos estudantes; e\nVII - Diminuição da evasão escolar.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Será assegurado o acompanhamento multidimensional direcionado à sua dificuldade, aos alunos com Dislexia, Transtorno de Déficit de Atenção com Hiperatividade (TDAH), altas habilidades e outros transtornos de aprendizagem que Lei nº 4.048/2022 - pág. 2/2 apresentem alterações no desenvolvimento da leitura e da escrita, ou instabilidade na atenção, que repercutem na aprendizagem.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O Executivo adotará as medidas administrativas voltadas à implementação desta Política Municipal.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 22 de novembro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.048, de 22 de novembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-04047",
+   "short": "Lei 4047/2022",
+   "title": "Lei nº 4.047, de 18 de novembro de 2022",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1490",
+   "first_law": "lei-2022-04047",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-11-22",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2022/1490/lei_4.047-2022.pdf",
+     "sha256": "b33c31db619747a68651f36c3ee0bf8bb3e47c73b1f784dd2783395e41e28968",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.047, DE 18 DE NOVEMBRO DE 2022 Declara de Utilidade Pública a Associação de Pais, Mestres e Funcionários (APMF) do Colégio Estadual Professora Agalvira Bittencourt Pinto, conforme especifica.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Declara de Utilidade Pública a Associação de Pais, Mestres e Funcionários (APMF) do Colégio Estadual Professora Agalvira Bittencourt Pinto, entidade sem fins lucrativos, inscrita no CNPJ sob o nº 02.501.095/0001-52, com sede na Rua Andorinhas, 640, Bairro Jardim Industrial, no Município de Araucária, Estado do Paraná.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A entidade a que se refere esta Lei, salvo por motivo justo, a critério do Chefe do Poder Executivo, deverá apresentar em cada exercício, ao Prefeito, relatório circunstanciado dos serviços prestados à coletividade araucariense, no ano precedente, no setor definido pelo seu Estatuto Social.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Cessarão os efeitos da declaração de utilidade pública se a entidade:\na) deixar de apresentar o relatório dos serviços prestados à coletividade por mais de 12 (doze) meses;\nb) substituir os fins previstos nos seus estatutos sem prévio conhecimento do Executivo Municipal, cuja alteração, todavia, não poderá modificar os objetivos do Estatuto originário;\nc) alterar sua denominação dentro de 1 (um) ano e, após ocorrido o prazo, se pretender fazê-lo, deverá providenciar a averbação junto ao Cartório competente, bem como comunicar à Secretaria Municipal à qual deve prestação de contas;\nd) passar a remunerar membros de sua Diretoria pelo exercício específico de suas funções;\ne) distribuir lucros, vantagens ou bonificações a dirigentes, associados ou mantenedores, sob qualquer forma;\nf) deixar de destinar a totalidade das rendas apuradas ao atendimento de finalidades previstas nos seus estatutos.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 18 de novembro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.047, de 18 de novembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-04046",
+   "short": "Lei 4046/2022",
+   "title": "Lei nº 4.046, de 18 de novembro de 2022",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1489",
+   "first_law": "lei-2022-04046",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-11-22",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2022/1489/lei_4.046-2022.pdf",
+     "sha256": "c0596bde72170b8ef258fc86fd0b8c7566a1f2ed334017e60f53d958244cf34d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.046, DE 18 DE NOVEMBRO DE 2022 Autoriza o Poder Executivo a criar o \"Dia Mu-nicipal do Ecumenismo\" no Município de Araucária e dá outras providências.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica incluído no Calendário Oficial de Eventos do Município, o Dia do Ecumenismo, a ser celebrado anualmente no Domingo que antecede o Pentecostes.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Ecumenismo é o processo de entendimento que reconhece e respeita a diversidade entre as igrejas e compreende diversas religiões.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A comemoração do dia do Ecumenismo tem o objetivo de, através de ações pontuais, como Celebrações Eclesiásticas, Cultos Ecumênicos, Palestras e Shows com Artistas Gospel, propiciar aos munícipes um dia de congraçamento entre todas as religiões, visando a unidade entre as igrejas com reconhecimento e respeito à diversidade religiosa.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 18 de novembro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.046, de 18 de novembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-04045",
+   "short": "Lei 4045/2022",
+   "title": "Lei nº 4.045, de 18 de novembro de 2022",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1488",
+   "first_law": "lei-2022-04045",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-11-22",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2022/1488/lei_4.045-2022.pdf",
+     "sha256": "d0475452cf0b78cce1333afc9673f37076c9759a07f7f6479091fdfd2a49657f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.045, DE 18 DE NOVEMBRO DE 2022 Inclui no calendário de eventos do Município, o Dia Municipal do Ciclista de Araucária/PR.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído o Dia Municipal do Ciclista, a ser comemorado anualmente no dia 25 de Abril.\nParágrafo único. No sábado subsequente à data a que se refere o caput deste artigo, será realizada a comemoração por meio de um evento promovido pela Secretaria Municipal de Esporte e Lazer e durante a semana promoverá campanhas educativas e de incentivo à prática do uso da bicicleta.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º As despesas decorrentes dessa Lei, correrão por conta das dotações orçamentárias próprias suplementadas se necessário.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O Poder Executivo Municipal regulamentará a presente Lei, no que couber.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta lei entra em vigor na data da sua publicação.\nPrefeitura do Município de Araucária, 18 de novembro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.045, de 18 de novembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-04044",
+   "short": "Lei 4044/2022",
+   "title": "Lei nº 4.044, de 16 de novembro de 2022",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1482",
+   "first_law": "lei-2022-04044",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-11-21",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2022/1482/lei_4.044-2022.pdf",
+     "sha256": "92e4c0ecd6fd65e0e74536333cf890eb931d75864f12aecaad0723e5b7537b34",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.044, DE 16 DE NOVEMBRO DE 2022 Autoriza o Executivo Municipal a criar o serviço de acolhimento para adultos e grupos familiares - Abrigo Municipal.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica autorizado o Executivo Municipal a criar o Serviço de Acolhimento para Adultos e Grupos Familiares - Abrigo Municipal, para prestar apoio a pessoas em situação de vulnerabilidade social, tais como:\nI - Pessoas em situação de rua e desabrigo por abandono;\nII - Migração e ausência de residência;\nIII - Pessoas em trânsito e sem condições de autossustento.\n§ 1º O abrigo terá funcionamento noturno e será dotado de estrutura adequada e suficiente para o acolhimento em ambiente discreto, de forma a preservar a privacidade dos abrigados.\n§ 2º Os atendimentos de triagem, estudo social, recolhimento, acolhimento, e avaliação técnica, com emissão de laudo detalhado, serão desenvolvidos por profissionais dos serviços de saúde e assistência social e por profissionais vinculados a entidades assistenciais, comprovadamente capazes.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Abrigo Municipal ficará vinculado à Secretaria Municipal de Assistência Social, e a mesma deverá encaminhar os beneficiários às Unidades de Saúde.\n§ 1º Será realizado um estudo social pela equipe da Secretaria Municipal de Assistência Social que avaliará a possibilidade de ingresso ou excepcionalidades de permanência por 24 horas no Abrigo Municipal.\n§ 2º Serão mantidos os serviços de saúde durante o período de Abrigo.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3 º",
+       "kind": "article",
+       "text": "Art. 3 º Esta Lei será regulamentada através de Decreto, no que couber.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 16 de novembro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.044, de 16 de novembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-04043",
+   "short": "Lei 4043/2022",
+   "title": "Lei nº 4.043, de 16 de novembro de 2022",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1481",
+   "first_law": "lei-2022-04043",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-11-21",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2022/1481/lei_4.043-2022.pdf",
+     "sha256": "06ea4a5afbc4f4de70d3061f67f2d343f0f24cb4a9c87d386c1aa0796df775c9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.043, DE 16 DE NOVEMBRO DE 2022 Cria a Carteira de Identificação da pessoa portadora de Neoplasia Maligna (Câncer) no âmbito do Município de Araucária e dá outras providências.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituída no âmbito do Município de Araucária, a Carteira de Identificação da pessoa portadora de Neoplasia Maligna (Câncer), destinada a conferir identificação aos portadores da referida doença.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A pessoa diagnosticada com Neoplasia Maligna é legalmente considerada pessoa com deficiência física para todos os efeitos, com direito à assistência social e prioridade no atendimento.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A Carteira de Identificação da pessoa portadora de Neoplasia Maligna será expedida sem qualquer ônus ao requerente.\n§ 1º A Carteira de Identificação da pessoa portadora de Neoplasia Maligna terá validade de 05 (cinco) anos, devendo ser revalidada com o mesmo número.\n§ 2º A Carteira de Identificação da pessoa portadora de Neoplasia Maligna conterá, obrigatoriamente, os seguintes dados:\nI - nome completo;\nII - data de emissão e sua validade;\nIII - CPF do requerente;\nIV - número desta Lei.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Será considerado como lícito para todos os efeitos, a apresentação da Carteira de Identificação da pessoa portadora de Neoplasia Maligna em toda circunscrição municipal, seja em repartições públicas ou privadas, para garantia do atendimento prioritário.\nLei nº 4.043/2022 - pág. 2/2\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º O Poder Executivo regulamentará a presente Lei, definindo os melhores critérios dentro de sua gestão, para a forma do requerimento, revalidação e disponibilização da referida Carteira de Identificação.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 16 de novembro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.043, de 16 de novembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-04042",
+   "short": "Lei 4042/2022",
+   "title": "Lei nº 4.042, de 16 de novembro de 2022",
+   "url": "https://sapl.araucaria.pr.leg.br/norma/1480",
+   "first_law": "lei-2022-04042",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-11-21",
+     "source_url": "https://sapl.araucaria.pr.leg.br/media/sapl/public/normajuridica/2022/1480/lei_4.042-2022.pdf",
+     "sha256": "f8b15035de46ce8408d6e8bd284e30ebfe46f707d9216c5d46ace476ce311ccb",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 4.042, DE 16 DE NOVEMBRO DE 2022 Institui a Campanha de Conscientização de Com-bate ao Tabagismo no mês de agosto no Municí-pio de Araucária, Estado do Paraná.\nA CÂMARA MUNICIPAL DE ARAUCÁRIA, Estado do Paraná, aprovou, e eu, Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituída a Campanha de Conscientização de Combate ao Tabagismo no mês de agosto no Município de Araucária, com foco na redução de cigarro, cigarros eletrônicos e uso de narguilés.\nParágrafo único. A campanha prevista no caput deste artigo destina-se à população em geral como forma de prevenção e conscientização.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A campanha de conscientização de combate ao tabagismo no mês de agosto possui como objetivos:\nI - a sensibilização e mobilização da população para os danos sociais, políticos, econômicos e ambientais causados pelo tabaco em suas variadas formas de utilização, como cigarro, narguilé, cigarro eletrônico e cigarro de palha;\nII - informar e prevenir crianças, adolescentes, jovens e adultos sobre a consequência do hábito de fumar, utilizando os meios mais propícios para a disseminação da informação;\nIII - aumentar e estimular o acesso aos serviços de cessação do tabagismo;\nIV - o incentivo aos órgãos da Administração Pública Municipal, escolas, CMEI´s, empresas, entidades de classe, associações, federações e sociedade civil organizada para o engajamento nas campanhas de conscientização.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A campanha de conscientização será realizada através de procedimentos informativos, educativos, palestras, eventos e ações para que a população possa debater e se conscientizar sobre os reais danos do tabagismo.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nPrefeitura do Município de Araucária, 16 de novembro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.042, de 16 de novembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}
