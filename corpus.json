@@ -1,0 +1,21 @@
+{
+ "corpus": "br/parana/araucaria/acts",
+ "path": "brazil/parana/araucaria/acts",
+ "acts": 603,
+ "future_branch": "futuro",
+ "publisher": "Câmara Municipal de Araucária (SAPL)",
+ "name": "Araucária",
+ "code": "BR-PR-ARAUCARIA",
+ "language": "pt",
+ "coverage": "603 acts, 603 dated versions from 2019-09-02 to 2026-07-01; each act as enacted, later changes not applied",
+ "history": "as-enacted",
+ "history_from": "2019-09-02",
+ "record_to": "2026-11-06",
+ "checked_on": "2026-11-06",
+ "record_note": "Publisher: Câmara Municipal de Araucária (SAPL).",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "cites": "[Aa]rt(igo|\\.)? ?{n}([^0-9]|$)"
+ }
+}
